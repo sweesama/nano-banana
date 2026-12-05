@@ -51,16 +51,22 @@ function parseModelList(value, fallback) {
   return parsed.length > 0 ? [...new Set(parsed)] : fallback;
 }
 
-// MiniMax M3 writes the article and DeepSeek performs an independent source
-// audit. Retired or slow NVIDIA routes can still be supplied through the
+// MiniMax-M4 writes the article. M4 thinking cannot be disabled, and omitting
+// reasoning_effort makes MiniMax default to max, so every M4 call sets
+// reasoning_effort to medium. deepseek-flash (DeepSeek-V4.1-Flash-1017) is the
+// fallback writer and the default independent source-audit verifier.
+// BLOG_MODEL_LIST and BLOG_VERIFIER_MODEL_LIST still replace these defaults.
+// Retired or slow NVIDIA routes can still be supplied through the
 // environment, but are not default fallbacks for unattended publishing.
+const MINIMAX_M4_MODEL = 'MiniMax-M4';
+const DEEPSEEK_FLASH_MODEL = 'deepseek-flash';
 const MODELS = parseModelList(process.env.BLOG_MODEL_LIST, [
-  'minimax:MiniMax-M3',
-  'deepseek:deepseek-v4-flash',
+  `minimax:${MINIMAX_M4_MODEL}`,
+  `deepseek:${DEEPSEEK_FLASH_MODEL}`,
 ]);
 const VERIFIER_MODELS = parseModelList(process.env.BLOG_VERIFIER_MODEL_LIST, [
-  'deepseek:deepseek-v4-flash',
-  'minimax:MiniMax-M3',
+  `deepseek:${DEEPSEEK_FLASH_MODEL}`,
+  `minimax:${MINIMAX_M4_MODEL}`,
 ]);
 const API_TIMEOUT_MS = Number(process.env.BLOG_API_TIMEOUT_MS || 180000);
 const MAX_MODEL_ATTEMPTS = 2;
@@ -251,8 +257,9 @@ function verifierModelsForAuthor(authorRoute) {
 
 function resolveMaxTokens(provider, label, requested) {
   if (provider === 'minimax') {
-    // M3's reasoning tokens share the completion budget. A 7k ceiling can cut
-    // otherwise valid long-form JSON midway through a quoted HTML string.
+    // MiniMax counts thinking tokens against max_tokens. M4 always thinks, so
+    // a 7k ceiling can cut otherwise valid long-form JSON midway through a
+    // quoted HTML string.
     return Math.max(requested, label === 'source-audit' ? 8192 : 24576);
   }
   if (provider === 'deepseek' && label === 'source-audit') {
@@ -309,6 +316,37 @@ function hasDanglingTitleEnding(value) {
   return /\b(?:and|or|versus|vs\.?|should you)$/i.test(String(value || '').trim().replace(/[:,;\-]+$/g, '').trim());
 }
 
+function modelRequestOptions(provider, model, label) {
+  if (provider === 'minimax') {
+    // M4 returns 400 ("requires adaptive thinking") for thinking.type=disabled
+    // or reasoning_effort=none. Leave thinking at the adaptive default and pin
+    // effort to medium; the API default of max is too slow for this job.
+    // reasoning_split stays true because M4 rejects false. Effort is attached
+    // only to MiniMax-M4, so an env override to another MiniMax model keeps
+    // the previous request shape.
+    return {
+      reasoning_split: true,
+      ...(model === MINIMAX_M4_MODEL ? { reasoning_effort: 'medium' } : {}),
+    };
+  }
+  if (provider === 'deepseek') {
+    // V4.1 Flash still accepts this switch. Ordinary generation stays
+    // non-thinking; only the source-audit verifier enables thinking.
+    return {
+      thinking: { type: label === 'source-audit' ? 'enabled' : 'disabled' },
+      ...(label === 'source-audit' ? { reasoning_effort: 'low' } : {}),
+    };
+  }
+  return {};
+}
+
+function formatRequestNote(options) {
+  const notes = [];
+  if (options.thinking?.type) notes.push(`thinking=${options.thinking.type}`);
+  if (options.reasoning_effort) notes.push(`reasoning_effort=${options.reasoning_effort}`);
+  return notes.length > 0 ? `, ${notes.join(', ')}` : '';
+}
+
 async function requestJsonModel(model, messages, { label, temperature, maxTokens }) {
   if (disabledModels.has(model)) throw new Error(`Model ${model} is disabled for this run.`);
   const route = parseModelRoute(model);
@@ -321,6 +359,7 @@ async function requestJsonModel(model, messages, { label, temperature, maxTokens
   }
   let lastError;
   let retryInstruction;
+  const requestOptions = modelRequestOptions(route.provider, route.model, label);
   for (let attempt = 1; attempt <= MAX_MODEL_ATTEMPTS; attempt++) {
     let responseText = '';
     const controller = new AbortController();
@@ -334,14 +373,10 @@ async function requestJsonModel(model, messages, { label, temperature, maxTokens
       max_tokens: resolveMaxTokens(route.provider, label, maxTokens),
       response_format: { type: 'json_object' },
       messages: retryInstruction ? [...messages, { role: 'user', content: retryInstruction }] : messages,
-      ...(route.provider === 'minimax' ? { reasoning_split: true } : {}),
-      ...(route.provider === 'deepseek' ? {
-        thinking: { type: label === 'source-audit' ? 'enabled' : 'disabled' },
-        ...(label === 'source-audit' ? { reasoning_effort: 'low' } : {}),
-      } : {}),
+      ...requestOptions,
     };
     try {
-      console.log(`[${label}] Trying ${model} (${attempt}/${MAX_MODEL_ATTEMPTS})...`);
+      console.log(`[${label}] Trying ${model} (${attempt}/${MAX_MODEL_ATTEMPTS}${formatRequestNote(requestOptions)})...`);
       let response;
       try {
         response = await client.chat.completions.create(payload, { signal: controller.signal });
@@ -1027,6 +1062,7 @@ export {
   hasDanglingTitleEnding,
   parseModelList,
   parseModelRoute,
+  modelRequestOptions,
   findAbsoluteProductClaim,
   sanitizeHtml,
   validateArticle,

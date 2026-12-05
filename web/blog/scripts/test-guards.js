@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import pageSeo from '../../../scripts/page-seo.cjs';
 import hostGuard from '../../../scripts/host-guard.cjs';
 
@@ -21,6 +23,7 @@ import {
   hasDanglingTitleEnding,
   parseModelList,
   parseModelRoute,
+  modelRequestOptions,
   sanitizeHtml,
   validateArticle,
   verifierModelsForAuthor,
@@ -33,17 +36,61 @@ import {
 
 assert.equal(MODELS.includes('stepfun-ai/step-3.7-flash'), false);
 assert.equal(VERIFIER_MODELS.includes('stepfun-ai/step-3.7-flash'), false);
-assert.equal(MODELS.length, 2);
-assert.equal(VERIFIER_MODELS.length, 2);
-assert.equal(MODELS[0], 'minimax:MiniMax-M3');
-assert.equal(MODELS[1], 'deepseek:deepseek-v4-flash');
-assert.equal(VERIFIER_MODELS[0], 'deepseek:deepseek-v4-flash');
+assert.deepEqual(MODELS, ['minimax:MiniMax-M4', 'deepseek:deepseek-flash']);
+assert.deepEqual(VERIFIER_MODELS, ['deepseek:deepseek-flash', 'minimax:MiniMax-M4']);
+for (const retired of [
+  'minimax:MiniMax-M3',
+  'deepseek:deepseek-v4-flash',
+  'deepseek:deepseek-v4.1-flash',
+]) {
+  assert.equal(MODELS.includes(retired), false, retired);
+  assert.equal(VERIFIER_MODELS.includes(retired), false, retired);
+}
 assert.equal(modelsForItem({ category: 'Benchmarks' })[0], MODELS[0]);
 assert.equal(modelsForItem({ category: 'API Tutorial' })[0], MODELS[0]);
 assert.deepEqual(parseModelList('model/a, model/b, model/a', ['fallback']), ['model/a', 'model/b']);
-assert.deepEqual(parseModelRoute('minimax:MiniMax-M3'), { provider: 'minimax', model: 'MiniMax-M3', routeName: 'minimax:MiniMax-M3' });
-assert.equal(verifierModelsForAuthor('minimax:MiniMax-M3')[0], 'deepseek:deepseek-v4-flash');
-assert.equal(verifierModelsForAuthor('deepseek:deepseek-v4-flash')[0], 'minimax:MiniMax-M3');
+assert.deepEqual(parseModelRoute('minimax:MiniMax-M4'), { provider: 'minimax', model: 'MiniMax-M4', routeName: 'minimax:MiniMax-M4' });
+assert.deepEqual(parseModelRoute('deepseek:deepseek-flash'), { provider: 'deepseek', model: 'deepseek-flash', routeName: 'deepseek:deepseek-flash' });
+assert.equal(verifierModelsForAuthor('minimax:MiniMax-M4')[0], 'deepseek:deepseek-flash');
+assert.equal(verifierModelsForAuthor('deepseek:deepseek-flash')[0], 'minimax:MiniMax-M4');
+assert.deepEqual(modelRequestOptions('minimax', 'MiniMax-M4', 'article'), {
+  reasoning_split: true,
+  reasoning_effort: 'medium',
+});
+assert.equal('thinking' in modelRequestOptions('minimax', 'MiniMax-M4', 'source-audit'), false);
+assert.equal(modelRequestOptions('minimax', 'MiniMax-M4', 'source-repair').reasoning_effort, 'medium');
+assert.deepEqual(modelRequestOptions('minimax', 'MiniMax-M3', 'article'), { reasoning_split: true });
+assert.deepEqual(modelRequestOptions('deepseek', 'deepseek-flash', 'article'), {
+  thinking: { type: 'disabled' },
+});
+assert.deepEqual(modelRequestOptions('deepseek', 'deepseek-flash', 'source-repair'), {
+  thinking: { type: 'disabled' },
+});
+assert.deepEqual(modelRequestOptions('deepseek', 'deepseek-flash', 'source-audit'), {
+  thinking: { type: 'enabled' },
+  reasoning_effort: 'low',
+});
+assert.deepEqual(modelRequestOptions('nvidia', 'custom-nvidia-model', 'article'), {});
+assert.deepEqual(modelRequestOptions('nvidia', 'custom-nvidia-model', 'source-audit'), {});
+
+const scriptsDir = path.dirname(fileURLToPath(import.meta.url));
+const override = spawnSync(process.execPath, ['--input-type=module', '-e', `
+  const { MODELS, VERIFIER_MODELS } = await import('./generate-article.js');
+  process.stdout.write(JSON.stringify({ MODELS, VERIFIER_MODELS }));
+`], {
+  cwd: scriptsDir,
+  encoding: 'utf8',
+  env: {
+    ...process.env,
+    BLOG_MODEL_LIST: 'minimax:custom-writer,deepseek:custom-fallback',
+    BLOG_VERIFIER_MODEL_LIST: 'deepseek:custom-verifier',
+  },
+});
+assert.equal(override.status, 0, override.stderr);
+assert.deepEqual(JSON.parse(override.stdout), {
+  MODELS: ['minimax:custom-writer', 'deepseek:custom-fallback'],
+  VERIFIER_MODELS: ['deepseek:custom-verifier'],
+});
 assert.equal(resolveMaxTokens('minimax', 'article', 7000), 24576);
 assert.equal(resolveMaxTokens('minimax', 'source-audit', 1800), 8192);
 assert.equal(resolveMaxTokens('deepseek', 'source-audit', 1800), 4096);
