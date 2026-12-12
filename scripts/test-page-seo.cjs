@@ -26,6 +26,15 @@ const quotedPage = '<html><head><title>A guide</title><meta name="description" c
 const quotedSeo = applyPageSeo(quotedPage, 'guides/example.html', []);
 assert.equal(graphFor(quotedSeo).find(node => node['@type'] === 'TechArticle').description, "Google's hosted model & local choices");
 assert.equal(graphFor(quotedSeo).find(node => node['@type'] === 'TechArticle').headline, 'A guide \u2014 choices');
+assert.doesNotMatch(quotedSeo, /og:locale/);
+const localizedPage = '<html lang="ar" dir="rtl"><head><title>عنوان</title><meta name="description" content="وصف"><link rel="canonical" href="' + SITE_URL + '/ar/"><meta property="og:locale" content="ar_AR"></head><body><nav class="nav"></nav><nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية بالإنجليزية</a></li><li><span aria-current="page">نانو بنانا بالعربية</span></li></ol></nav><h1>عنوان الصفحة</h1><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"عنوان","description":"وصف","url":"' + SITE_URL + '/ar/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية بالإنجليزية","item":"' + SITE_URL + '/"},{"@type":"ListItem","position":2,"name":"نانو بنانا بالعربية","item":"' + SITE_URL + '/ar/"}]}]}</script></body></html>';
+const localizedSeo = applyPageSeo(localizedPage, 'ar/index.html', []);
+assert.equal(applyPageSeo(localizedSeo, 'ar/index.html', []), localizedSeo, 'Localized page stays idempotent');
+assert.match(localizedSeo, /property="og:locale" content="ar_AR"/);
+assert.match(localizedSeo, /aria-label="مسار الصفحة"/);
+assert.equal((localizedSeo.match(/<nav class="breadcrumbs"/g) || []).length, 1);
+assert.match(localizedSeo, /"name":"نانو بنانا بالعربية"/);
+assert.doesNotMatch(localizedSeo, /"name":"Home"/);
 for (const hub of HUBS) {
   const source = fs.readFileSync(path.join(web, hub.file), 'utf8').replace(/\r\n/g, '\n');
   assert.equal(updateTopicHub(source, articles, hub), source, hub.file);
@@ -48,7 +57,8 @@ for (const file of indexed) {
   const breadcrumb = graphFor(source).find(node => node['@type'] === 'BreadcrumbList');
   if (canonical !== SITE_URL + '/') {
     assert.equal(breadcrumb.itemListElement.at(-1).item, canonical);
-    assert.match(source, /aria-label="Breadcrumb"/);
+    assert.match(source, /<nav class="breadcrumbs"[^>]*aria-label="[^"]+"/);
+    if (!/property="og:locale"/.test(source)) assert.match(source, /aria-label="Breadcrumb"/);
   }
   for (const match of source.matchAll(/<a\b[^>]*href=["']([^"']+)["']/gi)) {
     let url;
