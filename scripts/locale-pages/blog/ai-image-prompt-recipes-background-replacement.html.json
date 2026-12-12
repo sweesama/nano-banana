@@ -1,0 +1,334 @@
+{
+  "AI image editing prompts for background replacement | Nano Banana": {
+    "ar": "أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية | Nano Banana",
+    "es": "Indicaciones de edición de imágenes con IA para sustituir el fondo | Nano Banana"
+  },
+  "AI image editing prompts for background replacement": {
+    "ar": "أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية",
+    "es": "Indicaciones de edición de imágenes con IA para sustituir el fondo"
+  },
+  "Prompting • Oct 23, 2026": {
+    "ar": "صياغة الأوامر • 23 أكتوبر 2026",
+    "es": "Indicaciones • 23 oct 2026"
+  },
+  "AI image editing prompts for background replacement, organized as target, preservation, integration, and constraints, with documented Gemini API steps.": {
+    "ar": "أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية، منظّمة كهدف وإبقاء ودمج وقيود، مع خطوات API من Gemini الموثّقة.",
+    "es": "Indicaciones de edición de imágenes con IA para sustituir el fondo, organizadas como objetivo, conservación, integración y restricciones, con pasos documentados de la API de Gemini."
+  },
+  "A practical background-replacement prompt separates what to change, what to request unchanged, and how the new scene should connect to the subject. The official": {
+    "ar": "يفصل أمر استبدال الخلفية العملي ما يجب تغييره وما يُطلب إبقاؤه وكيف يتصل المشهد الجديد بالعنصر. إنّ",
+    "es": "Una indicación práctica de sustitución del fondo separa qué cambiar, qué pedir sin cambios y cómo debe conectar la escena nueva con el sujeto. La"
+  },
+  "Gemini image-generation documentation": {
+    "ar": "وثائق Gemini الرسمية لتوليد الصور",
+    "es": "documentación oficial de generación de imágenes de Gemini"
+  },
+  "demonstrates passing a text instruction and a base64-encoded source image in the same interaction. The": {
+    "ar": "توضّح تمرير تعليمة نصية وصورة مصدر مرمّزة بـ base64 في التفاعل نفسه. إنّ",
+    "es": "muestra cómo se pasan una instrucción de texto y una imagen de origen codificada en base64 en la misma interacción. La"
+  },
+  "recipe article": {
+    "ar": "دليل الوصفات",
+    "es": "guía de recetas"
+  },
+  "recommends concrete instructions that describe what to change and what to preserve rather than a list of tags.": {
+    "ar": "يوصي بتعليمات محددة تصف ما يُغيَّر وما يُبقى بدل قائمة من الوسوم.",
+    "es": "recomienda instrucciones concretas que describen qué cambiar y qué conservar, en lugar de una lista de etiquetas."
+  },
+  "The target-preserve-integrate-constrain prompt": {
+    "ar": "أمر الهدف والإبقاء والدمج والتقييد",
+    "es": "La indicación de objetivo, conservación, integración y restricción"
+  },
+  "The": {
+    "ar": "إنّ",
+    "es": "La"
+  },
+  "background replacement recipe collection": {
+    "ar": "مجموعة وصفات استبدال الخلفية",
+    "es": "colección de recetas de sustitución del fondo"
+  },
+  "provides copyable prompts involving subject identity, pose, lighting, shadows, and product geometry. Those elements can be organized into a four-part editing brief: target, preserve, integrate, and constrain.": {
+    "ar": "توفّر أوامر قابلة للنسخ تتناول هوية العنصر والوضعية والإضاءة والظلال وهندسة المنتج. يمكن تنظيم هذه العناصر في موجز تحرير من أربعة أجزاء: الهدف، والإبقاء، والدمج، والتقييد.",
+    "es": "ofrece indicaciones copiables sobre la identidad del sujeto, la pose, la iluminación, las sombras y la geometría del producto. Esos elementos pueden organizarse en un encargo de edición de cuatro partes: objetivo, conservar, integrar y restringir."
+  },
+  "Replace only the background with [new environment]. Preserve [identity or product geometry] and [pose, framing, and other fixed details]. Match the lighting, color, shadows, and perspective of the new environment to the subject. Do not crop, add objects, or restyle the subject.": {
+    "ar": "استبدل الخلفية فقط بـ[بيئة جديدة]. أبقِ [الهوية أو هندسة المنتج] و[الوضعية والإطار والتفاصيل الثابتة الأخرى]. طابق إضاءة البيئة الجديدة ولونها وظلالها ومنظورها مع العنصر. لا تقصّ ولا تضف عناصر ولا تغيّر أسلوب العنصر.",
+    "es": "Sustituye solo el fondo por [entorno nuevo]. Conserva [la identidad o la geometría del producto] y [la pose, el encuadre y otros detalles fijos]. Iguala la iluminación, el color, las sombras y la perspectiva del entorno nuevo con el sujeto. No recortes, no añadas objetos ni cambies el estilo del sujeto."
+  },
+  "Here, “preserve” is an instruction to the editor, not a guarantee of an identical result. Inspect details that matter to the final image after every edit.": {
+    "ar": "هنا «أبقِ» تعليمة للمحرّر، لا ضماناً لنتيجة مطابقة. افحص التفاصيل المهمة للصورة النهائية بعد كل تعديل.",
+    "es": "Aquí, «conserva» es una instrucción al editor, no una garantía de un resultado idéntico. Revisa los detalles que importan en la imagen final después de cada edición."
+  },
+  "Target:": {
+    "ar": "الهدف:",
+    "es": "Objetivo:"
+  },
+  "Name one replacement environment and limit the requested edit to the background.": {
+    "ar": "سمِّ بيئة استبدال واحدة واحصر التعديل المطلوب في الخلفية.",
+    "es": "Nombra un solo entorno de sustitución y limita la edición pedida al fondo."
+  },
+  "Preserve:": {
+    "ar": "الإبقاء:",
+    "es": "Conservar:"
+  },
+  "List the identity, facial features, pose, clothing, product geometry, camera angle, framing, or other details that should remain fixed.": {
+    "ar": "اسرد الهوية وملامح الوجه والوضعية والملابس وهندسة المنتج وزاوية الكاميرا والإطار أو غيرها من التفاصيل التي ينبغي أن تبقى ثابتة.",
+    "es": "Enumera la identidad, los rasgos faciales, la pose, la ropa, la geometría del producto, el ángulo de cámara, el encuadre u otros detalles que deban permanecer fijos."
+  },
+  "Integrate:": {
+    "ar": "الدمج:",
+    "es": "Integrar:"
+  },
+  "Specify the new light direction, color temperature, shadows, and perspective so the subject and background are visually connected.": {
+    "ar": "حدّد اتجاه الضوء الجديد ودرجة حرارة اللون والظلال والمنظور حتى يتصل العنصر والخلفية بصرياً.",
+    "es": "Especifica la nueva dirección de la luz, la temperatura de color, las sombras y la perspectiva para que el sujeto y el fondo queden conectados visualmente."
+  },
+  "Constrain:": {
+    "ar": "التقييد:",
+    "es": "Restringir:"
+  },
+  "State what the editor should not change, including crops, added objects, typography, or restyling.": {
+    "ar": "اذكر ما لا ينبغي للمحرّر تغييره، بما في ذلك القص والعناصر المضافة والخطوط أو إعادة الأسلوب.",
+    "es": "Indica qué no debe cambiar el editor, incluidos los recortes, los objetos añadidos, la tipografía o el cambio de estilo."
+  },
+  "How to run the editing workflow": {
+    "ar": "كيف تشغّل سير عمل التحرير",
+    "es": "Cómo ejecutar el flujo de edición"
+  },
+  "Inspect the source.": {
+    "ar": "افحص المصدر.",
+    "es": "Inspecciona el origen."
+  },
+  "Check hair, hands, transparent materials, product edges, existing lettering, pose, and framing before prompting.": {
+    "ar": "تحقق من الشعر واليدين والمواد الشفافة وحواف المنتج والنص الموجود والوضعية والإطار قبل كتابة الأمر.",
+    "es": "Comprueba el pelo, las manos, los materiales transparentes, los bordes del producto, el texto existente, la pose y el encuadre antes de redactar la indicación."
+  },
+  "Build the instruction.": {
+    "ar": "ابنِ التعليمة.",
+    "es": "Redacta la instrucción."
+  },
+  "Name the replacement environment, list the details to request unchanged, and describe the lighting and shadows to match.": {
+    "ar": "سمِّ بيئة الاستبدال، واسرد التفاصيل المطلوب إبقاؤها، وصف الإضاءة والظلال التي يجب مطابقتها.",
+    "es": "Nombra el entorno de sustitución, enumera los detalles que pides sin cambios y describe la iluminación y las sombras que hay que igualar."
+  },
+  "Choose an execution path.": {
+    "ar": "اختر مسار تنفيذ.",
+    "es": "Elige una vía de ejecución."
+  },
+  "Use the documented Gemini interaction for the cloud workflow. For a supported offline alternative, use the matching recipe and its stated starting settings where applicable.": {
+    "ar": "استخدم تفاعل Gemini الموثّق لمسار السحابة. وللبديل من دون اتصال المدعوم، استخدم الوصفة المطابقة وإعدادات الانطلاق المذكورة حيث تنطبق.",
+    "es": "Usa la interacción de Gemini documentada para el flujo en la nube. Para una alternativa sin conexión compatible, usa la receta correspondiente y sus ajustes de partida declarados cuando proceda."
+  },
+  "Compare and refine.": {
+    "ar": "قارن ونقّح.",
+    "es": "Compara y refina."
+  },
+  "Compare the output with the source at full size. The official documentation describes multi-turn conversation as the recommended way to iterate on images.": {
+    "ar": "قارن الناتج بالمصدر بالحجم الكامل. تصف الوثائق الرسمية الحوار متعدد الجولات بأنه الطريقة الموصى بها لتكرار العمل على الصور.",
+    "es": "Compara la salida con el origen a tamaño completo. La documentación oficial describe la conversación de varios turnos como la forma recomendada de iterar sobre imágenes."
+  },
+  "Run the prompt through the Gemini image API": {
+    "ar": "شغّل الأمر عبر API الصور في Gemini",
+    "es": "Ejecuta la indicación con la API de imágenes de Gemini"
+  },
+  "The following follows the Python input and output structure shown in the": {
+    "ar": "ما يلي يتبع بنية الإدخال والإخراج في Python الظاهرة في",
+    "es": "Lo siguiente sigue la estructura de entrada y salida de Python mostrada en el"
+  },
+  "official Gemini image-generation example": {
+    "ar": "مثال Gemini الرسمي لتوليد الصور",
+    "es": "ejemplo oficial de generación de imágenes de Gemini"
+  },
+  ". The model identifier and API field names match the supplied example; the background-replacement wording is the prompt used for this workflow.": {
+    "ar": ". يطابق معرّف النموذج وأسماء حقول API المثال المذكور، وصياغة استبدال الخلفية هي الأمر المستخدم في هذا المسار.",
+    "es": ". El identificador del modelo y los nombres de campo de la API coinciden con el ejemplo suministrado; la redacción de la sustitución del fondo es la indicación usada en este flujo."
+  },
+  "For a follow-up, the documentation uses": {
+    "ar": "للمتابعة، تستخدم الوثائق",
+    "es": "Para una continuación, la documentación usa"
+  },
+  "to continue from an earlier interaction. A narrow correction can focus on the visible mismatch: “Keep the face, pose, framing, and clothing unchanged. Correct only the background edge and match the subject’s shadow to the new light direction.”": {
+    "ar": "لمواصلة تفاعل سابق. يمكن أن يركّز تصحيح ضيق على الاختلاف الظاهر: «أبقِ الوجه والوضعية والإطار والملابس من دون تغيير. صحّح حافة الخلفية فقط وطابق ظل العنصر مع اتجاه الضوء الجديد.»",
+    "es": "para continuar desde una interacción anterior. Una corrección estrecha puede centrarse en el desajuste visible: «Mantén el rostro, la pose, el encuadre y la ropa sin cambios. Corrige solo el borde del fondo e iguala la sombra del sujeto con la nueva dirección de la luz.»"
+  },
+  "Cloud API and compatible open-model pipelines": {
+    "ar": "API السحابية ومسارات النماذج المفتوحة المتوافقة",
+    "es": "API en la nube y flujos de modelos abiertos compatibles"
+  },
+  "describes its discussed Nano Banana 2 workflow as closed and cloud-hosted. The": {
+    "ar": "يصف سير عمل Nano Banana 2 الذي يناقشه بأنه مغلق ومستضاف في السحابة. إنّ",
+    "es": "describe el flujo de Nano Banana 2 del que trata como cerrado y alojado en la nube. La"
+  },
+  "prompt collection": {
+    "ar": "مجموعة الأوامر",
+    "es": "colección de indicaciones"
+  },
+  "says its recipes can be used with a cloud client or supported offline alternatives. It separately identifies": {
+    "ar": "تقول إن وصفاتها يمكن استخدامها مع عميل سحابي أو بدائل من دون اتصال مدعومة. وتحدّد على حدة",
+    "es": "indica que sus recetas pueden usarse con un cliente en la nube o con alternativas sin conexión compatibles. Identifica por separado"
+  },
+  ", and": {
+    "ar": "، و",
+    "es": ", y"
+  },
+  "as starting points for compatible open-model pipelines, not Gemini API parameters.": {
+    "ar": "كنقاط انطلاق لمسارات النماذج المفتوحة المتوافقة، لا كمعاملات API من Gemini.",
+    "es": "como puntos de partida para flujos de modelos abiertos compatibles, no como parámetros de la API de Gemini."
+  },
+  "Gemini API:": {
+    "ar": "API من Gemini:",
+    "es": "API de Gemini:"
+  },
+  "Send the source image and text instruction together, then use a subsequent interaction if another edit is needed.": {
+    "ar": "أرسل صورة المصدر والتعليمة النصية معاً، ثم استخدم تفاعلاً لاحقاً إذا لزم تعديل آخر.",
+    "es": "Envía juntas la imagen de origen y la instrucción de texto, y usa una interacción posterior si hace falta otra edición."
+  },
+  "Compatible open-model pipeline:": {
+    "ar": "مسار نموذج مفتوح متوافق:",
+    "es": "Flujo de modelo abierto compatible:"
+  },
+  "The listed background recipe begins “replace background with neon cyberpunk city, preserve subject lighting and pose.” Its stated starting point is": {
+    "ar": "تبدأ وصفة الخلفية المذكورة بـ«استبدل الخلفية بمدينة سايبربانك نيون، وأبقِ إضاءة العنصر ووضعيته». ونقطة انطلاقها المذكورة هي",
+    "es": "La receta de fondo citada empieza por «sustituye el fondo por una ciudad ciberpunk de neón y conserva la iluminación y la pose del sujeto». Su punto de partida declarado es"
+  },
+  ". Do not add those pipeline parameters to the Gemini request.": {
+    "ar": ". لا تضف معاملات المسار تلك إلى طلب Gemini.",
+    "es": ". No añadas esos parámetros de flujo a la solicitud de Gemini."
+  },
+  "Four background-related prompt recipes to adapt": {
+    "ar": "أربع وصفات أوامر مرتبطة بالخلفية للتعديل",
+    "es": "Cuatro recetas de indicaciones relacionadas con el fondo para adaptar"
+  },
+  "1. Portrait or character identity": {
+    "ar": "1. هوية الصورة الشخصية أو الشخصية",
+    "es": "1. Identidad de retrato o de personaje"
+  },
+  "Change the background to a sunny beach. Keep the character identity and facial features, and preserve the pose. Match the lighting and shadows to the beach.": {
+    "ar": "غيّر الخلفية إلى شاطئ مشمس. أبقِ هوية الشخصية وملامح الوجه، وحافظ على الوضعية. طابق الإضاءة والظلال مع الشاطئ.",
+    "es": "Cambia el fondo a una playa soleada. Conserva la identidad del personaje y los rasgos faciales, y mantén la pose. Iguala la iluminación y las sombras con la playa."
+  },
+  "This combines the prompt collection’s identity-consistency example with its background-lighting instruction. State which character details must remain fixed before adding unrelated edit requests.": {
+    "ar": "يجمع هذا مثال اتساق الهوية في مجموعة الأوامر مع تعليمة إضاءة الخلفية. اذكر تفاصيل الشخصية التي يجب أن تبقى ثابتة قبل إضافة طلبات تعديل غير مرتبطة.",
+    "es": "Esto combina el ejemplo de consistencia de identidad de la colección de indicaciones con su instrucción de iluminación del fondo. Indica qué detalles del personaje deben permanecer fijos antes de añadir peticiones de edición ajenas."
+  },
+  "2. Product on a seamless background": {
+    "ar": "2. منتج على خلفية متصلة",
+    "es": "2. Producto sobre un fondo continuo"
+  },
+  "Place the product on a white seamless background with a soft natural shadow. Preserve the product geometry. Do not redesign the product.": {
+    "ar": "ضع المنتج على خلفية بيضاء متصلة مع ظل طبيعي ناعم. أبقِ هندسة المنتج. لا تعد تصميم المنتج.",
+    "es": "Coloca el producto sobre un fondo blanco continuo con una sombra natural suave. Conserva la geometría del producto. No rediseñes el producto."
+  },
+  "The prompt collection identifies this as a product-shadow recipe. Compare the product’s geometry and visible details with the source after generation rather than assuming the background change left them untouched.": {
+    "ar": "تعرّف مجموعة الأوامر هذه بوصفها وصفة ظل المنتج. قارن هندسة المنتج وتفاصيله الظاهرة بالمصدر بعد التوليد بدل افتراض أن تغيير الخلفية تركها كما هي.",
+    "es": "La colección de indicaciones identifica esto como una receta de sombra de producto. Compara la geometría y los detalles visibles del producto con el origen después de la generación, en lugar de suponer que el cambio de fondo los dejó intactos."
+  },
+  "3. AI image prompt for text and logos": {
+    "ar": "3. أمر صورة بالذكاء الاصطناعي للنص والشعارات",
+    "es": "3. Indicación de imagen con IA para texto y logotipos"
+  },
+  "Add a neon sign on the building wall that reads “CAFE OPEN 24H” in Art Deco style typography. Match the perspective and lighting of the scene. Keep the foreground subject unchanged.": {
+    "ar": "أضف لافتة نيون على جدار المبنى مكتوب عليها «CAFE OPEN 24H» بخط بأسلوب Art Deco. طابق منظور المشهد وإضاءته. أبقِ عنصر المقدمة من دون تغيير.",
+    "es": "Añade un rótulo de neón en la pared del edificio que diga «CAFE OPEN 24H» con tipografía de estilo Art Deco. Iguala la perspectiva y la iluminación de la escena. Mantén el sujeto del primer plano sin cambios."
+  },
+  "includes this complex text-rendering example. If an edit involves a logo or other lettering, provide the exact visible string, style, and placement, then inspect every character. The supplied sources do not promise pixel-perfect logo or text reproduction.": {
+    "ar": "تتضمن مثال رسم النص المعقد هذا. إذا شمل التعديل شعاراً أو حروفاً أخرى، قدّم السلسلة الظاهرة بالحرف والأسلوب والموضع، ثم افحص كل حرف. المصادر المذكورة لا تعد بنسخ الشعار أو النص بدقة البكسل.",
+    "es": "incluye este ejemplo complejo de dibujo de texto. Si una edición incluye un logotipo u otro texto, aporta la cadena visible exacta, el estilo y la colocación, y revisa cada carácter. Las fuentes suministradas no prometen una reproducción de logotipo o texto exacta al píxel."
+  },
+  "4. Neon environment with matched lighting": {
+    "ar": "4. بيئة نيون مع إضاءة مطابقة",
+    "es": "4. Entorno de neón con iluminación igualada"
+  },
+  "Change the background to a rainy cyberpunk street at night. CRITICAL: Update the lighting on the subject’s face to match the neon blue and pink signs from the street.": {
+    "ar": "غيّر الخلفية إلى شارع سايبربانك ممطر ليلاً. مهم جداً: حدّث الإضاءة على وجه العنصر لتطابق لافتات النيون الزرقاء والوردية في الشارع.",
+    "es": "Cambia el fondo a una calle ciberpunk lluviosa de noche. CRÍTICO: actualiza la iluminación del rostro del sujeto para que coincida con los rótulos de neón azul y rosa de la calle."
+  },
+  "The recipe article presents lighting consistency as important when changing backgrounds. For a wider composition, also inspect lighting and shadows on the body and around the subject’s edges.": {
+    "ar": "يعرض دليل الوصفات اتساق الإضاءة بوصفه مهماً عند تغيير الخلفيات. في التكوين الأوسع، افحص أيضاً الإضاءة والظلال على الجسم وحول حواف العنصر.",
+    "es": "La guía de recetas presenta la consistencia de la iluminación como algo importante al cambiar fondos. En un encuadre más amplio, revisa también la iluminación y las sombras en el cuerpo y alrededor de los bordes del sujeto."
+  },
+  "Inspect common failure points": {
+    "ar": "افحص مواضع الفشل الشائعة",
+    "es": "Revisa los fallos habituales"
+  },
+  "Identity changes:": {
+    "ar": "تغيّر الهوية:",
+    "es": "Cambios de identidad:"
+  },
+  "Repeat the instruction to change only the environment and restate the relevant identity and facial locks.": {
+    "ar": "أعد تعليمة تغيير البيئة فقط، وأعد ذكر أقفال الهوية والوجه ذات الصلة.",
+    "es": "Repite la instrucción de cambiar solo el entorno y vuelve a indicar los bloqueos de identidad y de rostro que correspondan."
+  },
+  "Lighting or edge mismatches:": {
+    "ar": "اختلاف الإضاءة أو الحواف:",
+    "es": "Desajustes de iluminación o de borde:"
+  },
+  "Name the new light direction and color, request matched lighting and shadows, and inspect the subject’s edges.": {
+    "ar": "سمِّ اتجاه الضوء الجديد ولونه، واطلب إضاءة وظلالاً مطابقة، وافحص حواف العنصر.",
+    "es": "Nombra la nueva dirección y el color de la luz, pide iluminación y sombras igualadas, y revisa los bordes del sujeto."
+  },
+  "Pose or crop changes:": {
+    "ar": "تغيّر الوضعية أو القص:",
+    "es": "Cambios de pose o de recorte:"
+  },
+  "Restate the original pose, camera angle, framing, subject scale, and the instruction not to crop or restyle.": {
+    "ar": "أعد ذكر الوضعية الأصلية وزاوية الكاميرا والإطار ومقياس العنصر وتعليمة عدم القص أو تغيير الأسلوب.",
+    "es": "Vuelve a indicar la pose original, el ángulo de cámara, el encuadre, la escala del sujeto y la instrucción de no recortar ni cambiar el estilo."
+  },
+  "Unwanted background objects:": {
+    "ar": "عناصر خلفية غير مرغوبة:",
+    "es": "Objetos de fondo no deseados:"
+  },
+  "Use a direct command such as “Remove the crowd in the background. Replace them with empty chairs. Ensure the chairs cast shadows consistent with the sun.”": {
+    "ar": "استخدم أمراً مباشراً مثل «أزل الحشد في الخلفية. استبدلهم بكراسٍ فارغة. تأكد من أن الكراسي تلقي ظلالاً متسقة مع الشمس.»",
+    "es": "Usa una orden directa como «Quita la multitud del fondo. Sustitúyela por sillas vacías. Asegúrate de que las sillas proyecten sombras coherentes con el sol.»"
+  },
+  "Lettering differences:": {
+    "ar": "اختلاف الحروف:",
+    "es": "Diferencias en el texto:"
+  },
+  "Quote the exact string, type style, and placement, then inspect every visible character rather than assuming the typography is exact.": {
+    "ar": "انقل السلسلة الحرفية وأسلوب الخط والموضع، ثم افحص كل حرف ظاهر بدل افتراض أن الخط مطابق.",
+    "es": "Cita la cadena exacta, el estilo de letra y la colocación, y revisa cada carácter visible en lugar de suponer que la tipografía es exacta."
+  },
+  "Prompting describes the intended edit; it does not guarantee a perfect result. Compare the source and output for identity, geometry, edges, shadows, framing, lighting, and every visible character. Use the": {
+    "ar": "تصف صياغة الأمر التعديل المقصود، ولا تضمن نتيجة كاملة. قارن المصدر والناتج من حيث الهوية والهندسة والحواف والظلال والإطار والإضاءة وكل حرف ظاهر. استخدم",
+    "es": "La redacción de la indicación describe la edición prevista; no garantiza un resultado perfecto. Compara el origen y la salida en identidad, geometría, bordes, sombras, encuadre, iluminación y cada carácter visible. Usa la"
+  },
+  "AI image prompt recipe collection": {
+    "ar": "مجموعة وصفات أوامر صور الذكاء الاصطناعي",
+    "es": "colección de recetas de indicaciones para imágenes con IA"
+  },
+  "for additional examples, the": {
+    "ar": "لمزيد من الأمثلة، و",
+    "es": "para más ejemplos, la"
+  },
+  "for lighting and typography examples, and the": {
+    "ar": "لأمثلة الإضاءة والخطوط، و",
+    "es": "para ejemplos de iluminación y tipografía, y las"
+  },
+  "Nano Banana FAQ": {
+    "ar": "أسئلة Nano Banana الشائعة",
+    "es": "preguntas frecuentes de Nano Banana"
+  },
+  "for related project information.": {
+    "ar": "لمعلومات ذات صلة بالمشروع.",
+    "es": "para información relacionada del proyecto."
+  },
+  "https://ai.google.dev/gemini-api/docs/image-generation": {
+    "ar": "https://ai.google.dev/gemini-api/docs/image-generation",
+    "es": "https://ai.google.dev/gemini-api/docs/image-generation"
+  },
+  "https://www.nano-banana.live/prompts/": {
+    "ar": "https://www.nano-banana.live/prompts/",
+    "es": "https://www.nano-banana.live/prompts/"
+  },
+  "https://www.nano-banana.live/blog/top-prompt-recipes.html": {
+    "ar": "https://www.nano-banana.live/blog/top-prompt-recipes.html",
+    "es": "https://www.nano-banana.live/blog/top-prompt-recipes.html"
+  },
+  "Breadcrumb": {
+    "ar": "مسار التنقل",
+    "es": "Ruta de navegación"
+  }
+}

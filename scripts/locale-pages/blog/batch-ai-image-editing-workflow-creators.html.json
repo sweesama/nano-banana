@@ -1,0 +1,494 @@
+{
+  "Batch AI Image Editing Workflow: A Practical Python Guide | Nano Banana": {
+    "ar": "سير عمل تحرير الصور بالذكاء الاصطناعي على دفعات: دليل Python عملي | Nano Banana",
+    "es": "Flujo de edición de imágenes con IA por lotes: una guía práctica de Python | Nano Banana"
+  },
+  "Batch AI Image Editing Workflow: A Practical Python Guide": {
+    "ar": "سير عمل تحرير الصور بالذكاء الاصطناعي على دفعات: دليل Python عملي",
+    "es": "Flujo de edición de imágenes con IA por lotes: una guía práctica de Python"
+  },
+  "Workflows • Nov 2, 2026": {
+    "ar": "سير العمل • 2 نوفمبر 2026",
+    "es": "Flujos de trabajo • 2 nov 2026"
+  },
+  "Build a reliable batch AI image editing workflow in Python, compare cloud and local processing, control image outputs, and fix common API failures.": {
+    "ar": "ابنِ سير عمل موثوقاً لتحرير الصور بالذكاء الاصطناعي على دفعات في Python، وقارن المعالجة السحابية والمحلية، واضبط نواتج الصور، وأصلح أعطال API الشائعة.",
+    "es": "Construye un flujo fiable de edición de imágenes con IA por lotes en Python, compara el procesamiento en la nube y en local, controla las salidas de imagen y corrige fallos habituales de API."
+  },
+  "This": {
+    "ar": "هذا",
+    "es": "Este"
+  },
+  "batch AI image editing workflow": {
+    "ar": "سير عمل تحرير الصور بالذكاء الاصطناعي على دفعات",
+    "es": "flujo de edición de imágenes con IA por lotes"
+  },
+  "completes a creator job end to end: it sends each local image plus an edit instruction to Nano Banana’s hosted image API, saves one result per input, and keeps going after an individual request failure. It also gives you a focused way to": {
+    "ar": "يُكمل مهمة المنشئ من البداية إلى النهاية: يرسل كل صورة محلية مع تعليمة تحرير إلى API الصور المستضافة لدى Nano Banana، ويحفظ نتيجة واحدة لكل إدخال، ويواصل بعد فشل طلب فردي. ويمنحك أيضاً طريقة مركّزة لـ",
+    "es": "completa un trabajo de creador de extremo a extremo: envía cada imagen local más una instrucción de edición a la API de imágenes alojada de Nano Banana, guarda un resultado por entrada y sigue adelante tras el fallo de una solicitud individual. También te da una forma concreta de"
+  },
+  "fix AI image API errors": {
+    "ar": "إصلاح أخطاء API لصور الذكاء الاصطناعي",
+    "es": "corregir los errores de la API de imágenes con IA"
+  },
+  "instead of restarting the collection. The steps come from": {
+    "ar": "بدل إعادة تشغيل المجموعة. والخطوات مأخوذة من",
+    "es": "en lugar de reiniciar la colección. Los pasos proceden de los"
+  },
+  "Google’s official image-generation examples": {
+    "ar": "أمثلة Google الرسمية لتوليد الصور",
+    "es": "ejemplos oficiales de generación de imágenes de Google"
+  },
+  "and": {
+    "ar": "و",
+    "es": "y"
+  },
+  "Nano Banana’s Python client": {
+    "ar": "عميل Python لدى Nano Banana",
+    "es": "el cliente de Python de Nano Banana"
+  },
+  "; “local” describes the script and files, not the hosted model.": {
+    "ar": "؛ «محلي» يصف السكربت والملفات، لا النموذج المستضاف.",
+    "es": "; «local» describe el script y los archivos, no el modelo alojado."
+  },
+  "Turn one edit into batch AI image editing": {
+    "ar": "حوّل تعديلاً واحداً إلى تحرير صور بالذكاء الاصطناعي على دفعات",
+    "es": "Convierte una edición en edición de imágenes con IA por lotes"
+  },
+  "The repository’s": {
+    "ar": "أداة المستودع",
+    "es": "La herramienta del repositorio"
+  },
+  "helper provides a useful unit of automation. It checks the API key and input path, reads the file bytes, guesses a MIME type, base64-encodes the image, sends text plus the image through": {
+    "ar": "توفّر وحدة أتمتة مفيدة. تتحقق من مفتاح API ومسار الإدخال، وتقرأ بايتات الملف، وتخمّن نوع MIME، وترمّز الصورة بـ base64، وترسل النص مع الصورة عبر",
+    "es": "ofrece una unidad de automatización útil. Comprueba la clave de API y la ruta de entrada, lee los bytes del archivo, estima un tipo MIME, codifica la imagen en base64 y envía el texto junto con la imagen mediante"
+  },
+  ", checks": {
+    "ar": "، وتتحقق من",
+    "es": ", comprueba"
+  },
+  ", and decodes the returned data into an output file. A batch workflow keeps that contract for every asset but isolates a failed request so the remaining files can still run.": {
+    "ar": "، وتفك ترميز البيانات المعادة إلى ملف إخراج. يُبقي سير الدفعة هذا العقد لكل أصل، لكنه يعزل الطلب الفاشل حتى تظل بقية الملفات قادرة على العمل.",
+    "es": ", y decodifica los datos devueltos en un archivo de salida. Un flujo por lotes mantiene ese contrato para cada recurso, pero aísla una solicitud fallida para que los demás archivos puedan seguir ejecutándose."
+  },
+  "The reference implementation": {
+    "ar": "التنفيذ المرجعي",
+    "es": "La implementación de referencia"
+  },
+  "provides the exact client structure used below.": {
+    "ar": "يوفّر بنية العميل الدقيقة المستخدمة أدناه.",
+    "es": "proporciona la estructura exacta del cliente usada abajo."
+  },
+  "Inputs:": {
+    "ar": "المدخلات:",
+    "es": "Entradas:"
+  },
+  "Put source images in one directory and preserve the originals outside the run.": {
+    "ar": "ضع صور المصدر في مجلد واحد واحفظ الأصول خارج التشغيل.",
+    "es": "Pon las imágenes de origen en un directorio y conserva los originales fuera de la ejecución."
+  },
+  "Instruction:": {
+    "ar": "التعليمة:",
+    "es": "Instrucción:"
+  },
+  "Start with one repeatable edit, such as a controlled background replacement.": {
+    "ar": "ابدأ بتعديل واحد قابل للتكرار، مثل استبدال خلفية مضبوط.",
+    "es": "Empieza con una edición repetible, como una sustitución de fondo controlada."
+  },
+  "Requests:": {
+    "ar": "الطلبات:",
+    "es": "Solicitudes:"
+  },
+  "Base64-encode each file and attach it to a text instruction in the same": {
+    "ar": "رمّز كل ملف بـ base64 وأرفقه بتعليمة نصية في",
+    "es": "Codifica cada archivo en base64 y adjúntalo a una instrucción de texto en el mismo"
+  },
+  "array.": {
+    "ar": "المصفوفة نفسها.",
+    "es": "matriz."
+  },
+  "Outputs:": {
+    "ar": "النواتج:",
+    "es": "Salidas:"
+  },
+  "Decode": {
+    "ar": "فك ترميز",
+    "es": "Decodifica"
+  },
+  "and save a clearly named file for every successful edit.": {
+    "ar": "واحفظ ملفاً باسم واضح لكل تعديل ناجح.",
+    "es": "y guarda un archivo con nombre claro por cada edición correcta."
+  },
+  "Failures:": {
+    "ar": "حالات الفشل:",
+    "es": "Fallos:"
+  },
+  "Record the filename and full exception, continue with the next asset, and report a summary after the loop.": {
+    "ar": "سجّل اسم الملف والاستثناء كاملاً، وتابع مع الأصل التالي، وقدّم ملخصاً بعد الحلقة.",
+    "es": "Anota el nombre del archivo y la excepción completa, continúa con el recurso siguiente e informa un resumen después del bucle."
+  },
+  "This separation is useful when a creator is processing a product set, portrait series, or campaign variations. Google’s official examples demonstrate individual images and multi-turn interactions, while the repository shows how to package one local file for the hosted API.": {
+    "ar": "يفيد هذا الفصل عندما يعالج المنشئ مجموعة منتجات أو سلسلة صور شخصية أو تنويعات حملة. توضّح أمثلة Google الرسمية الصور الفردية والتفاعلات متعددة الجولات، بينما يبيّن المستودع كيف تُغلَّف ملف محلي واحد لـ API المستضافة.",
+    "es": "Esta separación es útil cuando un creador procesa un conjunto de productos, una serie de retratos o variaciones de una campaña. Los ejemplos oficiales de Google muestran imágenes individuales e interacciones de varios turnos, mientras que el repositorio muestra cómo empaquetar un archivo local para la API alojada."
+  },
+  "The official documentation": {
+    "ar": "الوثائق الرسمية",
+    "es": "La documentación oficial"
+  },
+  "provides the underlying request and response format.": {
+    "ar": "توفّر تنسيق الطلب والاستجابة الأساسي.",
+    "es": "proporciona el formato subyacente de solicitud y respuesta."
+  },
+  "AI image API vs local model: choose the execution path": {
+    "ar": "API صور الذكاء الاصطناعي مقابل النموذج المحلي: اختر مسار التنفيذ",
+    "es": "API de imágenes con IA frente a modelo local: elige la vía de ejecución"
+  },
+  "The provided client is careful about what “local” means. Its comment states that it sends an image and editing instruction to Google’s hosted Gemini image model and that the model itself does not run on the local machine. The request contains base64 image data, not a path that the hosted service can open. That is the central distinction in an": {
+    "ar": "يحرص العميل المذكور على معنى «محلي». يذكر تعليقه أنه يرسل صورة وتعليمة تحرير إلى نموذج صور Gemini المستضاف لدى Google، وأن النموذج نفسه لا يعمل على الجهاز المحلي. يحتوي الطلب على بيانات صورة بـ base64، لا على مسار تستطيع الخدمة المستضافة فتحه. وذلك هو الفرق الجوهري في قرار",
+    "es": "El cliente proporcionado es cuidadoso con lo que significa «local». Su comentario indica que envía una imagen y una instrucción de edición al modelo de imagen Gemini alojado de Google y que el modelo en sí no se ejecuta en la máquina local. La solicitud contiene datos de imagen en base64, no una ruta que el servicio alojado pueda abrir. Esa es la distinción central en la decisión de"
+  },
+  "AI image API vs local model": {
+    "ar": "API صور الذكاء الاصطناعي مقابل النموذج المحلي",
+    "es": "API de imágenes con IA frente a modelo local"
+  },
+  "decision.": {
+    "ar": ".",
+    "es": "."
+  },
+  "The Nano Banana client": {
+    "ar": "عميل Nano Banana",
+    "es": "El cliente de Nano Banana"
+  },
+  "sends the request; it does not turn Gemini into an offline generator.": {
+    "ar": "يرسل الطلب، ولا يحوّل Gemini إلى مولّد دون اتصال.",
+    "es": "envía la solicitud; no convierte Gemini en un generador sin conexión."
+  },
+  "Cloud API path:": {
+    "ar": "مسار API السحابية:",
+    "es": "Ruta de API en la nube:"
+  },
+  "The SDK client runs on your computer, but": {
+    "ar": "يعمل عميل SDK على حاسوبك، لكن",
+    "es": "El cliente del SDK se ejecuta en tu ordenador, pero"
+  },
+  "sends the prompt and encoded image to Google’s hosted service. The response is decoded and written back to local storage.": {
+    "ar": "يرسل الأمر والصورة المرمّزة إلى خدمة Google المستضافة. تُفك الاستجابة وتُكتب إلى التخزين المحلي.",
+    "es": "envía la indicación y la imagen codificada al servicio alojado de Google. La respuesta se decodifica y se vuelve a escribir en el almacenamiento local."
+  },
+  "Local open-weight path:": {
+    "ar": "مسار محلي بأوزان مفتوحة:",
+    "es": "Ruta local de pesos abiertos:"
+  },
+  "A local workflow would use model weights and an inference runtime on the machine performing the edit. Neither supplied source implements that path, so output parity, dependencies, and hardware requirements remain unknown here.": {
+    "ar": "يستخدم المسار المحلي أوزان نموذج وبيئة استدلال على الجهاز الذي يجري التعديل. لا ينفّذ أي من المصدرين المذكورين ذلك المسار، لذا يبقى تكافؤ الناتج والتبعيات ومتطلبات العتاد غير معروف هنا.",
+    "es": "Un flujo local usaría pesos del modelo y un entorno de inferencia en la máquina que hace la edición. Ninguna de las fuentes suministradas implementa esa ruta, así que aquí siguen sin conocerse la paridad de salida, las dependencias y los requisitos de hardware."
+  },
+  "For a": {
+    "ar": "عند المقارنة بين",
+    "es": "Al comparar un"
+  },
+  "cloud vs local AI image generator": {
+    "ar": "مولّد صور بالذكاء الاصطناعي في السحابة وآخر محلي",
+    "es": "generador de imágenes con IA en la nube y uno local"
+  },
+  "comparison, do not infer capabilities from the filename": {
+    "ar": "، لا تستنتج القدرات من اسم الملف",
+    "es": ", no infieras capacidades a partir del nombre del archivo"
+  },
+  ". If local execution is required, begin with the": {
+    "ar": ". إذا كان التنفيذ المحلي مطلوباً، ابدأ بـ",
+    "es": ". Si hace falta ejecución local, empieza por la"
+  },
+  "Nano Banana installation and troubleshooting guide": {
+    "ar": "دليل تثبيت Nano Banana وحل مشكلاته",
+    "es": "guía de instalación y resolución de problemas de Nano Banana"
+  },
+  ". For the hosted path, use the": {
+    "ar": ". للمسار المستضاف، استخدم",
+    "es": ". Para la ruta alojada, usa el"
+  },
+  "Nano Banana quickstart": {
+    "ar": "البداية السريعة لـ Nano Banana",
+    "es": "inicio rápido de Nano Banana"
+  },
+  ". The supplied API client does not establish that a local model or offline procedure is available.": {
+    "ar": ". عميل API المذكور لا يثبت توفر نموذج محلي أو إجراء من دون اتصال.",
+    "es": ". El cliente de API suministrado no demuestra que exista un modelo local ni un procedimiento sin conexión."
+  },
+  "Prepare the batch without changing the API contract": {
+    "ar": "جهّز الدفعة من دون تغيير عقد API",
+    "es": "Prepara el lote sin cambiar el contrato de la API"
+  },
+  "Install the SDK and expose the key in the environment used to launch Python. The repository lists": {
+    "ar": "ثبّت SDK واكشف المفتاح في البيئة المستخدمة لتشغيل Python. يسرد المستودع",
+    "es": "Instala el SDK y expón la clave en el entorno usado para lanzar Python. El repositorio indica"
+  },
+  "and accepts either": {
+    "ar": "ويقبل إما",
+    "es": "y acepta"
+  },
+  "or": {
+    "ar": "أو",
+    "es": "o"
+  },
+  ". It reads those variables directly and does not load a key file automatically.": {
+    "ar": ". يقرأ هذين المتغيرين مباشرة ولا يحمّل ملف مفتاح تلقائياً.",
+    "es": ". Lee esas variables directamente y no carga un archivo de clave de forma automática."
+  },
+  "The repository prerequisites": {
+    "ar": "متطلبات المستودع المسبقة",
+    "es": "Los requisitos previos del repositorio"
+  },
+  "show the supported setup.": {
+    "ar": "تعرض الإعداد المدعوم.",
+    "es": "muestran la preparación admitida."
+  },
+  "Keep inputs and outputs separate. For example:": {
+    "ar": "أبقِ المدخلات والنواتج منفصلة. على سبيل المثال:",
+    "es": "Mantén separadas las entradas y las salidas. Por ejemplo:"
+  },
+  "The source client uses": {
+    "ar": "يستخدم عميل المصدر",
+    "es": "El cliente de origen usa"
+  },
+  ", and the official examples show JPEG and PNG image inputs. Make extensions reflect the actual files rather than relying on the client’s PNG fallback for an unknown type. For the instruction itself, the": {
+    "ar": "، وتعرض الأمثلة الرسمية مدخلات صور JPEG و PNG. اجعل الامتدادات تعكس الملفات الفعلية بدل الاعتماد على بديل PNG لدى العميل لنوع مجهول. وللتعليمة نفسها، توفّر",
+    "es": ", y los ejemplos oficiales muestran entradas de imagen JPEG y PNG. Haz que las extensiones reflejen los archivos reales en lugar de depender de la alternativa PNG del cliente para un tipo desconocido. Para la instrucción en sí, la"
+  },
+  "Nano Banana prompt library": {
+    "ar": "مكتبة أوامر Nano Banana",
+    "es": "biblioteca de indicaciones de Nano Banana"
+  },
+  "provides a useful place to develop a precise, repeatable edit before applying it to a collection.": {
+    "ar": "مكاناً مفيداً لتطوير تعديل دقيق وقابل للتكرار قبل تطبيقه على مجموعة.",
+    "es": "ofrece un lugar útil para elaborar una edición precisa y repetible antes de aplicarla a una colección."
+  },
+  "Run a fault-tolerant Python batch": {
+    "ar": "شغّل دفعة Python تتحمّل الأعطال",
+    "es": "Ejecuta un lote de Python que tolere fallos"
+  },
+  "Before copying code, note a difference between the supplied sources. Google’s official interaction example uses": {
+    "ar": "قبل نسخ الشفرة، لاحظ فرقاً بين المصادر المذكورة. يستخدم مثال التفاعل الرسمي لدى Google",
+    "es": "Antes de copiar código, observa una diferencia entre las fuentes suministradas. El ejemplo oficial de interacción de Google usa"
+  },
+  ", while the repository snapshot calls": {
+    "ar": "، بينما تستدعي لقطة المستودع",
+    "es": ", mientras que la instantánea del repositorio llama a"
+  },
+  ". The evidence does not explain compatibility between those identifiers. The sample below keeps the value shown in Google’s supplied example in a": {
+    "ar": ". لا تشرح الأدلة التوافق بين هذين المعرّفين. تُبقي العيّنة أدناه القيمة الظاهرة في مثال Google المذكور باستخدام",
+    "es": ". Las pruebas no explican la compatibilidad entre esos identificadores. La muestra de abajo conserva el valor mostrado en el ejemplo suministrado por Google usando"
+  },
+  "constant; confirm the identifier in the": {
+    "ar": "ثابتاً؛ أكّد المعرّف في",
+    "es": "como constante; confirma el identificador en la"
+  },
+  "official Gemini documentation": {
+    "ar": "وثائق Gemini الرسمية",
+    "es": "documentación oficial de Gemini"
+  },
+  "before a long run.": {
+    "ar": "قبل تشغيل طويل.",
+    "es": "antes de una ejecución larga."
+  },
+  "The code uses only the demonstrated API surface and sends one file at a time. It deliberately adds no automatic retry behavior because the supplied sources do not define a retry policy.": {
+    "ar": "تستخدم الشفرة سطح API الموضَّح فقط وترسل ملفاً واحداً في كل مرة. وهي تتعمّد عدم إضافة إعادة محاولة تلقائية لأن المصادر المذكورة لا تعرّف سياسة إعادة المحاولة.",
+    "es": "El código usa solo la superficie de API demostrada y envía un archivo cada vez. A propósito no añade reintentos automáticos, porque las fuentes suministradas no definen una política de reintento."
+  },
+  "The final call applies the same instruction to every image. A request exception is recorded against its filename, a missing": {
+    "ar": "تطبّق الاستدعاء الأخير التعليمة نفسها على كل صورة. يُسجَّل استثناء الطلب مع اسم ملفه، وإذا غاب",
+    "es": "La llamada final aplica la misma instrucción a cada imagen. Una excepción de solicitud se anota con su nombre de archivo, y si falta"
+  },
+  "is reported, and successful data is decoded to the matching PNG output. The summary error appears only after all files have been attempted, so a single bad request does not silently remove other outputs.": {
+    "ar": "يُبلَّغ عنه، وتُفك البيانات الناجحة إلى ناتج PNG المطابق. يظهر خطأ الملخص فقط بعد محاولة كل الملفات، لذا لا يزيل طلب سيئ واحد النواتج الأخرى بصمت.",
+    "es": "se informa de ello, y los datos correctos se decodifican en la salida PNG correspondiente. El error de resumen aparece solo después de intentar todos los archivos, así que una sola solicitud incorrecta no elimina en silencio las demás salidas."
+  },
+  "Control AI image output formats and revisions": {
+    "ar": "اضبط تنسيقات ناتج صور الذكاء الاصطناعي والمراجعات",
+    "es": "Controla los formatos de salida de imágenes con IA y las revisiones"
+  },
+  "Google’s official examples demonstrate a": {
+    "ar": "تعرض أمثلة Google الرسمية",
+    "es": "Los ejemplos oficiales de Google muestran un"
+  },
+  "with type": {
+    "ar": "من النوع",
+    "es": "de tipo"
+  },
+  ", MIME types": {
+    "ar": "، وأنواع MIME",
+    "es": ", tipos MIME"
+  },
+  ", an aspect ratio of": {
+    "ar": "، ونسبة أبعاد",
+    "es": ", una relación de aspecto de"
+  },
+  ", and an image size of": {
+    "ar": "، وحجم صورة",
+    "es": ", y un tamaño de imagen de"
+  },
+  ". The supplied extract does not publish the complete allowed matrix, so treat these as demonstrated values rather than an exhaustive compatibility list. Check the": {
+    "ar": ". لا ينشر المقتطف المذكور المصفوفة المسموحة كاملة، لذا عامل هذه القيم كقيم موضَّحة لا كقائمة توافق شاملة. راجع",
+    "es": ". El extracto suministrado no publica la matriz permitida completa, así que trata estos valores como demostrados y no como una lista exhaustiva de compatibilidad. Consulta la"
+  },
+  "current official image-generation documentation": {
+    "ar": "وثائق توليد الصور الرسمية الحالية",
+    "es": "documentación oficial actual de generación de imágenes"
+  },
+  "before changing format, ratio, or size.": {
+    "ar": "قبل تغيير التنسيق أو النسبة أو الحجم.",
+    "es": "antes de cambiar el formato, la relación o el tamaño."
+  },
+  "Keep the requested MIME type and file extension aligned; the example requests PNG and writes a": {
+    "ar": "أبقِ نوع MIME المطلوب وامتداد الملف متوافقين؛ المثال يطلب PNG ويكتب الناتج",
+    "es": "Mantén alineados el tipo MIME pedido y la extensión del archivo; el ejemplo pide PNG y escribe la salida"
+  },
+  "file.": {
+    "ar": "في ملف.",
+    "es": "en un archivo."
+  },
+  "before writing it rather than saving the base64 text as an image.": {
+    "ar": "قبل كتابته بدل حفظ نص base64 كصورة.",
+    "es": "antes de escribirlo, en lugar de guardar el texto base64 como imagen."
+  },
+  "Record the model, prompt, and input filename with each result so a later correction can be reproduced deliberately.": {
+    "ar": "سجّل النموذج والأمر واسم ملف الإدخال مع كل نتيجة حتى يمكن إعادة إنتاج تصحيح لاحق عن قصد.",
+    "es": "Anota el modelo, la indicación y el nombre del archivo de entrada con cada resultado para poder reproducir a propósito una corrección posterior."
+  },
+  "For follow-up changes, Google describes multi-turn conversation as the recommended way to iterate on an image. Preserve": {
+    "ar": "للتغييرات اللاحقة، يصف Google الحوار متعدد الجولات بأنه الطريقة الموصى بها لتكرار العمل على صورة. احتفظ بـ",
+    "es": "Para cambios posteriores, Google describe la conversación de varios turnos como la forma recomendada de iterar sobre una imagen. Conserva"
+  },
+  "with the source filename, then pass it as": {
+    "ar": "مع اسم ملف المصدر، ثم مرّره كـ",
+    "es": "junto con el nombre del archivo de origen y pásalo como"
+  },
+  "in the next request:": {
+    "ar": "في الطلب التالي:",
+    "es": "en la solicitud siguiente:"
+  },
+  "This ties a correction to the generated interaction instead of blindly rerunning the original source image. The same base64 decoding step can save the revised output.": {
+    "ar": "يربط هذا التصحيح بالتفاعل المولَّد بدل إعادة تشغيل صورة المصدر الأصلية عشوائياً. ويمكن لخطوة فك base64 نفسها حفظ الناتج المنقّح.",
+    "es": "Esto ata una corrección a la interacción generada en lugar de volver a ejecutar a ciegas la imagen de origen. El mismo paso de decodificación base64 puede guardar la salida revisada."
+  },
+  "Fix AI image API errors without restarting": {
+    "ar": "أصلح أخطاء API لصور الذكاء الاصطناعي من دون إعادة البدء",
+    "es": "Corrige errores de la API de imágenes con IA sin volver a empezar"
+  },
+  "The repository’s checks and error messages provide a concrete troubleshooting sequence:": {
+    "ar": "توفّر فحوصات المستودع ورسائل خطئه تسلسل استكشاف عملي:",
+    "es": "Las comprobaciones y los mensajes de error del repositorio ofrecen una secuencia concreta de diagnóstico:"
+  },
+  "Missing API key:": {
+    "ar": "مفتاح API مفقود:",
+    "es": "Falta la clave de API:"
+  },
+  "If Python raises": {
+    "ar": "إذا أثار Python",
+    "es": "Si Python lanza"
+  },
+  ", set one of those variables in the process launching the script. Do not place the key in source code or diagnostic output.": {
+    "ar": "، عيّن أحد هذين المتغيرين في العملية التي تشغّل السكربت. لا تضع المفتاح في الشفرة المصدرية ولا في ناتج التشخيص.",
+    "es": ", define una de esas variables en el proceso que inicia el script. No pongas la clave en el código fuente ni en la salida de diagnóstico."
+  },
+  "Input file not found:": {
+    "ar": "ملف الإدخال غير موجود:",
+    "es": "No se encuentra el archivo de entrada:"
+  },
+  "The reference helper raises": {
+    "ar": "يرفع المساعد المرجعي",
+    "es": "El ayudante de referencia lanza"
+  },
+  "with the missing path. Check that the path is relative to the directory from which Python was launched, not necessarily the directory containing the script.": {
+    "ar": "مع المسار المفقود. تحقق من أن المسار نسبي إلى المجلد الذي أُطلق منه Python، وليس بالضرورة المجلد الذي يحتوي السكربت.",
+    "es": "con la ruta que falta. Comprueba que la ruta sea relativa al directorio desde el que se lanzó Python, no necesariamente al directorio que contiene el script."
+  },
+  "Unsupported input type:": {
+    "ar": "نوع إدخال غير مدعوم:",
+    "es": "Tipo de entrada no admitido:"
+  },
+  "The helper rejects a detected MIME type that does not begin with": {
+    "ar": "يرفض المساعد نوع MIME المكتشف الذي لا يبدأ بـ",
+    "es": "El ayudante rechaza un tipo MIME detectado que no empieza por"
+  },
+  ". If detection returns nothing, the source falls back to": {
+    "ar": ". إذا لم يُرجع الاكتشاف شيئاً، يعود المصدر إلى",
+    "es": ". Si la detección no devuelve nada, la fuente recurre a"
+  },
+  "; do not use that fallback to disguise an unknown or incorrectly named file.": {
+    "ar": "؛ لا تستخدم ذلك البديل لإخفاء ملف مجهول أو ذي اسم غير صحيح.",
+    "es": "; no uses esa alternativa para disimular un archivo desconocido o con un nombre incorrecto."
+  },
+  "No returned image:": {
+    "ar": "لا صورة معادة:",
+    "es": "No se devolvió imagen:"
+  },
+  "When": {
+    "ar": "عندما يكون",
+    "es": "Cuando"
+  },
+  "is absent, the repository says to check the prompt and safety filters. Make the edit instruction more specific and test that single file before rerunning the collection.": {
+    "ar": "غائباً، يقول المستودع أن تتحقق من الأمر ومرشحات السلامة. اجعل تعليمة التحرير أكثر تحديداً واختبر ذلك الملف وحده قبل إعادة تشغيل المجموعة.",
+    "es": "está ausente, el repositorio dice que revises la indicación y los filtros de seguridad. Haz la instrucción de edición más específica y prueba ese único archivo antes de volver a ejecutar la colección."
+  },
+  "Other API exception:": {
+    "ar": "استثناء API آخر:",
+    "es": "Otra excepción de API:"
+  },
+  "The repository catches the exception and prints": {
+    "ar": "يلتقط المستودع الاستثناء ويطبع",
+    "es": "El repositorio captura la excepción e imprime"
+  },
+  "followed by its message. Preserve that complete text. Then reproduce the issue with one file using the reference": {
+    "ar": "متبوعاً برسالته. احتفظ بذلك النص كاملاً. ثم أعد إنتاج المشكلة بملف واحد باستخدام المرجع",
+    "es": "seguido de su mensaje. Conserva ese texto completo. Luego reproduce el problema con un archivo usando la referencia"
+  },
+  "helper: a working single-file request points toward batch logic, while the same failure in both paths points toward the request itself.": {
+    "ar": "كمساعد: طلب الملف الواحد الذي ينجح يشير إلى منطق الدفعة، بينما الفشل نفسه في المسارين يشير إلى الطلب نفسه.",
+    "es": "como ayudante: una solicitud de un solo archivo que funciona apunta a la lógica del lote, mientras que el mismo fallo en las dos rutas apunta a la solicitud misma."
+  },
+  "Python image API proxy error:": {
+    "ar": "خطأ وكيل API صور Python:",
+    "es": "Error de proxy de la API de imágenes en Python:"
+  },
+  "The supplied": {
+    "ar": "الملف",
+    "es": "El archivo"
+  },
+  "is an SDK client, not a documented proxy. The evidence therefore cannot identify a proxy-specific cause. If another Python wrapper sits in front of it, retain the wrapper’s complete exception and diagnostic text, then compare a direct request with the proxied request before deciding which layer failed.": {
+    "ar": "المذكور عميل SDK، وليس وكيلاً موثّقاً. لذا لا تستطيع الأدلة تحديد سبب خاص بالوكيل. إذا توسط غلاف Python آخر أمامه، احتفظ باستثناء الغلاف الكامل ونص التشخيص، ثم قارن طلباً مباشراً بالطلب المار عبر الوكيل قبل أن تقرر أي طبقة فشلت.",
+    "es": "suministrado es un cliente del SDK, no un proxy documentado. Por tanto, las pruebas no pueden identificar una causa propia del proxy. Si otro envoltorio de Python se sitúa delante, conserva la excepción completa del envoltorio y el texto de diagnóstico, y compara una solicitud directa con la solicitud que pasa por el proxy antes de decidir qué capa falló."
+  },
+  "The supplied sources do not provide status-specific remedies, request limits, or retry rules, so avoid inventing them from a generic error message. Use the current official API documentation for those cases. For setup failures before a request is sent, the": {
+    "ar": "لا توفّر المصادر المذكورة علاجات خاصة بالحالة أو حدود طلبات أو قواعد إعادة محاولة، لذا تجنّب اختراعها من رسالة خطأ عامة. استخدم وثائق API الرسمية الحالية لتلك الحالات. ولأعطال الإعداد قبل إرسال الطلب،",
+    "es": "Las fuentes suministradas no ofrecen remedios según el estado, límites de solicitud ni reglas de reintento, así que evita inventarlos a partir de un mensaje de error genérico. Usa la documentación oficial actual de la API para esos casos. Para fallos de preparación antes de enviar una solicitud, la"
+  },
+  "installation and troubleshooting guide": {
+    "ar": "دليل التثبيت وحل المشكلات",
+    "es": "guía de instalación y resolución de problemas"
+  },
+  "is the right reference; for a valid request that returns no image, revisit the": {
+    "ar": "هو المرجع المناسب؛ ولطلب صالح لا يعيد صورة، عُد إلى",
+    "es": "es la referencia adecuada; para una solicitud válida que no devuelve imagen, vuelve a la"
+  },
+  "prompt library": {
+    "ar": "مكتبة الأوامر",
+    "es": "biblioteca de indicaciones"
+  },
+  "and isolate the instruction on one known-good input.": {
+    "ar": "واعزل التعليمة على إدخال واحد معروف بأنه سليم.",
+    "es": "y aísla la instrucción en una entrada que sepas que es válida."
+  },
+  "https://ai.google.dev/gemini-api/docs/image-generation": {
+    "ar": "https://ai.google.dev/gemini-api/docs/image-generation",
+    "es": "https://ai.google.dev/gemini-api/docs/image-generation"
+  },
+  "https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py": {
+    "ar": "https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py",
+    "es": "https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py"
+  },
+  "Breadcrumb": {
+    "ar": "مسار التنقل",
+    "es": "Ruta de navegación"
+  }
+}
