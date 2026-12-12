@@ -95,10 +95,10 @@ runpodctl pod stop $RUNPOD_POD_ID</code></pre>
 <h2>ما الذي يظل يُفوتر بعد الإيقاف</h2>
 <p>يُنهي الإيقاف فوترة حوسبة GPU، لكن الوثائق صريحة بأن تخزين قرص الحجم يستمر في الفوترة ما دام Pod متوقفاً. وتُمسح بيانات قرص الحاوية عند الإيقاف، فأي شيء كتبته خارج <code>/workspace</code> يزول. قبل أن تغادر، تأكد من أمرين: أن مخرجاتك ونقاط الحفظ موجودة في <code>/workspace</code> أو في حجم شبكي، وأن التخزين الذي تبقيه هو تخزين تحتاجه فعلاً.</p>
 <blockquote>إذا لم تكن بحاجة إلى الإبقاء على البيئة، فأنهِ Pod بدل تركه متوقفاً.</blockquote>
-<p>هذا فحص حالة الفوترة نفسه الموصى به في <a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">دليل التخطيط للنشر السحابي</a>: تأكد مما يستمر في الفوترة بينما النسخة متوقفة، وعامل شاشة الدفع كمصدر الحقيقة للأسعار الحالية. ولا يدّعي ذلك الدليل سعراً ثابتاً للساعة لأي مزود، ولا ينبغي أن تفترض أنت سعراً — المخزون والأسعار تتغير.</p>
+<p>هذا فحص حالة الفوترة نفسه الموصى به في <a href="https://www.nano-banana.live/ar/guides/cloud-deployment.html" target="_blank" rel="noopener">دليل التخطيط للنشر السحابي</a>: تأكد مما يستمر في الفوترة بينما النسخة متوقفة، وعامل شاشة الدفع كمصدر الحقيقة للأسعار الحالية. ولا يدّعي ذلك الدليل سعراً ثابتاً للساعة لأي مزود، ولا ينبغي أن تفترض أنت سعراً — المخزون والأسعار تتغير.</p>
 
 <h2>إعادة التشغيل لاحقاً: تحفّظ واحد</h2>
-<p>تشغيل Pod متوقف يستأنفه، لكن الوثائق تشير إلى أن <strong>قد تُخصَّص لك صفر GPU إذا تغيّرت السعة</strong>. عملياً، Pod المتوقف ليس حجزاً. إذا كان مسار توليد الصور لديك يعتمد على نوع GPU بعينه، فخطّط لاحتمال ألا يكون متاحاً عند عودتك. وإذا كنت تحتاج استدلالاً عارضاً فقط ولا تريد إدارة السعة أصلاً، فإن <a href="https://www.nano-banana.live/blog/run-without-gpu.html" target="_blank" rel="noopener">مسار العمل دون GPU</a> يستحق القراءة قبل أن تستأجر أي شيء.</p>
+<p>تشغيل Pod متوقف يستأنفه، لكن الوثائق تشير إلى أن <strong>قد تُخصَّص لك صفر GPU إذا تغيّرت السعة</strong>. عملياً، Pod المتوقف ليس حجزاً. إذا كان مسار توليد الصور لديك يعتمد على نوع GPU بعينه، فخطّط لاحتمال ألا يكون متاحاً عند عودتك. وإذا كنت تحتاج استدلالاً عارضاً فقط ولا تريد إدارة السعة أصلاً، فإن <a href="https://www.nano-banana.live/ar/blog/run-without-gpu.html" target="_blank" rel="noopener">مسار العمل دون GPU</a> يستحق القراءة قبل أن تستأجر أي شيء.</p>
 
 <h2>قائمة إيقاف عملية</h2>
 <ol>
@@ -108,13 +108,13 @@ runpodctl pod stop $RUNPOD_POD_ID</code></pre>
   <li>نفّذ أمر الإيقاف أو الحذف، أو استخدم واجهة الويب.</li>
   <li>تحقق من حالة Pod في صفحة Pods.</li>
 </ol>
-<p>إذا كنت ما زلت تختار آلة، فابدأ من المتطلبات الرسمية للنموذج لا من مزود أو سعر — <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">البداية السريعة</a> تربط المستودعات وبطاقات النماذج بدقة. لاحظ أن النماذج المستضافة مثل Nano Banana 2 هي API سحابية من Google ولا تتطلب GPU مستأجرة إطلاقاً؛ ونماذج الأوزان المفتوحة مثل HunyuanImage 3.0 لها متطلبات من فئة عدة GPU مذكورة في جدول Tencent الرسمي. والفرق مهم لأن مسار الأوزان المفتوحة وحده يتضمن Pod عليك إيقافه.</p>
+<p>إذا كنت ما زلت تختار آلة، فابدأ من المتطلبات الرسمية للنموذج لا من مزود أو سعر — <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">البداية السريعة</a> تربط المستودعات وبطاقات النماذج بدقة. لاحظ أن النماذج المستضافة مثل Nano Banana 2 هي API سحابية من Google ولا تتطلب GPU مستأجرة إطلاقاً؛ ونماذج الأوزان المفتوحة مثل HunyuanImage 3.0 لها متطلبات من فئة عدة GPU مذكورة في جدول Tencent الرسمي. والفرق مهم لأن مسار الأوزان المفتوحة وحده يتضمن Pod عليك إيقافه.</p>
 
 <h2>RunPod مقابل Vast.ai في هذا السؤال تحديداً</h2>
-<p>لمقارنات الكلفة والإعداد والموثوقية، <a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">دليل النشر السحابي</a> الخاص بالموقع يغطي ما يُقارَن في السوق: إجمالي GPU وVRAM، والربط والطوبولوجيا، وتوافق صورة البرمجيات، والتخزين، وحالة الفوترة، والسعر الحالي. وفي السؤال الضيق عن إيقاف الرسوم، وثائق RunPod واضحة بشأن الفرق بين الإيقاف والإنهاء وفوترة التخزين التي تستمر بعد الإيقاف. والسلوك المكافئ في الأسواق الأخرى غير مثبت في المصادر المقدَّمة، فتحقق من وثائق كل مزود قبل افتراض أن النسخة المتوقفة مجانية.</p>
+<p>لمقارنات الكلفة والإعداد والموثوقية، <a href="https://www.nano-banana.live/ar/guides/cloud-deployment.html" target="_blank" rel="noopener">دليل النشر السحابي</a> الخاص بالموقع يغطي ما يُقارَن في السوق: إجمالي GPU وVRAM، والربط والطوبولوجيا، وتوافق صورة البرمجيات، والتخزين، وحالة الفوترة، والسعر الحالي. وفي السؤال الضيق عن إيقاف الرسوم، وثائق RunPod واضحة بشأن الفرق بين الإيقاف والإنهاء وفوترة التخزين التي تستمر بعد الإيقاف. والسلوك المكافئ في الأسواق الأخرى غير مثبت في المصادر المقدَّمة، فتحقق من وثائق كل مزود قبل افتراض أن النسخة المتوقفة مجانية.</p>
 <p>النسخة القصيرة: أوقف لتُوقف الحوسبة مؤقتاً وتُبقي مساحة العمل، وأنهِ لتنهي كل شيء إلا بيانات الحجم الشبكي، ولا تفترض أبداً أن النسخة المتوقفة لا تكلف شيئاً.</p>
         <h2>المصادر</h2>
-        <ul><li><a href="https://docs.runpod.io/pods/manage-pods" target="_blank" rel="noopener">https://docs.runpod.io/pods/manage-pods</a></li><li><a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">https://www.nano-banana.live/guides/cloud-deployment.html</a></li></ul>
+        <ul><li><a href="https://docs.runpod.io/pods/manage-pods" target="_blank" rel="noopener">https://docs.runpod.io/pods/manage-pods</a></li><li><a href="https://www.nano-banana.live/ar/guides/cloud-deployment.html" target="_blank" rel="noopener">https://www.nano-banana.live/ar/guides/cloud-deployment.html</a></li></ul>
       </div>
     </article>
     <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>

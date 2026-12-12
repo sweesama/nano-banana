@@ -64,7 +64,7 @@
 <p>تُرجع Gemini API رموز حالة HTTP تقابل مشكلات محددة. والرمز <strong>403</strong> يعني عادةً أن العميل لا يستطيع المصادقة لدى الخلفية. وبحسب <a href="https://ai.google.dev/gemini-api/docs/troubleshooting" target="_blank" rel="noopener">دليل معالجة أعطال Gemini API الرسمي</a>، ينبغي أن تتحقق أولاً من إعداد مفتاح API. ويشير الدليل أيضاً إلى أن <strong>429 RESOURCE_EXHAUSTED</strong> يشير إلى أنه ينبغي إعادة محاولة الطلب، ويوصي باستراتيجية تراجع أسي. وتتضمّن حزمة Python SDK الرسمية منطق إعادة محاولة تلقائية مع تراجع أسي، لذا قد يساعد استخدام SDK.</p>
 
 <h3>تحقق من مفتاح API والفوترة</h3>
-<p>إذا رأيت 403، فأول ما يُفحص هو ما إذا كنت قد أنشأت فعلاً مفتاح API في Google AI Studio. ويذكر <a href="https://www.nano-banana.live/blog/troubleshooting-install.html" target="_blank" rel="noopener">دليل Nano Banana لمعالجة أعطال التثبيت المحلي</a> هذا سبباً شائعاً. ويذكّرك أيضاً بتفعيل الفوترة إذا كان مسار صور Gemini الحالي يتطلبها، وينبّه إلى أن التوفر والحدود قد تتغيّر مع الوقت. لا تحاول الالتفاف على قيود الخدمة.</p>
+<p>إذا رأيت 403، فأول ما يُفحص هو ما إذا كنت قد أنشأت فعلاً مفتاح API في Google AI Studio. ويذكر <a href="https://www.nano-banana.live/ar/blog/troubleshooting-install.html" target="_blank" rel="noopener">دليل Nano Banana لمعالجة أعطال التثبيت المحلي</a> هذا سبباً شائعاً. ويذكّرك أيضاً بتفعيل الفوترة إذا كان مسار صور Gemini الحالي يتطلبها، وينبّه إلى أن التوفر والحدود قد تتغيّر مع الوقت. لا تحاول الالتفاف على قيود الخدمة.</p>
 
 <h2>خطوات عملية لإصلاح الأخطاء</h2>
 <p>اتبع قائمة التحقق هذه لحل أخطاء 403 في سير تحرير الصور بالذكاء الاصطناعي:</p>
@@ -99,11 +99,11 @@ from google import genai
 <p>إذا كنت تواجه مهلات اتصال، فقد تصادف <strong>خطأ وكيل API الصور في Python</strong>. والإصلاح هو ضبط <code>http_proxy</code> و <code>https_proxy</code> بوصفهما متغيري بيئة قبل استيراد SDK، كما هو موضّح أعلاه.</p>
 
 <h2>الخطوات التالية لسير عملك</h2>
-<p>بعد حل الأخطاء، يمكنك تبسيط سير تحرير الصور بالذكاء الاصطناعي. ولأفكار الأوامر، انظر <a href="https://www.nano-banana.live/prompts/" target="_blank" rel="noopener">وصفات أوامر Nano Banana</a>. وإذا كنت جديداً على API، فإن <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> توصلك إلى التشغيل.</p>
+<p>بعد حل الأخطاء، يمكنك تبسيط سير تحرير الصور بالذكاء الاصطناعي. ولأفكار الأوامر، انظر <a href="https://www.nano-banana.live/ar/prompts/" target="_blank" rel="noopener">وصفات أوامر Nano Banana</a>. وإذا كنت جديداً على API، فإن <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> توصلك إلى التشغيل.</p>
 
 <p>تذكّر: Gemini API خدمة سحابية لا نموذجاً محلياً. إذا كنت تحتاج إلى العمل دون اتصال، ففكّر في نموذج محلي مفتوح الأوزان، لكن كن مستعداً لمتطلبات العتاد. وتحقق دائماً من الوثائق الرسمية لأحدث رموز الأخطاء.</p>
         <h2>المصادر</h2>
-        <ul><li><a href="https://ai.google.dev/gemini-api/docs/troubleshooting" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/troubleshooting</a></li><li><a href="https://www.nano-banana.live/blog/troubleshooting-install.html" target="_blank" rel="noopener">https://www.nano-banana.live/blog/troubleshooting-install.html</a></li></ul>
+        <ul><li><a href="https://ai.google.dev/gemini-api/docs/troubleshooting" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/troubleshooting</a></li><li><a href="https://www.nano-banana.live/ar/blog/troubleshooting-install.html" target="_blank" rel="noopener">https://www.nano-banana.live/ar/blog/troubleshooting-install.html</a></li></ul>
       </div>
     </article>
     <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>

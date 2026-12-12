@@ -61,7 +61,7 @@
         <p>Si quieres ejecutar un modelo de imagen de pesos abiertos como Qwen-Image-Edit-2511 o HunyuanImage 3.0 sin comprar una estación de trabajo, alquilar una GPU en la nube es el camino más rápido. Pero la instancia equivocada malgasta dinero y tiempo. Esta guía explica cómo elegir una GPU de RunPod para la generación de imágenes con IA, usando el precio actual de GPU de RunPod y una lista de planificación que empieza por el modelo. También cubre dónde suelen fallar las decisiones de RunPod frente a Vast.ai, y cómo detener los cargos de la GPU en la nube cuando termines.</p>
 
 <h2>Empieza por el modelo, no por la GPU</h2>
-<p>El error más habitual es abrir un mercado de GPU y ordenar por precio. En su lugar, empieza por el requisito oficial del modelo. La <a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">guía de despliegue en la nube</a> expone una ruta que empieza por el modelo:</p>
+<p>El error más habitual es abrir un mercado de GPU y ordenar por precio. En su lugar, empieza por el requisito oficial del modelo. La <a href="https://www.nano-banana.live/es/guides/cloud-deployment.html" target="_blank" rel="noopener">guía de despliegue en la nube</a> expone una ruta que empieza por el modelo:</p>
 <ul>
   <li><strong>Nano Banana 2</strong> es una API alojada en Google (gemini-3.1-flash-image). No alquilas una GPU para ella. Usa la API.</li>
   <li><strong>Qwen-Image-Edit-2511</strong> es un modelo 20B BF16. Su ficha oficial no da un mínimo universal de VRAM, así que debes elegir un candidato CUDA de mucha memoria y medir el canal exacto.</li>
@@ -93,7 +93,7 @@
 <p>Serverless factura a los workers según el uso y está orientado a la inferencia al estilo de una API. Los ejemplos de la misma página incluyen 24GB 4090 PRO a $1.10/hr, 48GB A6000/A40 a $1.22/hr y 80GB A100 a $2.72/hr. RunPod afirma que Serverless ahorra un 25% frente a otros proveedores de Serverless en la nube solo en los workers flex.</p>
 
 <h3>Almacenamiento y estado de facturación</h3>
-<p>El almacenamiento empieza en $0.05/GB/mo para la red estándar por encima de 1TB, con el disco del contenedor a $0.10/GB/mo. El disco de volumen cuesta $0.10/GB/mo en ejecución y $0.20/GB/mo en inactividad. Esa tarifa de inactividad es el detalle que más gente pasa por alto: una instancia detenida aún puede facturar por almacenamiento. La <a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">guía de despliegue</a> dice explícitamente que confirmes qué sigue facturando mientras una instancia está detenida.</p>
+<p>El almacenamiento empieza en $0.05/GB/mo para la red estándar por encima de 1TB, con el disco del contenedor a $0.10/GB/mo. El disco de volumen cuesta $0.10/GB/mo en ejecución y $0.20/GB/mo en inactividad. Esa tarifa de inactividad es el detalle que más gente pasa por alto: una instancia detenida aún puede facturar por almacenamiento. La <a href="https://www.nano-banana.live/es/guides/cloud-deployment.html" target="_blank" rel="noopener">guía de despliegue</a> dice explícitamente que confirmes qué sigue facturando mientras una instancia está detenida.</p>
 
 <h2>RunPod frente a Vast.ai: coste, configuración y fiabilidad</h2>
 <p>Los dos son mercados para alquilar una GPU para la generación de imágenes con IA, pero difieren en cuánto control obtienes. La evidencia aportada cubre el precio y la configuración de RunPod con detalle; no incluye una página de precios de Vast.ai, así que cualquier tarifa concreta de Vast.ai es desconocida aquí. Lo que puedes comparar es la estructura:</p>
@@ -102,7 +102,7 @@
   <li><strong>Configuración:</strong> RunPod ofrece imágenes de PyTorch documentadas y un Hub con plantillas. La guía de despliegue recomienda elegir una imagen de PyTorch documentada con controladores compatibles, instalar primero el proyecto oficial y generar una salida de referencia antes de añadir nodos de ComfyUI o kernels personalizados.</li>
   <li><strong>Fiabilidad:</strong> RunPod anuncia 31 regiones globales y clústeres reservados con tiempo de actividad respaldado por un SLA para empresas. Para el trabajo de una sola instancia, la fiabilidad significa sobre todo ajustar la imagen de software a los requisitos de Python, CUDA, PyTorch y controladores del repositorio.</li>
 </ul>
-<p>Si solo necesitas inferencia ocasional y no quieres administrar una máquina, una API alojada puede ser más barata y más simple. El artículo sobre <a href="https://www.nano-banana.live/blog/run-without-gpu.html" target="_blank" rel="noopener">ejecutar sin una GPU</a> cubre esa ruta. Alquilar una GPU solo tiene sentido cuando necesitas pesos abiertos, nodos personalizados o control total.</p>
+<p>Si solo necesitas inferencia ocasional y no quieres administrar una máquina, una API alojada puede ser más barata y más simple. El artículo sobre <a href="https://www.nano-banana.live/es/blog/run-without-gpu.html" target="_blank" rel="noopener">ejecutar sin una GPU</a> cubre esa ruta. Alquilar una GPU solo tiene sentido cuando necesitas pesos abiertos, nodos personalizados o control total.</p>
 
 <h2>Una lista práctica de configuración en RunPod</h2>
 <ol>
@@ -115,12 +115,12 @@
 
 <h2>Seguridad y control del coste en GPU alquiladas</h2>
 <p>La seguridad de la GPU en la nube trata sobre todo de secretos y de persistencia. La guía de despliegue aconseja quitar los secretos de los cuadernos antes de detener una instancia. Trata cualquier máquina alquilada como infraestructura compartida: no dejes claves de API en archivos de entorno, y no supongas que una instancia detenida es privada.</p>
-<p>Para detener los cargos de la GPU en la nube, necesitas hacer más que detener el cómputo. La página de precios de RunPod muestra la facturación del disco de volumen a $0.20/GB/mo en inactividad, así que una caché grande del modelo puede seguir costando dinero después de apagar la GPU. Termina la instancia y borra los volúmenes que ya no necesites. Si todavía decides si alquilar o no, la <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">guía de inicio rápido</a> es una primera parada mejor que un mercado de GPU.</p>
+<p>Para detener los cargos de la GPU en la nube, necesitas hacer más que detener el cómputo. La página de precios de RunPod muestra la facturación del disco de volumen a $0.20/GB/mo en inactividad, así que una caché grande del modelo puede seguir costando dinero después de apagar la GPU. Termina la instancia y borra los volúmenes que ya no necesites. Si todavía decides si alquilar o no, la <a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">guía de inicio rápido</a> es una primera parada mejor que un mercado de GPU.</p>
 
 <h2>Qué hacer a continuación</h2>
 <p>Elige primero el modelo y después la GPU. Para Qwen-Image-Edit-2511, una tarjeta de 48GB como la L40S o la A6000 es un candidato inicial razonable, pero la ficha oficial no da un mínimo universal, así que mide. Para HunyuanImage-3.0, pon precio a la configuración multi-GPU completa. Para Nano Banana 2, no alquiles nada: es una API alojada en Google. Verifica cada precio en la <a href="https://www.runpod.io/gpu-instance/pricing" target="_blank" rel="noopener">página de precios de RunPod</a> antes de pagar, y detén o termina los recursos cuando termine el trabajo.</p>
         <h2>Fuentes</h2>
-        <ul><li><a href="https://www.runpod.io/gpu-instance/pricing" target="_blank" rel="noopener">https://www.runpod.io/gpu-instance/pricing</a></li><li><a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">https://www.nano-banana.live/guides/cloud-deployment.html</a></li></ul>
+        <ul><li><a href="https://www.runpod.io/gpu-instance/pricing" target="_blank" rel="noopener">https://www.runpod.io/gpu-instance/pricing</a></li><li><a href="https://www.nano-banana.live/es/guides/cloud-deployment.html" target="_blank" rel="noopener">https://www.nano-banana.live/es/guides/cloud-deployment.html</a></li></ul>
       </div>
     </article>
     <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>

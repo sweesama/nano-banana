@@ -64,7 +64,7 @@
 <p>La API de Gemini devuelve códigos de estado HTTP que corresponden a problemas concretos. Un <strong>403</strong> suele significar que el cliente no puede autenticarse con el backend. Según la <a href="https://ai.google.dev/gemini-api/docs/troubleshooting" target="_blank" rel="noopener">guía oficial de resolución de problemas de la API de Gemini</a>, debes comprobar primero la configuración de tu clave de API. La guía también señala que un <strong>429 RESOURCE_EXHAUSTED</strong> error indica que debes reintentar la petición y recomienda una estrategia de espera exponencial. El SDK oficial de Python incluye lógica de reintento automático con espera exponencial, así que usar el SDK puede ayudar.</p>
 
 <h3>Comprueba tu clave de API y la facturación</h3>
-<p>Si ves un 403, lo primero que hay que comprobar es si de verdad creaste una clave de API en Google AI Studio. La <a href="https://www.nano-banana.live/blog/troubleshooting-install.html" target="_blank" rel="noopener">guía de Nano Banana para resolver problemas de la instalación local</a> lo señala como una causa habitual. También te recuerda activar la facturación si tu ruta actual de imágenes de Gemini lo exige, y señala que la disponibilidad y los límites pueden cambiar con el tiempo. No intentes eludir las restricciones del servicio.</p>
+<p>Si ves un 403, lo primero que hay que comprobar es si de verdad creaste una clave de API en Google AI Studio. La <a href="https://www.nano-banana.live/es/blog/troubleshooting-install.html" target="_blank" rel="noopener">guía de Nano Banana para resolver problemas de la instalación local</a> lo señala como una causa habitual. También te recuerda activar la facturación si tu ruta actual de imágenes de Gemini lo exige, y señala que la disponibilidad y los límites pueden cambiar con el tiempo. No intentes eludir las restricciones del servicio.</p>
 
 <h2>Pasos prácticos para corregir los errores</h2>
 <p>Sigue esta lista para resolver los errores 403 en tu flujo de edición de imágenes con IA:</p>
@@ -99,11 +99,11 @@ from google import genai
 <p>Si se agotan los tiempos de conexión, puede que encuentres un <strong>error de proxy de la API de imágenes en Python</strong>. La corrección consiste en definir <code>http_proxy</code> y <code>https_proxy</code> como variables de entorno antes de importar el SDK, como se muestra arriba.</p>
 
 <h2>Próximos pasos para tu flujo</h2>
-<p>Cuando resuelvas los errores, puedes simplificar tu flujo de edición de imágenes con IA. Para ideas de indicaciones, consulta las <a href="https://www.nano-banana.live/prompts/" target="_blank" rel="noopener">recetas de indicaciones de Nano Banana</a>. Si eres nuevo en la API, la <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">guía de inicio rápido</a> te pondrá en marcha.</p>
+<p>Cuando resuelvas los errores, puedes simplificar tu flujo de edición de imágenes con IA. Para ideas de indicaciones, consulta las <a href="https://www.nano-banana.live/es/prompts/" target="_blank" rel="noopener">recetas de indicaciones de Nano Banana</a>. Si eres nuevo en la API, la <a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">guía de inicio rápido</a> te pondrá en marcha.</p>
 
 <p>Recuerda: la API de Gemini es un servicio en la nube, no un modelo local. Si necesitas funcionar sin conexión, considera un modelo local de pesos abiertos, pero prepárate para los requisitos de hardware. Consulta siempre la documentación oficial para los códigos de error más recientes.</p>
         <h2>Fuentes</h2>
-        <ul><li><a href="https://ai.google.dev/gemini-api/docs/troubleshooting" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/troubleshooting</a></li><li><a href="https://www.nano-banana.live/blog/troubleshooting-install.html" target="_blank" rel="noopener">https://www.nano-banana.live/blog/troubleshooting-install.html</a></li></ul>
+        <ul><li><a href="https://ai.google.dev/gemini-api/docs/troubleshooting" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/troubleshooting</a></li><li><a href="https://www.nano-banana.live/es/blog/troubleshooting-install.html" target="_blank" rel="noopener">https://www.nano-banana.live/es/blog/troubleshooting-install.html</a></li></ul>
       </div>
     </article>
     <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>

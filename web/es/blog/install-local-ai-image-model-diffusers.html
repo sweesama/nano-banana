@@ -61,7 +61,7 @@
         <p>Para instalar un modelo local de imagen con IA con Diffusers, necesitas tres cosas: un entorno de Python con PyTorch, la biblioteca Diffusers y memoria de GPU suficiente para el modelo que elijas. La biblioteca Diffusers de Hugging Face ofrece una <code>DiffusionPipeline</code> API que carga modelos de difusión preentrenados y ejecuta la inferencia en pocas líneas de código, con optimizaciones como la descarga de memoria y la cuantización para dispositivos con poca memoria (<a href="https://huggingface.co/docs/diffusers/index" target="_blank" rel="noopener">documentación de Diffusers</a>). Esta guía compara las principales rutas locales abiertas descritas en las fuentes obtenidas y recorre una instalación concreta.</p>
 
 <h2>¿Qué modelo local de imagen con IA deberías instalar?</h2>
-<p>No todos los modelos que ves en una comparativa se pueden desplegar en local. Según la <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">guía de inicio rápido de Nano Banana</a>, la distinción clave es si una ruta es cerrada y solo en la nube o abierta y desplegable en local. Según la instantánea de abril de 2026 en esa página:</p>
+<p>No todos los modelos que ves en una comparativa se pueden desplegar en local. Según la <a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">guía de inicio rápido de Nano Banana</a>, la distinción clave es si una ruta es cerrada y solo en la nube o abierta y desplegable en local. Según la instantánea de abril de 2026 en esa página:</p>
 <ul>
   <li><strong>HunyuanImage 3.0</strong> — un MoE de pesos abiertos de 80B con soporte de edición y razonamiento de cadena de pensamiento. Puede ejecutarse en local, pero exige mucha VRAM.</li>
   <li><strong>Qwen-Image-Edit-2511</strong> — un modelo de edición de imágenes de 20B en BF16 con licencia Apache-2.0 y soporte oficial de Diffusers. La ficha oficial no indica una cifra mínima universal de VRAM.</li>
@@ -73,7 +73,7 @@
 
 <h2>Requisitos de VRAM de un modelo de imagen con IA: qué esperar</h2>
 <p>VRAM es el factor decisivo en la mayoría de instalaciones locales. La página de inicio rápido da una cifra concreta: GLM-Image necesita unos 23GB de memoria de GPU con descarga a CPU, y va más lento en ese modo. Para HunyuanImage 3.0, la página lo describe como un MoE de 80B que exige mucha VRAM, pero no publica un único número mínimo. Para Qwen-Image-Edit-2511, la ficha oficial no indica una cifra mínima universal de VRAM. Trata cualquier cifra concreta que veas en otro lugar como no verificada salvo que proceda de la ficha del modelo.</p>
-<p>La propia Diffusers ofrece herramientas para encajar modelos más grandes en menos memoria: la descarga y la cuantización están integradas, y <code>torch.compile</code> puede aumentar la velocidad de inferencia cuando la memoria no es el cuello de botella (<a href="https://huggingface.co/docs/diffusers/index" target="_blank" rel="noopener">documentación de Diffusers</a>). Para un análisis más amplio de cómo se relaciona VRAM con el tamaño del modelo, consulta la <a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">guía de requisitos de hardware</a>.</p>
+<p>La propia Diffusers ofrece herramientas para encajar modelos más grandes en menos memoria: la descarga y la cuantización están integradas, y <code>torch.compile</code> puede aumentar la velocidad de inferencia cuando la memoria no es el cuello de botella (<a href="https://huggingface.co/docs/diffusers/index" target="_blank" rel="noopener">documentación de Diffusers</a>). Para un análisis más amplio de cómo se relaciona VRAM con el tamaño del modelo, consulta la <a href="https://www.nano-banana.live/es/blog/hardware-requirements.html" target="_blank" rel="noopener">guía de requisitos de hardware</a>.</p>
 
 <h2>Paso a paso: instala Diffusers y ejecuta un modelo</h2>
 <p>La documentación de Diffusers recomienda empezar por el curso Diffusion Models Course de Hugging Face si eres nuevo en la teoría de la difusión. Para la instalación, la biblioteca se distribuye en PyPI y la documentación lista una página de instalación como primer paso. El comando exacto no se reproduce en el texto de la fuente obtenida, así que sigue, en su versión oficial, la <a href="https://huggingface.co/docs/diffusers/index" target="_blank" rel="noopener">página de instalación de Diffusers</a> para el comando actual.</p>
@@ -134,7 +134,7 @@ samples[0].save("output.png")</code></pre>
 </ul>
 
 <h2>Cuándo la opción local no conviene</h2>
-<p>Las instalaciones locales no siempre son la mejor ruta. Si no tienes una GPU, la página de inicio rápido recomienda rutas de API en la nube sobre CPU. Los modelos cerrados como Nano Banana 2, ChatGPT Image 2 y Seedream 4.5 no pueden ejecutarse en local en absoluto. Para una comparación lado a lado de las compensaciones entre nube y local, consulta la <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">página de comparativas</a>. Y recuerda: instalar un cliente o un envoltorio de API no hace que un modelo alojado sea local o funcione sin conexión; solo los modelos de pesos abiertos con pesos publicados pueden ejecutarse en tu propio hardware.</p>
+<p>Las instalaciones locales no siempre son la mejor ruta. Si no tienes una GPU, la página de inicio rápido recomienda rutas de API en la nube sobre CPU. Los modelos cerrados como Nano Banana 2, ChatGPT Image 2 y Seedream 4.5 no pueden ejecutarse en local en absoluto. Para una comparación lado a lado de las compensaciones entre nube y local, consulta la <a href="https://www.nano-banana.live/es/benchmarks/" target="_blank" rel="noopener">página de comparativas</a>. Y recuerda: instalar un cliente o un envoltorio de API no hace que un modelo alojado sea local o funcione sin conexión; solo los modelos de pesos abiertos con pesos publicados pueden ejecutarse en tu propio hardware.</p>
 
 <h2>Preguntas</h2>
 <h3>¿Puedo ejecutar Qwen Image en local?</h3>
@@ -146,7 +146,7 @@ samples[0].save("output.png")</code></pre>
 <h3>¿Necesito Diffusers para cada modelo local?</h3>
 <p>No. El ejemplo de inicio rápido de HunyuanImage 3.0 usa Transformers, no Diffusers. Diffusers es la ruta recomendada para modelos con soporte oficial de pipeline, como Qwen-Image-Edit-2511.</p>
         <h2>Fuentes</h2>
-        <ul><li><a href="https://huggingface.co/docs/diffusers/index" target="_blank" rel="noopener">https://huggingface.co/docs/diffusers/index</a></li><li><a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">https://www.nano-banana.live/guides/quickstart.html</a></li></ul>
+        <ul><li><a href="https://huggingface.co/docs/diffusers/index" target="_blank" rel="noopener">https://huggingface.co/docs/diffusers/index</a></li><li><a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">https://www.nano-banana.live/es/guides/quickstart.html</a></li></ul>
       </div>
     </article>
     <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>

@@ -80,7 +80,7 @@
   <li>يتطلب HunyuanImage 3.0 إصدار Python 3.12+ وCUDA 12.8، مع تثبيت PyTorch 2.8.0 وtorchvision 0.23.0 وtorchaudio 2.8.0 من فهرس CUDA 12.8. ويُنصح بـ FlashInfer v0.5.0 لاستدلال MoE المحسّن.</li>
 </ul>
 
-<p>لنقاش أوسع عن كيفية ربط VRAM بحجم النموذج والتكميم، راجع <a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">دليل متطلبات العتاد</a>. إذا كنت تختار بين الخيارات المحلية والمستضافة، فإن <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> يغطي مسار API السحابية، الذي يتجنّب حدود VRAM المحلية تمامًا.</p>
+<p>لنقاش أوسع عن كيفية ربط VRAM بحجم النموذج والتكميم، راجع <a href="https://www.nano-banana.live/ar/blog/hardware-requirements.html" target="_blank" rel="noopener">دليل متطلبات العتاد</a>. إذا كنت تختار بين الخيارات المحلية والمستضافة، فإن <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> يغطي مسار API السحابية، الذي يتجنّب حدود VRAM المحلية تمامًا.</p>
 
 <h2>التثبيت: HunyuanImage 3.0</h2>
 
@@ -185,7 +185,7 @@ print("image saved at", os.path.abspath("output_image_edit_2511.png"))</code></p
 
 <h2>واجهات API السحابية مقابل النماذج المحلية</h2>
 
-<p>تشغيل أي من النموذجين محليًا يعني أنك تدير GPU وإصدار CUDA وأوزان النموذج. وAPI سحابية مثل API صور Gemini لا تجعل نموذجًا محليًا يعمل على جهازك؛ فهي ترسل طلبك إلى خدمة مستضافة. إذا لم يتسع عتادك لنموذج 20B بصيغة BF16، فإن API مستضافة بديل عملي. ولدى Nano Banana <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> يستعرض مسار API، و <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">صفحة المقارنات</a> تشرح كيف تُفسَّر مقارنات النماذج دون المبالغة في قراءة درجة واحدة.</p>
+<p>تشغيل أي من النموذجين محليًا يعني أنك تدير GPU وإصدار CUDA وأوزان النموذج. وAPI سحابية مثل API صور Gemini لا تجعل نموذجًا محليًا يعمل على جهازك؛ فهي ترسل طلبك إلى خدمة مستضافة. إذا لم يتسع عتادك لنموذج 20B بصيغة BF16، فإن API مستضافة بديل عملي. ولدى Nano Banana <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> يستعرض مسار API، و <a href="https://www.nano-banana.live/ar/benchmarks/" target="_blank" rel="noopener">صفحة المقارنات</a> تشرح كيف تُفسَّر مقارنات النماذج دون المبالغة في قراءة درجة واحدة.</p>
 
 <h2>الخلاصة</h2>
 

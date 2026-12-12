@@ -58,10 +58,10 @@
         <p class="lead" style="margin:20px auto;">أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية، منظّمة كهدف وإبقاء ودمج وقيود، مع خطوات API من Gemini الموثّقة.</p>
       </header>
       <div class="article-content">
-        <p>يفصل أمر استبدال الخلفية العملي ما يجب تغييره وما يُطلب إبقاؤه وكيف يتصل المشهد الجديد بالعنصر. إنّ <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">وثائق Gemini الرسمية لتوليد الصور</a> توضّح تمرير تعليمة نصية وصورة مصدر مرمّزة بـ base64 في التفاعل نفسه. إنّ <a href="https://www.nano-banana.live/blog/top-prompt-recipes.html" target="_blank" rel="noopener">دليل الوصفات</a> يوصي بتعليمات محددة تصف ما يُغيَّر وما يُبقى بدل قائمة من الوسوم.</p>
+        <p>يفصل أمر استبدال الخلفية العملي ما يجب تغييره وما يُطلب إبقاؤه وكيف يتصل المشهد الجديد بالعنصر. إنّ <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">وثائق Gemini الرسمية لتوليد الصور</a> توضّح تمرير تعليمة نصية وصورة مصدر مرمّزة بـ base64 في التفاعل نفسه. إنّ <a href="https://www.nano-banana.live/ar/blog/top-prompt-recipes.html" target="_blank" rel="noopener">دليل الوصفات</a> يوصي بتعليمات محددة تصف ما يُغيَّر وما يُبقى بدل قائمة من الوسوم.</p>
 
 <h2>أمر الهدف والإبقاء والدمج والتقييد</h2>
-<p>إنّ <a href="https://www.nano-banana.live/prompts/" target="_blank" rel="noopener">مجموعة وصفات استبدال الخلفية</a> توفّر أوامر قابلة للنسخ تتناول هوية العنصر والوضعية والإضاءة والظلال وهندسة المنتج. يمكن تنظيم هذه العناصر في موجز تحرير من أربعة أجزاء: الهدف، والإبقاء، والدمج، والتقييد.</p>
+<p>إنّ <a href="https://www.nano-banana.live/ar/prompts/" target="_blank" rel="noopener">مجموعة وصفات استبدال الخلفية</a> توفّر أوامر قابلة للنسخ تتناول هوية العنصر والوضعية والإضاءة والظلال وهندسة المنتج. يمكن تنظيم هذه العناصر في موجز تحرير من أربعة أجزاء: الهدف، والإبقاء، والدمج، والتقييد.</p>
 
 <blockquote>استبدل الخلفية فقط بـ[بيئة جديدة]. أبقِ [الهوية أو هندسة المنتج] و[الوضعية والإطار والتفاصيل الثابتة الأخرى]. طابق إضاءة البيئة الجديدة ولونها وظلالها ومنظورها مع العنصر. لا تقصّ ولا تضف عناصر ولا تغيّر أسلوب العنصر.</blockquote>
 
@@ -118,7 +118,7 @@ with open('background-replaced.png', 'wb') as f:
 <p>للمتابعة، تستخدم الوثائق <code>previous_interaction_id</code> لمواصلة تفاعل سابق. يمكن أن يركّز تصحيح ضيق على الاختلاف الظاهر: «أبقِ الوجه والوضعية والإطار والملابس من دون تغيير. صحّح حافة الخلفية فقط وطابق ظل العنصر مع اتجاه الضوء الجديد.»</p>
 
 <h2>API السحابية ومسارات النماذج المفتوحة المتوافقة</h2>
-<p>إنّ <a href="https://www.nano-banana.live/blog/top-prompt-recipes.html" target="_blank" rel="noopener">دليل الوصفات</a> يصف سير عمل Nano Banana 2 الذي يناقشه بأنه مغلق ومستضاف في السحابة. إنّ <a href="https://www.nano-banana.live/prompts/" target="_blank" rel="noopener">مجموعة الأوامر</a> تقول إن وصفاتها يمكن استخدامها مع عميل سحابي أو بدائل من دون اتصال مدعومة. وتحدّد على حدة <code>seed</code>, <code>steps</code>, <code>guidance</code>، و <code>strength</code> كنقاط انطلاق لمسارات النماذج المفتوحة المتوافقة، لا كمعاملات API من Gemini.</p>
+<p>إنّ <a href="https://www.nano-banana.live/ar/blog/top-prompt-recipes.html" target="_blank" rel="noopener">دليل الوصفات</a> يصف سير عمل Nano Banana 2 الذي يناقشه بأنه مغلق ومستضاف في السحابة. إنّ <a href="https://www.nano-banana.live/ar/prompts/" target="_blank" rel="noopener">مجموعة الأوامر</a> تقول إن وصفاتها يمكن استخدامها مع عميل سحابي أو بدائل من دون اتصال مدعومة. وتحدّد على حدة <code>seed</code>, <code>steps</code>, <code>guidance</code>، و <code>strength</code> كنقاط انطلاق لمسارات النماذج المفتوحة المتوافقة، لا كمعاملات API من Gemini.</p>
 
 <ul>
 <li><strong>API من Gemini:</strong> أرسل صورة المصدر والتعليمة النصية معاً، ثم استخدم تفاعلاً لاحقاً إذا لزم تعديل آخر.</li>
@@ -137,7 +137,7 @@ with open('background-replaced.png', 'wb') as f:
 
 <h3>3. أمر صورة بالذكاء الاصطناعي للنص والشعارات</h3>
 <blockquote>أضف لافتة نيون على جدار المبنى مكتوب عليها «CAFE OPEN 24H» بخط بأسلوب Art Deco. طابق منظور المشهد وإضاءته. أبقِ عنصر المقدمة من دون تغيير.</blockquote>
-<p>إنّ <a href="https://www.nano-banana.live/prompts/" target="_blank" rel="noopener">مجموعة الأوامر</a> تتضمن مثال رسم النص المعقد هذا. إذا شمل التعديل شعاراً أو حروفاً أخرى، قدّم السلسلة الظاهرة بالحرف والأسلوب والموضع، ثم افحص كل حرف. المصادر المذكورة لا تعد بنسخ الشعار أو النص بدقة البكسل.</p>
+<p>إنّ <a href="https://www.nano-banana.live/ar/prompts/" target="_blank" rel="noopener">مجموعة الأوامر</a> تتضمن مثال رسم النص المعقد هذا. إذا شمل التعديل شعاراً أو حروفاً أخرى، قدّم السلسلة الظاهرة بالحرف والأسلوب والموضع، ثم افحص كل حرف. المصادر المذكورة لا تعد بنسخ الشعار أو النص بدقة البكسل.</p>
 
 <h3>4. بيئة نيون مع إضاءة مطابقة</h3>
 <blockquote>غيّر الخلفية إلى شارع سايبربانك ممطر ليلاً. مهم جداً: حدّث الإضاءة على وجه العنصر لتطابق لافتات النيون الزرقاء والوردية في الشارع.</blockquote>
@@ -152,9 +152,9 @@ with open('background-replaced.png', 'wb') as f:
 <li><strong>اختلاف الحروف:</strong> انقل السلسلة الحرفية وأسلوب الخط والموضع، ثم افحص كل حرف ظاهر بدل افتراض أن الخط مطابق.</li>
 </ul>
 
-<p>تصف صياغة الأمر التعديل المقصود، ولا تضمن نتيجة كاملة. قارن المصدر والناتج من حيث الهوية والهندسة والحواف والظلال والإطار والإضاءة وكل حرف ظاهر. استخدم <a href="https://www.nano-banana.live/prompts/" target="_blank" rel="noopener">مجموعة وصفات أوامر صور الذكاء الاصطناعي</a> لمزيد من الأمثلة، و <a href="https://www.nano-banana.live/blog/top-prompt-recipes.html" target="_blank" rel="noopener">دليل الوصفات</a> لأمثلة الإضاءة والخطوط، و <a href="https://www.nano-banana.live/faq.html" target="_blank" rel="noopener">أسئلة Nano Banana الشائعة</a> لمعلومات ذات صلة بالمشروع.</p>
+<p>تصف صياغة الأمر التعديل المقصود، ولا تضمن نتيجة كاملة. قارن المصدر والناتج من حيث الهوية والهندسة والحواف والظلال والإطار والإضاءة وكل حرف ظاهر. استخدم <a href="https://www.nano-banana.live/ar/prompts/" target="_blank" rel="noopener">مجموعة وصفات أوامر صور الذكاء الاصطناعي</a> لمزيد من الأمثلة، و <a href="https://www.nano-banana.live/ar/blog/top-prompt-recipes.html" target="_blank" rel="noopener">دليل الوصفات</a> لأمثلة الإضاءة والخطوط، و <a href="https://www.nano-banana.live/ar/faq.html" target="_blank" rel="noopener">أسئلة Nano Banana الشائعة</a> لمعلومات ذات صلة بالمشروع.</p>
         <h2>المصادر</h2>
-        <ul><li><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/image-generation</a></li><li><a href="https://www.nano-banana.live/prompts/" target="_blank" rel="noopener">https://www.nano-banana.live/prompts/</a></li><li><a href="https://www.nano-banana.live/blog/top-prompt-recipes.html" target="_blank" rel="noopener">https://www.nano-banana.live/blog/top-prompt-recipes.html</a></li></ul>
+        <ul><li><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/image-generation</a></li><li><a href="https://www.nano-banana.live/ar/prompts/" target="_blank" rel="noopener">https://www.nano-banana.live/ar/prompts/</a></li><li><a href="https://www.nano-banana.live/ar/blog/top-prompt-recipes.html" target="_blank" rel="noopener">https://www.nano-banana.live/ar/blog/top-prompt-recipes.html</a></li></ul>
       </div>
     </article>
     <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>

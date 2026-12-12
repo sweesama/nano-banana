@@ -82,7 +82,7 @@
 
 <p>RunPod también lista tarifas de workers de Serverless, que son un modelo de facturación distinto del de Pods. Para el trabajo de imagen, las entradas de Serverless pertinentes incluyen 24 GB 4090 PRO a $1.10/hr, 48 GB L40/L40S/6000 Ada/MIG 48GB PRO a $1.75/hr y 80 GB H100 PRO a $4.79/hr. El almacenamiento se factura aparte: disco del contenedor a $0.10/GB/mo, disco de volumen a $0.10/GB/mo en ejecución y $0.20/GB/mo en inactividad, y almacenamiento de red desde $0.07/GB/mo por debajo de 1 TB hasta $0.05/GB/mo por encima de 1 TB.</p>
 
-<p>RunPod también publica puntos de conexión públicos con precio por solicitud para modelos de imagen, incluidos google / Nano Banana Edit a $0.0380 por solicitud y google / Nano Banana Pro Edit a $0.14 por solicitud. Esos son puntos de conexión de API, no instalaciones locales; si quieres entender esa distinción, consulta nuestra guía sobre <a href="https://www.nano-banana.live/blog/run-without-gpu.html" target="_blank" rel="noopener">ejecutar modelos de imagen con IA sin poseer una GPU</a>.</p>
+<p>RunPod también publica puntos de conexión públicos con precio por solicitud para modelos de imagen, incluidos google / Nano Banana Edit a $0.0380 por solicitud y google / Nano Banana Pro Edit a $0.14 por solicitud. Esos son puntos de conexión de API, no instalaciones locales; si quieres entender esa distinción, consulta nuestra guía sobre <a href="https://www.nano-banana.live/es/blog/run-without-gpu.html" target="_blank" rel="noopener">ejecutar modelos de imagen con IA sin poseer una GPU</a>.</p>
 
 <h2>Cómo pone precio Vast.ai a las instancias de GPU</h2>
 
@@ -121,7 +121,7 @@
 
 <p>La seguridad de la GPU en la nube es una preocupación real para la generación de imágenes porque a menudo subes imágenes de referencia, LoRA o activos de clientes a una máquina que no te pertenece. Ninguna de las dos páginas de precios de la evidencia aportada describe el cifrado, la retención de datos o las políticas de aislamiento de inquilinos. Eso significa que no debes suponer una postura de seguridad concreta solo a partir de las páginas de precios: consulta la documentación de cumplimiento y privacidad de cada proveedor antes de enviar imágenes sensibles.</p>
 
-<p>Para una explicación más amplia de qué sale de tu máquina cuando usas un modelo de imagen alojado, consulta nuestra guía sobre <a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">el despliegue en la nube para modelos de imagen con IA</a>. La distinción clave: una GPU en la nube ejecuta un modelo en hardware alquilado, mientras que una API de imágenes alojada ejecuta un modelo que no controlas. Una biblioteca cliente no vuelve local ni sin conexión un modelo alojado.</p>
+<p>Para una explicación más amplia de qué sale de tu máquina cuando usas un modelo de imagen alojado, consulta nuestra guía sobre <a href="https://www.nano-banana.live/es/guides/cloud-deployment.html" target="_blank" rel="noopener">el despliegue en la nube para modelos de imagen con IA</a>. La distinción clave: una GPU en la nube ejecuta un modelo en hardware alquilado, mientras que una API de imágenes alojada ejecuta un modelo que no controlas. Una biblioteca cliente no vuelve local ni sin conexión un modelo alojado.</p>
 
 <h2>Cómo detener los cargos de la GPU en la nube</h2>
 
@@ -135,7 +135,7 @@
   <li><strong>Usa lo interrumpible o serverless para el trabajo a ráfagas.</strong> El nivel interrumpible de Vast.ai y los workers Serverless de RunPod evitan pagar por una GPU inactiva persistente, a costa de la preempción o de los arranques en frío, respectivamente.</li>
 </ol>
 
-<p>Si todavía decides si necesitas una GPU en la nube, nuestra <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">guía de inicio rápido</a> cubre la configuración de base antes de que alquiles hardware.</p>
+<p>Si todavía decides si necesitas una GPU en la nube, nuestra <a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">guía de inicio rápido</a> cubre la configuración de base antes de que alquiles hardware.</p>
 
 <h2>¿Cuál deberías elegir?</h2>
 

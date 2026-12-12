@@ -61,7 +61,7 @@
         <p>إذا أردت تشغيل نموذج صور بأوزان مفتوحة مثل Qwen-Image-Edit-2511 أو HunyuanImage 3.0 من دون شراء محطة عمل، فاستئجار GPU سحابية هو أسرع مسار. لكن النسخة الخطأ تُضيع المال والوقت. يشرح هذا الدليل كيف تختار GPU من RunPod لتوليد الصور بالذكاء الاصطناعي، باستخدام تسعير GPU الحالي لدى RunPod وقائمة تخطيط تبدأ بالنموذج. ويغطي أيضاً أين تخطئ قرارات RunPod مقابل Vast.ai عادةً، وكيف توقف رسوم GPU السحابية عند الانتهاء.</p>
 
 <h2>ابدأ بالنموذج لا بـ GPU</h2>
-<p>الخطأ الأكثر شيوعاً هو فتح سوق GPU والفرز حسب السعر. بدلاً من ذلك، ابدأ من المتطلب الرسمي للنموذج. إن <a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">دليل النشر السحابي</a> يرسم مساراً يبدأ بالنموذج:</p>
+<p>الخطأ الأكثر شيوعاً هو فتح سوق GPU والفرز حسب السعر. بدلاً من ذلك، ابدأ من المتطلب الرسمي للنموذج. إن <a href="https://www.nano-banana.live/ar/guides/cloud-deployment.html" target="_blank" rel="noopener">دليل النشر السحابي</a> يرسم مساراً يبدأ بالنموذج:</p>
 <ul>
   <li><strong>Nano Banana 2</strong> عبارة عن API مستضافة من Google (gemini-3.1-flash-image). لا تستأجر لها GPU. استخدم API.</li>
   <li><strong>Qwen-Image-Edit-2511</strong> نموذج 20B BF16. لا تعطي بطاقته الرسمية حداً أدنى عاماً لذاكرة VRAM، فعليك اختيار مرشح CUDA ذي ذاكرة عالية وقياس المسار بدقة.</li>
@@ -93,7 +93,7 @@
 <p>يحاسب Serverless العمال حسب الاستخدام ويستهدف استدلالاً بأسلوب API. وتشمل الأمثلة من الصفحة نفسها 24GB 4090 PRO بسعر $1.10/hr، و48GB A6000/A40 بسعر $1.22/hr، و80GB A100 بسعر $2.72/hr. ويذكر RunPod أن Serverless يوفّر 25% مقارنة بمزودي Serverless السحابيين الآخرين على عمال flex وحدهم.</p>
 
 <h3>التخزين وحالة الفوترة</h3>
-<p>يبدأ التخزين من $0.05/GB/mo للشبكة القياسية فوق 1TB، مع قرص الحاوية بسعر $0.10/GB/mo. قرص الحجم $0.10/GB/mo أثناء التشغيل و$0.20/GB/mo في الخمول. سعر الخمول هذا هو التفصيل الذي يفوته أكثر الناس: النسخة المتوقفة قد تظل تُفوتر مقابل التخزين. إن <a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">دليل النشر</a> يقول صراحةً أن تتأكد مما يستمر في الفوترة بينما النسخة متوقفة.</p>
+<p>يبدأ التخزين من $0.05/GB/mo للشبكة القياسية فوق 1TB، مع قرص الحاوية بسعر $0.10/GB/mo. قرص الحجم $0.10/GB/mo أثناء التشغيل و$0.20/GB/mo في الخمول. سعر الخمول هذا هو التفصيل الذي يفوته أكثر الناس: النسخة المتوقفة قد تظل تُفوتر مقابل التخزين. إن <a href="https://www.nano-banana.live/ar/guides/cloud-deployment.html" target="_blank" rel="noopener">دليل النشر</a> يقول صراحةً أن تتأكد مما يستمر في الفوترة بينما النسخة متوقفة.</p>
 
 <h2>RunPod مقابل Vast.ai: الكلفة والإعداد والموثوقية</h2>
 <p>كلاهما سوق لاستئجار GPU لتوليد الصور بالذكاء الاصطناعي، لكنهما يختلفان في مقدار التحكم الذي تحصل عليه. تغطي الأدلة المقدَّمة تسعير RunPod وإعداده بالتفصيل؛ ولا تتضمن صفحة تسعير لـ Vast.ai، فأي سعر محدد لـ Vast.ai مجهول هنا. وما يمكن مقارنته هو البنية:</p>
@@ -102,7 +102,7 @@
   <li><strong>الإعداد:</strong> يقدّم RunPod صور PyTorch موثَّقة وHub فيه قوالب. ويوصي دليل النشر باختيار صورة PyTorch موثَّقة بتعريفات متوافقة، وتثبيت المشروع الرسمي أولاً، وتوليد مخرج أساس واحد قبل إضافة عقد ComfyUI أو نوى مخصصة.</li>
   <li><strong>الموثوقية:</strong> يعلن RunPod عن 31 منطقة عالمية وتجمعات محجوزة بوقت تشغيل مدعوم بـ SLA للمؤسسات. وللعمل على نسخة واحدة، تعني الموثوقية في الغالب مطابقة صورة البرمجيات لمتطلبات Python وCUDA وPyTorch والتعريفات في المستودع.</li>
 </ul>
-<p>إذا كنت تحتاج استدلالاً عارضاً فقط ولا تريد إدارة آلة، فقد تكون API المستضافة أرخص وأبسط. ومقال <a href="https://www.nano-banana.live/blog/run-without-gpu.html" target="_blank" rel="noopener">التشغيل دون GPU</a> يغطي ذلك المسار. ولا يكون استئجار GPU مجدياً إلا عندما تحتاج أوزاناً مفتوحة أو عقداً مخصصة أو تحكماً كاملاً.</p>
+<p>إذا كنت تحتاج استدلالاً عارضاً فقط ولا تريد إدارة آلة، فقد تكون API المستضافة أرخص وأبسط. ومقال <a href="https://www.nano-banana.live/ar/blog/run-without-gpu.html" target="_blank" rel="noopener">التشغيل دون GPU</a> يغطي ذلك المسار. ولا يكون استئجار GPU مجدياً إلا عندما تحتاج أوزاناً مفتوحة أو عقداً مخصصة أو تحكماً كاملاً.</p>
 
 <h2>قائمة إعداد عملية على RunPod</h2>
 <ol>
@@ -115,12 +115,12 @@
 
 <h2>الأمن وضبط الكلفة على GPU المستأجرة</h2>
 <p>أمن GPU السحابية يتعلق في الغالب بالأسرار والبقاء. ينصح دليل النشر بإزالة الأسرار من الدفاتر قبل إيقاف النسخة. عامل أي آلة مستأجرة كبنية مشتركة: لا تترك مفاتيح API في ملفات البيئة، ولا تفترض أن النسخة المتوقفة خاصة.</p>
-<p>لإيقاف رسوم GPU السحابية، تحتاج إلى أكثر من إيقاف الحوسبة. تُظهر صفحة تسعير RunPod فوترة قرص الحجم بسعر $0.20/GB/mo عند الخمول، لذا قد تظل ذاكرة نموذج كبيرة تكلف مالاً بعد إطفاء GPU. أنهِ النسخة واحذف الأحجام التي لم تعد تحتاجها. إذا كنت ما زلت تقرر هل تستأجر أصلاً، فإن <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> أفضل كمحطة أولى من سوق GPU.</p>
+<p>لإيقاف رسوم GPU السحابية، تحتاج إلى أكثر من إيقاف الحوسبة. تُظهر صفحة تسعير RunPod فوترة قرص الحجم بسعر $0.20/GB/mo عند الخمول، لذا قد تظل ذاكرة نموذج كبيرة تكلف مالاً بعد إطفاء GPU. أنهِ النسخة واحذف الأحجام التي لم تعد تحتاجها. إذا كنت ما زلت تقرر هل تستأجر أصلاً، فإن <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> أفضل كمحطة أولى من سوق GPU.</p>
 
 <h2>ماذا تفعل بعد ذلك</h2>
 <p>اختر النموذج أولاً ثم GPU. وبالنسبة إلى Qwen-Image-Edit-2511، بطاقة 48GB مثل L40S أو A6000 مرشح بداية معقول، لكن البطاقة الرسمية لا تعطي حداً أدنى عاماً، فقِس. وبالنسبة إلى HunyuanImage-3.0، سعّر تهيئة GPU المتعددة كاملة. وبالنسبة إلى Nano Banana 2، لا تستأجر شيئاً — إنها API مستضافة من Google. تحقق من كل سعر على <a href="https://www.runpod.io/gpu-instance/pricing" target="_blank" rel="noopener">صفحة أسعار RunPod</a> قبل أن تدفع، وأوقف الموارد أو أنهاها عند انتهاء المهمة.</p>
         <h2>المصادر</h2>
-        <ul><li><a href="https://www.runpod.io/gpu-instance/pricing" target="_blank" rel="noopener">https://www.runpod.io/gpu-instance/pricing</a></li><li><a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">https://www.nano-banana.live/guides/cloud-deployment.html</a></li></ul>
+        <ul><li><a href="https://www.runpod.io/gpu-instance/pricing" target="_blank" rel="noopener">https://www.runpod.io/gpu-instance/pricing</a></li><li><a href="https://www.nano-banana.live/ar/guides/cloud-deployment.html" target="_blank" rel="noopener">https://www.nano-banana.live/ar/guides/cloud-deployment.html</a></li></ul>
       </div>
     </article>
     <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>

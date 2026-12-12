@@ -58,14 +58,14 @@
         <p class="lead" style="margin:20px auto;">Compara el coste de una GPU local frente a la API para editar imágenes. Aprende a alquilar una GPU en la nube, entiende RunPod frente a Vast.ai y detén los cargos de la GPU en la nube.</p>
       </header>
       <div class="article-content">
-        <p>Si decides entre ejecutar modelos de edición de imágenes en tu propio hardware o pagar por llamada a través de una API, la respuesta honesta es que la opción más barata depende de cuántas imágenes generes y de cuánto tiempo de preparación estés dispuesto a dedicar. Los proveedores de API cobran por imagen o por tiempo de inferencia, mientras que una GPU alquilada en la nube cobra las horas en que la máquina está en marcha. La <a href="https://artificialanalysis.ai/image/providers" target="_blank" rel="noopener">comparación de proveedores de API de Artificial Analysis</a> sigue el tiempo de generación y el precio por 1,000 imágenes en los modelos alojados, y la <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">página de comparativas de Nano Banana</a> sigue clasificaciones Elo de texto a imagen y de edición de imágenes, incluidos los modelos de pesos abiertos. Ninguna de las dos fuentes te da un único punto de equilibrio, porque las entradas cambian con tu carga de trabajo. Este artículo muestra cómo razonar el intercambio, cómo alquilar una GPU en la nube para generar imágenes y cómo evitar pagar por el tiempo en reposo.</p>
+        <p>Si decides entre ejecutar modelos de edición de imágenes en tu propio hardware o pagar por llamada a través de una API, la respuesta honesta es que la opción más barata depende de cuántas imágenes generes y de cuánto tiempo de preparación estés dispuesto a dedicar. Los proveedores de API cobran por imagen o por tiempo de inferencia, mientras que una GPU alquilada en la nube cobra las horas en que la máquina está en marcha. La <a href="https://artificialanalysis.ai/image/providers" target="_blank" rel="noopener">comparación de proveedores de API de Artificial Analysis</a> sigue el tiempo de generación y el precio por 1,000 imágenes en los modelos alojados, y la <a href="https://www.nano-banana.live/es/benchmarks/" target="_blank" rel="noopener">página de comparativas de Nano Banana</a> sigue clasificaciones Elo de texto a imagen y de edición de imágenes, incluidos los modelos de pesos abiertos. Ninguna de las dos fuentes te da un único punto de equilibrio, porque las entradas cambian con tu carga de trabajo. Este artículo muestra cómo razonar el intercambio, cómo alquilar una GPU en la nube para generar imágenes y cómo evitar pagar por el tiempo en reposo.</p>
 
 <h2>Por qué cobra realmente cada opción</h2>
 <p>Las API en la nube y las GPU alquiladas usan unidades de cobro distintas, así que compararlas directamente confunde salvo que conviertas ambas a una medida común.</p>
 <ul>
   <li><strong>Cobro de la API:</strong> Artificial Analysis informa el precio de la API en USD por 1,000 generaciones de imagen, y el tiempo de generación en segundos para generar una imagen. Algunos proveedores cobran por tiempo de inferencia o por pasos, no por una tarifa fija por imagen, y el sitio dice que su página de metodología explica cómo se convierten. Si generas 1,000 imágenes, tu coste es el precio indicado para ese modelo y ese proveedor.</li>
   <li><strong>Cobro de la GPU alquilada:</strong> Pagas el tiempo en que la instancia está asignada, no el número de imágenes. Una GPU inactiva sigue costando dinero. Por eso la pregunta práctica no es «cuál sale más barata por imagen», sino «cuántas imágenes puedo producir por hora y cuántas horas voy a usar de verdad».</li>
-  <li><strong>GPU propia:</strong> El coste del hardware es fijo, pero te limitan la VRAM, la temperatura y los requisitos del modelo. La <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">página de comparativas</a> enlaza a guías de despliegue local para modelos de pesos abiertos, que es el lugar adecuado para comprobar si un modelo cabe en tu tarjeta.</li>
+  <li><strong>GPU propia:</strong> El coste del hardware es fijo, pero te limitan la VRAM, la temperatura y los requisitos del modelo. La <a href="https://www.nano-banana.live/es/benchmarks/" target="_blank" rel="noopener">página de comparativas</a> enlaza a guías de despliegue local para modelos de pesos abiertos, que es el lugar adecuado para comprobar si un modelo cabe en tu tarjeta.</li>
 </ul>
 <p>Como las fuentes aportadas no publican un punto de equilibrio universal, trata cualquier cifra de cruce concreta como un ejemplo que calculas tú, no como un hecho documentado.</p>
 
@@ -94,25 +94,25 @@
   <li><strong>Fiabilidad:</strong> Los anfitriones del mercado varían. Si un trabajo falla a medias, sigues pagando el tiempo.</li>
   <li><strong>Seguridad:</strong> Estás ejecutando código en la máquina de otra persona. Trata las claves de API y los pesos del modelo como datos sensibles.</li>
 </ul>
-<p>Para un recorrido de despliegue paso a paso, consulta la <a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">guía de despliegue en la nube</a>.</p>
+<p>Para un recorrido de despliegue paso a paso, consulta la <a href="https://www.nano-banana.live/es/guides/cloud-deployment.html" target="_blank" rel="noopener">guía de despliegue en la nube</a>.</p>
 
 <h2>Pasos de preparación de una GPU alquilada</h2>
 <p>Los comandos exactos dependen del proveedor y de la imagen que elijas, así que las fuentes aportadas no contienen un único script ejecutable. La secuencia general es:</p>
 <ol>
   <li>Crea una cuenta y añade un método de pago.</li>
-  <li>Elige una GPU con VRAM suficiente para tu modelo. La <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">página de comparativas</a> enlaza a guías de despliegue local que tratan los requisitos de hardware.</li>
+  <li>Elige una GPU con VRAM suficiente para tu modelo. La <a href="https://www.nano-banana.live/es/benchmarks/" target="_blank" rel="noopener">página de comparativas</a> enlaza a guías de despliegue local que tratan los requisitos de hardware.</li>
   <li>Elige una plantilla o una imagen base que incluya tu framework, o parte de una imagen CUDA sencilla e instala las dependencias tú mismo.</li>
   <li>Adjunta almacenamiento persistente si quieres conservar los pesos del modelo entre sesiones.</li>
   <li>Arranca la instancia y conéctate por SSH o por una terminal web.</li>
   <li>Descarga los pesos del modelo y ejecuta tu primera generación.</li>
   <li>Detén la instancia cuando termines. Detener no es lo mismo que terminar; comprueba si el almacenamiento sigue facturándose.</li>
 </ol>
-<p>Si prefieres no administrar una GPU en absoluto, la <a href="https://www.nano-banana.live/blog/run-without-gpu.html" target="_blank" rel="noopener">guía para ejecutar sin una GPU</a> cubre alternativas. Y si eres nuevo en los modelos en sí, la <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">guía de inicio rápido</a> es el lugar para empezar.</p>
+<p>Si prefieres no administrar una GPU en absoluto, la <a href="https://www.nano-banana.live/es/blog/run-without-gpu.html" target="_blank" rel="noopener">guía para ejecutar sin una GPU</a> cubre alternativas. Y si eres nuevo en los modelos en sí, la <a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">guía de inicio rápido</a> es el lugar para empezar.</p>
 
 <h2>Fiabilidad y seguridad en hardware alquilado</h2>
 <p>Las GPU alquiladas son infraestructura compartida. Eso tiene dos consecuencias prácticas.</p>
 <p>Primero, la fiabilidad no está garantizada. Un anfitrión del mercado puede desconectarse, una instancia spot puede recuperarse y un trabajo largo puede fallar después de que ya hayas pagado las horas. Incorpora checkpoints en las ejecuciones largas para no perderlo todo.</p>
-<p>Segundo, la seguridad es tu responsabilidad. No pegues claves de API de producción en un notebook de una máquina que no controlas. Prefiere claves con alcance limitado, rótalas después de una sesión y evita guardar datos sensibles en el disco local de la instancia. La <a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">guía de despliegue en la nube</a> cubre el lado del despliegue con más detalle.</p>
+<p>Segundo, la seguridad es tu responsabilidad. No pegues claves de API de producción en un notebook de una máquina que no controlas. Prefiere claves con alcance limitado, rótalas después de una sesión y evita guardar datos sensibles en el disco local de la instancia. La <a href="https://www.nano-banana.live/es/guides/cloud-deployment.html" target="_blank" rel="noopener">guía de despliegue en la nube</a> cubre el lado del despliegue con más detalle.</p>
 
 <h2>Cómo detener los cargos de una GPU en la nube</h2>
 <p>La queja más habitual sobre las GPU alquiladas no es la tarifa por hora; es la factura que llega después de olvidar apagar algo. La solución es de procedimiento, no técnica.</p>
@@ -127,13 +127,13 @@
 
 <h2>Cuando la API es la mejor opción</h2>
 <p>Para la mayoría de quienes editan unas pocas imágenes por semana, la API es más simple y a menudo más barata. No gestionas controladores, no pagas horas en reposo y obtienes el modelo más reciente del proveedor sin descargar pesos. La <a href="https://artificialanalysis.ai/image/providers" target="_blank" rel="noopener">comparación de proveedores de Artificial Analysis</a> te permite comprobar el tiempo de generación y el precio por 1,000 imágenes antes de comprometerte.</p>
-<p>La API también evita la cuestión de seguridad de ejecutar código en la máquina de un desconocido, aunque introduce otra: tus imágenes salen de tu dispositivo. Ese intercambio se trata en la <a href="https://www.nano-banana.live/blog/run-without-gpu.html" target="_blank" rel="noopener">guía para ejecutar sin GPU</a>.</p>
+<p>La API también evita la cuestión de seguridad de ejecutar código en la máquina de un desconocido, aunque introduce otra: tus imágenes salen de tu dispositivo. Ese intercambio se trata en la <a href="https://www.nano-banana.live/es/blog/run-without-gpu.html" target="_blank" rel="noopener">guía para ejecutar sin GPU</a>.</p>
 
 <h2>Cuándo tiene sentido una GPU alquilada</h2>
-<p>Una GPU alquilada merece considerarse cuando tienes un volumen alto y sostenido, cuando necesitas un modelo concreto de pesos abiertos que ninguna API ofrece, o cuando quieres ajustar o modificar el pipeline. La <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">página de comparativas</a> sigue los modelos de pesos abiertos junto a los alojados, lo que ayuda a ver si el modelo que quieres está disponible como pesos abiertos.</p>
+<p>Una GPU alquilada merece considerarse cuando tienes un volumen alto y sostenido, cuando necesitas un modelo concreto de pesos abiertos que ninguna API ofrece, o cuando quieres ajustar o modificar el pipeline. La <a href="https://www.nano-banana.live/es/benchmarks/" target="_blank" rel="noopener">página de comparativas</a> sigue los modelos de pesos abiertos junto a los alojados, lo que ayuda a ver si el modelo que quieres está disponible como pesos abiertos.</p>
 <p>Si aún estás decidiendo, empieza por la API, mide tu volumen mensual real y pasa a una GPU alquilada solo cuando las cuentas la favorezcan con claridad. Ese orden evita el error más habitual: alquilar una GPU para una carga que habría costado menos a través de una API.</p>
         <h2>Fuentes</h2>
-        <ul><li><a href="https://artificialanalysis.ai/image/providers" target="_blank" rel="noopener">https://artificialanalysis.ai/image/providers</a></li><li><a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">https://www.nano-banana.live/benchmarks/</a></li></ul>
+        <ul><li><a href="https://artificialanalysis.ai/image/providers" target="_blank" rel="noopener">https://artificialanalysis.ai/image/providers</a></li><li><a href="https://www.nano-banana.live/es/benchmarks/" target="_blank" rel="noopener">https://www.nano-banana.live/es/benchmarks/</a></li></ul>
       </div>
     </article>
     <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>

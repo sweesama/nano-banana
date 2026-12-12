@@ -60,11 +60,11 @@
       <div class="article-content">
         <p>No hay una sola cifra de VRAM para un modelo local de imágenes. La respuesta honesta es que los requisitos de VRAM los fijan el número de parámetros, la precisión numérica, los núcleos de atención y de MoE que actives, y si descargas los pesos a la RAM del sistema. Un checkpoint pequeño de clase SDXL puede caber en una tarjeta de 8GB, mientras que el propio repositorio de Tencent recomienda al menos 3 × 80GB de VRAM para la base de HunyuanImage 3.0 y al menos 8 × 80GB para los checkpoints Instruct y Distil. Esos dos hechos describen la misma categoría de software, por eso conviene planificar desde la ficha del modelo y no desde un nombre de producto.</p>
 
-<p>Este artículo recorre las cifras concretas que sí están publicadas, explica por qué difieren tanto y luego da rutas de instalación para los dos modelos por los que más gente pregunta: <strong>HunyuanImage en local</strong> para el despliegue y <strong>Qwen Image en local</strong> para la edición. Si quieres primero la versión breve, el <a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">desglose de requisitos de hardware</a> cubre lo mismo en forma de tabla.</p>
+<p>Este artículo recorre las cifras concretas que sí están publicadas, explica por qué difieren tanto y luego da rutas de instalación para los dos modelos por los que más gente pregunta: <strong>HunyuanImage en local</strong> para el despliegue y <strong>Qwen Image en local</strong> para la edición. Si quieres primero la versión breve, el <a href="https://www.nano-banana.live/es/blog/hardware-requirements.html" target="_blank" rel="noopener">desglose de requisitos de hardware</a> cubre lo mismo en forma de tabla.</p>
 
 <h2>Empieza por las cifras publicadas, no por suposiciones</h2>
 
-<p>El error más habitual es suponer que todo modelo de imagen con pesos abiertos cabe en una GPU de juegos. La <a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">guía de hardware de Nano Banana</a> separa tres situaciones que a menudo se confunden:</p>
+<p>El error más habitual es suponer que todo modelo de imagen con pesos abiertos cabe en una GPU de juegos. La <a href="https://www.nano-banana.live/es/blog/hardware-requirements.html" target="_blank" rel="noopener">guía de hardware de Nano Banana</a> separa tres situaciones que a menudo se confunden:</p>
 
 <ul>
   <li><strong>Clientes en la nube</strong> como Nano Banana 2 envían texto e imágenes a una API remota. No hace falta una GPU; bastan una CPU moderna y unos 4GB de RAM, y el almacenamiento ronda los 100MB para las bibliotecas de Python.</li>
@@ -133,7 +133,7 @@ hf download tencent/HunyuanImage-3.0-Instruct --local-dir ./HunyuanImage-3-Instr
 export MODEL_PATH="./HunyuanImage-3-Instruct"
 bash run_demo_instruct.sh</code></pre>
 
-<p>La ruta de Transformers que muestran el repositorio y la <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">guía rápida de instalación local</a> se ve así:</p>
+<p>La ruta de Transformers que muestran el repositorio y la <a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">guía rápida de instalación local</a> se ve así:</p>
 
 <pre><code>from transformers import AutoModelForCausalLM
 
@@ -218,8 +218,8 @@ print("image saved at", os.path.abspath("output_image_edit_2511.png"))</code></p
   <li><strong>¿Tienes una sola GPU de consumo?</strong> Empieza con modelos de clase SDXL en el suelo de 8GB, o con un modelo abierto más pequeño. No empieces por la base de HunyuanImage 3.0.</li>
   <li><strong>¿Necesitas editar imágenes con imágenes de referencia?</strong> Qwen-Image-Edit-2511 tiene un pipeline oficial de Diffusers y licencia Apache 2.0, y su ficha documenta entrada de varias imágenes y mejoras de consistencia del personaje.</li>
   <li><strong>¿Necesitas mejora de la indicación guiada por razonamiento y fusión de varias imágenes?</strong> HunyuanImage 3.0-Instruct admite hasta tres imágenes de referencia y un flujo think-then-recaption, pero la recomendación oficial de VRAM es de varias GPU.</li>
-  <li><strong>¿No tienes ninguna GPU?</strong> Un cliente de API en la nube es la única ruta realista. La <a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">guía de hardware</a> documenta que un cliente no necesita GPU, y que las instancias alquiladas en la nube son la alternativa cuando un modelo exige una configuración de varias GPU.</li>
-  <li><strong>¿Estás comparando la velocidad?</strong> Consulta las <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">páginas de comparativas</a> en lugar de suponer que un checkpoint más pequeño es siempre más rápido; la elección del núcleo y el número de pasos cambian el resultado.</li>
+  <li><strong>¿No tienes ninguna GPU?</strong> Un cliente de API en la nube es la única ruta realista. La <a href="https://www.nano-banana.live/es/blog/hardware-requirements.html" target="_blank" rel="noopener">guía de hardware</a> documenta que un cliente no necesita GPU, y que las instancias alquiladas en la nube son la alternativa cuando un modelo exige una configuración de varias GPU.</li>
+  <li><strong>¿Estás comparando la velocidad?</strong> Consulta las <a href="https://www.nano-banana.live/es/benchmarks/" target="_blank" rel="noopener">páginas de comparativas</a> en lugar de suponer que un checkpoint más pequeño es siempre más rápido; la elección del núcleo y el número de pasos cambian el resultado.</li>
 </ol>
 
 <h2>Preguntas frecuentes</h2>
@@ -242,7 +242,7 @@ print("image saved at", os.path.abspath("output_image_edit_2511.png"))</code></p
 
 <p>Planifica desde la ficha del modelo, mide tu propio pico de memoria y elige el modelo más pequeño que resuelva tu tarea real. Ese enfoque te ahorrará más tiempo que cualquier cifra única de VRAM.</p>
         <h2>Fuentes</h2>
-        <ul><li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">https://github.com/Tencent-Hunyuan/HunyuanImage-3.0</a></li><li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">https://huggingface.co/Qwen/Qwen-Image-Edit-2511</a></li><li><a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">https://www.nano-banana.live/blog/hardware-requirements.html</a></li><li><a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">https://www.nano-banana.live/guides/quickstart.html</a></li></ul>
+        <ul><li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">https://github.com/Tencent-Hunyuan/HunyuanImage-3.0</a></li><li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">https://huggingface.co/Qwen/Qwen-Image-Edit-2511</a></li><li><a href="https://www.nano-banana.live/es/blog/hardware-requirements.html" target="_blank" rel="noopener">https://www.nano-banana.live/es/blog/hardware-requirements.html</a></li><li><a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">https://www.nano-banana.live/es/guides/quickstart.html</a></li></ul>
       </div>
     </article>
     <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>

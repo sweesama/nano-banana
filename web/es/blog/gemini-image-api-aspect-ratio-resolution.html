@@ -93,7 +93,7 @@
 <p>Para resultados predecibles y repetibles, por ejemplo un recurso de banner o una ficha de producto, fija ambos <code>aspect_ratio</code> y <code>image_size</code> de forma explícita en cada llamada.</p>
 
 <h2>Ejemplo de Python paso a paso</h2>
-<p>El ejemplo siguiente de la <strong>API de imágenes de Gemini</strong> reproduce el patrón oficial de "actualizar una infografía", condensado para centrarse en los campos de resolución y relación de aspecto. Supone que tienes el paquete <code>google-genai</code> instalado y una <code>GEMINI_API_KEY</code> disponible como variable de entorno; para una configuración nueva, consulta <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">el inicio rápido de Nano Banana</a> y <a href="https://www.nano-banana.live/blog/how-to-run-locally.html" target="_blank" rel="noopener">la guía de ejecución en local</a> para el contexto sobre la API en la nube frente a los modelos locales de pesos abiertos.</p>
+<p>El ejemplo siguiente de la <strong>API de imágenes de Gemini</strong> reproduce el patrón oficial de "actualizar una infografía", condensado para centrarse en los campos de resolución y relación de aspecto. Supone que tienes el paquete <code>google-genai</code> instalado y una <code>GEMINI_API_KEY</code> disponible como variable de entorno; para una configuración nueva, consulta <a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">el inicio rápido de Nano Banana</a> y <a href="https://www.nano-banana.live/es/blog/how-to-run-locally.html" target="_blank" rel="noopener">la guía de ejecución en local</a> para el contexto sobre la API en la nube frente a los modelos locales de pesos abiertos.</p>
 <pre><code>import base64
 from google import genai
 
@@ -126,7 +126,7 @@ if interaction.output_image:
 <li>Pasa siempre <code>aspect_ratio</code> y <code>image_size</code> para una salida de tipo recurso, en lugar de depender de los valores predeterminados.</li>
 <li>Fija <code>type: "image"</code> en <code>response_format</code> cuando no quieras una respuesta de texto, o usa una forma de array para texto más imagen.</li>
 <li>Recuerda que cada imagen generada lleva una marca de agua SynthID, según la documentación de generación de imágenes.</li>
-<li>Si algo no cuadra, las <a href="https://www.nano-banana.live/faq.html" target="_blank" rel="noopener">preguntas frecuentes de Nano Banana</a> cubren la configuración de variables de entorno y los errores habituales de forma de la petición.</li>
+<li>Si algo no cuadra, las <a href="https://www.nano-banana.live/es/faq.html" target="_blank" rel="noopener">preguntas frecuentes de Nano Banana</a> cubren la configuración de variables de entorno y los errores habituales de forma de la petición.</li>
 </ul>
         <h2>Fuentes</h2>
         <ul><li><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/image-generation</a></li><li><a href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/models</a></li></ul>

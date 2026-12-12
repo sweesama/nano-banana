@@ -93,7 +93,7 @@
 <p>ولنتائج يمكن توقعها وتكرارها، مثل أصل لافتة أو بطاقة منتج، اضبط الاثنين <code>aspect_ratio</code> و <code>image_size</code> صراحةً في كل استدعاء.</p>
 
 <h2>مثال Python خطوة بخطوة</h2>
-<p>والمثال التالي لـ <strong>API صور Gemini</strong> يعكس نمط "تحديث رسم معلوماتي" الرسمي، مكثّفاً للتركيز على حقلي الدقة ونسبة الأبعاد. ويفترض أن الحزمة <code>google-genai</code> مثبّتة وأن <code>GEMINI_API_KEY</code> متاحة كمتغير بيئة؛ ولإعداد جديد، انظر <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">البداية السريعة لـ Nano Banana</a> و <a href="https://www.nano-banana.live/blog/how-to-run-locally.html" target="_blank" rel="noopener">دليل التشغيل المحلي</a> للسياق حول API السحابية مقابل النماذج المحلية مفتوحة الأوزان.</p>
+<p>والمثال التالي لـ <strong>API صور Gemini</strong> يعكس نمط "تحديث رسم معلوماتي" الرسمي، مكثّفاً للتركيز على حقلي الدقة ونسبة الأبعاد. ويفترض أن الحزمة <code>google-genai</code> مثبّتة وأن <code>GEMINI_API_KEY</code> متاحة كمتغير بيئة؛ ولإعداد جديد، انظر <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">البداية السريعة لـ Nano Banana</a> و <a href="https://www.nano-banana.live/ar/blog/how-to-run-locally.html" target="_blank" rel="noopener">دليل التشغيل المحلي</a> للسياق حول API السحابية مقابل النماذج المحلية مفتوحة الأوزان.</p>
 <pre><code>import base64
 from google import genai
 
@@ -126,7 +126,7 @@ if interaction.output_image:
 <li>مرّر دائماً <code>aspect_ratio</code> و <code>image_size</code> لإخراج بأسلوب الأصول بدل الاعتماد على الافتراضيات.</li>
 <li>اضبط <code>type: "image"</code> على <code>response_format</code> عندما لا تريد رداً نصياً، أو استخدم صيغة مصفوفة للنص مع الصورة.</li>
 <li>تذكّر أن كل صورة مولَّدة تحمل علامة SynthID المائية، بحسب وثائق توليد الصور.</li>
-<li>إذا بدا شيء غير سليم، فإن <a href="https://www.nano-banana.live/faq.html" target="_blank" rel="noopener">أسئلة Nano Banana الشائعة</a> تغطي إعداد متغيرات البيئة وأخطاء شكل الطلب الشائعة.</li>
+<li>إذا بدا شيء غير سليم، فإن <a href="https://www.nano-banana.live/ar/faq.html" target="_blank" rel="noopener">أسئلة Nano Banana الشائعة</a> تغطي إعداد متغيرات البيئة وأخطاء شكل الطلب الشائعة.</li>
 </ul>
         <h2>المصادر</h2>
         <ul><li><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/image-generation</a></li><li><a href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/models</a></li></ul>

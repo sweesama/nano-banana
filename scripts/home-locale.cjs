@@ -197,6 +197,87 @@ function translateTopic(topic, messages, locale) {
 
 const ASSET_EXT = /\.(css|js|mjs|png|jpe?g|webp|svg|gif|ico|woff2?|txt|xml|map|json)$/i;
 
+function localeLinkTargets() {
+  const targets = new Set(['index.html']);
+  const root = path.join(__dirname, 'locale-pages');
+  const walk = (dir, prefix) => {
+    if (!fs.existsSync(dir)) return;
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const rel = prefix ? prefix + '/' + entry.name : entry.name;
+      if (entry.isDirectory()) walk(path.join(dir, entry.name), rel);
+      else if (entry.name.endsWith('.html.json')) targets.add(rel.slice(0, -'.json'.length));
+    }
+  };
+  walk(root, '');
+  return targets;
+}
+
+function englishRelativeFromAbsolute(url) {
+  let parsed;
+  try { parsed = new URL(url); } catch { return null; }
+  if (parsed.protocol !== 'https:' || parsed.hostname !== 'www.nano-banana.live') return null;
+  let pathname = decodeURIComponent(parsed.pathname);
+  if (pathname === '/' || pathname === '') return { rel: 'index.html', parsed };
+  if (/^\/(ar|es|zh|zh-hant)(\/|$)/.test(pathname)) return null;
+  if (pathname.endsWith('/')) pathname += 'index.html';
+  else if (!path.posix.extname(pathname)) pathname += '/index.html';
+  const rel = pathname.replace(/^\//, '');
+  if (!rel.endsWith('.html') || ASSET_EXT.test(rel) || rel.startsWith('..')) return null;
+  return { rel, parsed };
+}
+
+function absoluteLocaleUrl(locale, rel, parsed) {
+  const file = locale + '/' + rel;
+  const base = file.endsWith('/index.html') ? SITE_URL + '/' + file.slice(0, -'index.html'.length) : SITE_URL + '/' + file;
+  return base + parsed.search + parsed.hash;
+}
+
+function retargetAbsoluteInternalLinks(html, locale, available) {
+  const hasCopy = (rel) => rel === 'index.html' || available.has(rel);
+  let i = 0;
+  let out = '';
+  const skip = [];
+  let pending = null;
+  while (i < html.length) {
+    if (html.startsWith('<!--', i)) {
+      const end = html.indexOf('-->', i);
+      const j = end < 0 ? html.length : end + 3;
+      out += html.slice(i, j);
+      i = j;
+      continue;
+    }
+    if (html[i] === '<') {
+      const end = html.indexOf('>', i);
+      if (end < 0) break;
+      let tag = html.slice(i, end + 1);
+      const name = /^<\/?\s*([a-zA-Z0-9]+)/.exec(tag);
+      if (name && /^(script|style|pre|code)$/i.test(name[1])) {
+        if (tag[1] === '/') skip.pop();
+        else if (!/\/\s*>$/.test(tag)) skip.push(name[1].toLowerCase());
+      } else if (!skip.length && name && name[1].toLowerCase() === 'a' && tag[1] !== '/') {
+        pending = null;
+        tag = tag.replace(/\bhref="(https:\/\/www\.nano-banana\.live\/[^"]*)"/i, (full, url) => {
+          const target = englishRelativeFromAbsolute(url);
+          if (!target || !hasCopy(target.rel)) return full;
+          const next = absoluteLocaleUrl(locale, target.rel, target.parsed);
+          pending = { from: url, to: next };
+          return `href="${next}"`;
+        });
+      } else if (!skip.length && name && name[1].toLowerCase() === 'a' && tag[1] === '/') pending = null;
+      out += tag;
+      i = end + 1;
+      continue;
+    }
+    const next = html.indexOf('<', i);
+    const j = next < 0 ? html.length : next;
+    let text = html.slice(i, j);
+    if (!skip.length && pending && text.replace(/\s+/g, ' ').trim() === pending.from) text = text.replace(pending.from, pending.to);
+    out += text;
+    i = j;
+  }
+  return out;
+}
+
 function adjustAssetUrl(url, englishRelative) {
   if (!url || url.startsWith('#') || url.startsWith('/') || url.startsWith('//') || /^[a-z][a-z0-9+.-]*:/i.test(url)) return url;
   const hashAt = url.indexOf('#');
@@ -318,6 +399,7 @@ function finishLocaleDocument(englishHtml, translatedTopic, messages, meta, loca
   const headExtra = `<meta property="og:locale" content="${meta.locale}">\n<script type="application/ld+json">${JSON.stringify(seed).replace(/</g, '\\u003c')}</script>\n`;
   html = html.replace(/<\/head>/i, headExtra + '</head>');
   html = html.replace('<body>', '<body>\n  <!-- LOCALE-HOME: copied from the English homepage by scripts/home-locale.cjs. Edit scripts/home-locale-strings.cjs. -->');
+  html = retargetAbsoluteInternalLinks(html, locale, localeLinkTargets());
   const rendered = applyPageSeo(html, LOCALE_FILES[locale], articles || []);
   if (applyPageSeo(rendered, LOCALE_FILES[locale], articles || []) !== rendered) {
     throw new Error(`Localized ${locale} homepage SEO is not idempotent`);
@@ -359,6 +441,8 @@ module.exports = {
   LOCALES,
   LOCALE_FILES,
   adjustAssetUrl,
+  englishRelativeFromAbsolute,
+  retargetAbsoluteInternalLinks,
   homepageMessageKeys,
   renderLocaleHomepage,
   syncLocaleHomepages,

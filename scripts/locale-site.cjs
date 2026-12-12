@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { SITE_URL, updateSitemapDates } = require('./content-metadata.cjs');
 const { applyPageSeo } = require('./page-seo.cjs');
-const { adjustAssetUrl } = require('./home-locale.cjs');
+const { adjustAssetUrl, englishRelativeFromAbsolute, retargetAbsoluteInternalLinks } = require('./home-locale.cjs');
 const homeStrings = require('./home-locale-strings.cjs');
 const chrome = require('./locale-chrome.cjs');
 
@@ -313,6 +313,7 @@ function renderLocalePage(englishHtml, englishRelative, locale, available) {
   html = html.replace(/<!-- BREADCRUMBS:START -->\s*/g, '').replace(/\s*<!-- BREADCRUMBS:END -->/g, '');
   html = rewriteAssets(html, englishRelative);
   html = retargetMissingPages(html, englishRelative, locale, available);
+  html = retargetAbsoluteInternalLinks(html, locale, available);
   html = html.replace(/(<nav class="nav">[\s\S]*?<\/nav>)/i, '$1\n    ' + languageSwitcher(englishRelative, locale, clusterFor(englishHtml, LOCALES)));
   html = html.replace(/style="([^"]*)"/gi, (full, style) => 'style="' + style.replace(/text-align:\s*left/gi, 'text-align:start').replace(/margin-left:/gi, 'margin-inline-start:') + '"');
   html = localizeJsonLd(html, locale);
@@ -447,9 +448,11 @@ module.exports = {
   LOCALES,
   canonicalFor,
   englishPages,
+  englishRelativeFromAbsolute,
   extractMissing,
   hrefBetween,
   missingKeys,
   renderLocalePage,
+  retargetAbsoluteInternalLinks,
   syncLocaleSite,
 };

@@ -6,7 +6,7 @@ const { SITE_URL } = require('./content-metadata.cjs');
 const { IMAGE_URL, HUBS, applyPageSeo, buildPageMetadata, breadcrumbsFor, renderBreadcrumbs, updateTopicHub } = require('./page-seo.cjs');
 const { syncPageSeo } = require('./sync-page-seo.cjs');
 const { LOCALE_FILES, renderLocaleHomepage } = require('./home-locale.cjs');
-const { syncLocaleSite, missingKeys, renderLocalePage } = require('./locale-site.cjs');
+const { syncLocaleSite, missingKeys, renderLocalePage, englishRelativeFromAbsolute } = require('./locale-site.cjs');
 const web = path.resolve(__dirname, '..', 'web');
 const articles = JSON.parse(fs.readFileSync(path.join(web, 'blog', 'articles.json'), 'utf8'));
 const graphFor = html => JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
@@ -110,6 +110,31 @@ for (const rel of ['about.html', 'faq.html', 'blog.html', 'guides/quickstart.htm
   assert.match(english, /hreflang="ar"/);
   assert.match(english, /hreflang="es"/);
 }
+function englishAnchorsWithLocaleCopy(locale) {
+  const dir = path.join(web, locale);
+  const files = [];
+  const walkLocale = (folder) => {
+    for (const entry of fs.readdirSync(folder, { withFileTypes: true })) {
+      const target = path.join(folder, entry.name);
+      if (entry.isDirectory()) walkLocale(target);
+      else if (entry.name.endsWith('.html')) files.push(target);
+    }
+  };
+  walkLocale(dir);
+  let count = 0;
+  for (const file of files) {
+    const html = fs.readFileSync(file, 'utf8').replace(/<pre\b[\s\S]*?<\/pre>/gi, '').replace(/<code\b[\s\S]*?<\/code>/gi, '');
+    for (const match of html.matchAll(/<a\b[^>]*\bhref="(https:\/\/www\.nano-banana\.live\/[^"]*)"/gi)) {
+      const target = englishRelativeFromAbsolute(match[1]);
+      if (!target) continue;
+      const localeFile = target.rel === 'index.html' ? path.join(web, locale, 'index.html') : path.join(web, locale, target.rel);
+      if (fs.existsSync(localeFile)) count++;
+    }
+  }
+  return count;
+}
+assert.equal(englishAnchorsWithLocaleCopy('ar'), 0);
+assert.equal(englishAnchorsWithLocaleCopy('es'), 0);
 const futureHtml = fs.readFileSync(path.join(web, 'blog/how-to-run-locally.html'), 'utf8');
 assert.ok(missingKeys(futureHtml, 'blog/future-untranslated-article.html').length > 0);
 const skipped = renderLocalePage(futureHtml, 'blog/future-untranslated-article.html', 'ar', new Set());

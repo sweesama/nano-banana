@@ -60,11 +60,11 @@
       <div class="article-content">
         <p>لا يوجد رقم VRAM واحد لنموذج صور محلي. الجواب الصادق أن متطلبات VRAM لنموذج الصور تتحدد بعدد المعاملات، والدقة العددية، ونوى الانتباه وMoE التي تفعّلها، وما إذا كنت تفرّغ الأوزان إلى ذاكرة النظام. يمكن أن يتسع checkpoint صغير من فئة SDXL على بطاقة 8GB، بينما يوصي مستودع Tencent نفسه بما لا يقل عن 3 × 80GB من VRAM لأساس HunyuanImage 3.0 وبما لا يقل عن 8 × 80GB لملفات Instruct وDistil. هاتان الحقيقتان تصفان الفئة نفسها من البرمجيات، ولذلك ينبغي أن تخطط من بطاقة النموذج لا من اسم منتج.</p>
 
-<p>يستعرض هذا المقال الأرقام الملموسة المنشورة فعلاً، ويشرح لماذا تتباعد إلى هذا الحد، ثم يعطيك مسارات تثبيت للنموذجين اللذين يسأل عنهما أكثر الناس: <strong>HunyuanImage المحلي</strong> للنشر و <strong>Qwen Image المحلي</strong> للتحرير. إذا أردت النسخة المختصرة أولاً، فإن <a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">تفصيل متطلبات العتاد</a> يعرض المحتوى نفسه في شكل جدول.</p>
+<p>يستعرض هذا المقال الأرقام الملموسة المنشورة فعلاً، ويشرح لماذا تتباعد إلى هذا الحد، ثم يعطيك مسارات تثبيت للنموذجين اللذين يسأل عنهما أكثر الناس: <strong>HunyuanImage المحلي</strong> للنشر و <strong>Qwen Image المحلي</strong> للتحرير. إذا أردت النسخة المختصرة أولاً، فإن <a href="https://www.nano-banana.live/ar/blog/hardware-requirements.html" target="_blank" rel="noopener">تفصيل متطلبات العتاد</a> يعرض المحتوى نفسه في شكل جدول.</p>
 
 <h2>ابدأ من الأرقام المنشورة، لا من التخمين</h2>
 
-<p>الخطأ الأكثر شيوعاً هو افتراض أن كل نموذج صور بأوزان مفتوحة يتسع على بطاقة رسوم للألعاب. إن <a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">دليل عتاد Nano Banana</a> يفصل ثلاثة سيناريوهات كثيراً ما تُخلط:</p>
+<p>الخطأ الأكثر شيوعاً هو افتراض أن كل نموذج صور بأوزان مفتوحة يتسع على بطاقة رسوم للألعاب. إن <a href="https://www.nano-banana.live/ar/blog/hardware-requirements.html" target="_blank" rel="noopener">دليل عتاد Nano Banana</a> يفصل ثلاثة سيناريوهات كثيراً ما تُخلط:</p>
 
 <ul>
   <li><strong>العملاء السحابيون</strong> مثل Nano Banana 2 يرسلون النص والصور إلى API بعيدة. لا تلزم بطاقة رسوم؛ يكفي معالج حديث ونحو 4GB من الذاكرة، والتخزين نحو 100MB لمكتبات Python.</li>
@@ -133,7 +133,7 @@ hf download tencent/HunyuanImage-3.0-Instruct --local-dir ./HunyuanImage-3-Instr
 export MODEL_PATH="./HunyuanImage-3-Instruct"
 bash run_demo_instruct.sh</code></pre>
 
-<p>مسار Transformers الظاهر في المستودع وفي <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">البداية السريعة للتثبيت المحلي</a> يبدو كالتالي:</p>
+<p>مسار Transformers الظاهر في المستودع وفي <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">البداية السريعة للتثبيت المحلي</a> يبدو كالتالي:</p>
 
 <pre><code>from transformers import AutoModelForCausalLM
 
@@ -218,8 +218,8 @@ print("image saved at", os.path.abspath("output_image_edit_2511.png"))</code></p
   <li><strong>هل لديك بطاقة رسوم استهلاكية واحدة؟</strong> ابدأ بنماذج فئة SDXL عند أرضية 8GB، أو بنموذج مفتوح أصغر. لا تبدأ بأساس HunyuanImage 3.0.</li>
   <li><strong>هل تحتاج تحرير الصور مع صور مرجعية؟</strong> لدى Qwen-Image-Edit-2511 pipeline رسمي في Diffusers وترخيص Apache 2.0، وتوثّق بطاقته إدخال عدة صور وتحسينات في ثبات الشخصية.</li>
   <li><strong>هل تحتاج تحسين الأمر بالاستدلال ودمج عدة صور؟</strong> يدعم HunyuanImage 3.0-Instruct ما يصل إلى ثلاث صور مرجعية ومسار think-then-recaption، لكن توصية VRAM الرسمية هي عدة بطاقات رسوم.</li>
-  <li><strong>هل ليست لديك بطاقة رسوم أصلاً؟</strong> عميل API سحابي هو المسار الواقعي الوحيد. إن <a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">دليل العتاد</a> يوثّق أن العميل لا يحتاج بطاقة رسوم، وأن المثيلات السحابية المستأجرة هي البديل عندما يتطلب النموذج إعداداً بعدة بطاقات رسوم.</li>
-  <li><strong>هل تقارن السرعة؟</strong> راجع <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">صفحات المقارنات</a> بدل افتراض أن checkpoint الأصغر أسرع دائماً؛ فاختيار النواة وعدد الخطوات يغيّران النتيجة.</li>
+  <li><strong>هل ليست لديك بطاقة رسوم أصلاً؟</strong> عميل API سحابي هو المسار الواقعي الوحيد. إن <a href="https://www.nano-banana.live/ar/blog/hardware-requirements.html" target="_blank" rel="noopener">دليل العتاد</a> يوثّق أن العميل لا يحتاج بطاقة رسوم، وأن المثيلات السحابية المستأجرة هي البديل عندما يتطلب النموذج إعداداً بعدة بطاقات رسوم.</li>
+  <li><strong>هل تقارن السرعة؟</strong> راجع <a href="https://www.nano-banana.live/ar/benchmarks/" target="_blank" rel="noopener">صفحات المقارنات</a> بدل افتراض أن checkpoint الأصغر أسرع دائماً؛ فاختيار النواة وعدد الخطوات يغيّران النتيجة.</li>
 </ol>
 
 <h2>أسئلة شائعة</h2>
@@ -242,7 +242,7 @@ print("image saved at", os.path.abspath("output_image_edit_2511.png"))</code></p
 
 <p>خطّط من بطاقة النموذج، وقس ذروة ذاكرتك، واختر أصغر نموذج يحل مهمتك الفعلية. هذا النهج يوفّر عليك وقتاً أكثر من أي رقم VRAM واحد.</p>
         <h2>المصادر</h2>
-        <ul><li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">https://github.com/Tencent-Hunyuan/HunyuanImage-3.0</a></li><li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">https://huggingface.co/Qwen/Qwen-Image-Edit-2511</a></li><li><a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">https://www.nano-banana.live/blog/hardware-requirements.html</a></li><li><a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">https://www.nano-banana.live/guides/quickstart.html</a></li></ul>
+        <ul><li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">https://github.com/Tencent-Hunyuan/HunyuanImage-3.0</a></li><li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">https://huggingface.co/Qwen/Qwen-Image-Edit-2511</a></li><li><a href="https://www.nano-banana.live/ar/blog/hardware-requirements.html" target="_blank" rel="noopener">https://www.nano-banana.live/ar/blog/hardware-requirements.html</a></li><li><a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">https://www.nano-banana.live/ar/guides/quickstart.html</a></li></ul>
       </div>
     </article>
     <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
