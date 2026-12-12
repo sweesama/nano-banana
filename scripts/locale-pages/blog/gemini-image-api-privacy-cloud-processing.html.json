@@ -1,0 +1,254 @@
+{
+  "Gemini image API Privacy and Cloud Processing Explained | Nano Banana": {
+    "ar": "خصوصية API صور Gemini والمعالجة السحابية | Nano Banana",
+    "es": "Privacidad de la API de imágenes de Gemini y el procesamiento en la nube | Nano Banana"
+  },
+  "Gemini image API Privacy and Cloud Processing Explained": {
+    "ar": "خصوصية API صور Gemini والمعالجة السحابية",
+    "es": "Privacidad de la API de imágenes de Gemini y el procesamiento en la nube"
+  },
+  "API Guide • Sep 9, 2026": {
+    "ar": "دليل API • 9 سبتمبر 2026",
+    "es": "Guía de API • 9 de septiembre de 2026"
+  },
+  "Understand how Google handles your data when using the Gemini image API, including differences between Paid Services and Unpaid Services under the Gemini API terms.": {
+    "ar": "افهم كيف يتعامل Google مع بياناتك عند استخدام API صور Gemini، بما في ذلك الفرق بين الخدمات المدفوعة والخدمات غير المدفوعة بموجب شروط Gemini API.",
+    "es": "Entiende cómo trata Google tus datos al usar la API de imágenes de Gemini, incluidas las diferencias entre los Servicios de pago y los Servicios no pagados según las condiciones de la API de Gemini."
+  },
+  "When you send an image to the Gemini image API, that image leaves your machine and is processed on Google's cloud infrastructure. Understanding exactly what Google does with your prompts and images is essential for any developer building with the": {
+    "ar": "عندما ترسل صورة إلى API صور Gemini، تغادر هذه الصورة جهازك وتُعالَج على بنية Google السحابية. وفهم ما يفعله Google تماماً بأوامرك وصورك ضروري لأي مطوّر يبني باستخدام",
+    "es": "Cuando envías una imagen a la API de imágenes de Gemini, esa imagen sale de tu máquina y se procesa en la infraestructura en la nube de Google. Entender con exactitud qué hace Google con tus indicaciones e imágenes es esencial para cualquier desarrollador que construya con la"
+  },
+  "Gemini image API": {
+    "ar": "API صور Gemini",
+    "es": "API de imágenes de Gemini"
+  },
+  ", especially when handling sensitive or proprietary visual data. This guide explains the privacy terms, the distinction between Paid Services and Unpaid Services, and how to keep your data practices aligned with Google's policies.": {
+    "ar": "، خصوصاً عند التعامل مع بيانات بصرية حساسة أو مملوكة. يشرح هذا الدليل شروط الخصوصية، والتمييز بين الخدمات المدفوعة والخدمات غير المدفوعة، وكيف تُبقي ممارسات بياناتك متوافقة مع سياسات Google.",
+    "es": ", sobre todo al manejar datos visuales sensibles o de propiedad reservada. Esta guía explica las condiciones de privacidad, la distinción entre Servicios de pago y Servicios no pagados, y cómo mantener tus prácticas de datos alineadas con las políticas de Google."
+  },
+  "What Google Does with Your Data: Unpaid Services vs. Paid Services": {
+    "ar": "ماذا يفعل Google ببياناتك: الخدمات غير المدفوعة مقابل الخدمات المدفوعة",
+    "es": "Qué hace Google con tus datos: Servicios no pagados frente a Servicios de pago"
+  },
+  "Google's": {
+    "ar": "شروط Google، وهي",
+    "es": "Las de Google,"
+  },
+  "Gemini API Additional Terms of Service": {
+    "ar": "الشروط الإضافية لخدمة Gemini API",
+    "es": "Condiciones adicionales del servicio de la API de Gemini"
+  },
+  "draw a clear line between": {
+    "ar": "، ترسم خطاً واضحاً بين",
+    "es": ", trazan una línea clara entre"
+  },
+  "Unpaid Services": {
+    "ar": "الخدمات غير المدفوعة",
+    "es": "Servicios no pagados"
+  },
+  "and": {
+    "ar": "و",
+    "es": "y"
+  },
+  "Paid Services": {
+    "ar": "الخدمات المدفوعة",
+    "es": "Servicios de pago"
+  },
+  ". This distinction directly affects how your images and prompts are used.": {
+    "ar": ". ويؤثر هذا التمييز مباشرةً في كيفية استخدام صورك وأوامرك.",
+    "es": ". Esta distinción afecta directamente a cómo se usan tus imágenes y tus indicaciones."
+  },
+  "Unpaid Services: Data Used for Product Improvement": {
+    "ar": "الخدمات غير المدفوعة: استخدام البيانات لتحسين المنتج",
+    "es": "Servicios no pagados: datos usados para mejorar el producto"
+  },
+  "The Gemini API terms define": {
+    "ar": "تعرّف شروط Gemini API",
+    "es": "Las condiciones de la API de Gemini definen los"
+  },
+  "as any Services that are offered free of charge, including direct interactions with Google AI Studio and unpaid quota in Gemini API. When you use Unpaid Services, Google uses the content you submit—including images and prompts—and any generated responses to provide, improve, and develop Google products and services and machine learning technologies, consistent with Google's Privacy Policy. Human reviewers may read, annotate, and process your API input and output to help with quality. Google states that it takes steps to protect your privacy in this process, including disconnecting this data from your Google Account, API key, and Cloud project before reviewers see it. The terms explicitly warn:": {
+    "ar": "بأنها أي خدمات تُقدَّم دون مقابل، بما في ذلك التفاعل المباشر مع Google AI Studio والحصة غير المدفوعة في Gemini API. وعند استخدام الخدمات غير المدفوعة، يستخدم Google المحتوى الذي ترسله—بما في ذلك الصور والأوامر—وأي ردود مولَّدة لتقديم منتجات Google وخدماته وتقنيات تعلّم الآلة وتحسينها وتطويرها، بما يتسق مع سياسة خصوصية Google. وقد يقرأ مراجعون بشريون مدخلات API ومخرجاتها ويعلّقون عليها ويعالجونها للمساعدة في الجودة. ويذكر Google أنه يتخذ خطوات لحماية خصوصيتك في هذه العملية، بما في ذلك فصل هذه البيانات عن حساب Google ومفتاح API ومشروع Cloud قبل أن يراها المراجعون. وتحذّر الشروط صراحةً:",
+    "es": "como cualquier servicio que se ofrezca sin cargo, incluidas las interacciones directas con Google AI Studio y la cuota no pagada en la API de Gemini. Cuando usas los Servicios no pagados, Google usa el contenido que envías—incluidas imágenes e indicaciones—y cualquier respuesta generada para prestar, mejorar y desarrollar productos y servicios de Google y tecnologías de aprendizaje automático, de forma coherente con la Política de privacidad de Google. Revisores humanos pueden leer, anotar y procesar tu entrada y salida de la API para ayudar con la calidad. Google afirma que toma medidas para proteger tu privacidad en este proceso, incluido desvincular estos datos de tu cuenta de Google, tu clave de API y tu proyecto de Cloud antes de que los vean los revisores. Las condiciones advierten explícitamente:"
+  },
+  "\"Do not submit sensitive, confidential, or personal information to the Unpaid Services.\"": {
+    "ar": "\"لا ترسل معلومات حساسة أو سرية أو شخصية إلى الخدمات غير المدفوعة.\"",
+    "es": "\"No envíes información sensible, confidencial o personal a los Servicios no pagados.\""
+  },
+  "Paid Services: No Training on Your Data": {
+    "ar": "الخدمات المدفوعة: لا تدريب على بياناتك",
+    "es": "Servicios de pago: sin entrenamiento con tus datos"
+  },
+  "A Service is considered a": {
+    "ar": "تُعد الخدمة",
+    "es": "Un servicio se considera un"
+  },
+  "Paid Service": {
+    "ar": "خدمة مدفوعة",
+    "es": "servicio de pago"
+  },
+  "when it is offered for a fee. Your access to Gemini API is a Paid Service only when you access the API through a Cloud Project associated with an active billing account. In this case, Google": {
+    "ar": "عندما تُقدَّم مقابل رسم. ولا يكون وصولك إلى Gemini API خدمة مدفوعة إلا عندما تصل إلى API عبر مشروع Cloud مرتبط بحساب فوترة نشط. وفي هذه الحالة، Google",
+    "es": "cuando se ofrece a cambio de una tarifa. Tu acceso a la API de Gemini es un servicio de pago solo cuando accedes a la API a través de un proyecto de Cloud asociado a una cuenta de facturación activa. En este caso, Google"
+  },
+  "does not use your prompts (including associated system instructions, cached content, and files such as images, videos, or documents) or responses to improve our products": {
+    "ar": "لا يستخدم أوامرك (بما في ذلك تعليمات النظام المرتبطة والمحتوى المخزّن مؤقتاً والملفات مثل الصور أو الفيديو أو المستندات) ولا الردود لتحسين منتجاتنا",
+    "es": "no usa tus indicaciones (incluidas las instrucciones de sistema asociadas, el contenido en caché y los archivos como imágenes, vídeos o documentos) ni las respuestas para mejorar nuestros productos"
+  },
+  ", and processes them in accordance with the Data Processing Addendum for Products Where Google is a Data Processor. Google may log prompts and responses for a limited period of time, solely for detecting and preventing violations of the Prohibited Use Policy to maintain the safety and security of the Services, and any required legal or regulatory disclosures. This logging is not for product improvement.": {
+    "ar": "، ويعالجها وفقاً لملحق معالجة البيانات للمنتجات التي يكون فيها Google معالج بيانات. ويجوز لـ Google أن يسجّل الأوامر والردود لمدة محدودة، فقط لاكتشاف انتهاكات سياسة الاستخدام المحظور ومنعها من أجل الحفاظ على سلامة الخدمات وأمنها، ولأي إفصاحات قانونية أو تنظيمية مطلوبة. وهذا التسجيل ليس لتحسين المنتج.",
+    "es": ", y las procesa de acuerdo con el Anexo de procesamiento de datos para productos en los que Google es el encargado del tratamiento. Google puede registrar indicaciones y respuestas durante un periodo limitado, solo para detectar y prevenir infracciones de la Política de uso prohibido a fin de mantener la seguridad de los servicios, y para cualquier divulgación legal o reglamentaria exigida. Este registro no es para mejorar el producto."
+  },
+  "Key takeaway:": {
+    "ar": "الخلاصة:",
+    "es": "Conclusión clave:"
+  },
+  "If you are building a production application with the Gemini image API and care about data privacy, you should use a Paid Service. The Unpaid Services tier is not appropriate for sensitive or confidential images.": {
+    "ar": "إذا كنت تبني تطبيقاً إنتاجياً باستخدام API صور Gemini وتهتم بخصوصية البيانات، فينبغي أن تستخدم خدمة مدفوعة. ومستوى الخدمات غير المدفوعة غير مناسب للصور الحساسة أو السرية.",
+    "es": "Si estás creando una aplicación de producción con la API de imágenes de Gemini y te importa la privacidad de los datos, debes usar un servicio de pago. El nivel de Servicios no pagados no es adecuado para imágenes sensibles o confidenciales."
+  },
+  "Practical Implications for Image Editing with Gemini": {
+    "ar": "آثار عملية لتحرير الصور باستخدام Gemini",
+    "es": "Implicaciones prácticas al editar imágenes con Gemini"
+  },
+  "When you": {
+    "ar": "عندما",
+    "es": "Cuando"
+  },
+  "edit images with Gemini": {
+    "ar": "تحرّر الصور باستخدام Gemini",
+    "es": "editas imágenes con Gemini"
+  },
+  "using the API, your original image and the edited output are processed in the cloud. This has several practical implications:": {
+    "ar": "عبر API، تُعالَج صورتك الأصلية والمخرجات المحرَّرة في السحابة. ولهذا عدة آثار عملية:",
+    "es": "mediante la API, tu imagen original y el resultado editado se procesan en la nube. Esto tiene varias implicaciones prácticas:"
+  },
+  "Data residency for logs:": {
+    "ar": "مكان حفظ السجلات:",
+    "es": "Residencia de los datos de los registros:"
+  },
+  "For Paid Services, logged prompts and responses may be stored transiently or cached in any country in which Google or its agents maintain facilities. The terms do not guarantee data residency in a specific region.": {
+    "ar": "بالنسبة إلى الخدمات المدفوعة، قد تُخزَّن الأوامر والردود المسجّلة مؤقتاً أو تُخزَّن في ذاكرة مخبأة في أي بلد تحتفظ فيه Google أو وكلاؤها بمنشآت. ولا تضمن الشروط إقامة البيانات في منطقة محددة.",
+    "es": "En los Servicios de pago, las indicaciones y respuestas registradas pueden almacenarse de forma transitoria o en caché en cualquier país en el que Google o sus agentes mantengan instalaciones. Las condiciones no garantizan la residencia de los datos en una región concreta."
+  },
+  "Retention for Paid Services:": {
+    "ar": "الاحتفاظ في الخدمات المدفوعة:",
+    "es": "Conservación en los Servicios de pago:"
+  },
+  "Logs are kept only for a limited period, solely for detecting and preventing violations of the Prohibited Use Policy and maintaining service safety and security. Unpaid Services data may be used longer for product improvement.": {
+    "ar": "تُحفظ السجلات لمدة محدودة فقط، لاكتشاف انتهاكات سياسة الاستخدام المحظور ومنعها والحفاظ على سلامة الخدمة وأمنها. وقد تُستخدم بيانات الخدمات غير المدفوعة لمدة أطول لتحسين المنتج.",
+    "es": "Los registros se conservan solo durante un periodo limitado, únicamente para detectar y prevenir infracciones de la Política de uso prohibido y mantener la seguridad del servicio. Los datos de los Servicios no pagados pueden usarse durante más tiempo para mejorar el producto."
+  },
+  "Grounding with Google Search:": {
+    "ar": "التأريض باستخدام Google Search:",
+    "es": "Fundamentación con Google Search:"
+  },
+  "When using this feature, Google stores prompts, contextual information, and output for thirty (30) days for the purposes of creating Grounded Results and Search Suggestions, and the stored information can be used for debugging and testing of systems that support Grounding with Google Search. This applies even to Paid Services, where such processing is handled in accordance with the Data Processing Addendum.": {
+    "ar": "عند استخدام هذه الميزة، يخزّن Google الأوامر والمعلومات السياقية والمخرجات لمدة ثلاثين (30) يوماً لأغراض إنشاء النتائج المؤرَّضة واقتراحات البحث، ويمكن استخدام المعلومات المخزّنة لتصحيح الأنظمة التي تدعم التأريض باستخدام Google Search واختبارها. وينطبق هذا حتى على الخدمات المدفوعة، حيث تُعالَج هذه المعالجة وفقاً لملحق معالجة البيانات.",
+    "es": "Al usar esta función, Google almacena las indicaciones, la información contextual y la salida durante treinta (30) días con el fin de crear Resultados fundamentados y Sugerencias de búsqueda, y la información almacenada puede usarse para depurar y probar los sistemas que admiten la Fundamentación con Google Search. Esto se aplica incluso a los Servicios de pago, donde ese procesamiento se gestiona de acuerdo con el Anexo de procesamiento de datos."
+  },
+  "Before sending proprietary images to the Gemini image API, review your organization's data handling policies and confirm whether the Paid Service terms meet your requirements.": {
+    "ar": "قبل إرسال صور مملوكة إلى API صور Gemini، راجع سياسات التعامل مع البيانات في مؤسستك وتأكد مما إذا كانت شروط الخدمة المدفوعة تلبي متطلباتك.",
+    "es": "Antes de enviar imágenes de propiedad reservada a la API de imágenes de Gemini, revisa las políticas de tratamiento de datos de tu organización y confirma si las condiciones del servicio de pago cumplen tus requisitos."
+  },
+  "Setting Up the Gemini Image API: Environment Variables and Authentication": {
+    "ar": "إعداد API صور Gemini: متغيرات البيئة والمصادقة",
+    "es": "Configuración de la API de imágenes de Gemini: variables de entorno y autenticación"
+  },
+  "To call the Gemini image API, you need an API key obtained from Google AI Studio. Both Google's documentation and the": {
+    "ar": "لاستدعاء API صور Gemini، تحتاج إلى مفتاح API تحصل عليه من Google AI Studio. وتوصي وثائق Google و",
+    "es": "Para llamar a la API de imágenes de Gemini, necesitas una clave de API obtenida en Google AI Studio. Tanto la documentación de Google como las"
+  },
+  "Nano Banana FAQ": {
+    "ar": "أسئلة Nano Banana الشائعة",
+    "es": "preguntas frecuentes de Nano Banana"
+  },
+  "recommend setting the key as an environment variable, either": {
+    "ar": "بضبط المفتاح كمتغير بيئة، إما",
+    "es": "recomiendan definir la clave como variable de entorno, ya sea"
+  },
+  "or": {
+    "ar": "أو",
+    "es": "o"
+  },
+  ", in your terminal. This keeps your key out of your source code.": {
+    "ar": "، في طرفيتك. وهذا يُبقي المفتاح خارج شفرتك المصدر.",
+    "es": ", en tu terminal. Así la clave queda fuera de tu código fuente."
+  },
+  "The Nano Banana FAQ also notes that": {
+    "ar": "وتشير أسئلة Nano Banana الشائعة أيضاً إلى أن",
+    "es": "Las preguntas frecuentes de Nano Banana también señalan que"
+  },
+  "the maintained request format is shown in Google's image-generation documentation": {
+    "ar": "صيغة الطلب المعتمدة معروضة في وثائق توليد الصور لدى Google",
+    "es": "el formato de petición mantenido se muestra en la documentación de generación de imágenes de Google"
+  },
+  ", which you should consult for the latest request structure, model IDs, and supported parameters rather than relying on third-party examples. For a full walkthrough, see the": {
+    "ar": "، والتي ينبغي أن تراجعها لأحدث بنية للطلب ومعرّفات النماذج والمعاملات المدعومة بدل الاعتماد على أمثلة طرف ثالث. وللشرح الكامل، انظر",
+    "es": ", que debes consultar para la estructura de petición más reciente, los identificadores de modelo y los parámetros admitidos, en lugar de fiarte de ejemplos de terceros. Para un recorrido completo, consulta la"
+  },
+  "Nano Banana Quickstart Guide": {
+    "ar": "دليل البداية السريعة لـ Nano Banana",
+    "es": "guía de inicio rápido de Nano Banana"
+  },
+  "Common Errors and How to Handle Them": {
+    "ar": "الأخطاء الشائعة وكيفية التعامل معها",
+    "es": "Errores habituales y cómo tratarlos"
+  },
+  "When working with the Gemini image API, you may encounter errors that can arise from incorrect authentication, account configuration, or policy enforcement. The official": {
+    "ar": "عند العمل مع API صور Gemini، قد تواجه أخطاء تنشأ من مصادقة غير صحيحة أو إعداد الحساب أو تطبيق السياسة. ولا تسرد",
+    "es": "Al trabajar con la API de imágenes de Gemini, puedes encontrar errores que surgen de una autenticación incorrecta, de la configuración de la cuenta o de la aplicación de políticas. Las"
+  },
+  "Gemini API terms": {
+    "ar": "شروط Gemini API",
+    "es": "condiciones de la API de Gemini"
+  },
+  "do not list specific error codes, but Google's API documentation provides troubleshooting guidance. For practical advice on alternative workflows when cloud API access is constrained, refer to our article on": {
+    "ar": "رموز أخطاء محددة، لكن وثائق API لدى Google تقدّم إرشادات للمعالجة. وللنصيحة العملية عن مسارات بديلة عندما يكون الوصول إلى API السحابية مقيّداً، راجع مقالنا عن",
+    "es": "no enumeran códigos de error concretos, pero la documentación de la API de Google ofrece orientación para resolverlos. Para consejos prácticos sobre flujos alternativos cuando el acceso a la API en la nube está limitado, consulta nuestro artículo sobre"
+  },
+  "running AI models locally": {
+    "ar": "تشغيل نماذج الذكاء الاصطناعي محلياً",
+    "es": "ejecutar modelos de IA en local"
+  },
+  "Cloud API vs. Local Open-Weight Models": {
+    "ar": "API السحابية مقابل النماذج المحلية مفتوحة الأوزان",
+    "es": "API en la nube frente a modelos locales de pesos abiertos"
+  },
+  "It is important to distinguish between the hosted Gemini image API and local open-weight models. The Gemini image API is a cloud service: your images are processed on Google's servers, and you cannot run the model offline. The": {
+    "ar": "من المهم التمييز بين API صور Gemini المستضافة والنماذج المحلية مفتوحة الأوزان. فـ API صور Gemini خدمة سحابية: تُعالَج صورك على خوادم Google، ولا يمكنك تشغيل النموذج دون اتصال. وتشير",
+    "es": "Es importante distinguir entre la API de imágenes de Gemini alojada y los modelos locales de pesos abiertos. La API de imágenes de Gemini es un servicio en la nube: tus imágenes se procesan en los servidores de Google y no puedes ejecutar el modelo sin conexión. Las"
+  },
+  "explicitly notes that the Nano Banana 2 model (Google's Gemini 3.1 Flash Image) cannot be downloaded or run offline; only a client that sends requests to Google's API can run on your machine.": {
+    "ar": "صراحةً إلى أن نموذج Nano Banana 2 (Gemini 3.1 Flash Image من Google) لا يمكن تنزيله ولا تشغيله دون اتصال؛ ولا يعمل على جهازك إلا عميل يرسل الطلبات إلى API لدى Google.",
+    "es": "señalan explícitamente que el modelo Nano Banana 2 (Gemini 3.1 Flash Image de Google) no se puede descargar ni ejecutar sin conexión; en tu máquina solo puede ejecutarse un cliente que envíe peticiones a la API de Google."
+  },
+  "In contrast, open-weight models can be run entirely on your own hardware, which may be preferable for air-gapped or privacy-sensitive environments. The Nano Banana FAQ points to its Hardware Guide for alternative models including Z-Image, Qwen-Image, and HunyuanImage. If your priority is data privacy and you cannot use a Paid Service tier, consider using a local open-weight model. For guidance on hardware and setup, see our": {
+    "ar": "في المقابل، يمكن تشغيل النماذج مفتوحة الأوزان بالكامل على عتادك، وقد يكون ذلك أفضل للبيئات المعزولة أو الحساسة للخصوصية. وتشير أسئلة Nano Banana الشائعة إلى دليل العتاد لنماذج بديلة تشمل Z-Image وQwen-Image وHunyuanImage. وإذا كانت أولويتك خصوصية البيانات ولا يمكنك استخدام مستوى خدمة مدفوعة، ففكّر في استخدام نموذج محلي مفتوح الأوزان. وللإرشاد عن العتاد والإعداد، انظر",
+    "es": "En cambio, los modelos de pesos abiertos pueden ejecutarse por completo en tu propio hardware, lo que puede ser preferible en entornos aislados o sensibles a la privacidad. Las preguntas frecuentes de Nano Banana remiten a su guía de hardware para modelos alternativos, entre ellos Z-Image, Qwen-Image y HunyuanImage. Si tu prioridad es la privacidad de los datos y no puedes usar un nivel de servicio de pago, considera un modelo local de pesos abiertos. Para orientación sobre hardware y configuración, consulta nuestra"
+  },
+  "guide to running models locally": {
+    "ar": "دليل تشغيل النماذج محلياً",
+    "es": "guía para ejecutar modelos en local"
+  },
+  "Conclusion": {
+    "ar": "الخلاصة",
+    "es": "Conclusión"
+  },
+  "When using the Gemini image API, always check the current Gemini API Additional Terms and choose the appropriate service tier for your data sensitivity. For production use, the Paid Service tier offers stronger privacy guarantees because Google does not use your prompts or responses to improve its products. For absolute data control, local open-weight models remain the only option. By understanding these boundaries, you can make an informed decision about whether the Gemini image API is right for your project.": {
+    "ar": "عند استخدام API صور Gemini، تحقق دائماً من الشروط الإضافية الحالية لـ Gemini API واختر مستوى الخدمة المناسب لحساسية بياناتك. وللاستخدام الإنتاجي، يقدّم مستوى الخدمة المدفوعة ضمانات خصوصية أقوى لأن Google لا يستخدم أوامرك أو ردودك لتحسين منتجاته. وللتحكم المطلق في البيانات، تبقى النماذج المحلية مفتوحة الأوزان الخيار الوحيد. وبفهم هذه الحدود، يمكنك أن تقرّر بوعي ما إذا كانت API صور Gemini مناسبة لمشروعك.",
+    "es": "Al usar la API de imágenes de Gemini, comprueba siempre las Condiciones adicionales vigentes de la API de Gemini y elige el nivel de servicio adecuado a la sensibilidad de tus datos. Para uso en producción, el nivel de servicio de pago ofrece garantías de privacidad más firmes porque Google no usa tus indicaciones ni tus respuestas para mejorar sus productos. Para un control absoluto de los datos, los modelos locales de pesos abiertos siguen siendo la única opción. Al entender estos límites, puedes decidir con conocimiento si la API de imágenes de Gemini es adecuada para tu proyecto."
+  },
+  "https://ai.google.dev/gemini-api/terms": {
+    "ar": "https://ai.google.dev/gemini-api/terms",
+    "es": "https://ai.google.dev/gemini-api/terms"
+  },
+  "https://www.nano-banana.live/faq.html": {
+    "ar": "https://www.nano-banana.live/faq.html",
+    "es": "https://www.nano-banana.live/faq.html"
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

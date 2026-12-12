@@ -1,0 +1,322 @@
+{
+  "Gemini image API: Setting Environment Variables on Windows | Nano Banana": {
+    "ar": "API صور Gemini: ضبط متغيرات البيئة في Windows | Nano Banana",
+    "es": "API de imágenes de Gemini: definir variables de entorno en Windows | Nano Banana"
+  },
+  "Gemini image API: Setting Environment Variables on Windows": {
+    "ar": "API صور Gemini: ضبط متغيرات البيئة في Windows",
+    "es": "API de imágenes de Gemini: definir variables de entorno en Windows"
+  },
+  "API Tutorial • Sep 2, 2026": {
+    "ar": "درس API • 2 سبتمبر 2026",
+    "es": "Tutorial de API • 2 de septiembre de 2026"
+  },
+  "Learn how to set Gemini image API environment variables on Windows, from session-only exports to persistent user-level setup with setx and PowerShell.": {
+    "ar": "تعرّف كيف تضبط متغيرات بيئة API صور Gemini في Windows، من التصدير لجلسة واحدة إلى الإعداد الدائم على مستوى المستخدم باستخدام setx وPowerShell.",
+    "es": "Aprende a definir las variables de entorno de la API de imágenes de Gemini en Windows, desde exportaciones solo de sesión hasta una configuración persistente de usuario con setx y PowerShell."
+  },
+  "When you call the Gemini image API from Python on Windows, the SDK reads your API key from an environment variable rather than from hard-coded text. The official quickstart demonstrates the Unix": {
+    "ar": "عندما تستدعي API صور Gemini من Python على Windows، يقرأ SDK مفتاح API من متغير بيئة لا من نص مثبّت في الشفرة. وتعرض البداية السريعة الرسمية أمر Unix",
+    "es": "Cuando llamas a la API de imágenes de Gemini desde Python en Windows, el SDK lee tu clave de API desde una variable de entorno y no desde un texto fijo en el código. El inicio rápido oficial demuestra, en Unix, el"
+  },
+  "syntax (": {
+    "ar": "بصياغة (",
+    "es": "con la sintaxis ("
+  },
+  "Google AI quickstart": {
+    "ar": "البداية السريعة لـ Google AI",
+    "es": "inicio rápido de Google AI"
+  },
+  "), but Windows requires a different set of commands to set, persist, and verify that variable. This guide walks through every step that matters for a clean local setup on a Windows machine.": {
+    "ar": ")، لكن Windows يحتاج إلى مجموعة أوامر مختلفة لضبط ذلك المتغير وإبقائه والتحقق منه. ويمر هذا الدليل بكل خطوة تهم لإعداد محلي نظيف على جهاز Windows.",
+    "es": "), pero Windows necesita otro conjunto de comandos para definir, conservar y comprobar esa variable. Esta guía recorre cada paso que importa para una configuración local limpia en un equipo Windows."
+  },
+  "What the script actually looks for": {
+    "ar": "ما الذي يبحث عنه السكربت فعلاً",
+    "es": "Qué busca realmente el script"
+  },
+  "The Nano Banana reference client in the project's": {
+    "ar": "يُظهر عميل Nano Banana المرجعي في",
+    "es": "El cliente de referencia de Nano Banana en"
+  },
+  "shows the variable names the Python code is expected to read. The relevant lines are:": {
+    "ar": "أسماء المتغيرات التي يُتوقَّع أن تقرأها شفرة Python. والأسطر ذات الصلة هي:",
+    "es": "muestra los nombres de variables que se espera que lea el código Python. Las líneas pertinentes son:"
+  },
+  "Two practical takeaways follow directly from this source:": {
+    "ar": "نتيجتان عمليتان تتبعان مباشرةً من هذا المصدر:",
+    "es": "De esta fuente se siguen directamente dos conclusiones prácticas:"
+  },
+  "Either": {
+    "ar": "إما",
+    "es": "O"
+  },
+  "or": {
+    "ar": "أو",
+    "es": "o"
+  },
+  "is accepted. The Google docs emphasize": {
+    "ar": "مقبول. وتؤكّد وثائق Google على",
+    "es": "se acepta. La documentación de Google destaca"
+  },
+  "; the reference client accepts both for compatibility.": {
+    "ar": "؛ ويقبل العميل المرجعي الاثنين للتوافق.",
+    "es": "; el cliente de referencia acepta ambos por compatibilidad."
+  },
+  "If neither variable is set, the script aborts with a clear": {
+    "ar": "إذا لم يُضبط أي من المتغيرين، يتوقف السكربت بخطأ",
+    "es": "Si no está definida ninguna de las dos variables, el script se detiene con un"
+  },
+  ". There is no implicit fallback to a config file or a default key.": {
+    "ar": "واضح. ولا يوجد رجوع ضمني إلى ملف إعداد أو مفتاح افتراضي.",
+    "es": "claro. No hay una alternativa implícita a un archivo de configuración ni a una clave predeterminada."
+  },
+  "This means your Windows setup only needs to define one of those two names for the variable to work with the": {
+    "ar": "وهذا يعني أن إعداد Windows يحتاج فقط إلى تعريف أحد هذين الاسمين حتى يعمل المتغير مع مثال",
+    "es": "Esto significa que tu configuración de Windows solo tiene que definir uno de esos dos nombres para que la variable funcione con el ejemplo"
+  },
+  "nano_api.py": {
+    "ar": "nano_api.py",
+    "es": "nano_api.py"
+  },
+  "example.": {
+    "ar": ".",
+    "es": "."
+  },
+  "Set the variable for the current session": {
+    "ar": "اضبط المتغير للجلسة الحالية",
+    "es": "Define la variable para la sesión actual"
+  },
+  "A session-scoped variable lives only in the window where you set it. This is the safest way to test a new key without affecting other projects.": {
+    "ar": "المتغير المحدود بالجلسة يعيش فقط في النافذة التي ضبطته فيها. وهذه أسلم طريقة لاختبار مفتاح جديد دون التأثير في مشاريع أخرى.",
+    "es": "Una variable limitada a la sesión vive solo en la ventana donde la defines. Es la forma más segura de probar una clave nueva sin afectar a otros proyectos."
+  },
+  "In Command Prompt (": {
+    "ar": "في Command Prompt (",
+    "es": "En Command Prompt ("
+  },
+  "In PowerShell:": {
+    "ar": "في PowerShell:",
+    "es": "En PowerShell:"
+  },
+  "The value is available only until you close the shell. Open a new window and the variable is gone, which is convenient when you want to rotate a key quickly.": {
+    "ar": "تبقى القيمة متاحة فقط حتى تغلق الصدفة. افتح نافذة جديدة فيختفي المتغير، وهذا مناسب عندما تريد تدوير مفتاح بسرعة.",
+    "es": "El valor está disponible solo hasta que cierras el shell. Abre una ventana nueva y la variable desaparece, lo cual conviene cuando quieres rotar una clave con rapidez."
+  },
+  "Persist the variable across sessions": {
+    "ar": "أبقِ المتغير عبر الجلسات",
+    "es": "Conserva la variable entre sesiones"
+  },
+  "For ongoing development you usually want the variable to survive logouts and reboots. Windows offers two user-level mechanisms.": {
+    "ar": "للتطوير المستمر تريد عادةً أن يبقى المتغير بعد تسجيل الخروج وإعادة التشغيل. ويقدّم Windows آليتين على مستوى المستخدم.",
+    "es": "Para un desarrollo continuado normalmente quieres que la variable sobreviva a cierres de sesión y reinicios. Windows ofrece dos mecanismos a nivel de usuario."
+  },
+  "Command Prompt, user-level persistence:": {
+    "ar": "Command Prompt، الاستمرار على مستوى المستخدم:",
+    "es": "Command Prompt, persistencia a nivel de usuario:"
+  },
+  "PowerShell, user-level persistence:": {
+    "ar": "PowerShell، الاستمرار على مستوى المستخدم:",
+    "es": "PowerShell, persistencia a nivel de usuario:"
+  },
+  "Both approaches write to the Windows user environment registry hive. After running either command, close and reopen your terminal so the new value is loaded into the process. The machine-level equivalent uses": {
+    "ar": "تكتب الطريقتان في خلية سجل بيئة المستخدم في Windows. وبعد تنفيذ أي من الأمرين، أغلق الطرف وأعد فتحه حتى تُحمَّل القيمة الجديدة في العملية. والمكافئ على مستوى الجهاز يستخدم",
+    "es": "Los dos enfoques escriben en el subárbol del registro del entorno de usuario de Windows. Después de ejecutar cualquiera de los comandos, cierra y vuelve a abrir el terminal para que el proceso cargue el valor nuevo. El equivalente a nivel de máquina usa"
+  },
+  "instead of": {
+    "ar": "بدل",
+    "es": "en lugar de"
+  },
+  "in PowerShell and requires an elevated shell; for personal development, the user scope is enough.": {
+    "ar": "في PowerShell ويتطلب صدفة بصلاحيات مرتفعة؛ وللتطوير الشخصي يكفي نطاق المستخدم.",
+    "es": "en PowerShell y exige un shell elevado; para el desarrollo personal, el ámbito de usuario basta."
+  },
+  "Important:": {
+    "ar": "مهم:",
+    "es": "Importante:"
+  },
+  "silently truncates values that contain certain delimiters and does not require quotes for simple alphanumeric keys. If your key contains unusual characters, wrap it in double quotes exactly as shown above, and avoid the": {
+    "ar": "يقطع القيم بصمت إذا احتوت على فواصل معينة ولا يطلب علامات اقتباس للمفاتيح الأبجدية الرقمية البسيطة. إذا احتوى مفتاحك على محارف غير معتادة، فضعه بين علامتي اقتباس مزدوجتين تماماً كما هو موضّح أعلاه، وتجنّب الكلمة المفتاحية",
+    "es": "trunca en silencio los valores que contienen ciertos delimitadores y no exige comillas para claves alfanuméricas simples. Si tu clave contiene caracteres poco habituales, envuélvela en comillas dobles exactamente como se muestra arriba, y evita la palabra clave"
+  },
+  "keyword that the": {
+    "ar": "التي تعرضها",
+    "es": "que el"
+  },
+  "Google quickstart": {
+    "ar": "البداية السريعة لـ Google",
+    "es": "inicio rápido de Google"
+  },
+  "shows for POSIX shells.": {
+    "ar": "لأصداف POSIX.",
+    "es": "muestra para los shells POSIX."
+  },
+  "Verify the variable is visible": {
+    "ar": "تحقق من أن المتغير ظاهر",
+    "es": "Comprueba que la variable es visible"
+  },
+  "Before you run any Python code, confirm the shell sees the value.": {
+    "ar": "قبل تشغيل أي شفرة Python، تأكد من أن الصدفة ترى القيمة.",
+    "es": "Antes de ejecutar cualquier código Python, confirma que el shell ve el valor."
+  },
+  "Command Prompt:": {
+    "ar": "Command Prompt:",
+    "es": "Command Prompt:"
+  },
+  "PowerShell:": {
+    "ar": "PowerShell:",
+    "es": "PowerShell:"
+  },
+  "If the line is empty, the variable is not defined in the current scope. The most common causes are running the verification command in a window that was open before you used": {
+    "ar": "إذا كان السطر فارغاً، فالمتغير غير معرّف في النطاق الحالي. والسببان الأكثر شيوعاً هما تشغيل أمر التحقق في نافذة كانت مفتوحة قبل أن تستخدم",
+    "es": "Si la línea está vacía, la variable no está definida en el ámbito actual. Las causas más habituales son ejecutar el comando de comprobación en una ventana que ya estaba abierta antes de usar"
+  },
+  ", or mixing the two syntaxes (": {
+    "ar": "، أو خلط الصياغتين (",
+    "es": ", o mezclar las dos sintaxis ("
+  },
+  "in PowerShell,": {
+    "ar": "في PowerShell،",
+    "es": "en PowerShell,"
+  },
+  "in Command Prompt).": {
+    "ar": "في Command Prompt).",
+    "es": "en Command Prompt)."
+  },
+  "Wire the variable into a Gemini image API call": {
+    "ar": "صِل المتغير باستدعاء API صور Gemini",
+    "es": "Conecta la variable a una llamada de la API de imágenes de Gemini"
+  },
+  "The Nano Banana reference script (": {
+    "ar": "يُظهر سكربت Nano Banana المرجعي (",
+    "es": "El script de referencia de Nano Banana ("
+  },
+  ") shows how the key is consumed by the SDK once the variable is in place:": {
+    "ar": ") كيف يستهلك SDK المفتاح بعد أن يصبح المتغير في مكانه:",
+    "es": ") muestra cómo consume el SDK la clave una vez que la variable está en su sitio:"
+  },
+  "A few notes on what this snippet does and does not tell you:": {
+    "ar": "بضع ملاحظات عمّا يخبرك به هذا المقطع وعمّا لا يخبرك به:",
+    "es": "Unas notas sobre lo que este fragmento te dice y lo que no:"
+  },
+  "The image is sent as base64-encoded bytes with a guessed MIME type, matching the multimodal input format described in the": {
+    "ar": "تُرسل الصورة كبايتات مرمّزة بـ base64 مع نوع MIME مخمَّن، بما يطابق صيغة الإدخال متعدد الوسائط الموصوفة في",
+    "es": "La imagen se envía como bytes codificados en base64 con un tipo MIME estimado, de acuerdo con el formato de entrada multimodal descrito en el"
+  },
+  "requests image output; the script then writes": {
+    "ar": "يطلب إخراج صورة؛ ثم يكتب السكربت",
+    "es": "pide salida de imagen; el script escribe después"
+  },
+  "to disk.": {
+    "ar": "على القرص.",
+    "es": "en disco."
+  },
+  "This is a hosted API call. The Gemini image model runs on Google's servers; the Python script only sends bytes over HTTPS. There is no local GPU involvement.": {
+    "ar": "هذا استدعاء API مستضاف. ويعمل نموذج صور Gemini على خوادم Google؛ ولا يرسل سكربت Python إلا البايتات عبر HTTPS. ولا تدخل GPU محلية في الأمر.",
+    "es": "Esta es una llamada a una API alojada. El modelo de imagen de Gemini se ejecuta en los servidores de Google; el script de Python solo envía bytes por HTTPS. No interviene una GPU local."
+  },
+  "For the install step, the quickstart specifies": {
+    "ar": "ولخطوة التثبيت، تحدّد البداية السريعة",
+    "es": "Para el paso de instalación, el inicio rápido especifica"
+  },
+  ". Run that once in the Python environment you intend to use, then verify everything with a minimal call against a small local JPEG.": {
+    "ar": ". شغّله مرة واحدة في بيئة Python التي تنوي استخدامها، ثم تحقق من كل شيء باستدعاء أدنى على ملف JPEG محلي صغير.",
+    "es": ". Ejecútalo una vez en el entorno de Python que pretendes usar y luego comprueba todo con una llamada mínima contra un JPEG local pequeño."
+  },
+  "A practical Windows checklist": {
+    "ar": "قائمة تحقق عملية لـ Windows",
+    "es": "Lista práctica para Windows"
+  },
+  "Open the Windows shell you normally use for Python work.": {
+    "ar": "افتح صدفة Windows التي تستخدمها عادةً لعمل Python.",
+    "es": "Abre el shell de Windows que usas normalmente para trabajar con Python."
+  },
+  "Run": {
+    "ar": "شغّل",
+    "es": "Ejecuta"
+  },
+  "in Command Prompt or the PowerShell equivalent.": {
+    "ar": "في Command Prompt أو ما يقابله في PowerShell.",
+    "es": "en Command Prompt o el equivalente de PowerShell."
+  },
+  "Close and reopen the shell so the new registry entry is picked up.": {
+    "ar": "أغلق الصدفة وأعد فتحها حتى يُلتقط إدخال السجل الجديد.",
+    "es": "Cierra y vuelve a abrir el shell para que se cargue la entrada nueva del registro."
+  },
+  "Verify with": {
+    "ar": "تحقق باستخدام",
+    "es": "Comprueba con"
+  },
+  "Install the SDK:": {
+    "ar": "ثبّت SDK:",
+    "es": "Instala el SDK:"
+  },
+  "Run the": {
+    "ar": "شغّل",
+    "es": "Ejecuta el"
+  },
+  "reference client": {
+    "ar": "العميل المرجعي",
+    "es": "cliente de referencia"
+  },
+  "with a local image and editing prompt.": {
+    "ar": "مع صورة محلية وأمر تحرير.",
+    "es": "con una imagen local y una indicación de edición."
+  },
+  "Where to go next": {
+    "ar": "إلى أين بعد ذلك",
+    "es": "Adónde ir después"
+  },
+  "If the image comes back blank or the script prints": {
+    "ar": "إذا عادت الصورة فارغة أو طبع السكربت",
+    "es": "Si la imagen vuelve en blanco o el script imprime"
+  },
+  ", check the": {
+    "ar": "، فراجع",
+    "es": ", consulta las"
+  },
+  "Nano Banana FAQ": {
+    "ar": "أسئلة Nano Banana الشائعة",
+    "es": "preguntas frecuentes de Nano Banana"
+  },
+  "for prompt-shape and output troubleshooting. For a broader walkthrough of the editing flow used in": {
+    "ar": "لاستكشاف شكل الأمر والإخراج. ولشرح أوسع لمسار التحرير المستخدم في",
+    "es": "para resolver problemas de forma de la indicación y de la salida. Para un recorrido más amplio del flujo de edición usado en"
+  },
+  ", see the": {
+    "ar": "، انظر",
+    "es": ", consulta la"
+  },
+  "Nano Banana quickstart guide": {
+    "ar": "دليل البداية السريعة لـ Nano Banana",
+    "es": "guía de inicio rápido de Nano Banana"
+  },
+  ". If you would rather run an open-weight image model on your own hardware instead of using a hosted endpoint, the": {
+    "ar": ". وإذا فضّلت تشغيل نموذج صور مفتوح الأوزان على عتادك بدل نقطة نهاية مستضافة، فإن",
+    "es": ". Si prefieres ejecutar un modelo de imagen de pesos abiertos en tu propio hardware en lugar de usar un extremo alojado, el"
+  },
+  "local-runs article": {
+    "ar": "مقال التشغيل المحلي",
+    "es": "artículo de ejecuciones locales"
+  },
+  "covers the trade-offs between the cloud Gemini image API and self-hosted alternatives.": {
+    "ar": "يغطي الموازنات بين API صور Gemini السحابية والبدائل المستضافة ذاتياً.",
+    "es": "cubre los equilibrios entre la API de imágenes de Gemini en la nube y las alternativas autoalojadas."
+  },
+  "The environment variable is the smallest piece of the puzzle, but it is the one that breaks most often on Windows because the official quickstart only documents the Unix shell. Once it is in place, the rest of the Gemini image API Python workflow follows the same pattern as on any other platform.": {
+    "ar": "متغير البيئة أصغر قطعة في اللغز، لكنه الأكثر تعطّلاً على Windows لأن البداية السريعة الرسمية لا توثّق إلا صدفة Unix. وبعد أن يستقر، يتبع باقي مسار Python لـ API صور Gemini النمط نفسه كما على أي منصة أخرى.",
+    "es": "La variable de entorno es la pieza más pequeña del rompecabezas, pero es la que más se rompe en Windows porque el inicio rápido oficial solo documenta el shell Unix. Una vez en su sitio, el resto del flujo Python de la API de imágenes de Gemini sigue el mismo patrón que en cualquier otra plataforma."
+  },
+  "https://ai.google.dev/gemini-api/docs/quickstart": {
+    "ar": "https://ai.google.dev/gemini-api/docs/quickstart",
+    "es": "https://ai.google.dev/gemini-api/docs/quickstart"
+  },
+  "https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py": {
+    "ar": "https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py",
+    "es": "https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py"
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

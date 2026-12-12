@@ -1,0 +1,210 @@
+{
+  "AI image editing workflow: fixing Gemini image API 403 and 429 errors | Nano Banana": {
+    "ar": "سير تحرير الصور بالذكاء الاصطناعي: إصلاح أخطاء 403 و429 في API صور Gemini | Nano Banana",
+    "es": "Flujo de edición de imágenes con IA: corregir los errores 403 y 429 de la API de imágenes de Gemini | Nano Banana"
+  },
+  "AI image editing workflow: fixing Gemini image API 403 and 429 errors": {
+    "ar": "سير تحرير الصور بالذكاء الاصطناعي: إصلاح أخطاء 403 و429 في API صور Gemini",
+    "es": "Flujo de edición de imágenes con IA: corregir los errores 403 y 429 de la API de imágenes de Gemini"
+  },
+  "Troubleshooting • Sep 7, 2026": {
+    "ar": "معالجة الأعطال • 7 سبتمبر 2026",
+    "es": "Resolución de problemas • 7 de septiembre de 2026"
+  },
+  "Resolve Gemini image API 403 authentication errors and 429 RESOURCE_EXHAUSTED responses in your AI image editing workflow.": {
+    "ar": "عالج أخطاء مصادقة 403 في API صور Gemini واستجابات 429 RESOURCE_EXHAUSTED ضمن سير تحرير الصور بالذكاء الاصطناعي.",
+    "es": "Resuelve los errores de autenticación 403 de la API de imágenes de Gemini y las respuestas 429 RESOURCE_EXHAUSTED en tu flujo de edición de imágenes con IA."
+  },
+  "When your AI image editing workflow hits a": {
+    "ar": "عندما يصطدم سير تحرير الصور بالذكاء الاصطناعي بخطأ",
+    "es": "Cuando tu flujo de edición de imágenes con IA recibe un"
+  },
+  "or a": {
+    "ar": "أو",
+    "es": "o un"
+  },
+  "429 RESOURCE_EXHAUSTED": {
+    "ar": "429 RESOURCE_EXHAUSTED",
+    "es": "429 RESOURCE_EXHAUSTED"
+  },
+  "error from the Gemini image API, the cause is almost always authentication. This guide walks you through the exact fixes, then helps you decide whether to stay with the cloud API or switch to a local open-weight model for batch AI image editing.": {
+    "ar": "من API صور Gemini، فالسبب في الغالب المصادقة. يرشدك هذا الدليل إلى الإصلاحات الدقيقة، ثم يساعدك على تقرير البقاء مع API السحابية أو الانتقال إلى نموذج محلي مفتوح الأوزان لتحرير الصور بالذكاء الاصطناعي على دفعات.",
+    "es": "error de la API de imágenes de Gemini, la causa es casi siempre la autenticación. Esta guía te lleva por las correcciones exactas y luego te ayuda a decidir si seguir con la API en la nube o pasar a un modelo local de pesos abiertos para la edición de imágenes con IA por lotes."
+  },
+  "Why you get 403 errors": {
+    "ar": "لماذا تظهر أخطاء 403",
+    "es": "Por qué recibes errores 403"
+  },
+  "The Gemini API returns HTTP status codes that map to specific problems. A": {
+    "ar": "تُرجع Gemini API رموز حالة HTTP تقابل مشكلات محددة. والرمز",
+    "es": "La API de Gemini devuelve códigos de estado HTTP que corresponden a problemas concretos. Un"
+  },
+  "usually means the client cannot authenticate with the backend. According to the": {
+    "ar": "يعني عادةً أن العميل لا يستطيع المصادقة لدى الخلفية. وبحسب",
+    "es": "suele significar que el cliente no puede autenticarse con el backend. Según la"
+  },
+  "official Gemini API troubleshooting guide": {
+    "ar": "دليل معالجة أعطال Gemini API الرسمي",
+    "es": "guía oficial de resolución de problemas de la API de Gemini"
+  },
+  ", you should verify your API key setup first. The guide also notes that a": {
+    "ar": "، ينبغي أن تتحقق أولاً من إعداد مفتاح API. ويشير الدليل أيضاً إلى أن",
+    "es": ", debes comprobar primero la configuración de tu clave de API. La guía también señala que un"
+  },
+  "error indicates you should retry your request, and recommends an exponential backoff strategy. The official Python SDK includes automatic retry logic with exponential backoff, so using the SDK can help.": {
+    "ar": "يشير إلى أنه ينبغي إعادة محاولة الطلب، ويوصي باستراتيجية تراجع أسي. وتتضمّن حزمة Python SDK الرسمية منطق إعادة محاولة تلقائية مع تراجع أسي، لذا قد يساعد استخدام SDK.",
+    "es": "error indica que debes reintentar la petición y recomienda una estrategia de espera exponencial. El SDK oficial de Python incluye lógica de reintento automático con espera exponencial, así que usar el SDK puede ayudar."
+  },
+  "Check your API key and billing": {
+    "ar": "تحقق من مفتاح API والفوترة",
+    "es": "Comprueba tu clave de API y la facturación"
+  },
+  "If you see a 403, the first thing to check is whether you actually created an API key in Google AI Studio. The": {
+    "ar": "إذا رأيت 403، فأول ما يُفحص هو ما إذا كنت قد أنشأت فعلاً مفتاح API في Google AI Studio. ويذكر",
+    "es": "Si ves un 403, lo primero que hay que comprobar es si de verdad creaste una clave de API en Google AI Studio. La"
+  },
+  "Nano Banana local install troubleshooting guide": {
+    "ar": "دليل Nano Banana لمعالجة أعطال التثبيت المحلي",
+    "es": "guía de Nano Banana para resolver problemas de la instalación local"
+  },
+  "lists this as a common cause. It also reminds you to enable billing if your current Gemini image route requires it, and notes that availability and limits can change over time. Do not attempt to bypass service restrictions.": {
+    "ar": "هذا سبباً شائعاً. ويذكّرك أيضاً بتفعيل الفوترة إذا كان مسار صور Gemini الحالي يتطلبها، وينبّه إلى أن التوفر والحدود قد تتغيّر مع الوقت. لا تحاول الالتفاف على قيود الخدمة.",
+    "es": "lo señala como una causa habitual. También te recuerda activar la facturación si tu ruta actual de imágenes de Gemini lo exige, y señala que la disponibilidad y los límites pueden cambiar con el tiempo. No intentes eludir las restricciones del servicio."
+  },
+  "Practical steps to fix the errors": {
+    "ar": "خطوات عملية لإصلاح الأخطاء",
+    "es": "Pasos prácticos para corregir los errores"
+  },
+  "Follow this checklist to resolve 403 errors in your AI image editing workflow:": {
+    "ar": "اتبع قائمة التحقق هذه لحل أخطاء 403 في سير تحرير الصور بالذكاء الاصطناعي:",
+    "es": "Sigue esta lista para resolver los errores 403 en tu flujo de edición de imágenes con IA:"
+  },
+  "Verify your API key": {
+    "ar": "تحقق من مفتاح API",
+    "es": "Verifica tu clave de API"
+  },
+  "– Go to Google AI Studio and confirm you have a valid key. Copy it again to avoid hidden characters.": {
+    "ar": "– انتقل إلى Google AI Studio وتأكد من أن لديك مفتاحاً صالحاً. انسخه مرة أخرى لتجنّب المحارف المخفية.",
+    "es": "– Ve a Google AI Studio y confirma que tienes una clave válida. Cópiala de nuevo para evitar caracteres ocultos."
+  },
+  "Check billing": {
+    "ar": "تحقق من الفوترة",
+    "es": "Comprueba la facturación"
+  },
+  "– If your project requires billing, enable it.": {
+    "ar": "– إذا كان مشروعك يتطلب الفوترة، فعّلها.",
+    "es": "– Si tu proyecto exige facturación, actívala."
+  },
+  "Set a proxy if needed": {
+    "ar": "اضبط وكيلاً إذا لزم الأمر",
+    "es": "Configura un proxy si hace falta"
+  },
+  "– If you get connection timeouts, set the proxy environment variables before importing the SDK. The Nano Banana guide shows this example:": {
+    "ar": "– إذا حدثت مهلات اتصال، فاضبط متغيرات بيئة الوكيل قبل استيراد SDK. ويعرض دليل Nano Banana هذا المثال:",
+    "es": "– Si se agotan los tiempos de conexión, define las variables de entorno del proxy antes de importar el SDK. La guía de Nano Banana muestra este ejemplo:"
+  },
+  "Retry with exponential backoff": {
+    "ar": "أعد المحاولة بتراجع أسي",
+    "es": "Reintenta con espera exponencial"
+  },
+  "If you receive a 429 or 503 error, the official guide recommends implementing an exponential backoff strategy. The Python SDK does this automatically, so using the SDK is the simplest path. If you are making raw HTTP calls, you'll need to implement the backoff yourself.": {
+    "ar": "إذا تلقيت خطأ 429 أو 503، يوصي الدليل الرسمي بتطبيق استراتيجية تراجع أسي. وتقوم حزمة Python SDK بذلك تلقائياً، لذا استخدام SDK هو أبسط مسار. وإذا كنت تجري استدعاءات HTTP خام، فستحتاج إلى تنفيذ التراجع بنفسك.",
+    "es": "Si recibes un error 429 o 503, la guía oficial recomienda aplicar una estrategia de espera exponencial. El SDK de Python lo hace automáticamente, así que usar el SDK es el camino más simple. Si haces llamadas HTTP directas, tendrás que implementar la espera tú mismo."
+  },
+  "Cloud vs local AI image generator: which fits your workflow?": {
+    "ar": "مولّد الصور السحابي مقابل المحلي: أيهما يناسب سير عملك؟",
+    "es": "Generador de imágenes en la nube o local: ¿cuál encaja con tu flujo?"
+  },
+  "Once you fix the immediate errors, you might wonder whether a cloud API or a local model is better for your AI image editing workflow. The answer depends on your need for batch AI image editing and control.": {
+    "ar": "بعد إصلاح الأخطاء المباشرة، قد تتساءل ما إذا كانت API سحابية أو نموذج محلي أفضل لسير تحرير الصور بالذكاء الاصطناعي. تعتمد الإجابة على حاجتك إلى التحرير على دفعات وإلى التحكم.",
+    "es": "Una vez corregidos los errores inmediatos, quizá te preguntes si una API en la nube o un modelo local es mejor para tu flujo de edición de imágenes con IA. La respuesta depende de tu necesidad de edición por lotes y de control."
+  },
+  "Cloud API advantages": {
+    "ar": "مزايا API السحابية",
+    "es": "Ventajas de la API en la nube"
+  },
+  "The Gemini image API is a hosted service. You don't need a powerful GPU. However, you are subject to authentication requirements and may need to handle retries for transient errors.": {
+    "ar": "API صور Gemini خدمة مستضافة. لست بحاجة إلى GPU قوية. لكنك تخضع لمتطلبات المصادقة وقد تحتاج إلى معالجة إعادات المحاولة للأخطاء العابرة.",
+    "es": "La API de imágenes de Gemini es un servicio alojado. No necesitas una GPU potente. Sin embargo, estás sujeto a requisitos de autenticación y puede que tengas que gestionar reintentos ante errores transitorios."
+  },
+  "Local model advantages": {
+    "ar": "مزايا النموذج المحلي",
+    "es": "Ventajas del modelo local"
+  },
+  "Local open-weight models like HunyuanImage 3.0, Qwen-Image, Z-Image, SDXL, or FLUX give you full control. But they require significant hardware. The Nano Banana guide warns that if you see a": {
+    "ar": "تمنحك النماذج المحلية مفتوحة الأوزان مثل HunyuanImage 3.0 وQwen-Image وZ-Image وSDXL أو FLUX تحكماً كاملاً. لكنها تتطلب عتاداً كبيراً. ويحذّر دليل Nano Banana من أنك إذا رأيت",
+    "es": "Los modelos locales de pesos abiertos, como HunyuanImage 3.0, Qwen-Image, Z-Image, SDXL o FLUX, te dan un control total. Pero exigen un hardware considerable. La guía de Nano Banana advierte que, si ves un"
+  },
+  ", you are likely trying to run an offline model on your own GPU. These models have model- and implementation-specific requirements. For example, HunyuanImage 3.0 is documented as a multi-GPU-class deployment, not a universal one-A100 setup. If your hardware is limited, use the cloud client or follow the evidence-first cloud planning guide.": {
+    "ar": "، فالأرجح أنك تحاول تشغيل نموذج دون اتصال على GPU الخاصة بك. ولهذه النماذج متطلبات خاصة بالنموذج وبالتنفيذ. فعلى سبيل المثال، HunyuanImage 3.0 موثّق بوصفه نشراً من فئة عدة GPU، لا إعداداً عاماً ببطاقة A100 واحدة. وإذا كان عتادك محدوداً، فاستخدم العميل السحابي أو اتبع دليل التخطيط السحابي القائم على الأدلة.",
+    "es": ", lo probable es que intentes ejecutar un modelo sin conexión en tu propia GPU. Estos modelos tienen requisitos específicos del modelo y de la implementación. Por ejemplo, HunyuanImage 3.0 está documentado como un despliegue de clase multi-GPU, no como una configuración universal de una sola A100. Si tu hardware es limitado, usa el cliente en la nube o sigue la guía de planificación en la nube basada en evidencias."
+  },
+  "Batch editing considerations": {
+    "ar": "اعتبارات التحرير على دفعات",
+    "es": "Consideraciones de la edición por lotes"
+  },
+  "For batch AI image editing, you'll write a loop that processes multiple images. With the cloud API, you must handle retries. With a local model, you must manage GPU memory and batch size carefully to avoid out-of-memory errors.": {
+    "ar": "لتحرير الصور بالذكاء الاصطناعي على دفعات، ستكتب حلقة تعالج عدة صور. ومع API السحابية يجب أن تعالج إعادات المحاولة. ومع نموذج محلي يجب أن تدير ذاكرة GPU وحجم الدفعة بعناية لتجنّب أخطاء نفاد الذاكرة.",
+    "es": "Para la edición de imágenes con IA por lotes, escribirás un bucle que procese varias imágenes. Con la API en la nube debes gestionar los reintentos. Con un modelo local debes administrar la memoria de la GPU y el tamaño del lote con cuidado para evitar errores de falta de memoria."
+  },
+  "Python image API proxy error": {
+    "ar": "خطأ وكيل API الصور في Python",
+    "es": "error de proxy de la API de imágenes en Python"
+  },
+  "If you are getting connection timeouts, you might encounter a": {
+    "ar": "إذا كنت تواجه مهلات اتصال، فقد تصادف",
+    "es": "Si se agotan los tiempos de conexión, puede que encuentres un"
+  },
+  ". The fix is to set the": {
+    "ar": ". والإصلاح هو ضبط",
+    "es": ". La corrección consiste en definir"
+  },
+  "and": {
+    "ar": "و",
+    "es": "y"
+  },
+  "environment variables before importing the SDK, as shown above.": {
+    "ar": "بوصفهما متغيري بيئة قبل استيراد SDK، كما هو موضّح أعلاه.",
+    "es": "como variables de entorno antes de importar el SDK, como se muestra arriba."
+  },
+  "Next steps for your workflow": {
+    "ar": "الخطوات التالية لسير عملك",
+    "es": "Próximos pasos para tu flujo"
+  },
+  "After you resolve the errors, you can streamline your AI image editing workflow. For prompt ideas, see the": {
+    "ar": "بعد حل الأخطاء، يمكنك تبسيط سير تحرير الصور بالذكاء الاصطناعي. ولأفكار الأوامر، انظر",
+    "es": "Cuando resuelvas los errores, puedes simplificar tu flujo de edición de imágenes con IA. Para ideas de indicaciones, consulta las"
+  },
+  "Nano Banana prompt recipes": {
+    "ar": "وصفات أوامر Nano Banana",
+    "es": "recetas de indicaciones de Nano Banana"
+  },
+  ". If you are new to the API, the": {
+    "ar": ". وإذا كنت جديداً على API، فإن",
+    "es": ". Si eres nuevo en la API, la"
+  },
+  "quickstart guide": {
+    "ar": "دليل البداية السريعة",
+    "es": "guía de inicio rápido"
+  },
+  "will get you up and running.": {
+    "ar": "توصلك إلى التشغيل.",
+    "es": "te pondrá en marcha."
+  },
+  "Remember: the Gemini API is a cloud service, not a local model. If you need offline operation, consider a local open-weight model, but be prepared for hardware requirements. Always check the official documentation for the latest error codes.": {
+    "ar": "تذكّر: Gemini API خدمة سحابية لا نموذجاً محلياً. إذا كنت تحتاج إلى العمل دون اتصال، ففكّر في نموذج محلي مفتوح الأوزان، لكن كن مستعداً لمتطلبات العتاد. وتحقق دائماً من الوثائق الرسمية لأحدث رموز الأخطاء.",
+    "es": "Recuerda: la API de Gemini es un servicio en la nube, no un modelo local. Si necesitas funcionar sin conexión, considera un modelo local de pesos abiertos, pero prepárate para los requisitos de hardware. Consulta siempre la documentación oficial para los códigos de error más recientes."
+  },
+  "https://ai.google.dev/gemini-api/docs/troubleshooting": {
+    "ar": "https://ai.google.dev/gemini-api/docs/troubleshooting",
+    "es": "https://ai.google.dev/gemini-api/docs/troubleshooting"
+  },
+  "https://www.nano-banana.live/blog/troubleshooting-install.html": {
+    "ar": "https://www.nano-banana.live/blog/troubleshooting-install.html",
+    "es": "https://www.nano-banana.live/blog/troubleshooting-install.html"
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}
