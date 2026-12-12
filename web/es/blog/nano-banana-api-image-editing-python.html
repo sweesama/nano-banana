@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Editar imágenes con Nano Banana 2 en Python | API de Gemini</title>
+  <meta name="description" content="Usa Google's Gemini API and gemini-3.1-flash-image to edit an image in Python, with a complete example and an honest cloud-vs-local explanation.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/blog/nano-banana-api-image-editing-python.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/nano-banana-api-image-editing-python.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/nano-banana-api-image-editing-python.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/nano-banana-api-image-editing-python.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/nano-banana-api-image-editing-python.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="Editar imágenes con Nano Banana 2 en Python | API de Gemini">
+<meta property="og:description" content="Usa Google&#39;s Gemini API and gemini-3.1-flash-image to edit an image in Python, with a complete example and an honest cloud-vs-local explanation.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/nano-banana-api-image-editing-python.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Editar imágenes con Nano Banana 2 en Python | API de Gemini">
+<meta name="twitter:description" content="Usa Google&#39;s Gemini API and gemini-3.1-flash-image to edit an image in Python, with a complete example and an honest cloud-vs-local explanation.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","headline":"Editar imágenes con Nano Banana 2 en Python","description":"Usa Google's Gemini API and gemini-3.1-flash-image to edit an image in Python, with a complete example and an honest cloud-vs-local explanation.","datePublished":"2026-07-29","dateModified":"2026-08-13","author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/nano-banana-api-image-editing-python.html"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"Editar imágenes con Nano Banana 2 en Python","item":"https://www.nano-banana.live/es/blog/nano-banana-api-image-editing-python.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="../guides/quickstart.html">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../blog.html" class="active">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/nano-banana-api-image-editing-python.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/nano-banana-api-image-editing-python.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="nano-banana-api-image-editing-python.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">Editar imágenes con Nano Banana 2 en Python</span></li></ol></nav>
+
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">← Volver al blog</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Tutorial de API • Actualizado el 13 de agosto de 2026</div>
+        <h1>Editar imágenes con Nano Banana 2 en Python</h1>
+        <p class="lead" style="margin:20px auto;">Un ejemplo funcional de la API de Gemini que deja explícito el límite de la nube.</p>
+      </header>
+
+      <div class="article-content">
+        <div class="highlight-box">
+          <strong>Importante:</strong> el programa de Python se ejecuta en tu ordenador, pero <code>gemini-3.1-flash-image</code> se ejecuta en los servidores de Google. Tu imagen y la indicación se envían a la API de Gemini. Esto no es inferencia sin conexión.
+        </div>
+
+        <h2>Qué necesitas</h2>
+        <ul>
+          <li>Un entorno de Python actual compatible con el <code>google-genai</code> paquete.</li>
+          <li>Una clave de la API de Gemini de <a href="https://aistudio.google.com/" target="_blank" rel="noopener">Google AI Studio</a>.</li>
+          <li>Una imagen de entrada que tengas derecho a subir y editar.</li>
+          <li>El paquete oficial <code>google-genai</code> paquete.</li>
+        </ul>
+
+        <p>Esta ruta de API no equivale a un modelo local gratuito. Según la revisión del 18 de agosto de 2026, en Google la
+          <a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">página de precios en vivo</a>
+          no indica un nivel gratuito estándar para <code>gemini-3.1-flash-image</code>. Vuelve a revisar la página antes de estimar una carga de producción.</p>
+
+        <pre><code>pip install -U google-genai</code></pre>
+
+        <p>Define la clave en la shell en lugar de pegarla en el código fuente:</p>
+        <pre><code># PowerShell
+$env:GEMINI_API_KEY="your-api-key"
+
+# macOS or Linux
+export GEMINI_API_KEY="your-api-key"</code></pre>
+
+        <h2>Ejemplo completo en Python</h2>
+        <p>Sigue el patrón actual de Google para editar imágenes: codifica la entrada en base64, llama a la Interactions API y luego decodifica la imagen devuelta. El mismo ejemplo mantenido está en <a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">el repositorio del proyecto</a>.</p>
+
+        <pre><code>import base64
+import mimetypes
+import os
+from pathlib import Path
+
+from google import genai
+
+
+def edit_image(input_path, prompt, output_path="output.png"):
+    api_key = os.getenv("GOOGLE_API_KEY") or os.getenv("GEMINI_API_KEY")
+    if not api_key:
+        raise RuntimeError("Set GOOGLE_API_KEY or GEMINI_API_KEY first.")
+
+    source = Path(input_path)
+    if not source.is_file():
+        raise FileNotFoundError(f"Input image not found: {source}")
+
+    image_bytes = source.read_bytes()
+    mime_type = mimetypes.guess_type(source.name)[0] or "image/png"
+    if not mime_type.startswith("image/"):
+        raise ValueError(f"Unsupported input type: {mime_type}")
+    client = genai.Client(api_key=api_key)
+
+    interaction = client.interactions.create(
+        model="gemini-3.1-flash-image",
+        input=[
+            {"type": "text", "text": prompt},
+            {
+                "type": "image",
+                "data": base64.b64encode(image_bytes).decode("utf-8"),
+                "mime_type": mime_type,
+            },
+        ],
+        response_format={"type": "image"},
+    )
+
+    if not interaction.output_image:
+        raise RuntimeError("The API returned no image.")
+
+    Path(output_path).write_bytes(
+        base64.b64decode(interaction.output_image.data)
+    )
+
+
+edit_image(
+    "reference.jpg",
+    "Replace the background with a quiet library. Preserve the subject's pose and lighting.",
+    "edited.png",
+)</code></pre>
+
+        <h2>Ejecutar y comprobar</h2>
+        <ol>
+          <li>Guarda el script como <code>nano_api.py</code>.</li>
+          <li>Coloca <code>reference.jpg</code> junto a él.</li>
+          <li>Ejecuta <code>python nano_api.py</code>.</li>
+          <li>Abre <code>edited.png</code> y comprueba si el cambio solicitado conservó los elementos previstos.</li>
+        </ol>
+
+        <h2>Fallos habituales</h2>
+        <ul>
+          <li><strong>Falta la clave:</strong> confirma que la variable de entorno existe en la misma sesión de la terminal.</li>
+          <li><strong>No hay imagen de salida:</strong> simplifica la solicitud y revisa la respuesta de la API, la cuota de la cuenta y la política de seguridad.</li>
+          <li><strong>Entrada no admitida:</strong> usa un JPEG o PNG normal, u otro tipo MIME que admita la documentación actual de Gemini.</li>
+          <li><strong>Requisito de privacidad:</strong> no uses esta ruta en la nube para imágenes que deban permanecer sin conexión. Elige un modelo aparte de pesos abiertos en la <a href="../guides/quickstart.html">guía del modelo local</a>.</li>
+        </ul>
+
+        <h2>Fuentes principales</h2>
+        <ul>
+          <li><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Documentación de Google Gemini sobre generación y edición de imágenes</a></li>
+          <li><a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">Precios de la API de Google Gemini</a></li>
+          <li><a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">Ejemplo de Python mantenido en el repositorio de este proyecto</a></li>
+        </ul>
+      </div>
+    </article>
+
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

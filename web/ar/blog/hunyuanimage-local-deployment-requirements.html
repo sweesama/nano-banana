@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>متطلبات عتاد HunyuanImage 3.0 | VRAM الرسمية</title>
+  <meta name="description" content="اقرأ Tencent's official HunyuanImage 3.0 VRAM recommendations, understand the base and Instruct variants, and plan a realistic multi-GPU deployment.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/hunyuanimage-local-deployment-requirements.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/hunyuanimage-local-deployment-requirements.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/hunyuanimage-local-deployment-requirements.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/hunyuanimage-local-deployment-requirements.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/hunyuanimage-local-deployment-requirements.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="متطلبات عتاد HunyuanImage 3.0 | VRAM الرسمية">
+<meta property="og:description" content="اقرأ Tencent&#39;s official HunyuanImage 3.0 VRAM recommendations, understand the base and Instruct variants, and plan a realistic multi-GPU deployment.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/hunyuanimage-local-deployment-requirements.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="متطلبات عتاد HunyuanImage 3.0 | VRAM الرسمية">
+<meta name="twitter:description" content="اقرأ Tencent&#39;s official HunyuanImage 3.0 VRAM recommendations, understand the base and Instruct variants, and plan a realistic multi-GPU deployment.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","headline":"متطلبات عتاد HunyuanImage 3.0","description":"اقرأ Tencent's official HunyuanImage 3.0 VRAM recommendations, understand the base and Instruct variants, and plan a realistic multi-GPU deployment.","datePublished":"2026-08-03","dateModified":"2026-08-13","author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/hunyuanimage-local-deployment-requirements.html"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"متطلبات عتاد HunyuanImage 3.0","item":"https://www.nano-banana.live/ar/blog/hunyuanimage-local-deployment-requirements.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/hunyuanimage-local-deployment-requirements.html" hreflang="en" lang="en">English</a>
+      <a href="hunyuanimage-local-deployment-requirements.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/hunyuanimage-local-deployment-requirements.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">متطلبات عتاد HunyuanImage 3.0</span></li></ol></nav>
+
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">نماذج محلية • محدّث في 13 أغسطس 2026</div>
+        <h1>متطلبات عتاد HunyuanImage 3.0</h1>
+        <p class="lead" style="margin:20px auto;">الأرقام الرسمية أكبر بكثير من GPU واحدة بسعة 48GB أو 80GB.</p>
+      </header>
+
+      <div class="article-content">
+        <div class="highlight-box">
+          <strong>التوصية الرسمية:</strong> يذكر مستودع Tencent الحالي ما لا يقل عن <strong>3 × 80GB VRAM</strong> لنموذج HunyuanImage-3.0 الأساسي و <strong>8 × 80GB VRAM</strong> لكلا نسختي Instruct. درس يعتمد على A100 واحدة ليس خطة نشر افتراضية دقيقة.
+        </div>
+
+        <h2>نسخ النموذج وVRAM المنشورة</h2>
+        <table class="data-table">
+          <thead>
+            <tr><th>النسخة</th><th>الاستخدام</th><th>VRAM الموصى بها رسميًا</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>HunyuanImage-3.0</td><td>من النص إلى الصورة</td><td>≥ 3 × 80GB</td></tr>
+            <tr><td>HunyuanImage-3.0-Instruct</td><td>توليد وتحرير واستدلال وإدخال صور متعددة</td><td>≥ 8 × 80GB</td></tr>
+            <tr><td>HunyuanImage-3.0-Instruct-Distil</td><td>ميزات Instruct مع أخذ عينات من 8 خطوات</td><td>≥ 8 × 80GB</td></tr>
+          </tbody>
+        </table>
+
+        <p>تستخدم العائلة بنية خليط خبراء بإجمالي 80B مع 13B من المعاملات النشطة لكل رمز. لا يعني «13B نشط» أن ما يجب تخزينه هو 13B من المعاملات فقط. ينبغي أن يبقى الجدول الرسمي خط الأساس للتخطيط ما لم تكن قد قست تكميمًا مجتمعيًا محددًا أو إعداد تفريغ.</p>
+
+        <h2>بيئة البرمجيات</h2>
+        <p>يوصي مستودع Tencent حاليًا بـ Python 3.12 وCUDA 12.8، مع حزم PyTorch المطابقة. FlashInfer وFlashAttention مكوّنان اختياريان للأداء ويضيفان متطلبات توافق خاصة بهما.</p>
+
+        <pre><code>pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 \
+  --index-url https://download.pytorch.org/whl/cu128
+pip install -r requirements.txt</code></pre>
+
+        <p>لا تنسخ تلك الإصدارات المثبتة إلى بيئة قائمة دون تمييز. تأكد أولًا من توافق برنامج تشغيل NVIDIA وCUDA على المضيف، ثم اتبع الأوامر الحالية في المستودع الرسمي.</p>
+
+        <h2>مخطط إعداد Instruct الرسمي</h2>
+        <ol>
+          <li>استنسخ المستودع الرسمي.</li>
+          <li>ثبّت الاعتماديات الموثّقة في بيئة مخصصة.</li>
+          <li>نزّل نقطة التحقق إلى مجلد محلي لا يحتوي اسمه على نقاط.</li>
+          <li>وجّه <code>MODEL_PATH</code> إلى ذلك المجلد وشغّل السكربت المرفق.</li>
+        </ol>
+
+        <pre><code>git clone https://github.com/Tencent-Hunyuan/HunyuanImage-3.0.git
+cd HunyuanImage-3.0
+
+hf download tencent/HunyuanImage-3.0-Instruct \
+  --local-dir ./HunyuanImage-3-Instruct
+
+export MODEL_PATH="./HunyuanImage-3-Instruct"
+bash run_demo_instruct.sh</code></pre>
+
+        <h2>ما الذي تغيّره نقطة التحقق المقطّرة</h2>
+        <p>صُممت نقطة التحقق Instruct-Distil لخطوات أخذ عينات أقل؛ وتوصي Tencent بـ 8. وقد يقلل ذلك زمن الاستدلال. وما زال جدول النموذج الرسمي يذكر ≥8 × 80GB VRAM، لذا لا ينبغي فهم «مقطّر» على أنه «يناسب GPU ألعاب واحدة» دون دليل مقيس.</p>
+
+        <h2>قائمة تحقق للنشر السحابي</h2>
+        <ul>
+          <li>اختر مزوّدًا يستطيع توفير العدد المطلوب من GPU بسعة 80GB في نسخة متوافقة واحدة أو عنقود.</li>
+          <li>تحقق من الربط البيني وسعة القرص وصورة الحاوية وإصدار CUDA والتكلفة الإجمالية بالساعة.</li>
+          <li>استخدم تسعير المزوّد الظاهر وقت الشراء؛ ولا تعتمد على سعر ثابت منسوخ من مقال قديم.</li>
+          <li>ضع حدًا للإنفاق وأوقف النسخة أو أنهِها بعد الاختبار.</li>
+          <li>ابدأ بالعرض الرسمي قبل إضافة التكميم أو التفريغ أو واجهة ويب.</li>
+        </ul>
+
+        <p>إذا كان هذا الإعداد غير متناسب مع حالة استخدامك، قارن المسارات الأصغر في <a href="../guides/quickstart.html">البداية السريعة للنموذج</a> أو استخدم API المستضافة لـ Nano Banana 2. وهما يحلان مشكلتي بنية مختلفتين.</p>
+
+        <h2>المصادر الأساسية</h2>
+        <ul>
+          <li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">مستودع Tencent HunyuanImage-3.0: البيئة والأوامر وجدول VRAM</a></li>
+          <li><a href="https://huggingface.co/tencent/HunyuanImage-3.0-Instruct" target="_blank" rel="noopener">صفحة نموذج HunyuanImage-3.0-Instruct</a></li>
+        </ul>
+      </div>
+    </article>
+
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

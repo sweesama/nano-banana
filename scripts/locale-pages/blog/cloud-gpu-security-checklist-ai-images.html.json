@@ -1,0 +1,290 @@
+{
+  "Cloud GPU for AI Image Generation: Security Checklist | Nano Banana": {
+    "ar": "GPU سحابي لتوليد الصور بالذكاء الاصطناعي: قائمة أمان | Nano Banana",
+    "es": "GPU en la nube para generar imágenes con IA: lista de seguridad | Nano Banana"
+  },
+  "Cloud GPU for AI Image Generation: Security Checklist": {
+    "ar": "GPU سحابي لتوليد الصور بالذكاء الاصطناعي: قائمة أمان",
+    "es": "GPU en la nube para generar imágenes con IA: lista de seguridad"
+  },
+  "Cloud GPU • Oct 12, 2026": {
+    "ar": "GPU السحابي • 12 أكتوبر 2026",
+    "es": "GPU en la nube • 12 oct 2026"
+  },
+  "A practical security checklist for cloud GPU for AI image generation: account controls, model fit, image handling, and pre-flight steps.": {
+    "ar": "قائمة أمان عملية لـ GPU السحابي في توليد الصور بالذكاء الاصطناعي: ضوابط الحساب، وملاءمة النموذج، والتعامل مع الصور، وخطوات ما قبل التشغيل.",
+    "es": "Una lista de seguridad práctica para una GPU en la nube destinada a generar imágenes con IA: controles de cuenta, ajuste del modelo, manejo de imágenes y pasos previos al arranque."
+  },
+  "A cloud GPU for AI image generation gives you on-demand access to hardware that would otherwise sit idle, but every hour an instance stays up also widens the surface area for misconfiguration, accidental cost overruns, and data exposure. Whether you rent a GPU for AI image generation on RunPod, on Vast.ai, or through another marketplace, the same security questions apply. This checklist treats security, cost control, and the RunPod vs Vast.ai comparison as one workflow you can actually run before you rent, not as separate checklists that drift apart.": {
+    "ar": "يمنحك GPU سحابي لتوليد الصور بالذكاء الاصطناعي وصولاً عند الطلب إلى عتاد كان سيبقى خاملاً لولا ذلك، لكن كل ساعة تبقى فيها النسخة تعمل توسّع أيضاً سطح سوء الإعداد وتجاوز الكلفة العرضي وكشف البيانات. سواء استأجرت GPU لتوليد الصور بالذكاء الاصطناعي على RunPod أو على Vast.ai أو عبر سوق أخرى، تنطبق أسئلة الأمان نفسها. تعامل هذه القائمة مع الأمان وضبط الكلفة ومقارنة RunPod وVast.ai كسير عمل واحد يمكنك تشغيله فعلاً قبل الاستئجار، لا كقوائم منفصلة تتباعد.",
+    "es": "Una GPU en la nube para generar imágenes con IA te da acceso bajo demanda a hardware que, de otro modo, quedaría inactivo, pero cada hora que una instancia sigue encendida amplía también la superficie de una mala configuración, de sobrecostes accidentales y de exposición de datos. Tanto si alquilas una GPU para generar imágenes con IA en RunPod, en Vast.ai o en otro mercado, se aplican las mismas preguntas de seguridad. Esta lista trata la seguridad, el control del coste y la comparación entre RunPod y Vast.ai como un solo flujo que puedes ejecutar de verdad antes de alquilar, no como listas separadas que se separan con el tiempo."
+  },
+  "Why a security checklist for rented GPUs is different": {
+    "ar": "لماذا تختلف قائمة الأمان لوحدات GPU المستأجرة",
+    "es": "Por qué una lista de seguridad para GPU alquiladas es distinta"
+  },
+  "Cloud GPU rentals differ from typical SaaS in three ways: you usually get a root-capable VM image that persists until you stop it, user-generated content falls within the provider's documented personal-information collection, and the bill depends on whether you remember to shut things down.": {
+    "ar": "يختلف استئجار GPU السحابي عن SaaS المعتاد من ثلاث نواحٍ: عادة تحصل على صورة آلة افتراضية قادرة على صلاحيات الجذر وتبقى إلى أن توقفها، ويقع المحتوى الذي ينشئه المستخدم ضمن جمع المعلومات الشخصية الموثّق لدى المزوّد، وتعتمد الفاتورة على ما إذا كنت تتذكر إيقاف الأشياء.",
+    "es": "El alquiler de GPU en la nube difiere del SaaS habitual en tres aspectos: normalmente obtienes una imagen de máquina virtual con capacidad de root que persiste hasta que la detienes, el contenido generado por el usuario entra en la recogida documentada de información personal del proveedor, y la factura depende de si recuerdas apagarlo todo."
+  },
+  "RunPod's privacy policy": {
+    "ar": "سياسة خصوصية RunPod",
+    "es": "La política de privacidad de RunPod"
+  },
+  "lists \"photos, images, music, videos, comments, questions, messages, works of authorship\" under user-generated content data the company may collect when you use the service, so anything you pass through a pod enters the provider's documented data-handling scope. That single fact reframes every other item in this checklist.": {
+    "ar": "تسرد «الصور الفوتوغرافية والصور والموسيقى والفيديو والتعليقات والأسئلة والرسائل وأعمال التأليف» ضمن بيانات المحتوى الذي ينشئه المستخدم والتي قد تجمعها الشركة عند استخدامك الخدمة، لذا أي شيء تمرّره عبر pod يدخل نطاق معالجة البيانات الموثّق لدى المزوّد. هذه الحقيقة وحدها تعيد تأطير كل بند آخر في هذه القائمة.",
+    "es": "enumera «fotos, imágenes, música, vídeos, comentarios, preguntas, mensajes y obras de autoría» dentro de los datos de contenido generado por el usuario que la empresa puede recoger cuando usas el servicio, así que cualquier cosa que pases por un pod entra en el ámbito documentado de tratamiento de datos del proveedor. Ese único hecho reencuadra cada otro punto de esta lista."
+  },
+  "Account and access hygiene, before you rent": {
+    "ar": "نظافة الحساب والوصول، قبل أن تستأجر",
+    "es": "Higiene de cuenta y de acceso, antes de alquilar"
+  },
+  "These settings live in your account profile and cost nothing to configure:": {
+    "ar": "هذه الإعدادات تعيش في ملف حسابك ولا تكلف شيئاً لضبطها:",
+    "es": "Estos ajustes están en el perfil de tu cuenta y no cuestan nada configurarlos:"
+  },
+  "Enable multifactor authentication.": {
+    "ar": "فعّل المصادقة متعددة العوامل.",
+    "es": "Activa la autenticación multifactor."
+  },
+  "describes privacy and security settings, including multifactor authentication, as available options you can review and enable in your account profile.": {
+    "ar": "تصف إعدادات الخصوصية والأمان، ومنها المصادقة متعددة العوامل، كخيارات متاحة يمكنك مراجعتها وتفعيلها في ملف حسابك.",
+    "es": "describe los ajustes de privacidad y seguridad, incluida la autenticación multifactor, como opciones disponibles que puedes revisar y activar en el perfil de tu cuenta."
+  },
+  "Use a billing email separate from your primary inbox so service-related announcements and security alerts are not buried.": {
+    "ar": "استخدم بريداً للفوترة منفصلاً عن صندوقك الرئيس حتى لا تُدفن إعلانات الخدمة وتنبيهات الأمان.",
+    "es": "Usa un correo de facturación distinto de tu bandeja principal para que los avisos del servicio y las alertas de seguridad no queden enterrados."
+  },
+  "Rotate any API tokens you generate for pod or serverless endpoints after each significant project.": {
+    "ar": "دوّر أي رموز API تولّدها لنقاط pod أو نقاط دون خادم بعد كل مشروع مهم.",
+    "es": "Rota cualquier token de API que generes para puntos de pod o sin servidor después de cada proyecto importante."
+  },
+  "For a guided walkthrough of selection, instance matching, and teardown, the Nano Banana": {
+    "ar": "لشرح موجّه للاختيار ومطابقة النسخة والإنهاء، فإن Nano Banana في",
+    "es": "Para un recorrido guiado de la selección, el ajuste de la instancia y el cierre, de Nano Banana, la"
+  },
+  "cloud GPU planning guide": {
+    "ar": "دليل التخطيط لـ GPU السحابي",
+    "es": "guía de planificación de GPU en la nube"
+  },
+  "extends this list with provider-specific steps.": {
+    "ar": "يوسّع هذه القائمة بخطوات خاصة بالمزوّد.",
+    "es": "amplía esta lista con pasos propios del proveedor."
+  },
+  "Match the model before the instance": {
+    "ar": "طابق النموذج قبل النسخة",
+    "es": "Ajusta el modelo antes que la instancia"
+  },
+  "The single biggest determinant of security and cost is whether the model actually fits the instance. Match the two before paying:": {
+    "ar": "أكبر ما يحدّد الأمان والكلفة هو ما إذا كان النموذج يناسب النسخة فعلاً. طابق الاثنين قبل الدفع:",
+    "es": "El mayor determinante de la seguridad y del coste es si el modelo cabe de verdad en la instancia. Iguala ambos antes de pagar:"
+  },
+  "Read the official hardware card. The Nano Banana overview of": {
+    "ar": "اقرأ بطاقة العتاد الرسمية. نظرة Nano Banana عن",
+    "es": "Lee la ficha oficial de hardware. El resumen de Nano Banana sobre"
+  },
+  "running image models without a GPU": {
+    "ar": "تشغيل نماذج الصور من دون GPU",
+    "es": "la ejecución de modelos de imagen sin GPU"
+  },
+  "cites Qwen-Image-Edit-2511 with no universal minimum VRAM and HunyuanImage-3.0 with official recommendations of ≥3×80GB (base) and ≥8×80GB (Instruct).": {
+    "ar": "تذكر Qwen-Image-Edit-2511 من دون حد أدنى عام لـ VRAM وHunyuanImage-3.0 بتوصيات رسمية قدرها ≥3×80GB (base) و≥8×80GB (Instruct).",
+    "es": "cita Qwen-Image-Edit-2511 sin un mínimo universal de VRAM y HunyuanImage-3.0 con recomendaciones oficiales de ≥3×80GB (base) y ≥8×80GB (Instruct)."
+  },
+  "If the documentation specifies multi-GPU VRAM, price a multi-GPU configuration; the same overview warns explicitly not to assume one A100 is sufficient for HunyuanImage-3.0 Instruct.": {
+    "ar": "إذا حددت الوثائق VRAM لعدة GPU، سعّر إعداداً بعدة GPU؛ وتحذّر النظرة نفسها صراحة من افتراض أن A100 واحدة تكفي لـ HunyuanImage-3.0 Instruct.",
+    "es": "Si la documentación especifica VRAM multi-GPU, pon precio a una configuración multi-GPU; el mismo resumen advierte de forma explícita de no suponer que una A100 basta para HunyuanImage-3.0 Instruct."
+  },
+  "Confirm the runtime can boot your chosen image template. A pod that fits VRAM but cannot load the checkpoint is still a wasted hour and a wasted storage window.": {
+    "ar": "تأكد من أن بيئة التشغيل تستطيع إقلاع قالب الصورة الذي اخترته. pod يناسب VRAM لكنه لا يستطيع تحميل ملف الأوزان يظل ساعة ضائعة ونافذة تخزين ضائعة.",
+    "es": "Confirma que el entorno de ejecución puede arrancar la plantilla de imagen que elegiste. Un pod que cabe en VRAM pero no puede cargar el checkpoint sigue siendo una hora perdida y una ventana de almacenamiento perdida."
+  },
+  "Data and image handling on a rented pod": {
+    "ar": "البيانات والتعامل مع الصور على pod مستأجر",
+    "es": "Datos y manejo de imágenes en un pod alquilado"
+  },
+  "A few rules, all traceable to provider behaviour:": {
+    "ar": "بضع قواعد، كلها تُرد إلى سلوك المزوّد:",
+    "es": "Unas pocas reglas, todas atribuibles al comportamiento del proveedor:"
+  },
+  "Recognize that user-generated content you upload enters the provider's documented data-handling scope.": {
+    "ar": "أدرك أن المحتوى الذي تنشئه وترفعه يدخل نطاق معالجة البيانات الموثّق لدى المزوّد.",
+    "es": "Reconoce que el contenido generado por el usuario que subes entra en el ámbito documentado de tratamiento de datos del proveedor."
+  },
+  "treats user-generated content data (photos, images, video) as personal information the company collects and uses for service delivery and operations.": {
+    "ar": "تعتبر بيانات المحتوى الذي ينشئه المستخدم (الصور الفوتوغرافية والصور والفيديو) معلومات شخصية تجمعها الشركة وتستخدمها لتقديم الخدمة والعمليات.",
+    "es": "trata los datos de contenido generado por el usuario (fotos, imágenes, vídeo) como información personal que la empresa recoge y usa para prestar el servicio y para las operaciones."
+  },
+  "Strip EXIF and metadata from reference photos where the project allows it; the instance does not need to know where the picture was taken.": {
+    "ar": "انزع EXIF والبيانات الوصفية من صور المرجع حيث يسمح المشروع بذلك؛ لا تحتاج النسخة إلى معرفة أين التُقطت الصورة.",
+    "es": "Quita el EXIF y los metadatos de las fotos de referencia cuando el proyecto lo permita; la instancia no necesita saber dónde se tomó la imagen."
+  },
+  "Wipe caches and downloaded weights before terminating the instance. The Nano Banana overview lists verifying remaining storage charges as an explicit step before signing off a session; whether those charges persist after a pod is stopped should be checked against the provider's current billing terms rather than assumed.": {
+    "ar": "امسح الذاكرة المؤقتة والأوزان المنزَّلة قبل إنهاء النسخة. تذكر نظرة Nano Banana التحقق من رسوم التخزين المتبقية كخطوة صريحة قبل إغلاق الجلسة؛ وهل تبقى تلك الرسوم بعد إيقاف pod ينبغي فحصه وفق شروط الفوترة الحالية لدى المزوّد لا افتراضه.",
+    "es": "Borra cachés y pesos descargados antes de terminar la instancia. El resumen de Nano Banana incluye comprobar los cargos de almacenamiento restantes como un paso explícito antes de cerrar una sesión; si esos cargos siguen después de detener un pod debe comprobarse con las condiciones de facturación actuales del proveedor, no suponerse."
+  },
+  "Prefer the provider's official example data for your first test render, then delete it before saving your own assets to disk.": {
+    "ar": "فضّل بيانات المثال الرسمية لدى المزوّد لأول عرض اختباري، ثم احذفها قبل حفظ أصولك على القرص.",
+    "es": "Prefiere los datos de ejemplo oficiales del proveedor para tu primer render de prueba y luego bórralos antes de guardar tus propios recursos en el disco."
+  },
+  "Inject secrets through runtime environment variables rather than baking them into container images, so a misconfigured push never leaks tokens.": {
+    "ar": "أدخل الأسرار عبر متغيرات بيئة وقت التشغيل بدل دمجها في صور الحاوية، حتى لا يسرّب دفع سيئ الإعداد الرموز.",
+    "es": "Inyecta los secretos mediante variables de entorno de ejecución en lugar de hornearlos en las imágenes de contenedor, para que un envío mal configurado nunca filtre tokens."
+  },
+  "Cost containment is a security control": {
+    "ar": "احتواء الكلفة وسيلة أمان",
+    "es": "Contener el coste es un control de seguridad"
+  },
+  "Runaway billing is its own category of cloud incident. The practical sequence from the Nano Banana": {
+    "ar": "الفوترة الهاربة فئة مستقلة من حوادث السحابة. والتسلسل العملي لدى Nano Banana في",
+    "es": "La facturación desbocada es una categoría propia de incidente en la nube. La secuencia práctica de Nano Banana en el"
+  },
+  "rental overview": {
+    "ar": "نظرة الاستئجار",
+    "es": "resumen de alquiler"
+  },
+  "is:": {
+    "ar": "هو:",
+    "es": "es:"
+  },
+  "Pick one exact model and variant.": {
+    "ar": "اختر نموذجاً ومتغيراً واحداً بالتحديد.",
+    "es": "Elige un modelo y una variante exactos."
+  },
+  "Read its official environment and VRAM documentation.": {
+    "ar": "اقرأ وثائق بيئته وVRAM الرسمية.",
+    "es": "Lee su documentación oficial de entorno y de VRAM."
+  },
+  "Set a spending limit and rent the smallest configuration supported by evidence.": {
+    "ar": "ضع حد إنفاق واستأجر أصغر إعداد تدعمه الأدلة.",
+    "es": "Fija un límite de gasto y alquila la configuración más pequeña que respalde la evidencia."
+  },
+  "Generate one baseline image using the official example.": {
+    "ar": "ولّد صورة أساس واحدة باستخدام المثال الرسمي.",
+    "es": "Genera una imagen de referencia con el ejemplo oficial."
+  },
+  "Record peak memory, elapsed time, output settings, and total bill.": {
+    "ar": "سجّل ذروة الذاكرة والوقت المنقضي وإعدادات الناتج والفاتورة الإجمالية.",
+    "es": "Anota la memoria máxima, el tiempo transcurrido, los ajustes de salida y la factura total."
+  },
+  "Stop or terminate the instance and verify remaining storage charges.": {
+    "ar": "أوقف النسخة أو أنهِها وتحقق من رسوم التخزين المتبقية.",
+    "es": "Detén o termina la instancia y comprueba los cargos de almacenamiento restantes."
+  },
+  "The same overview notes explicitly that \"no provider is always cheapest\" and that rates and inventory change, so any price snapshot you copy is at risk of being out of date the same day. Treat that as a security note, not a marketing caveat: stale rates drive the wrong instance choice and the wrong cost ceiling.": {
+    "ar": "تذكر النظرة نفسها صراحة أن «لا مزوّد هو الأرخص دائماً» وأن الأسعار والمخزون يتغيران، لذا أي لقطة سعر تنسخها معرّضة لأن تصبح قديمة في اليوم نفسه. عامل ذلك كملاحظة أمان لا كتحفظ تسويقي: الأسعار القديمة تدفع إلى اختيار النسخة الخطأ وسقف الكلفة الخطأ.",
+    "es": "El mismo resumen señala de forma explícita que «ningún proveedor es siempre el más barato» y que las tarifas y el inventario cambian, así que cualquier instantánea de precio que copies puede quedar desactualizada el mismo día. Trátalo como una nota de seguridad, no como una reserva comercial: las tarifas viejas llevan a la instancia equivocada y al techo de coste equivocado."
+  },
+  "RunPod vs Vast.ai through a security lens": {
+    "ar": "RunPod مقابل Vast.ai من زاوية الأمان",
+    "es": "RunPod frente a Vast.ai con una lente de seguridad"
+  },
+  "Provider style largely determines what you inherit.": {
+    "ar": "أسلوب المزوّد يحدد إلى حد كبير ما ترثه.",
+    "es": "El estilo del proveedor determina en gran parte lo que heredas."
+  },
+  "RunPod AI image generation": {
+    "ar": "توليد الصور بالذكاء الاصطناعي على RunPod",
+    "es": "Generación de imágenes con IA en RunPod"
+  },
+  "leans on templates and a guided pod workflow. RunPod is useful when you want a relatively guided experience and a published privacy policy that explicitly covers service delivery, analytics, and security alerts. Check current RunPod GPU count along with storage billing, image compatibility, and total price before paying.": {
+    "ar": "يعتمد على القوالب وسير pod موجّه. يفيد RunPod عندما تريد تجربة موجّهة نسبياً وسياسة خصوصية منشورة تغطي صراحة تقديم الخدمة والتحليلات وتنبيهات الأمان. تحقق من عدد GPU الحالي لدى RunPod مع فوترة التخزين وتوافق الصورة والسعر الإجمالي قبل الدفع.",
+    "es": "se apoya en plantillas y en un flujo de pod guiado. RunPod es útil cuando quieres una experiencia relativamente guiada y una política de privacidad publicada que cubra de forma explícita la prestación del servicio, la analítica y las alertas de seguridad. Comprueba el número actual de GPU de RunPod junto con la facturación del almacenamiento, la compatibilidad de la imagen y el precio total antes de pagar."
+  },
+  "Vast.ai's marketplace routes you to independent hosts and works when you are comfortable configuring the environment yourself. The Nano Banana overview lists host reliability, verification, network setup, storage, interruptibility, and current price as things to check before paying, with the emphasis on host-level signals rather than a single central policy.": {
+    "ar": "يوجّهك سوق Vast.ai إلى مضيفين مستقلين وينفع عندما ترتاح لإعداد البيئة بنفسك. تذكر نظرة Nano Banana موثوقية المضيف والتحقق وإعداد الشبكة والتخزين وقابلية المقاطعة والسعر الحالي كأمور تُفحص قبل الدفع، مع التركيز على إشارات مستوى المضيف لا على سياسة مركزية واحدة.",
+    "es": "El mercado de Vast.ai te dirige a anfitriones independientes y funciona cuando te sientes cómodo configurando el entorno tú mismo. El resumen de Nano Banana enumera la fiabilidad del anfitrión, la verificación, la configuración de red, el almacenamiento, la posibilidad de interrupción y el precio actual como cosas que hay que comprobar antes de pagar, con el énfasis en señales del anfitrión y no en una sola política central."
+  },
+  "Where they overlap, both routes still require you to read the provider's current data-handling terms. RunPod's": {
+    "ar": "حيث يتداخلان، ما زال المساران يتطلبان قراءة شروط معالجة البيانات الحالية لدى المزوّد. وبالنسبة إلى RunPod، فإن",
+    "es": "Donde se solapan, las dos rutas siguen exigiendo que leas las condiciones actuales de tratamiento de datos del proveedor. Según RunPod, su"
+  },
+  "privacy policy": {
+    "ar": "سياسة الخصوصية",
+    "es": "política de privacidad"
+  },
+  "notes that for personal information processed on behalf of a business customer, concerns should be directed to that business customer; for direct accounts, the same policy governs retention, sharing, and your access and update rights. Vast.ai's equivalent disclosures are not contained in the supplied evidence and would need to be verified on the provider's own pages before you upload anything sensitive.": {
+    "ar": "تشير إلى أن المعلومات الشخصية المعالجة نيابة عن عميل تجاري ينبغي توجيه الاستفسار عنها إلى ذلك العميل التجاري؛ وللحسابات المباشرة، تحكم السياسة نفسها الاحتفاظ والمشاركة وحقوق الوصول والتحديث لديك. إفصاحات Vast.ai المقابلة ليست في الأدلة المذكورة وتحتاج إلى التحقق في صفحات المزوّد نفسه قبل رفع أي شيء حساس.",
+    "es": "señala que, para la información personal tratada por cuenta de un cliente empresarial, las inquietudes deben dirigirse a ese cliente empresarial; en las cuentas directas, la misma política rige la conservación, el uso compartido y tus derechos de acceso y actualización. Las declaraciones equivalentes de Vast.ai no están en la evidencia suministrada y habría que verificarlas en las páginas del propio proveedor antes de subir nada sensible."
+  },
+  "If the model you want is small enough that you would rather skip shared infrastructure entirely, the Nano Banana": {
+    "ar": "إذا كان النموذج الذي تريده صغيراً بما يكفي لتفضّل تخطي البنية المشتركة تماماً، فإن ما لدى Nano Banana،",
+    "es": "Si el modelo que quieres es lo bastante pequeño como para preferir saltarte del todo la infraestructura compartida, el que ofrece Nano Banana, su"
+  },
+  "open-weight quickstart": {
+    "ar": "البداية السريعة للأوزان المفتوحة",
+    "es": "inicio rápido de pesos abiertos"
+  },
+  "lists smaller local-model repositories you can evaluate on hardware you control.": {
+    "ar": "تسرد مستودعات نماذج محلية أصغر يمكنك تقييمها على عتاد تتحكم فيه.",
+    "es": "enumera repositorios de modelos locales más pequeños que puedes evaluar en hardware que controlas."
+  },
+  "Compact pre-flight checklist": {
+    "ar": "قائمة تحقق موجزة قبل التشغيل",
+    "es": "Lista compacta de comprobación previa"
+  },
+  "Account:": {
+    "ar": "الحساب:",
+    "es": "Cuenta:"
+  },
+  "multifactor authentication enabled, billing email monitored.": {
+    "ar": "المصادقة متعددة العوامل مفعّلة، وبريد الفوترة مراقب.",
+    "es": "autenticación multifactor activada y correo de facturación vigilado."
+  },
+  "Model fit:": {
+    "ar": "ملاءمة النموذج:",
+    "es": "Ajuste del modelo:"
+  },
+  "official VRAM card read, instance type confirmed bootable.": {
+    "ar": "قُرئت بطاقة VRAM الرسمية، وتأكد أن نوع النسخة قابل للإقلاع.",
+    "es": "ficha oficial de VRAM leída y tipo de instancia confirmado como arrancable."
+  },
+  "Data:": {
+    "ar": "البيانات:",
+    "es": "Datos:"
+  },
+  "reference images cleaned of metadata, secrets injected through environment variables instead of baked into images.": {
+    "ar": "صور المرجع نُظّفت من البيانات الوصفية، والأسرار أُدخلت عبر متغيرات البيئة بدل دمجها في الصور.",
+    "es": "imágenes de referencia limpias de metadatos y secretos inyectados mediante variables de entorno en lugar de horneados en las imágenes."
+  },
+  "Runtime:": {
+    "ar": "وقت التشغيل:",
+    "es": "Ejecución:"
+  },
+  "smallest viable pod rented, idle timeout configured, output directory mapped to storage you control.": {
+    "ar": "استُؤجر أصغر pod قابل للاستخدام، وضُبطت مهلة الخمول، ووُجّه مجلد الناتج إلى تخزين تتحكم فيه.",
+    "es": "el pod viable más pequeño alquilado, el tiempo de inactividad configurado y el directorio de salida asignado a almacenamiento que controlas."
+  },
+  "Teardown:": {
+    "ar": "الإنهاء:",
+    "es": "Cierre:"
+  },
+  "pod stopped, persistent storage reviewed, weights and caches deleted, remaining storage charges verified before you close the session.": {
+    "ar": "أُوقف pod، ورُوجع التخزين الدائم، وحُذفت الأوزان والذاكرة المؤقتة، وتُحقّق من رسوم التخزين المتبقية قبل إغلاق الجلسة.",
+    "es": "pod detenido, almacenamiento persistente revisado, pesos y cachés borrados, y cargos de almacenamiento restantes comprobados antes de cerrar la sesión."
+  },
+  "Provider terms:": {
+    "ar": "شروط المزوّد:",
+    "es": "Condiciones del proveedor:"
+  },
+  "current privacy policy and retention period read for the specific account type you opened.": {
+    "ar": "قُرئت سياسة الخصوصية الحالية ومدة الاحتفاظ لنوع الحساب الذي فتحته بالتحديد.",
+    "es": "política de privacidad actual y periodo de conservación leídos para el tipo de cuenta concreto que abriste."
+  },
+  "Treating those six items as a non-negotiable pre-flight is the practical way to make a cloud GPU for AI image generation both safer and cheaper than the default \"spin up, render, forget.\"": {
+    "ar": "معاملة هذه البنود الستة كتحقق لا يُتنازل عنه قبل التشغيل هي الطريقة العملية لجعل GPU السحابي لتوليد الصور بالذكاء الاصطناعي أكثر أماناً وأقل كلفة من الافتراض «شغّل، ولّد، انسَ».",
+    "es": "Tratar esos seis puntos como una comprobación previa no negociable es la forma práctica de hacer que una GPU en la nube para generar imágenes con IA sea más segura y más barata que el hábito por defecto de «arranca, genera y olvida»."
+  },
+  "https://www.runpod.io/legal/privacy-policy": {
+    "ar": "https://www.runpod.io/legal/privacy-policy",
+    "es": "https://www.runpod.io/legal/privacy-policy"
+  },
+  "https://www.nano-banana.live/blog/run-without-gpu.html": {
+    "ar": "https://www.nano-banana.live/blog/run-without-gpu.html",
+    "es": "https://www.nano-banana.live/blog/run-without-gpu.html"
+  },
+  "Breadcrumb": {
+    "ar": "مسار التنقل",
+    "es": "Ruta de navegación"
+  }
+}

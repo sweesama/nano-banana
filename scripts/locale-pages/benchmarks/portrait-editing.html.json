@@ -1,0 +1,138 @@
+{
+  "Portrait Editing Example | Nano Banana Image Comparison | Mzu": {
+    "ar": "مثال تحرير صورة شخصية | مقارنة صور Nano Banana | Mzu",
+    "es": "Ejemplo de edición de retrato | Comparación de imágenes de Nano Banana | Mzu"
+  },
+  "Portrait Editing Example: Original and Two Recorded Outputs": {
+    "ar": "مثال تحرير صورة شخصية: الأصل ومخرجان مسجّلان",
+    "es": "Ejemplo de edición de retrato: original y dos salidas registradas"
+  },
+  "Images": {
+    "ar": "الصور",
+    "es": "Imágenes"
+  },
+  "Limits": {
+    "ar": "الحدود",
+    "es": "Límites"
+  },
+  "This is a visual example, not a controlled benchmark. The source image and prompt are available, but the exact model versions, seeds, sampling settings, and run logs were not retained.": {
+    "ar": "هذا مثال بصري، وليس مقارنة مضبوطة. صورة المصدر والأمر متاحان، لكن إصدارات النموذج الدقيقة والبذور وإعدادات أخذ العينات وسجلات التشغيل لم يُحتفظ بها.",
+    "es": "Esto es un ejemplo visual, no una comparativa controlada. La imagen de origen y la indicación están disponibles, pero no se conservaron las versiones exactas del modelo, las semillas, los ajustes de muestreo ni los registros de la ejecución."
+  },
+  "Available": {
+    "ar": "متاح",
+    "es": "Disponible"
+  },
+  "Downloadable source image": {
+    "ar": "صورة مصدر قابلة للتنزيل",
+    "es": "Imagen de origen descargable"
+  },
+  "Recorded editing prompt": {
+    "ar": "أمر التحرير المسجّل",
+    "es": "Indicación de edición registrada"
+  },
+  "Not retained": {
+    "ar": "غير محتفظ به",
+    "es": "No conservado"
+  },
+  "Exact model IDs and run parameters": {
+    "ar": "معرّفات النموذج الدقيقة ومعاملات التشغيل",
+    "es": "IDs exactos del modelo y parámetros de la ejecución"
+  },
+  "What can be inspected": {
+    "ar": "ما يمكن فحصه",
+    "es": "Qué se puede inspeccionar"
+  },
+  "Input:": {
+    "ar": "المدخل:",
+    "es": "Entrada:"
+  },
+  "download the original image": {
+    "ar": "نزّل الصورة الأصلية",
+    "es": "descarga la imagen original"
+  },
+  "Recorded prompt:": {
+    "ar": "الأمر المسجّل:",
+    "es": "Indicación registrada:"
+  },
+  "“the Mixue Bingcheng mascot riding on a motorcycle”.": {
+    "ar": "«تميمة Mixue Bingcheng تركب دراجة نارية».",
+    "es": "«la mascota de Mixue Bingcheng montando una motocicleta»."
+  },
+  "Outputs:": {
+    "ar": "المخرجات:",
+    "es": "Salidas:"
+  },
+  "the two image files preserved in this repository and shown below.": {
+    "ar": "ملفا الصور المحفوظان في هذا المستودع والمعروضان أدناه.",
+    "es": "los dos archivos de imagen conservados en este repositorio y mostrados debajo."
+  },
+  "What is not known": {
+    "ar": "ما هو غير معروف",
+    "es": "Qué no se sabe"
+  },
+  "The original record does not establish the exact API model IDs, dates, seeds, steps, guidance values, masks, output settings, or whether more than one result was generated before these examples were selected. Those details are therefore not reconstructed or guessed.": {
+    "ar": "السجل الأصلي لا يثبت معرّفات نموذج API الدقيقة، ولا التواريخ ولا البذور ولا الخطوات ولا قيم التوجيه ولا الأقنعة ولا إعدادات المخرج، ولا ما إذا جرى توليد أكثر من نتيجة قبل اختيار هذه الأمثلة. لذلك لا يُعاد بناء تلك التفاصيل ولا تُخمَّن.",
+    "es": "El registro original no establece los IDs exactos del modelo de la API, ni las fechas, las semillas, los pasos, los valores de orientación, las máscaras, los ajustes de salida, ni si se generó más de un resultado antes de seleccionar estos ejemplos. Esos detalles, por tanto, no se reconstruyen ni se suponen."
+  },
+  "Visual comparison": {
+    "ar": "مقارنة بصرية",
+    "es": "Comparación visual"
+  },
+  "The output labels below reproduce the project filenames; they are not a verified claim about a current model version.": {
+    "ar": "التسميات أدناه للمخرجات تعيد أسماء ملفات المشروع، وهي ليست ادعاءً موثّقاً عن إصدار حالي للنموذج.",
+    "es": "Las etiquetas de salida de abajo reproducen los nombres de archivo del proyecto; no son una afirmación verificada sobre una versión actual del modelo."
+  },
+  "Original input": {
+    "ar": "المدخل الأصلي",
+    "es": "Entrada original"
+  },
+  "Output A — stored under the Gemini project label": {
+    "ar": "المخرج A — محفوظ تحت تسمية مشروع Gemini",
+    "es": "Salida A — guardada bajo la etiqueta de proyecto de Gemini"
+  },
+  "Output B — stored under the Nano Banana project label": {
+    "ar": "المخرج B — محفوظ تحت تسمية مشروع Nano Banana",
+    "es": "Salida B — guardada bajo la etiqueta de proyecto de Nano Banana"
+  },
+  "How to interpret this page": {
+    "ar": "كيف تُقرأ هذه الصفحة",
+    "es": "Cómo interpretar esta página"
+  },
+  "Use it to inspect composition, text rendering, subject replacement, and obvious artifacts.": {
+    "ar": "استخدمها لفحص التكوين وعرض النص واستبدال الموضوع والعيوب الواضحة.",
+    "es": "Úsala para inspeccionar la composición, el texto renderizado, la sustitución del sujeto y los defectos evidentes."
+  },
+  "Do not use it to rank model quality, speed, cost, or consistency.": {
+    "ar": "لا تستخدمها لترتيب جودة النموذج أو سرعته أو كلفته أو اتساقه.",
+    "es": "No la uses para ordenar la calidad, la velocidad, el coste o la consistencia del modelo."
+  },
+  "A future controlled benchmark should pin the model IDs, preserve raw responses, disclose every run, and publish the selection rule.": {
+    "ar": "ينبغي لمقارنة مضبوطة لاحقة أن تثبّت معرّفات النموذج، وتحفظ الاستجابات الخام، وتفصح عن كل تشغيل، وتنشر قاعدة الاختيار.",
+    "es": "Una comparativa controlada futura debería fijar los IDs del modelo, conservar las respuestas en bruto, divulgar cada ejecución y publicar la regla de selección."
+  },
+  "Nano Banana — English-first, static-first.": {
+    "ar": "Nano Banana — الإنجليزية أولاً، والصفحات الثابتة أولاً.",
+    "es": "Nano Banana — primero en inglés, primero estático."
+  },
+  "Inspect one portrait-editing example with its downloadable input and recorded prompt. Missing model versions and generation parameters are disclosed.": {
+    "ar": "افحص مثالاً واحداً لتحرير صورة شخصية مع مدخله القابل للتنزيل وأمره المسجّل. إصدارات النموذج ومعاملات التوليد الناقصة مفصح عنها.",
+    "es": "Inspecciona un ejemplo de edición de retrato con su entrada descargable y su indicación registrada. Se divulga la ausencia de las versiones del modelo y de los parámetros de generación."
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  },
+  "Original input image": {
+    "ar": "صورة المدخل الأصلي",
+    "es": "Imagen de la entrada original"
+  },
+  "Output stored under the Gemini project label": {
+    "ar": "مخرج محفوظ تحت تسمية مشروع Gemini",
+    "es": "Salida guardada bajo la etiqueta de proyecto de Gemini"
+  },
+  "Output stored under the Nano Banana project label": {
+    "ar": "مخرج محفوظ تحت تسمية مشروع Nano Banana",
+    "es": "Salida guardada bajo la etiqueta de proyecto de Nano Banana"
+  }
+}

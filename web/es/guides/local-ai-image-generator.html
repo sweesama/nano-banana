@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758496128431673"
+    crossorigin="anonymous"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0f14">
+  <meta name="color-scheme" content="dark">
+  <title>Guía del generador local de imágenes con IA | FLUX y ComfyUI</title>
+  <meta name="description" content="Qué es de verdad un generador local de imágenes con IA. FLUX.1-dev en ComfyUI y Diffusers, el suelo de 8GB para SDXL y qué rutas de Mac están documentadas.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/guides/local-ai-image-generator.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/guides/local-ai-image-generator.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/guides/local-ai-image-generator.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/guides/local-ai-image-generator.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/guides/local-ai-image-generator.html">
+  <link rel="icon" href="../../favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="Guía del generador local de imágenes con IA | FLUX y ComfyUI">
+<meta property="og:description" content="Qué es de verdad un generador local de imágenes con IA. FLUX.1-dev en ComfyUI y Diffusers, el suelo de 8GB para SDXL y qué rutas de Mac están documentadas.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/guides/local-ai-image-generator.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Guía del generador local de imágenes con IA | FLUX y ComfyUI">
+<meta name="twitter:description" content="Qué es de verdad un generador local de imágenes con IA. FLUX.1-dev en ComfyUI y Diffusers, el suelo de 8GB para SDXL y qué rutas de Mac están documentadas.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"Local AI Image Generator: FLUX, ComfyUI, and Offline Routes","description":"Qué es de verdad un generador local de imágenes con IA. FLUX.1-dev en ComfyUI y Diffusers, el suelo de 8GB para SDXL y qué rutas de Mac están documentadas.","url":"https://www.nano-banana.live/guides/local-ai-image-generator.html","headline":"Generador local de imágenes con IA: FLUX, ComfyUI y rutas sin conexión","dateModified":"2026-10-22","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/guides/local-ai-image-generator.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Inicio rápido","item":"https://www.nano-banana.live/es/guides/quickstart.html"},{"@type":"ListItem","position":3,"name":"Generador local de imágenes con IA: FLUX, ComfyUI y rutas sin conexión","item":"https://www.nano-banana.live/es/guides/local-ai-image-generator.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="../guides/quickstart.html">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../about.html">Acerca de</a>
+        <a href="../blog.html">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../guides/local-ai-image-generator.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/guides/local-ai-image-generator.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="local-ai-image-generator.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="quickstart.html">Inicio rápido</a></li><li><span aria-current="page">Generador local de imágenes con IA: FLUX, ComfyUI y rutas sin conexión</span></li></ol></nav>
+    <article class="article-container">
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Modelos locales • 22 de octubre de 2026</div>
+        <h1>Generador local de imágenes con IA: FLUX, ComfyUI y rutas sin conexión</h1>
+        <p class="lead" style="margin:20px auto;">Un generador local de imágenes con IA carga pesos abiertos en hardware que controlas. Nano Banana 2.1 no hace eso. Esta página separa la ruta documentada de FLUX.1-dev de los casos de 8GB y de Mac que este sitio ya cubre.</p>
+      </header>
+      <div class="article-content">
+        <p>Quien busca un generador local de imágenes con IA suele querer una de tres cosas: un modelo cuyos pesos corran en su propia GPU, un flujo de ComfyUI, o una forma de generar imágenes en un Mac o en una tarjeta de 8GB. Son restricciones distintas. Esta guía usa solo las distinciones ya publicadas aquí y en las fichas de modelo enlazadas.</p>
+
+        <h2>Los pesos locales no son un cliente local de la API</h2>
+        <p>Nano Banana 2.1 es el modelo de imagen alojado de Google <code>gemini-nano-banana-2.1</code>. De Google, la <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">documentación de generación de imágenes</a> lo recomienda para proyectos nuevos y describe salida en 1K, 2K y 4K. Nano Banana 2 sigue siendo <code>gemini-3.1-flash-image</code>. En ambos casos el programa de Python puede estar en tu ordenador, incluido un Mac, mientras el modelo se ejecuta en los servidores de Google. Ese cliente no es un generador sin conexión y no hay pesos de Nano Banana que instalar.</p>
+        <p>Una ruta sin conexión es un proyecto distinto de pesos abiertos. Este sitio documenta varios, con licencias y notas de hardware distintas: <a href="https://huggingface.co/black-forest-labs/FLUX.1-dev" target="_blank" rel="noopener">FLUX.1-dev</a>, <a href="../blog/qwen-image-local-image-editing-guide.html">Qwen-Image-Edit-2511</a>, <a href="hidream-o1-image.html">HiDream-O1-Image</a>, <a href="z-image.html">Z-Image</a> y <a href="../blog/hunyuanimage-local-deployment-requirements.html">HunyuanImage 3.0</a>. FLUX 3 no es uno de ellos. El <a href="quickstart.html#flux-3">inicio rápido</a> lista FLUX 3 como acceso anticipado, sin pesos públicos ni una ruta de despliegue local.</p>
+
+        <h2>FLUX.1-dev en ComfyUI y Diffusers</h2>
+        <p>La <a href="https://huggingface.co/black-forest-labs/FLUX.1-dev" target="_blank" rel="noopener">ficha del modelo FLUX.1-dev</a> describe un transformer de flujo rectificado de 12 mil millones de parámetros, de Black Forest Labs. Genera imágenes a partir de texto. La ficha dice que la calidad de salida solo la supera FLUX.1 [pro], y que el modelo se entrenó con destilación de guía. El repositorio de Hugging Face está restringido: aceptas la licencia antes de que se descarguen los archivos.</p>
+        <p>Esa ficha nombra dos rutas locales:</p>
+        <ul>
+          <li><strong>ComfyUI.</strong> La ficha dice que FLUX.1-dev está disponible en ComfyUI para inferencia local con un flujo basado en nodos. No publica un grafo de nodos, una compilación para Mac ni una cifra mínima de VRAM para ese flujo.</li>
+          <li><strong>Diffusers.</strong> El ejemplo documentado instala Diffusers y carga <code>FluxPipeline</code> en <code>bfloat16</code>, y llama a <code>enable_model_cpu_offload()</code> para mover los pesos a la CPU cuando la memoria de la GPU es justa. El ejemplo usa una salida de 1024×1024 y 50 pasos.</li>
+        </ul>
+        <pre><code>pip install -U diffusers</code></pre>
+        <pre><code>import torch
+from diffusers import FluxPipeline
+
+pipe = FluxPipeline.from_pretrained("black-forest-labs/FLUX.1-dev", torch_dtype=torch.bfloat16)
+pipe.enable_model_cpu_offload()  # save some VRAM by offloading the model to CPU
+
+image = pipe(
+    "A cat holding a sign that says hello world",
+    height=1024,
+    width=1024,
+    guidance_scale=3.5,
+    num_inference_steps=50,
+    max_sequence_length=512,
+    generator=torch.Generator("cpu").manual_seed(0)
+).images[0]
+image.save("flux-dev.png")</code></pre>
+        <p>La edición no es una función de este checkpoint. La <a href="../blog/flux-hunyuanimage-qwen-image-comparison.html">comparación de modelos locales</a> trata FLUX.1-Fill-dev, FLUX.1-Redux-dev, FLUX.1-canny-dev y FLUX.1-Depth-dev como checkpoints distintos de FLUX.1, no como funciones integradas en FLUX.1-dev. Las recetas de indicaciones para sustituir el fondo y las fotos de producto están en la <a href="../prompts/index.html">página de indicaciones</a>; qué modelo puede ejecutarlas depende del checkpoint que cargues de verdad.</p>
+        <p>La ficha del modelo sitúa FLUX.1-dev bajo la licencia FLUX.1 [dev] Non-Commercial License. También dice que las salidas generadas pueden usarse con fines personales, científicos y comerciales según describe esa licencia. Lee la licencia antes de un despliegue comercial. La <a href="../blog/flux-hunyuanimage-qwen-image-comparison.html">comparación de modelos locales</a> sitúa esto junto a HunyuanImage y Qwen-Image-Edit-2511.</p>
+
+        <h2>Qué cubren 8GB de VRAM según lo documentado</h2>
+        <p>La <a href="../blog/hardware-requirements.html">guía de hardware</a> da una NVIDIA RTX 3060 con 8GB de VRAM y 16GB de RAM de sistema como suelo para la generación de clase SDXL y el inpainting básico. Esa cifra no es un mínimo de FLUX.1-dev. La ficha de FLUX.1-dev no indica uno. El volcado a CPU en el ejemplo de Diffusers es una forma de reducir la memoria de la GPU, no una promesa de que una tarjeta de 8GB baste.</p>
+        <p>Otras notas de hardware publicadas en este sitio superan los 8GB:</p>
+        <ul>
+          <li><strong>Qwen-Image-Edit-2511</strong> es un modelo 20B BF16. Su ficha no publica un mínimo universal de VRAM. El ejemplo de Diffusers de la ficha es lo que hay que medir.</li>
+          <li><strong>HunyuanImage 3.0</strong> está en otra clase. La guía de hardware, citando la tabla de modelos de Tencent, indica al menos 3 × 80GB para el checkpoint base y al menos 8 × 80GB para Instruct y Distil.</li>
+        </ul>
+        <p>Si falta un número en la ficha del modelo, esta página lo omite. La <a href="../blog/local-ai-image-model-vram-requirements.html">guía de VRAM</a> explica por qué el número de parámetros, la precisión y el volcado cambian el resultado.</p>
+
+        <h2>Mac: qué está documentado y qué no</h2>
+        <p>Un Mac puede ejecutar el cliente de la API de Nano Banana. El veredicto de cliente en la nube de la guía de hardware incluye un MacBook Air, porque esa ruta no necesita GPU. La imagen sigue generándose en la nube de Google.</p>
+        <p>Para los pesos en la propia máquina, las fuentes divergen:</p>
+        <ul>
+          <li>La ficha de Qwen-Image-Edit-2511 menciona cambiar el dispositivo a <code>"mps"</code> para dispositivos Apple. Es una cadena de dispositivo en el ejemplo, no un presupuesto de memoria medido.</li>
+          <li>El repositorio de HunyuanImage 3.0 documenta CUDA 12.8 y no describe una ruta de macOS.</li>
+          <li>La ficha de FLUX.1-dev documenta ComfyUI y Diffusers. No documenta un requisito de Mac ni una instalación en Mac.</li>
+        </ul>
+
+        <h2>Elige la página siguiente</h2>
+        <ul>
+          <li><a href="../blog/flux-hunyuanimage-qwen-image-comparison.html">Compara FLUX.1-dev, HunyuanImage 3.0 y Qwen</a> según las notas publicadas de VRAM, las de velocidad y las licencias.</li>
+          <li><a href="../blog/install-local-ai-image-model-diffusers.html">Instala un modelo local con Diffusers</a> cuando ya sabes qué checkpoint quieres.</li>
+          <li><a href="quickstart.html#installation-guides">Abre el inicio rápido</a> para la lista completa de modelos, incluidos HiDream-O1-Image y Z-Image.</li>
+          <li><a href="../guides/cloud-deployment.html">Planifica una GPU alquilada</a> cuando la tabla de hardware del propio checkpoint no cabe en el ordenador que tienes. Un alquiler sigue siendo hardware remoto.</li>
+          <li><a href="minimax-h3-locally.html">Ejecutar MiniMax H3 en local</a> cuando la tarea es vídeo a 768p con audio, incluido un <a href="first-last-frame-video.html">primer y último fotograma</a>. H3-Base no es un editor de imágenes, y este sitio no lo aloja.</li>
+        </ul>
+
+        <h2>Fuentes</h2>
+        <ul>
+          <li><a href="https://huggingface.co/black-forest-labs/FLUX.1-dev" target="_blank" rel="noopener">https://huggingface.co/black-forest-labs/FLUX.1-dev</a></li>
+          <li><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/image-generation</a></li>
+          <li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">https://huggingface.co/Qwen/Qwen-Image-Edit-2511</a></li>
+          <li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">https://github.com/Tencent-Hunyuan/HunyuanImage-3.0</a></li>
+        </ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,250 @@
+{
+  "Can I Run It? Hardware Requirements | Nano Banana": {
+    "ar": "هل يمكنني تشغيله؟ متطلبات العتاد | Nano Banana",
+    "es": "¿Puedo ejecutarlo? Requisitos de hardware | Nano Banana"
+  },
+  "Can My PC Run It? The Hardware Truth": {
+    "ar": "هل يستطيع حاسوبي تشغيله؟ حقيقة العتاد",
+    "es": "¿Puede mi PC ejecutarlo? La verdad del hardware"
+  },
+  "Hardware • Jan 18, 2026": {
+    "ar": "العتاد • 18 يناير 2026",
+    "es": "Hardware • 18 ene 2026"
+  },
+  "Confused by VRAM specs? Here is exactly what you need.": {
+    "ar": "هل تربكك مواصفات VRAM؟ إليك ما تحتاجه بالضبط.",
+    "es": "¿Te confunden las especificaciones de VRAM? Esto es exactamente lo que necesitas."
+  },
+  "System Specs": {
+    "ar": "مواصفات النظام",
+    "es": "Especificaciones del sistema"
+  },
+  "One of the most common questions we get is:": {
+    "ar": "من أكثر الأسئلة التي تصلنا شيوعًا:",
+    "es": "Una de las preguntas que más nos llegan es:"
+  },
+  "\"Do I need an RTX 5090 to run Nano Banana?\"": {
+    "ar": "«هل أحتاج إلى RTX 5090 لتشغيل Nano Banana؟»",
+    "es": "«¿Necesito una RTX 5090 para ejecutar Nano Banana?»"
+  },
+  "The answer depends entirely on": {
+    "ar": "تعتمد الإجابة كليًا على",
+    "es": "La respuesta depende por completo de"
+  },
+  "which version": {
+    "ar": "أي إصدار",
+    "es": "qué versión"
+  },
+  "you are running.": {
+    "ar": "تشغّله.",
+    "es": "estés ejecutando."
+  },
+  "Scenario A: Nano Banana 2 (The Client)": {
+    "ar": "السيناريو أ: Nano Banana 2 (العميل)",
+    "es": "Escenario A: Nano Banana 2 (el cliente)"
+  },
+  "Status: Closed Source / Cloud Backend": {
+    "ar": "الحالة: مغلق المصدر / خلفية سحابية",
+    "es": "Estado: código cerrado / backend en la nube"
+  },
+  "Since the Nano Banana 2 client connects to a cloud API, your computer is just sending text/images and receiving results.": {
+    "ar": "بما أن عميل Nano Banana 2 يتصل بـ API سحابية، فإن حاسوبك يكتفي بإرسال النص والصور واستلام النتائج.",
+    "es": "Como el cliente de Nano Banana 2 se conecta a una API en la nube, tu equipo solo envía texto e imágenes y recibe resultados."
+  },
+  "CPU:": {
+    "ar": "CPU:",
+    "es": "CPU:"
+  },
+  "Any modern CPU (Intel i3 / AMD Ryzen 3 or better).": {
+    "ar": "أي CPU حديثة (Intel i3 / AMD Ryzen 3 أو أفضل).",
+    "es": "Cualquier CPU moderna (Intel i3 / AMD Ryzen 3 o superior)."
+  },
+  "RAM:": {
+    "ar": "RAM:",
+    "es": "RAM:"
+  },
+  "4GB is plenty.": {
+    "ar": "4GB تكفي.",
+    "es": "4GB son suficientes."
+  },
+  "GPU:": {
+    "ar": "GPU:",
+    "es": "GPU:"
+  },
+  "Not required.": {
+    "ar": "غير مطلوبة.",
+    "es": "No se requiere."
+  },
+  "Storage:": {
+    "ar": "التخزين:",
+    "es": "Almacenamiento:"
+  },
+  "~100MB for Python libraries.": {
+    "ar": "نحو 100MB لمكتبات Python.",
+    "es": "Unos 100MB para las bibliotecas de Python."
+  },
+  "Verdict:": {
+    "ar": "الخلاصة:",
+    "es": "Conclusión:"
+  },
+  "Runs on any laptop, including MacBook Air.": {
+    "ar": "يعمل على أي حاسوب محمول، بما في ذلك MacBook Air.",
+    "es": "Funciona en cualquier portátil, incluido el MacBook Air."
+  },
+  "Scenario B: ChatGPT Image 2 (OpenAI)": {
+    "ar": "السيناريو ب: ChatGPT Image 2 (OpenAI)",
+    "es": "Escenario B: ChatGPT Image 2 (OpenAI)"
+  },
+  "Status: Closed Source / Cloud Only": {
+    "ar": "الحالة: مغلق المصدر / سحابي فقط",
+    "es": "Estado: código cerrado / solo en la nube"
+  },
+  "Like Nano Banana 2,": {
+    "ar": "مثل Nano Banana 2،",
+    "es": "Al igual que Nano Banana 2,"
+  },
+  "GPT Image 2": {
+    "ar": "GPT Image 2",
+    "es": "GPT Image 2"
+  },
+  "is documented as an API image model. OpenAI does not list public GPT Image 2 weights for local inference.": {
+    "ar": "موثّق كنموذج صور عبر API. ولا تدرج OpenAI أوزان GPT Image 2 عامة للاستدلال المحلي.",
+    "es": "está documentado como un modelo de imagen por API. OpenAI no publica pesos públicos de GPT Image 2 para inferencia local."
+  },
+  "Requirements:": {
+    "ar": "المتطلبات:",
+    "es": "Requisitos:"
+  },
+  "Internet connection + ChatGPT Plus subscription.": {
+    "ar": "اتصال بالإنترنت + اشتراك ChatGPT Plus.",
+    "es": "Conexión a internet + suscripción a ChatGPT Plus."
+  },
+  "Local weights:": {
+    "ar": "الأوزان المحلية:",
+    "es": "Pesos locales:"
+  },
+  "❌ Not available.": {
+    "ar": "❌ غير متاحة.",
+    "es": "❌ No disponibles."
+  },
+  "Offline capability:": {
+    "ar": "العمل دون اتصال:",
+    "es": "Capacidad sin conexión:"
+  },
+  "❌ None.": {
+    "ar": "❌ لا يوجد.",
+    "es": "❌ Ninguna."
+  },
+  "If you need privacy or offline access, you must use open-source alternatives.": {
+    "ar": "إذا كنت تحتاج إلى الخصوصية أو الوصول دون اتصال، فعليك استخدام بدائل مفتوحة المصدر.",
+    "es": "Si necesitas privacidad o acceso sin conexión, debes usar alternativas de código abierto."
+  },
+  "Scenario C: Open-Weight Alternatives": {
+    "ar": "السيناريو ج: بدائل ذات أوزان مفتوحة",
+    "es": "Escenario C: alternativas de pesos abiertos"
+  },
+  "Status: Separate projects with local weights and model-specific licenses": {
+    "ar": "الحالة: مشاريع منفصلة بأوزان محلية وتراخيص خاصة بكل نموذج",
+    "es": "Estado: proyectos distintos con pesos locales y licencias específicas de cada modelo"
+  },
+  "Hardware requirements differ by orders of magnitude. Check the exact model card and implementation instead of assuming every open image model fits on a gaming GPU.": {
+    "ar": "تختلف متطلبات العتاد بمراتب من المقدار. راجع بطاقة النموذج والتنفيذ الدقيقين بدل افتراض أن كل نموذج صور مفتوح يناسب GPU للألعاب.",
+    "es": "Los requisitos de hardware difieren en órdenes de magnitud. Consulta la ficha exacta del modelo y la implementación en lugar de suponer que todo modelo de imagen abierto cabe en una GPU de juegos."
+  },
+  "Minimum Specs (SDXL / Basic Inpainting)": {
+    "ar": "الحد الأدنى للمواصفات (SDXL / Inpainting الأساسي)",
+    "es": "Especificaciones mínimas (SDXL / inpainting básico)"
+  },
+  "NVIDIA RTX 3060 (8GB VRAM).": {
+    "ar": "NVIDIA RTX 3060 (8GB VRAM).",
+    "es": "NVIDIA RTX 3060 (8GB VRAM)."
+  },
+  "16GB System RAM.": {
+    "ar": "16GB من RAM النظام.",
+    "es": "16GB de RAM del sistema."
+  },
+  "That 8GB floor is for SDXL-class work. It is not a published minimum for FLUX.1-dev. The": {
+    "ar": "حد 8GB هذا خاص بعمل فئة SDXL. وهو ليس حدًا أدنى منشورًا لـ FLUX.1-dev. إن",
+    "es": "Ese suelo de 8GB es para trabajo de clase SDXL. No es un mínimo publicado para FLUX.1-dev. La"
+  },
+  "local AI image generator guide": {
+    "ar": "دليل مولّد صور الذكاء الاصطناعي المحلي",
+    "es": "guía del generador local de imágenes con IA"
+  },
+  "separates that case from ComfyUI and from what is documented on a Mac.": {
+    "ar": "يفصل هذه الحالة عن ComfyUI وعمّا هو موثّق على Mac.",
+    "es": "separa ese caso de ComfyUI y de lo documentado en un Mac."
+  },
+  "Large-model examples": {
+    "ar": "أمثلة النماذج الكبيرة",
+    "es": "Ejemplos de modelos grandes"
+  },
+  "Qwen-Image-Edit-2511:": {
+    "ar": "Qwen-Image-Edit-2511:",
+    "es": "Qwen-Image-Edit-2511:"
+  },
+  "a 20B BF16 model. Its official model card does not publish one universal minimum VRAM figure; use the official Diffusers example and measure your selected optimization.": {
+    "ar": "نموذج 20B بصيغة BF16. لا تنشر بطاقة النموذج الرسمية رقمًا واحدًا أدنى عامًا لـ VRAM؛ استخدم مثال Diffusers الرسمي وقس التحسين الذي اخترته.",
+    "es": "un modelo 20B en BF16. Su ficha oficial no publica una cifra mínima universal de VRAM; usa el ejemplo oficial de Diffusers y mide la optimización que elijas."
+  },
+  "HunyuanImage 3.0 base:": {
+    "ar": "HunyuanImage 3.0 الأساسي:",
+    "es": "HunyuanImage 3.0 base:"
+  },
+  "the official repository recommends at least 3 × 80GB VRAM.": {
+    "ar": "يوصي المستودع الرسمي بما لا يقل عن 3 × 80GB VRAM.",
+    "es": "el repositorio oficial recomienda al menos 3 × 80GB VRAM."
+  },
+  "HunyuanImage 3.0 Instruct/Distil:": {
+    "ar": "HunyuanImage 3.0 Instruct/Distil:",
+    "es": "HunyuanImage 3.0 Instruct/Distil:"
+  },
+  "the official repository recommends at least 8 × 80GB VRAM. Distillation reduces sampling steps, not the published VRAM recommendation.": {
+    "ar": "يوصي المستودع الرسمي بما لا يقل عن 8 × 80GB VRAM. يقلل التقطير خطوات أخذ العينات، لا توصية VRAM المنشورة.",
+    "es": "el repositorio oficial recomienda al menos 8 × 80GB VRAM. La destilación reduce los pasos de muestreo, no la recomendación de VRAM publicada."
+  },
+  "Those Hunyuan numbers come from": {
+    "ar": "تأتي أرقام Hunyuan هذه من",
+    "es": "Esas cifras de Hunyuan proceden de"
+  },
+  "Tencent's current model table": {
+    "ar": "جدول النماذج الحالي لدى Tencent",
+    "es": "la tabla actual de modelos de Tencent"
+  },
+  ". Community quantizations may change the practical requirement, but they must be evaluated as separate artifacts rather than presented as official specifications.": {
+    "ar": ". قد تغيّر التكميمات المجتمعية المتطلب العملي، لكن يجب تقييمها كعناصر منفصلة لا عرضها كمواصفات رسمية.",
+    "es": ". Las cuantizaciones de la comunidad pueden cambiar el requisito práctico, pero deben evaluarse como artefactos aparte y no presentarse como especificaciones oficiales."
+  },
+  "💡 The Cloud GPU Shortcut": {
+    "ar": "💡 اختصار GPU السحابية",
+    "es": "💡 El atajo de la GPU en la nube"
+  },
+  "Cloud rental avoids buying hardware, but HunyuanImage 3.0 may require a multi-GPU configuration. Confirm current inventory, total VRAM, storage, and hourly price before launching an instance.": {
+    "ar": "الاستئجار السحابي يجنّبك شراء العتاد، لكن HunyuanImage 3.0 قد يتطلب إعدادًا متعدد GPU. تأكد من المخزون الحالي وإجمالي VRAM والتخزين والسعر بالساعة قبل إطلاق نسخة.",
+    "es": "El alquiler en la nube evita comprar hardware, pero HunyuanImage 3.0 puede exigir una configuración de varias GPU. Confirma el inventario actual, la VRAM total, el almacenamiento y el precio por hora antes de lanzar una instancia."
+  },
+  "Read the Cloud Deployment Sandbox Guide &rarr;": {
+    "ar": "اقرأ دليل بيئة النشر السحابي التجريبية &rarr;",
+    "es": "Lee la guía del entorno de pruebas de despliegue en la nube &rarr;"
+  },
+  "Why is there such a massive difference?": {
+    "ar": "لماذا هذا الفرق الكبير؟",
+    "es": "¿Por qué hay una diferencia tan grande?"
+  },
+  "Nano Banana 2 and ChatGPT Image 2 hide server hardware behind cloud services. Open-weight models expose that infrastructure decision to you, so the model card—not the product name—should drive hardware planning.": {
+    "ar": "يخفي Nano Banana 2 وChatGPT Image 2 عتاد الخادم خلف الخدمات السحابية. وتكشف النماذج ذات الأوزان المفتوحة قرار البنية هذا لك، لذا ينبغي أن تقود بطاقة النموذج—لا اسم المنتج—تخطيط العتاد.",
+    "es": "Nano Banana 2 y ChatGPT Image 2 ocultan el hardware del servidor detrás de servicios en la nube. Los modelos de pesos abiertos te exponen esa decisión de infraestructura, así que la ficha del modelo—no el nombre del producto—debe guiar la planificación del hardware."
+  },
+  "Hardware guide separating the lightweight Nano Banana 2 cloud API client from open-weight image models whose documented GPU requirements vary by checkpoint.": {
+    "ar": "دليل عتاد يفصل عميل API السحابي الخفيف لـ Nano Banana 2 عن نماذج الصور ذات الأوزان المفتوحة التي تختلف متطلبات GPU الموثّقة لها حسب نقطة التحقق.",
+    "es": "Guía de hardware que separa el cliente ligero de API en la nube de Nano Banana 2 de los modelos de imagen de pesos abiertos cuyos requisitos de GPU documentados varían según el punto de control."
+  },
+  "Nano": {
+    "ar": "Nano",
+    "es": "Nano"
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

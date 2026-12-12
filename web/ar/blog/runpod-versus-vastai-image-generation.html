@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RunPod مقابل Vast.ai: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي | Nano Banana</title>
+  <meta name="description" content="قارن RunPod وVast.ai لتوليد الصور بالذكاء الاصطناعي: نماذج التسعير والإعداد والموثوقية، وكيف توقف رسوم GPU السحابية عند الانتهاء.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/runpod-versus-vastai-image-generation.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/runpod-versus-vastai-image-generation.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/runpod-versus-vastai-image-generation.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/runpod-versus-vastai-image-generation.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/runpod-versus-vastai-image-generation.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="RunPod مقابل Vast.ai: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي | Nano Banana">
+<meta property="og:description" content="قارن RunPod وVast.ai لتوليد الصور بالذكاء الاصطناعي: نماذج التسعير والإعداد والموثوقية، وكيف توقف رسوم GPU السحابية عند الانتهاء.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/runpod-versus-vastai-image-generation.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RunPod مقابل Vast.ai: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي | Nano Banana">
+<meta name="twitter:description" content="قارن RunPod وVast.ai لتوليد الصور بالذكاء الاصطناعي: نماذج التسعير والإعداد والموثوقية، وكيف توقف رسوم GPU السحابية عند الانتهاء.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"RunPod مقابل Vast.ai: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي","description":"قارن RunPod وVast.ai لتوليد الصور بالذكاء الاصطناعي: نماذج التسعير والإعداد والموثوقية، وكيف توقف رسوم GPU السحابية عند الانتهاء.","datePublished":"2026-10-08","dateModified":"2026-10-08","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/runpod-versus-vastai-image-generation.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"RunPod مقابل Vast.ai: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي","item":"https://www.nano-banana.live/ar/blog/runpod-versus-vastai-image-generation.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/runpod-versus-vastai-image-generation.html" hreflang="en" lang="en">English</a>
+      <a href="runpod-versus-vastai-image-generation.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/runpod-versus-vastai-image-generation.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار التنقل"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">RunPod مقابل Vast.ai: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">GPU سحابية • 8 أكتوبر 2026</div>
+        <h1>RunPod مقابل Vast.ai: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي</h1>
+        <p class="lead" style="margin:20px auto;">قارن RunPod وVast.ai لتوليد الصور بالذكاء الاصطناعي: نماذج التسعير والإعداد والموثوقية، وكيف توقف رسوم GPU السحابية عند الانتهاء.</p>
+      </header>
+      <div class="article-content">
+        <p>إذا أردت استئجار GPU لتوليد الصور بالذكاء الاصطناعي، فالجواب العملي هو أن RunPod وVast.ai يحلان المشكلة نفسها بطريقتين مختلفتين. يبيع RunPod أسعاراً ثابتة بالساعة وبالثانية على أنواع GPU مسماة، مع منتجات منفصلة هي Pods وServerless وClusters. ويدير Vast.ai سوقاً تُحدَّد فيه الأسعار بالعرض والطلب عبر 40+ مركز بيانات، مع فئات عند الطلب وقابلة للمقاطعة ومحجوزة. ولا يكون أي منهما أرخص تلقائياً لكل عبء عمل: الاختيار المناسب يعتمد على ما إذا كنت تحتاج التزامات وقت التشغيل التي يوثّقها Vast.ai لفئة عند الطلب، أو GPU بعينها، أو أقل سعر ممكن لمهمة يمكن مقاطعتها.</p>
+
+<p>تلتزم هذه المقارنة بما ينشره كل مزود في صفحات أسعاره، حتى تربط الأرقام بمسار الصور لديك بدل التخمين.</p>
+
+<h2>كيف يسعّر RunPod نسخ GPU</h2>
+
+<p>يقسّم RunPod التسعير حسب نوع عبء العمل. <a href="https://www.runpod.io/gpu-instance/pricing" target="_blank" rel="noopener">تسعير GPU لدى RunPod</a> يسرد Pods كنسخ GPU مخصصة، وServerless كاستدلال قائم على API يُحاسب حسب العمال، وClusters لمهام متعددة العقد. ويعرض جدول Pods الفوترة بالساعة وبالثانية، وحُدّثت الصفحة في 27 سبتمبر 2026.</p>
+
+<p>من أسعار Pod التمثيلية في ذلك الجدول:</p>
+
+<ul>
+  <li>RTX A5000، 24 GB VRAM — $0.27/ساعة</li>
+  <li>A40، 48 GB VRAM — $0.49/ساعة</li>
+  <li>L4، 24 GB VRAM — $0.49/ساعة</li>
+  <li>RTX 3090، 24 GB VRAM — $0.50/ساعة</li>
+  <li>RTX 4090، 24 GB VRAM — $0.74/ساعة</li>
+  <li>RTX 5090، 32 GB VRAM — $0.99/ساعة</li>
+  <li>A100 PCIe أو SXM، 80 GB VRAM — $1.59/ساعة</li>
+  <li>H100 PCIe، 80 GB VRAM — $2.89/ساعة</li>
+  <li>H100 SXM، 80 GB VRAM — $3.49/ساعة</li>
+</ul>
+
+<p>يسرد RunPod أيضاً أسعار عمال Serverless، وهي نموذج فوترة مختلف عن Pods. وللعمل على الصور، تشمل مدخلات Serverless ذات الصلة 24 GB 4090 PRO بسعر $1.10/hr، و48 GB L40/L40S/6000 Ada/MIG 48GB PRO بسعر $1.75/hr، و80 GB H100 PRO بسعر $4.79/hr. ويُفوتر التخزين بشكل منفصل: قرص الحاوية بسعر $0.10/GB/mo، وقرص الحجم بسعر $0.10/GB/mo أثناء التشغيل و$0.20/GB/mo في الخمول، والتخزين الشبكي من $0.07/GB/mo تحت 1 TB نزولاً إلى $0.05/GB/mo فوق 1 TB.</p>
+
+<p>ينشر RunPod أيضاً نقاط نهاية عامة بتسعير لكل طلب لنماذج الصور، ومنها google / Nano Banana Edit بسعر $0.0380 لكل طلب وgoogle / Nano Banana Pro Edit بسعر $0.14 لكل طلب. تلك نقاط نهاية API، وليست تثبيتات محلية — إذا أردت فهم هذا الفرق، راجع دليلنا عن <a href="https://www.nano-banana.live/ar/blog/run-without-gpu.html" target="_blank" rel="noopener">تشغيل نماذج الصور بالذكاء الاصطناعي من دون امتلاك GPU</a>.</p>
+
+<h2>كيف يسعّر Vast.ai نسخ GPU</h2>
+
+<p><a href="https://vast.ai/pricing" target="_blank" rel="noopener">تسعير GPU لدى Vast.ai</a> مدفوع بالسوق صراحة: «تُحدَّد الأسعار بالعرض والطلب عبر 40+ مركز بيانات.» وتصف الصفحة ثلاثة أنواع من النسخ:</p>
+
+<ul>
+  <li><strong>عند الطلب</strong> — يُوصَف بأنه يقدّم التزامات لوقت التشغيل، وفوترة بالثانية، وبلا مقاطعات، ويُوضع كالأنسب للإنتاج.</li>
+  <li><strong>قابل للمقاطعة</strong> — «أرخص بنسبة 50%+»، قابل للإيقاف المسبق، وقد يُسترد، ويُوصَف كالأنسب للتدريب بالدفعات وأعباء العمل المتحملة للأعطال.</li>
+  <li><strong>محجوز</strong> — حتى 50% خصماً بمدد 1 أو 3 أو 6 أشهر، ويُوصَف بأنه يقدّم ضمانات سعة وخصومات حجم.</li>
+</ul>
+
+<p>يذكر Vast.ai أنه يدعم 68+ نوع GPU من RTX 3060 إلى B200، بلا عقود طويلة الأجل مطلوبة وبلا حد أدنى للساعات. ولأن المنصة سوق، يتغير السعر الحي لـ GPU معينة مع الوقت؛ وتعرض صفحة التسعير بطاقات آنية لا جدول أسعار ثابتاً، فأي رقم بعينه تراه اليوم لقطة لا التزام.</p>
+
+<h2>مقارنة الكلفة لأعباء توليد الصور</h2>
+
+<p>المقارنة الصادقة ليست «أي مزود أرخص» بل «أي نموذج فوترة يطابق مهمتك».</p>
+
+<ul>
+  <li><strong>الجلسات القصيرة التفاعلية.</strong> يحاسب المزودان بالثانية. ينشر RunPod فوترة Pod بالثانية إلى جانب أسعار الساعة؛ ويعلن Vast.ai عن فوترة بالثانية بلا حد أدنى للساعات وبلا تقريب إلى الأعلى. ولاختبار قصير لتوليد الصور، يكون الفرق بينهما عادة صغيراً نسبة إلى فئة GPU التي تختارها.</li>
+  <li><strong>التشغيلات الدفعية الطويلة التي يمكن إعادة بدئها.</strong> فئة Vast.ai القابلة للمقاطعة هي الخيار الأرخص بنيوياً لأنها قابلة للإيقاف المسبق ومُعلَن أنها أرخص بنسبة 50%+. إذا كان مسارك يستطيع حفظ نقطة متابعة واستئنافها، فهذا الخصم هو السبب الرئيسي لاختيار Vast.ai.</li>
+  <li><strong>نقاط نهاية الإنتاج.</strong> يحاسب RunPod Serverless العمال لا نسخة دائمة، وهذا يناسب API الصور المدفوعة بالطلبات. وتُوضع فئة Vast.ai عند الطلب حول التزامات وقت التشغيل الموثَّقة وبلا مقاطعات، وهذا يناسب عاملاً دائماً تتحكم فيه.</li>
+  <li><strong>التخزين.</strong> ينشر RunPod أسعار تخزين صريحة تبدأ من $0.05/GB/mo. ولا تسرد صفحة تسعير Vast.ai أسعار التخزين في النص المقدَّم، فتعامل كلفة التخزين كمجهولة من تلك الصفحة وتحقق من اللوحة.</li>
+</ul>
+
+<p>تحفّظ واحد: لأن أسعار Vast.ai تطفو مع العرض والطلب، فإن سعر RunPod وسعر Vast.ai لـ GPU «نفسها» لا يُقارنان مباشرة إلا إذا راجعت الاثنين في اليوم نفسه. جدول RunPod مؤرخ في 27 سبتمبر 2026؛ وجدول Vast.ai مباشر.</p>
+
+<h2>فروق الإعداد والموثوقية</h2>
+
+<p>تصف صفحة تسعير RunPod الـ Pods بأنها «نسخ GPU مخصصة، تُنشر عبر 31 منطقة عالمية» وتشير إلى آلاف GPU عبر 30+ منطقة. ويوحي هذا الإطار بكتالوج مُدار وثابت: تختار نوع GPU فتحصل على ذلك النوع. ولتوليد الصور، تهم هذه القابلية للتوقع عندما يعتمد سير العمل على حجم VRAM بعينه — مثلاً، بطاقة 24 GB مقابل بطاقة 48 GB تغيّر أي النماذج والاستبانات تتسع.</p>
+
+<p>إطار Vast.ai هو العكس: سوق تنافسي حيث «مزيد من العرض يعني أسعاراً أدنى». والمقايضة هي التباين. قد تُسترد النسخ القابلة للمقاطعة، وهو ما تصفه الصفحة صراحة بأنه مناسب لأعباء العمل المتحملة للأعطال. وتُوصَف نسخ عند الطلب بالتزامات موثَّقة لوقت التشغيل وبلا مقاطعات.</p>
+
+<p>لا تقدّم أي صفحة ضمان موثوقية مطلقاً. يذكر RunPod تجمعات محجوزة بـ«وقت تشغيل مدعوم بـ SLA» لعقود المؤسسات، ويذكر Vast.ai شروط سعة موثَّقة على النسخ المحجوزة. إذا كنت تحتاج SLA، فذلك حوار مبيعات على المنصتين، لا وضعاً افتراضياً للخدمة الذاتية.</p>
+
+<h2>اعتبارات الأمن لعمل GPU السحابية</h2>
+
+<p>أمن GPU السحابية شاغل حقيقي لتوليد الصور لأنك كثيراً ما ترفع صور مرجع أو LoRA أو أصول عميل إلى آلة لا تملكها. ولا تصف أي من صفحتي التسعير في الأدلة المقدَّمة التشفير أو الاحتفاظ بالبيانات أو سياسات عزل المستأجرين. وهذا يعني ألا تفترض وضعاً أمنياً بعينه من صفحات التسعير وحدها — راجع وثائق الامتثال والخصوصية لدى كل مزود قبل إرسال صور حساسة.</p>
+
+<p>لنقاش أوسع عما يغادر جهازك عندما تستخدم نموذج صور مستضافاً، راجع دليلنا حول <a href="https://www.nano-banana.live/ar/guides/cloud-deployment.html" target="_blank" rel="noopener">النشر السحابي لنماذج الصور بالذكاء الاصطناعي</a>. الفرق الجوهري: GPU سحابية تشغّل نموذجاً على عتاد مستأجر، بينما API صور مستضافة تشغّل نموذجاً لا تتحكم فيه. ومكتبة العميل لا تجعل النموذج المستضاف محلياً أو بلا اتصال.</p>
+
+<h2>كيف توقف رسوم GPU السحابية</h2>
+
+<p>هنا يخسر معظم المبتدئين المال. يحاسب المزودان على الوقت، والنسخة الخاملة ما زالت تكلف مالاً.</p>
+
+<ol>
+  <li><strong>أوقف النسخة، ولا تكتفِ بقطع الاتصال.</strong> إغلاق جلسة SSH أو لسان المتصفح لا يوقف الفوترة. استخدم عنصر الإيقاف أو الإنهاء لدى المزود في اللوحة.</li>
+  <li><strong>أنهِ ولا تكتفِ بالإيقاف عندما تنتهي لهذا اليوم.</strong> يُظهر جدول تخزين RunPod قرص الحجم بسعر $0.10/GB/mo أثناء التشغيل و$0.20/GB/mo أثناء الخمول — ويُفوتر قرص الحجم الخامل بسعر أعلى من قرص الحجم أثناء التشغيل. إذا لم تكن ستعود قريباً، فالإنهاء يزيل النسخة.</li>
+  <li><strong>راقب التخزين بمعزل عن الحوسبة.</strong> يُفوتر RunPod قرص الحاوية وقرص الحجم والتخزين الشبكي بمعزل عن وقت GPU. وقد يظل Pod المتوقف يُحدث رسوم تخزين.</li>
+  <li><strong>فضّل الفوترة بالثانية للمهام القصيرة.</strong> تعلن المنصتان عن فوترة بالثانية، لذا لا ينبغي أن يُقرَّب تصيير مدته 15 دقيقة إلى ساعة — لكن تأكد من وحدة الفوترة في نوع النسخة الذي تختاره.</li>
+  <li><strong>استخدم القابل للمقاطعة أو serverless للعمل المتقطع.</strong> تتجنّب فئة Vast.ai القابلة للمقاطعة وعمال Serverless لدى RunPod الدفع مقابل GPU خاملة دائمة، مقابل الإيقاف المسبق أو البدايات الباردة على التوالي.</li>
+</ol>
+
+<p>إذا كنت ما زلت تقرر هل تحتاج GPU سحابية أصلاً، فإن <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> الخاص بنا يغطي الإعداد الأساسي قبل أن تستأجر العتاد.</p>
+
+<h2>أيّهما تختار؟</h2>
+
+<p>اختر RunPod إذا أردت كتالوجاً ثابتاً بأسعار منشورة بالساعة وبالثانية، وتقسيماً واضحاً بين Pods وServerless وClusters، وأنواع GPU متوقعة لمسارات الصور التي تعتمد على VRAM بعينها. واختر Vast.ai إذا أردت تسعيراً يحركه السوق، وترتاح للأسعار المتغيرة، وتستطيع استخدام النسخ القابلة للمقاطعة لمهام الصور الدفعية التي تحفظ نقطة متابعة وتستأنف.</p>
+
+<p>لأغلب المبتدئين الذين يشغّلون أول تجربة لتوليد الصور، العامل الحاسم ليس المزود — بل هل تتذكر إيقاف النسخة. اختر الفئة الأرخص لشكل مهمتك، واضبط تذكيراً، وأنهِ عندما ينتهي التصيير.</p>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://www.runpod.io/gpu-instance/pricing" target="_blank" rel="noopener">https://www.runpod.io/gpu-instance/pricing</a></li><li><a href="https://vast.ai/pricing" target="_blank" rel="noopener">https://vast.ai/pricing</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

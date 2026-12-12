@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>تسعير GPU لدى RunPod: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي | Nano Banana</title>
+  <meta name="description" content="دليل عملي لاختيار GPU من RunPod لنماذج الصور ذات الأوزان المفتوحة، مع مقارنة التسعير بالساعة وخطوات الإعداد والموثوقية مقابل Vast.ai.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/runpod-gpu-choice-ai-image-models.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/runpod-gpu-choice-ai-image-models.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/runpod-gpu-choice-ai-image-models.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/runpod-gpu-choice-ai-image-models.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/runpod-gpu-choice-ai-image-models.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="تسعير GPU لدى RunPod: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي | Nano Banana">
+<meta property="og:description" content="دليل عملي لاختيار GPU من RunPod لنماذج الصور ذات الأوزان المفتوحة، مع مقارنة التسعير بالساعة وخطوات الإعداد والموثوقية مقابل Vast.ai.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/runpod-gpu-choice-ai-image-models.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تسعير GPU لدى RunPod: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي | Nano Banana">
+<meta name="twitter:description" content="دليل عملي لاختيار GPU من RunPod لنماذج الصور ذات الأوزان المفتوحة، مع مقارنة التسعير بالساعة وخطوات الإعداد والموثوقية مقابل Vast.ai.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"تسعير GPU لدى RunPod: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي","description":"دليل عملي لاختيار GPU من RunPod لنماذج الصور ذات الأوزان المفتوحة، مع مقارنة التسعير بالساعة وخطوات الإعداد والموثوقية مقابل Vast.ai.","datePublished":"2026-09-28","dateModified":"2026-10-09","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/runpod-gpu-choice-ai-image-models.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"تسعير GPU لدى RunPod: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي","item":"https://www.nano-banana.live/ar/blog/runpod-gpu-choice-ai-image-models.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/runpod-gpu-choice-ai-image-models.html" hreflang="en" lang="en">English</a>
+      <a href="runpod-gpu-choice-ai-image-models.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/runpod-gpu-choice-ai-image-models.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار التنقل"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">تسعير GPU لدى RunPod: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">GPU سحابية • 28 سبتمبر 2026 • محدَّث 9 أكتوبر 2026</div>
+        <h1>تسعير GPU لدى RunPod: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي</h1>
+        <p class="lead" style="margin:20px auto;">دليل عملي لاختيار GPU من RunPod لنماذج الصور ذات الأوزان المفتوحة، مع مقارنة التسعير بالساعة وخطوات الإعداد والموثوقية مقابل Vast.ai.</p>
+      </header>
+      <div class="article-content">
+        <p>إذا أردت تشغيل نموذج صور بأوزان مفتوحة مثل Qwen-Image-Edit-2511 أو HunyuanImage 3.0 من دون شراء محطة عمل، فاستئجار GPU سحابية هو أسرع مسار. لكن النسخة الخطأ تُضيع المال والوقت. يشرح هذا الدليل كيف تختار GPU من RunPod لتوليد الصور بالذكاء الاصطناعي، باستخدام تسعير GPU الحالي لدى RunPod وقائمة تخطيط تبدأ بالنموذج. ويغطي أيضاً أين تخطئ قرارات RunPod مقابل Vast.ai عادةً، وكيف توقف رسوم GPU السحابية عند الانتهاء.</p>
+
+<h2>ابدأ بالنموذج لا بـ GPU</h2>
+<p>الخطأ الأكثر شيوعاً هو فتح سوق GPU والفرز حسب السعر. بدلاً من ذلك، ابدأ من المتطلب الرسمي للنموذج. إن <a href="https://www.nano-banana.live/ar/guides/cloud-deployment.html" target="_blank" rel="noopener">دليل النشر السحابي</a> يرسم مساراً يبدأ بالنموذج:</p>
+<ul>
+  <li><strong>Nano Banana 2</strong> عبارة عن API مستضافة من Google (gemini-3.1-flash-image). لا تستأجر لها GPU. استخدم API.</li>
+  <li><strong>Qwen-Image-Edit-2511</strong> نموذج 20B BF16. لا تعطي بطاقته الرسمية حداً أدنى عاماً لذاكرة VRAM، فعليك اختيار مرشح CUDA ذي ذاكرة عالية وقياس المسار بدقة.</li>
+  <li><strong>HunyuanImage-3.0 base</strong> يوصي رسمياً بما لا يقل عن 3 × 80GB من GPU.</li>
+  <li><strong>HunyuanImage-3.0 Instruct</strong> يوصي رسمياً بما لا يقل عن 8 × 80GB من GPU.</li>
+</ul>
+<p>تلك النقطة الأخيرة مهمة للميزانية. A100 واحدة لا تكفي لـ HunyuanImage Instruct. عليك تسعير تهيئة GPU المتعددة كلها، لا بطاقة واحدة. يمكن لتكميمات المجتمع أن تخفّض الذاكرة، لكنها آثار منفصلة وينبغي اختبارها قبل أن تعاملها كمتطلب.</p>
+
+<h2>تسعير GPU لدى RunPod: ما الذي تدفعه فعلاً</h2>
+<p>ينشر RunPod أسعاراً بالساعة وبالثانية لـ Pods وServerless وClusters. والجدول أدناه يستخدم <a href="https://www.runpod.io/gpu-instance/pricing" target="_blank" rel="noopener">صفحة تسعير GPU الرسمية من RunPod</a> (المحدَّثة في 27 سبتمبر 2026). الأسعار متقلبة، فتعامل معها كلقطة وتحقق منها عند الدفع.</p>
+
+<h3>Pods (نسخ مخصصة)</h3>
+<ul>
+  <li><strong>RTX A5000 24GB</strong> — $0.27/ساعة</li>
+  <li><strong>A40 48GB</strong> — $0.49/ساعة</li>
+  <li><strong>L4 24GB</strong> — $0.49/ساعة</li>
+  <li><strong>RTX 3090 24GB</strong> — $0.50/ساعة</li>
+  <li><strong>RTX A6000 48GB</strong> — $0.53/ساعة</li>
+  <li><strong>RTX 4090 24GB</strong> — $0.74/ساعة</li>
+  <li><strong>L40S 48GB</strong> — $1.09/ساعة</li>
+  <li><strong>A100 PCIe / SXM 80GB</strong> — $1.59/ساعة</li>
+  <li><strong>H100 PCIe 80GB</strong> — $2.89/ساعة</li>
+  <li><strong>H100 SXM 80GB</strong> — $3.49/ساعة</li>
+  <li><strong>H200 141GB</strong> — $4.59/ساعة</li>
+  <li><strong>B200 180GB</strong> — $6.79/ساعة</li>
+</ul>
+
+<h3>Serverless (استدلال بالثانية)</h3>
+<p>يحاسب Serverless العمال حسب الاستخدام ويستهدف استدلالاً بأسلوب API. وتشمل الأمثلة من الصفحة نفسها 24GB 4090 PRO بسعر $1.10/hr، و48GB A6000/A40 بسعر $1.22/hr، و80GB A100 بسعر $2.72/hr. ويذكر RunPod أن Serverless يوفّر 25% مقارنة بمزودي Serverless السحابيين الآخرين على عمال flex وحدهم.</p>
+
+<h3>التخزين وحالة الفوترة</h3>
+<p>يبدأ التخزين من $0.05/GB/mo للشبكة القياسية فوق 1TB، مع قرص الحاوية بسعر $0.10/GB/mo. قرص الحجم $0.10/GB/mo أثناء التشغيل و$0.20/GB/mo في الخمول. سعر الخمول هذا هو التفصيل الذي يفوته أكثر الناس: النسخة المتوقفة قد تظل تُفوتر مقابل التخزين. إن <a href="https://www.nano-banana.live/ar/guides/cloud-deployment.html" target="_blank" rel="noopener">دليل النشر</a> يقول صراحةً أن تتأكد مما يستمر في الفوترة بينما النسخة متوقفة.</p>
+
+<h2>RunPod مقابل Vast.ai: الكلفة والإعداد والموثوقية</h2>
+<p>كلاهما سوق لاستئجار GPU لتوليد الصور بالذكاء الاصطناعي، لكنهما يختلفان في مقدار التحكم الذي تحصل عليه. تغطي الأدلة المقدَّمة تسعير RunPod وإعداده بالتفصيل؛ ولا تتضمن صفحة تسعير لـ Vast.ai، فأي سعر محدد لـ Vast.ai مجهول هنا. وما يمكن مقارنته هو البنية:</p>
+<ul>
+  <li><strong>نموذج الكلفة:</strong> يسرد RunPod أسعار Pods وServerless وClusters بالساعة وبالثانية. أسعار Vast.ai الدقيقة ليست في المصادر المقدَّمة، فتحقق منها مباشرة قبل المقارنة.</li>
+  <li><strong>الإعداد:</strong> يقدّم RunPod صور PyTorch موثَّقة وHub فيه قوالب. ويوصي دليل النشر باختيار صورة PyTorch موثَّقة بتعريفات متوافقة، وتثبيت المشروع الرسمي أولاً، وتوليد مخرج أساس واحد قبل إضافة عقد ComfyUI أو نوى مخصصة.</li>
+  <li><strong>الموثوقية:</strong> يعلن RunPod عن 31 منطقة عالمية وتجمعات محجوزة بوقت تشغيل مدعوم بـ SLA للمؤسسات. وللعمل على نسخة واحدة، تعني الموثوقية في الغالب مطابقة صورة البرمجيات لمتطلبات Python وCUDA وPyTorch والتعريفات في المستودع.</li>
+</ul>
+<p>إذا كنت تحتاج استدلالاً عارضاً فقط ولا تريد إدارة آلة، فقد تكون API المستضافة أرخص وأبسط. ومقال <a href="https://www.nano-banana.live/ar/blog/run-without-gpu.html" target="_blank" rel="noopener">التشغيل دون GPU</a> يغطي ذلك المسار. ولا يكون استئجار GPU مجدياً إلا عندما تحتاج أوزاناً مفتوحة أو عقداً مخصصة أو تحكماً كاملاً.</p>
+
+<h2>قائمة إعداد عملية على RunPod</h2>
+<ol>
+  <li><strong>افتح المخزون الحالي.</strong> قارن تهيئات GPU المتاحة والأسعار الحالية على RunPod. يتغير المخزون والأسعار، فشاشة الدفع هي مصدر الحقيقة.</li>
+  <li><strong>طابق النموذج بدقة.</strong> دوّن نقطة الحفظ والمتغير والدقة وعدد المدخلات والاستبانة المستهدفة. وبالنسبة إلى Hunyuan، راجع جدول Tencent الرسمي. وبالنسبة إلى Qwen، ابدأ من بطاقة النموذج الرسمية.</li>
+  <li><strong>شغّل بيئة نظيفة.</strong> اختر صورة PyTorch موثَّقة بتعريفات متوافقة. ثبّت المشروع الرسمي أولاً وولّد مخرجاً أساساً واحداً قبل إضافة التكميم أو النوى المخصصة.</li>
+  <li><strong>قِس قبل التوسيع.</strong> سجّل ذروة VRAM وزمن التحميل وزمن التوليد وإعدادات المخرج والفاتورة الإجمالية لمهمة واحدة. تلك الأدلة تخبرك هل تبقي النسخة أم تغيّر الدقة أم تختار نموذجاً آخر.</li>
+  <li><strong>أوقف الفوترة عمداً.</strong> احفظ المخرجات، وأزل الأسرار من الدفاتر، وأوقف الموارد التي لم تعد تحتاجها أو أنهاها. تحقق مما إذا كان التخزين وعناوين IP العامة يستمران في الفوترة بعد توقف الحوسبة.</li>
+</ol>
+
+<h2>الأمن وضبط الكلفة على GPU المستأجرة</h2>
+<p>أمن GPU السحابية يتعلق في الغالب بالأسرار والبقاء. ينصح دليل النشر بإزالة الأسرار من الدفاتر قبل إيقاف النسخة. عامل أي آلة مستأجرة كبنية مشتركة: لا تترك مفاتيح API في ملفات البيئة، ولا تفترض أن النسخة المتوقفة خاصة.</p>
+<p>لإيقاف رسوم GPU السحابية، تحتاج إلى أكثر من إيقاف الحوسبة. تُظهر صفحة تسعير RunPod فوترة قرص الحجم بسعر $0.20/GB/mo عند الخمول، لذا قد تظل ذاكرة نموذج كبيرة تكلف مالاً بعد إطفاء GPU. أنهِ النسخة واحذف الأحجام التي لم تعد تحتاجها. إذا كنت ما زلت تقرر هل تستأجر أصلاً، فإن <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> أفضل كمحطة أولى من سوق GPU.</p>
+
+<h2>ماذا تفعل بعد ذلك</h2>
+<p>اختر النموذج أولاً ثم GPU. وبالنسبة إلى Qwen-Image-Edit-2511، بطاقة 48GB مثل L40S أو A6000 مرشح بداية معقول، لكن البطاقة الرسمية لا تعطي حداً أدنى عاماً، فقِس. وبالنسبة إلى HunyuanImage-3.0، سعّر تهيئة GPU المتعددة كاملة. وبالنسبة إلى Nano Banana 2، لا تستأجر شيئاً — إنها API مستضافة من Google. تحقق من كل سعر على <a href="https://www.runpod.io/gpu-instance/pricing" target="_blank" rel="noopener">صفحة أسعار RunPod</a> قبل أن تدفع، وأوقف الموارد أو أنهاها عند انتهاء المهمة.</p>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://www.runpod.io/gpu-instance/pricing" target="_blank" rel="noopener">https://www.runpod.io/gpu-instance/pricing</a></li><li><a href="https://www.nano-banana.live/ar/guides/cloud-deployment.html" target="_blank" rel="noopener">https://www.nano-banana.live/ar/guides/cloud-deployment.html</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

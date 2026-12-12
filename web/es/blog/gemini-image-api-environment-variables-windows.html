@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>API de imágenes de Gemini: definir variables de entorno en Windows | Nano Banana</title>
+  <meta name="description" content="Aprende a definir las variables de entorno de la API de imágenes de Gemini en Windows, desde exportaciones solo de sesión hasta una configuración persistente de usuario con setx y PowerShell.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/blog/gemini-image-api-environment-variables-windows.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/gemini-image-api-environment-variables-windows.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/gemini-image-api-environment-variables-windows.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/gemini-image-api-environment-variables-windows.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/gemini-image-api-environment-variables-windows.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="API de imágenes de Gemini: definir variables de entorno en Windows | Nano Banana">
+<meta property="og:description" content="Aprende a definir las variables de entorno de la API de imágenes de Gemini en Windows, desde exportaciones solo de sesión hasta una configuración persistente de usuario con setx y PowerShell.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/gemini-image-api-environment-variables-windows.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="API de imágenes de Gemini: definir variables de entorno en Windows | Nano Banana">
+<meta name="twitter:description" content="Aprende a definir las variables de entorno de la API de imágenes de Gemini en Windows, desde exportaciones solo de sesión hasta una configuración persistente de usuario con setx y PowerShell.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"API de imágenes de Gemini: definir variables de entorno en Windows","description":"Aprende a definir las variables de entorno de la API de imágenes de Gemini en Windows, desde exportaciones solo de sesión hasta una configuración persistente de usuario con setx y PowerShell.","datePublished":"2026-09-02","dateModified":"2026-09-02","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/gemini-image-api-environment-variables-windows.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"API de imágenes de Gemini: definir variables de entorno en Windows","item":"https://www.nano-banana.live/es/blog/gemini-image-api-environment-variables-windows.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="../guides/quickstart.html">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../blog.html" class="active">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/gemini-image-api-environment-variables-windows.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/gemini-image-api-environment-variables-windows.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="gemini-image-api-environment-variables-windows.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">API de imágenes de Gemini: definir variables de entorno en Windows</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">← Volver al blog</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Tutorial de API • 2 de septiembre de 2026</div>
+        <h1>API de imágenes de Gemini: definir variables de entorno en Windows</h1>
+        <p class="lead" style="margin:20px auto;">Aprende a definir las variables de entorno de la API de imágenes de Gemini en Windows, desde exportaciones solo de sesión hasta una configuración persistente de usuario con setx y PowerShell.</p>
+      </header>
+      <div class="article-content">
+        <p>Cuando llamas a la API de imágenes de Gemini desde Python en Windows, el SDK lee tu clave de API desde una variable de entorno y no desde un texto fijo en el código. El inicio rápido oficial demuestra, en Unix, el <code>export</code> con la sintaxis (<a href="https://ai.google.dev/gemini-api/docs/quickstart" target="_blank" rel="noopener">inicio rápido de Google AI</a>), pero Windows necesita otro conjunto de comandos para definir, conservar y comprobar esa variable. Esta guía recorre cada paso que importa para una configuración local limpia en un equipo Windows.</p><h2>Qué busca realmente el script</h2><p>El cliente de referencia de Nano Banana en <code>nano_api.py</code> muestra los nombres de variables que se espera que lea el código Python. Las líneas pertinentes son:</p><pre><code>api_key = os.getenv("GOOGLE_API_KEY") or os.getenv("GEMINI_API_KEY")
+if not api_key:
+    raise RuntimeError("Set GOOGLE_API_KEY or GEMINI_API_KEY before running this script.")</code></pre><p>De esta fuente se siguen directamente dos conclusiones prácticas:</p><ul><li>O <code>GOOGLE_API_KEY</code> o <code>GEMINI_API_KEY</code> se acepta. La documentación de Google destaca <code>GEMINI_API_KEY</code>; el cliente de referencia acepta ambos por compatibilidad.</li><li>Si no está definida ninguna de las dos variables, el script se detiene con un <code>RuntimeError</code>claro. No hay una alternativa implícita a un archivo de configuración ni a una clave predeterminada.</li></ul><p>Esto significa que tu configuración de Windows solo tiene que definir uno de esos dos nombres para que la variable funcione con el ejemplo <a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">nano_api.py</a> .</p><h2>Define la variable para la sesión actual</h2><p>Una variable limitada a la sesión vive solo en la ventana donde la defines. Es la forma más segura de probar una clave nueva sin afectar a otros proyectos.</p><p>En Command Prompt (<code>cmd.exe</code>):</p><pre><code>set GEMINI_API_KEY=your_api_key_here</code></pre><p>En PowerShell:</p><pre><code>$env:GEMINI_API_KEY = "your_api_key_here"</code></pre><p>El valor está disponible solo hasta que cierras el shell. Abre una ventana nueva y la variable desaparece, lo cual conviene cuando quieres rotar una clave con rapidez.</p><h2>Conserva la variable entre sesiones</h2><p>Para un desarrollo continuado normalmente quieres que la variable sobreviva a cierres de sesión y reinicios. Windows ofrece dos mecanismos a nivel de usuario.</p><p>Command Prompt, persistencia a nivel de usuario:</p><pre><code>setx GEMINI_API_KEY "your_api_key_here"</code></pre><p>PowerShell, persistencia a nivel de usuario:</p><pre><code>[System.Environment]::SetEnvironmentVariable(
+    "GEMINI_API_KEY",
+    "your_api_key_here",
+    "User"
+)</code></pre><p>Los dos enfoques escriben en el subárbol del registro del entorno de usuario de Windows. Después de ejecutar cualquiera de los comandos, cierra y vuelve a abrir el terminal para que el proceso cargue el valor nuevo. El equivalente a nivel de máquina usa <code>"Machine"</code> en lugar de <code>"User"</code> en PowerShell y exige un shell elevado; para el desarrollo personal, el ámbito de usuario basta.</p><blockquote>Importante: <code>setx</code> trunca en silencio los valores que contienen ciertos delimitadores y no exige comillas para claves alfanuméricas simples. Si tu clave contiene caracteres poco habituales, envuélvela en comillas dobles exactamente como se muestra arriba, y evita la palabra clave <code>export</code> que el <a href="https://ai.google.dev/gemini-api/docs/quickstart" target="_blank" rel="noopener">inicio rápido de Google</a> muestra para los shells POSIX.</blockquote><h2>Comprueba que la variable es visible</h2><p>Antes de ejecutar cualquier código Python, confirma que el shell ve el valor.</p><p>Command Prompt:</p><pre><code>echo %GEMINI_API_KEY%</code></pre><p>PowerShell:</p><pre><code>echo $env:GEMINI_API_KEY</code></pre><p>Si la línea está vacía, la variable no está definida en el ámbito actual. Las causas más habituales son ejecutar el comando de comprobación en una ventana que ya estaba abierta antes de usar <code>setx</code>, o mezclar las dos sintaxis (<code>%VAR%</code> en PowerShell, <code>$env:VAR</code> en Command Prompt).</p><h2>Conecta la variable a una llamada de la API de imágenes de Gemini</h2><p>El script de referencia de Nano Banana (<a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">nano_api.py</a>) muestra cómo consume el SDK la clave una vez que la variable está en su sitio:</p><pre><code>import base64
+import mimetypes
+import os
+from pathlib import Path
+from google import genai
+
+api_key = os.getenv("GOOGLE_API_KEY") or os.getenv("GEMINI_API_KEY")
+client = genai.Client(api_key=api_key)
+interaction = client.interactions.create(
+    model="gemini-3.1-flash-image",
+    input=[
+        {"type": "text", "text": prompt},
+        {
+            "type": "image",
+            "data": base64.b64encode(image_bytes).decode("utf-8"),
+            "mime_type": mime_type,
+        },
+    ],
+    response_format={"type": "image"},
+)</code></pre><p>Unas notas sobre lo que este fragmento te dice y lo que no:</p><ul><li>La imagen se envía como bytes codificados en base64 con un tipo MIME estimado, de acuerdo con el formato de entrada multimodal descrito en el <a href="https://ai.google.dev/gemini-api/docs/quickstart" target="_blank" rel="noopener">inicio rápido de Google</a>.</li><li><code>response_format={"type": "image"}</code> pide salida de imagen; el script escribe después <code>interaction.output_image.data</code> en disco.</li><li>Esta es una llamada a una API alojada. El modelo de imagen de Gemini se ejecuta en los servidores de Google; el script de Python solo envía bytes por HTTPS. No interviene una GPU local.</li></ul><p>Para el paso de instalación, el inicio rápido especifica <code>pip install -U google-genai</code>. Ejecútalo una vez en el entorno de Python que pretendes usar y luego comprueba todo con una llamada mínima contra un JPEG local pequeño.</p><h2>Lista práctica para Windows</h2><ol><li>Abre el shell de Windows que usas normalmente para trabajar con Python.</li><li>Ejecuta <code>setx GEMINI_API_KEY "your_key"</code> en Command Prompt o el equivalente de PowerShell.</li><li>Cierra y vuelve a abrir el shell para que se cargue la entrada nueva del registro.</li><li>Comprueba con <code>echo %GEMINI_API_KEY%</code> o <code>echo $env:GEMINI_API_KEY</code>.</li><li>Instala el SDK: <code>pip install -U google-genai</code>.</li><li>Ejecuta el <a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">cliente de referencia</a> con una imagen local y una indicación de edición.</li></ol><h2>Adónde ir después</h2><p>Si la imagen vuelve en blanco o el script imprime <code>No image returned</code>, consulta las <a href="https://www.nano-banana.live/es/faq.html" target="_blank" rel="noopener">preguntas frecuentes de Nano Banana</a> para resolver problemas de forma de la indicación y de la salida. Para un recorrido más amplio del flujo de edición usado en <code>nano_api.py</code>, consulta la <a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">guía de inicio rápido de Nano Banana</a>. Si prefieres ejecutar un modelo de imagen de pesos abiertos en tu propio hardware en lugar de usar un extremo alojado, el <a href="https://www.nano-banana.live/es/blog/how-to-run-locally.html" target="_blank" rel="noopener">artículo de ejecuciones locales</a> cubre los equilibrios entre la API de imágenes de Gemini en la nube y las alternativas autoalojadas.</p><p>La variable de entorno es la pieza más pequeña del rompecabezas, pero es la que más se rompe en Windows porque el inicio rápido oficial solo documenta el shell Unix. Una vez en su sitio, el resto del flujo Python de la API de imágenes de Gemini sigue el mismo patrón que en cualquier otra plataforma.</p>
+        <h2>Fuentes</h2>
+        <ul><li><a href="https://ai.google.dev/gemini-api/docs/quickstart" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/quickstart</a></li><li><a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

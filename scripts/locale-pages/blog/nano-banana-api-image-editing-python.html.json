@@ -1,0 +1,182 @@
+{
+  "Edit Images with Nano Banana 2 in Python | Gemini API": {
+    "ar": "تحرير الصور باستخدام Nano Banana 2 في Python | Gemini API",
+    "es": "Editar imágenes con Nano Banana 2 en Python | API de Gemini"
+  },
+  "Edit Images with Nano Banana 2 in Python": {
+    "ar": "تحرير الصور باستخدام Nano Banana 2 في Python",
+    "es": "Editar imágenes con Nano Banana 2 en Python"
+  },
+  "API Tutorial • Updated Aug 13, 2026": {
+    "ar": "درس API • محدَّث في 13 أغسطس 2026",
+    "es": "Tutorial de API • Actualizado el 13 de agosto de 2026"
+  },
+  "A working Gemini API example that makes the cloud boundary explicit.": {
+    "ar": "مثال عملي لـ Gemini API يجعل حد السحابة صريحاً.",
+    "es": "Un ejemplo funcional de la API de Gemini que deja explícito el límite de la nube."
+  },
+  "Important:": {
+    "ar": "مهم:",
+    "es": "Importante:"
+  },
+  "the Python program runs on your computer, but": {
+    "ar": "يعمل برنامج Python على حاسوبك، لكن",
+    "es": "el programa de Python se ejecuta en tu ordenador, pero"
+  },
+  "runs on Google's servers. Your image and prompt are sent to the Gemini API. This is not offline inference.": {
+    "ar": "يعمل على خوادم Google. تُرسل صورتك والأمر إلى Gemini API. هذا ليس استدلالاً دون اتصال.",
+    "es": "se ejecuta en los servidores de Google. Tu imagen y la indicación se envían a la API de Gemini. Esto no es inferencia sin conexión."
+  },
+  "What you need": {
+    "ar": "ما تحتاجه",
+    "es": "Qué necesitas"
+  },
+  "A current Python environment supported by the": {
+    "ar": "بيئة Python حالية تدعمها",
+    "es": "Un entorno de Python actual compatible con el"
+  },
+  "package.": {
+    "ar": "الحزمة.",
+    "es": "paquete."
+  },
+  "A Gemini API key from": {
+    "ar": "مفتاح Gemini API من",
+    "es": "Una clave de la API de Gemini de"
+  },
+  "Google AI Studio": {
+    "ar": "Google AI Studio",
+    "es": "Google AI Studio"
+  },
+  "An input image you have the right to upload and edit.": {
+    "ar": "صورة إدخال يحق لك رفعها وتحريرها.",
+    "es": "Una imagen de entrada que tengas derecho a subir y editar."
+  },
+  "The official": {
+    "ar": "الحزمة الرسمية",
+    "es": "El paquete oficial"
+  },
+  "This API route is not the same as a free local model. As checked on August 18, 2026, Google's": {
+    "ar": "مسار API هذا ليس كنموذج محلي مجاني. عند المراجعة في 18 أغسطس 2026، لدى Google",
+    "es": "Esta ruta de API no equivale a un modelo local gratuito. Según la revisión del 18 de agosto de 2026, en Google la"
+  },
+  "live pricing page": {
+    "ar": "صفحة الأسعار المباشرة",
+    "es": "página de precios en vivo"
+  },
+  "lists no standard free tier for": {
+    "ar": "لا تدرج فئة مجانية قياسية لـ",
+    "es": "no indica un nivel gratuito estándar para"
+  },
+  ". Recheck the page before estimating a production workload.": {
+    "ar": ". أعد فحص الصفحة قبل تقدير حمل إنتاج.",
+    "es": ". Vuelve a revisar la página antes de estimar una carga de producción."
+  },
+  "Set the key in your shell instead of pasting it into source code:": {
+    "ar": "ضع المفتاح في الطرفية بدل لصقه في الشفرة المصدرية:",
+    "es": "Define la clave en la shell en lugar de pegarla en el código fuente:"
+  },
+  "Complete Python example": {
+    "ar": "مثال Python كامل",
+    "es": "Ejemplo completo en Python"
+  },
+  "This follows Google's current image-editing pattern: base64-encode the input, call the Interactions API, then decode the returned image. The same maintained example is available in": {
+    "ar": "يتبع هذا نمط Google الحالي لتحرير الصور: رمّز الإدخال بصيغة base64، واستدعِ Interactions API، ثم فك ترميز الصورة المعادة. المثال نفسه المُصان متاح في",
+    "es": "Sigue el patrón actual de Google para editar imágenes: codifica la entrada en base64, llama a la Interactions API y luego decodifica la imagen devuelta. El mismo ejemplo mantenido está en"
+  },
+  "the project repository": {
+    "ar": "مستودع المشروع",
+    "es": "el repositorio del proyecto"
+  },
+  "Run and verify": {
+    "ar": "التشغيل والتحقق",
+    "es": "Ejecutar y comprobar"
+  },
+  "Save the script as": {
+    "ar": "احفظ السكربت باسم",
+    "es": "Guarda el script como"
+  },
+  "Place": {
+    "ar": "ضع",
+    "es": "Coloca"
+  },
+  "beside it.": {
+    "ar": "بجانبه.",
+    "es": "junto a él."
+  },
+  "Run": {
+    "ar": "شغّل",
+    "es": "Ejecuta"
+  },
+  "Open": {
+    "ar": "افتح",
+    "es": "Abre"
+  },
+  "and inspect whether the requested change preserved the intended elements.": {
+    "ar": "وتحقق مما إذا كان التغيير المطلوب قد أبقى العناصر المقصودة.",
+    "es": "y comprueba si el cambio solicitado conservó los elementos previstos."
+  },
+  "Common failures": {
+    "ar": "الإخفاقات الشائعة",
+    "es": "Fallos habituales"
+  },
+  "Missing key:": {
+    "ar": "مفتاح ناقص:",
+    "es": "Falta la clave:"
+  },
+  "confirm the environment variable exists in the same terminal session.": {
+    "ar": "تأكد أن متغير البيئة موجود في جلسة الطرفية نفسها.",
+    "es": "confirma que la variable de entorno existe en la misma sesión de la terminal."
+  },
+  "No output image:": {
+    "ar": "لا توجد صورة إخراج:",
+    "es": "No hay imagen de salida:"
+  },
+  "simplify the request and check the API response, account quota, and safety policy.": {
+    "ar": "بسّط الطلب وتحقق من استجابة API، وحصة الحساب، وسياسة السلامة.",
+    "es": "simplifica la solicitud y revisa la respuesta de la API, la cuota de la cuenta y la política de seguridad."
+  },
+  "Unsupported input:": {
+    "ar": "إدخال غير مدعوم:",
+    "es": "Entrada no admitida:"
+  },
+  "use a normal JPEG, PNG, or another MIME type supported by the current Gemini documentation.": {
+    "ar": "استخدم JPEG أو PNG عادياً، أو نوع MIME آخر تدعمه وثائق Gemini الحالية.",
+    "es": "usa un JPEG o PNG normal, u otro tipo MIME que admita la documentación actual de Gemini."
+  },
+  "Privacy requirement:": {
+    "ar": "متطلب الخصوصية:",
+    "es": "Requisito de privacidad:"
+  },
+  "do not use this cloud route for images that must remain offline. Choose a separate open-weight model from the": {
+    "ar": "لا تستخدم هذا المسار السحابي للصور التي يجب أن تبقى دون اتصال. اختر نموذجاً منفصلاً بأوزان مفتوحة من",
+    "es": "no uses esta ruta en la nube para imágenes que deban permanecer sin conexión. Elige un modelo aparte de pesos abiertos en la"
+  },
+  "local-model guide": {
+    "ar": "دليل النموذج المحلي",
+    "es": "guía del modelo local"
+  },
+  "Primary sources": {
+    "ar": "المصادر الأساسية",
+    "es": "Fuentes principales"
+  },
+  "Google Gemini image generation and editing documentation": {
+    "ar": "وثائق Google Gemini لتوليد الصور وتحريرها",
+    "es": "Documentación de Google Gemini sobre generación y edición de imágenes"
+  },
+  "Google Gemini API pricing": {
+    "ar": "أسعار Google Gemini API",
+    "es": "Precios de la API de Google Gemini"
+  },
+  "Maintained Python example in this project's repository": {
+    "ar": "مثال Python المُصان في مستودع هذا المشروع",
+    "es": "Ejemplo de Python mantenido en el repositorio de este proyecto"
+  },
+  "Use Google": {
+    "ar": "استخدم Google",
+    "es": "Usa Google"
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

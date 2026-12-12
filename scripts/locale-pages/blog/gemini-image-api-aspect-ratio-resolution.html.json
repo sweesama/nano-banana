@@ -1,0 +1,378 @@
+{
+  "Gemini image API: Aspect Ratio and 4K Resolution | Nano Banana": {
+    "ar": "API صور Gemini: نسبة الأبعاد ودقة 4K | Nano Banana",
+    "es": "API de imágenes de Gemini: relación de aspecto y resolución 4K | Nano Banana"
+  },
+  "Gemini image API: Aspect Ratio and 4K Resolution": {
+    "ar": "API صور Gemini: نسبة الأبعاد ودقة 4K",
+    "es": "API de imágenes de Gemini: relación de aspecto y resolución 4K"
+  },
+  "API Tutorial • Sep 4, 2026 • Updated Oct 20, 2026": {
+    "ar": "درس API • 4 سبتمبر 2026 • محدَّث 20 أكتوبر 2026",
+    "es": "Tutorial de API • 4 de septiembre de 2026 • Actualizado el 20 de octubre de 2026"
+  },
+  "How aspect_ratio and image_size work in the Gemini image API, including the 1K, 2K, and 4K sizes documented for Nano Banana 2.1.": {
+    "ar": "كيف يعمل aspect_ratio وimage_size في API صور Gemini، بما في ذلك أحجام 1K و2K و4K الموثّقة لـ Nano Banana 2.1.",
+    "es": "Cómo funcionan aspect_ratio e image_size en la API de imágenes de Gemini, incluidos los tamaños 1K, 2K y 4K documentados para Nano Banana 2.1."
+  },
+  "If you have already placed a": {
+    "ar": "إذا كنت قد أرسلت بالفعل استدعاء",
+    "es": "Si ya has hecho una llamada a la"
+  },
+  "Gemini image API": {
+    "ar": "API صور Gemini",
+    "es": "API de imágenes de Gemini"
+  },
+  "call and ended up with the wrong shape or a soft-looking output, the fix usually lives in one place: the": {
+    "ar": "وانتهى الأمر بشكل خاطئ أو بمخرجات ناعمة المظهر، فالإصلاح يكون عادةً في مكان واحد: الكائن",
+    "es": "y has acabado con una forma incorrecta o una salida de aspecto suave, la corrección suele estar en un solo lugar: el objeto"
+  },
+  "object passed to": {
+    "ar": "الذي يُمرَّر إلى",
+    "es": "que se pasa a"
+  },
+  ". Two nested fields,": {
+    "ar": ". حقلان متداخلان،",
+    "es": ". Dos campos anidados,"
+  },
+  "and": {
+    "ar": "و",
+    "es": "y"
+  },
+  ", control the rendered image, and setting them explicitly is the difference between a predictable asset and a one-off generation. The behavior below is taken from Google's image-generation documentation, so you can match it against the live page if a token changes.": {
+    "ar": "، يتحكمان في الصورة المُصيَّرة، وضبطهما صراحةً هو الفرق بين أصل يمكن توقعه وتوليد لمرة واحدة. والسلوك أدناه مأخوذ من وثائق توليد الصور لدى Google، حتى تطابقه مع الصفحة الحية إذا تغيّر رمز.",
+    "es": ", controlan la imagen renderizada, y fijarlos de forma explícita es la diferencia entre un recurso predecible y una generación aislada. El comportamiento siguiente está tomado de la documentación de generación de imágenes de Google, para que puedas cotejarlo con la página en vivo si cambia un token."
+  },
+  "Where aspect ratio and resolution live in the request": {
+    "ar": "أين تعيش نسبة الأبعاد والدقة في الطلب",
+    "es": "Dónde viven la relación de aspecto y la resolución en la petición"
+  },
+  "The": {
+    "ar": "إن",
+    "es": "La"
+  },
+  "exposes image-output controls through a single": {
+    "ar": "تعرض عناصر التحكم في مخرجات الصورة من خلال",
+    "es": "expone los controles de salida de imagen a través de un único"
+  },
+  "object. Inside that object,": {
+    "ar": "كائن واحد. وداخل هذا الكائن،",
+    "es": "objeto. Dentro de ese objeto,"
+  },
+  "accepts a string such as": {
+    "ar": "يقبل سلسلة مثل",
+    "es": "acepta una cadena como"
+  },
+  "accepts a token such as": {
+    "ar": "يقبل رمزاً مثل",
+    "es": "acepta un token como"
+  },
+  ". According to": {
+    "ar": ". وبحسب",
+    "es": ". Según"
+  },
+  "ai.google.dev/gemini-api/docs/image-generation": {
+    "ar": "ai.google.dev/gemini-api/docs/image-generation",
+    "es": "ai.google.dev/gemini-api/docs/image-generation"
+  },
+  ", you can control \"the aspect ratio and output image size using the": {
+    "ar": "، يمكنك التحكم في «نسبة الأبعاد وحجم صورة الإخراج باستخدام",
+    "es": ", puedes controlar \"la relación de aspecto y el tamaño de la imagen de salida usando los"
+  },
+  "fields within": {
+    "ar": "الحقول داخل",
+    "es": "campos dentro de"
+  },
+  ".\" If you omit both, the documented default behavior is that the output size automatically matches the input image, or the model falls back to 1:1 squares when there is no input.": {
+    "ar": "\". إذا حذفت الاثنين، فالسلوك الافتراضي الموثّق هو أن حجم الإخراج يطابق تلقائياً صورة الإدخال، أو يعود النموذج إلى مربعات 1:1 عند غياب الإدخال.",
+    "es": "\". Si omites ambos, el comportamiento predeterminado documentado es que el tamaño de salida coincide automáticamente con la imagen de entrada, o el modelo recurre a cuadrados 1:1 cuando no hay entrada."
+  },
+  "The response_format field, briefly": {
+    "ar": "حقل response_format بإيجاز",
+    "es": "El campo response_format, en breve"
+  },
+  "accepts either a single object or an array. Pass a single object when you want only an image back; pass an array when you want text plus image. The shape used in the official Python example for a 2K, 16:9 image is:": {
+    "ar": "يقبل إما كائناً واحداً أو مصفوفة. مرّر كائناً واحداً عندما تريد صورة فقط، ومرّر مصفوفة عندما تريد نصاً مع صورة. والشكل المستخدم في مثال Python الرسمي لصورة 2K بنسبة 16:9 هو:",
+    "es": "acepta un solo objeto o un array. Pasa un solo objeto cuando quieras que vuelva solo una imagen; pasa un array cuando quieras texto más imagen. La forma usada en el ejemplo oficial de Python para una imagen 2K y 16:9 es:"
+  },
+  "Setting": {
+    "ar": "عند ضبط",
+    "es": "Al fijar"
+  },
+  "to": {
+    "ar": "على",
+    "es": "en"
+  },
+  "suppresses the conversational text reply and returns the generated image only, which is the cleanest pattern for a generation-only workflow. If you need a caption plus an image, swap the single object for a list like": {
+    "ar": "يُكبت رد النص الحواري وتُعاد الصورة المولَّدة فقط، وهو الأنظف لمسار توليد فقط. وإذا احتجت إلى تعليق مع صورة، فاستبدل الكائن الواحد بقائمة مثل",
+    "es": "se suprime la respuesta conversacional de texto y se devuelve solo la imagen generada, que es el patrón más limpio para un flujo solo de generación. Si necesitas un pie más una imagen, cambia el objeto único por una lista como"
+  },
+  ", as shown in the same docs page.": {
+    "ar": "، كما هو موضّح في صفحة الوثائق نفسها.",
+    "es": ", como se muestra en la misma página de la documentación."
+  },
+  "Choosing an aspect_ratio": {
+    "ar": "اختيار aspect_ratio",
+    "es": "Elegir un aspect_ratio"
+  },
+  "The only aspect ratio value explicitly shown in the current image-generation documentation is": {
+    "ar": "القيمة الوحيدة لنسبة الأبعاد المعروضة صراحةً في وثائق توليد الصور الحالية هي",
+    "es": "El único valor de relación de aspecto mostrado explícitamente en la documentación actual de generación de imágenes es"
+  },
+  ", used inside": {
+    "ar": "، وتُستخدم داخل",
+    "es": ", usado dentro de"
+  },
+  "for the official landscape infographic example. For prompt-only requests with no": {
+    "ar": "لمثال الرسم المعلوماتي الأفقي الرسمي. وبالنسبة إلى الطلبات التي لا تحتوي إلا على أمر ومن دون",
+    "es": "para el ejemplo oficial de infografía apaisada. En las peticiones solo con indicación y sin"
+  },
+  "supplied, the documented default is 1:1 squares. The docs do not enumerate a wider list of supported aspect ratio tokens on this page, so the safest path is to start from the official example and confirm any additional tokens in the model reference at": {
+    "ar": "مُمرَّراً، فالافتراضي الموثّق هو مربعات 1:1. ولا تسرد الوثائق قائمة أوسع من رموز نسبة الأبعاد المدعومة في هذه الصفحة، لذا المسار الأسلم هو البدء من المثال الرسمي وتأكيد أي رموز إضافية في مرجع النموذج على",
+    "es": "suministrado, el valor predeterminado documentado son cuadrados 1:1. La documentación no enumera en esta página una lista más amplia de tokens de relación de aspecto admitidos, así que el camino más seguro es partir del ejemplo oficial y confirmar cualquier token adicional en la referencia del modelo en"
+  },
+  "ai.google.dev/gemini-api/docs/models": {
+    "ar": "ai.google.dev/gemini-api/docs/models",
+    "es": "ai.google.dev/gemini-api/docs/models"
+  },
+  "before using them. Pass the value as a string exactly as it appears in the model reference, not as a number or a colon-free shorthand.": {
+    "ar": "قبل استخدامها. مرّر القيمة كسلسلة تماماً كما تظهر في مرجع النموذج، لا كرقم ولا كاختصار بلا نقطتين.",
+    "es": "antes de usarlos. Pasa el valor como una cadena exactamente como aparece en la referencia del modelo, no como un número ni como una abreviatura sin dos puntos."
+  },
+  "Choosing an image_size": {
+    "ar": "اختيار image_size",
+    "es": "Elegir un image_size"
+  },
+  "Checked": {
+    "ar": "فُحص في",
+    "es": "Revisado"
+  },
+  "October 20, 2026": {
+    "ar": "20 أكتوبر 2026",
+    "es": "el 20 de octubre de 2026"
+  },
+  "against": {
+    "ar": "مقابل",
+    "es": "frente a"
+  },
+  "Google's image-generation docs": {
+    "ar": "وثائق توليد الصور لدى Google",
+    "es": "la documentación de generación de imágenes de Google"
+  },
+  ": Gemini 3 image models generate 1K images by default and can also output 2K and 4K. The": {
+    "ar": ": تولّد نماذج صور Gemini 3 صور 1K افتراضياً ويمكنها أيضاً إخراج 2K و4K. وقيمة",
+    "es": ": los modelos de imagen Gemini 3 generan imágenes 1K de forma predeterminada y también pueden producir 2K y 4K. El"
+  },
+  "value must use an uppercase K, such as": {
+    "ar": "يجب أن تستخدم حرف K كبيراً، مثل",
+    "es": "debe usar una K mayúscula en el valor, como"
+  },
+  ", or": {
+    "ar": "، أو",
+    "es": ", o"
+  },
+  ". Lowercase values are rejected. A 512px size is documented for Gemini 3.1 Flash Image only, and the Gemini 3.1 Flash Lite image model is documented for 1K only.": {
+    "ar": ". وتُرفض القيم بحرف صغير. وحجم 512px موثّق لـ Gemini 3.1 Flash Image فقط، ونموذج صور Gemini 3.1 Flash Lite موثّق لـ 1K فقط.",
+    "es": ". Los valores en minúscula se rechazan. Un tamaño de 512px está documentado solo para Gemini 3.1 Flash Image, y el modelo de imagen Gemini 3.1 Flash Lite está documentado solo para 1K."
+  },
+  "The Python example later on this page stays pinned to": {
+    "ar": "يبقى مثال Python لاحقاً في هذه الصفحة مثبتاً على",
+    "es": "El ejemplo de Python más adelante en esta página permanece fijado a"
+  },
+  ", which is still a documented token. For a new project, Google's model list recommends Nano Banana 2.1,": {
+    "ar": "، وهو ما يزال رمزاً موثّقاً. ولمشروع جديد، توصي قائمة نماذج Google بـ Nano Banana 2.1،",
+    "es": ", que sigue siendo un token documentado. Para un proyecto nuevo, la lista de modelos de Google recomienda Nano Banana 2.1,"
+  },
+  "Native 4K is not one pixel size": {
+    "ar": "دقة 4K الأصلية ليست مقاساً واحداً بالبكسل",
+    "es": "El 4K nativo no es un solo tamaño en píxeles"
+  },
+  "On the Nano Banana 2.1 table in those docs, the 1:1 row is 1024×1024 at 1K, 2048×2048 at 2K, and 4096×4096 at 4K. The same \"4K\" label on the 16:9 row is 5504×3072, not 4096×4096. So 4K is an": {
+    "ar": "في جدول Nano Banana 2.1 ضمن تلك الوثائق، صف 1:1 هو 1024×1024 عند 1K، و2048×2048 عند 2K، و4096×4096 عند 4K. وتسمية \"4K\" نفسها في صف 16:9 هي 5504×3072، لا 4096×4096. إذن 4K هو رمز",
+    "es": "En la tabla de Nano Banana 2.1 de esa documentación, la fila 1:1 es 1024×1024 en 1K, 2048×2048 en 2K y 4096×4096 en 4K. La misma etiqueta \"4K\" en la fila 16:9 es 5504×3072, no 4096×4096. Así que 4K es un token"
+  },
+  "token whose pixel dimensions depend on aspect ratio. The docs list the other ratios; this note does not restate every cell.": {
+    "ar": "تعتمد أبعاد البكسل فيه على نسبة الأبعاد. وتسرد الوثائق النسب الأخرى؛ وهذه الملاحظة لا تعيد كل خلية.",
+    "es": "cuyas dimensiones en píxeles dependen de la relación de aspecto. La documentación enumera las demás relaciones; esta nota no repite cada celda."
+  },
+  "That API size is also different from a local model's native resolution. The quickstart describes HiDream-O1-Image as an 8B model with native 2048px generation. That sentence is about an open-weight checkpoint, not about Gemini's 4K token, and it is not a quality comparison.": {
+    "ar": "وحجم API هذا يختلف أيضاً عن الدقة الأصلية لنموذج محلي. وتصف البداية السريعة HiDream-O1-Image بأنه نموذج 8B بتوليد أصلي بدقة 2048px. وتلك الجملة عن نقطة تحقق مفتوحة الأوزان، لا عن رمز 4K في Gemini، وليست مقارنة جودة.",
+    "es": "Ese tamaño de API también es distinto de la resolución nativa de un modelo local. El inicio rápido describe HiDream-O1-Image como un modelo de 8B con generación nativa a 2048px. Esa frase trata de un punto de control de pesos abiertos, no del token 4K de Gemini, y no es una comparación de calidad."
+  },
+  "Defaults and when they kick in": {
+    "ar": "الافتراضيات ومتى تبدأ",
+    "es": "Valores predeterminados y cuándo entran en juego"
+  },
+  "Google's docs state that the output size \"automatically matches the size of the input image, or is generated as 1:1 squares.\" That has two practical consequences:": {
+    "ar": "تنص وثائق Google على أن حجم الإخراج \"يطابق تلقائياً حجم صورة الإدخال، أو يُولَّد كمربعات 1:1.\" ولهذا نتيجتان عمليتان:",
+    "es": "La documentación de Google afirma que el tamaño de salida \"coincide automáticamente con el tamaño de la imagen de entrada, o se genera como cuadrados 1:1.\" Eso tiene dos consecuencias prácticas:"
+  },
+  "If you send an edit request with a reference image and you do not pass": {
+    "ar": "إذا أرسلت طلب تحرير مع صورة مرجعية ولم تمرّر",
+    "es": "Si envías una petición de edición con una imagen de referencia y no pasas"
+  },
+  ", the output inherits the reference's resolution and aspect ratio.": {
+    "ar": "، يرث الإخراج دقة المرجع ونسبة أبعاده.",
+    "es": ", la salida hereda la resolución y la relación de aspecto de la referencia."
+  },
+  "If you send a text-to-image request with no image input and no": {
+    "ar": "إذا أرسلت طلب نص إلى صورة بلا إدخال صورة وبلا",
+    "es": "Si envías una petición de texto a imagen sin imagen de entrada y sin"
+  },
+  ", you get a 1:1 image whose resolution is decided by the model.": {
+    "ar": "، تحصل على صورة 1:1 يقرّر النموذج دقتها.",
+    "es": ", obtienes una imagen 1:1 cuya resolución la decide el modelo."
+  },
+  "For predictable, repeatable results, for example a banner asset or a product card, set both": {
+    "ar": "ولنتائج يمكن توقعها وتكرارها، مثل أصل لافتة أو بطاقة منتج، اضبط الاثنين",
+    "es": "Para resultados predecibles y repetibles, por ejemplo un recurso de banner o una ficha de producto, fija ambos"
+  },
+  "explicitly on every call.": {
+    "ar": "صراحةً في كل استدعاء.",
+    "es": "de forma explícita en cada llamada."
+  },
+  "Step-by-step Python example": {
+    "ar": "مثال Python خطوة بخطوة",
+    "es": "Ejemplo de Python paso a paso"
+  },
+  "The following": {
+    "ar": "والمثال التالي لـ",
+    "es": "El ejemplo siguiente de la"
+  },
+  "example mirrors the official \"update an infographic\" pattern, condensed to focus on the resolution and aspect ratio fields. It assumes you have the": {
+    "ar": "يعكس نمط \"تحديث رسم معلوماتي\" الرسمي، مكثّفاً للتركيز على حقلي الدقة ونسبة الأبعاد. ويفترض أن الحزمة",
+    "es": "reproduce el patrón oficial de \"actualizar una infografía\", condensado para centrarse en los campos de resolución y relación de aspecto. Supone que tienes el paquete"
+  },
+  "package installed and a": {
+    "ar": "مثبّتة وأن",
+    "es": "instalado y una"
+  },
+  "available as an environment variable; for a fresh setup, see the": {
+    "ar": "متاحة كمتغير بيئة؛ ولإعداد جديد، انظر",
+    "es": "disponible como variable de entorno; para una configuración nueva, consulta"
+  },
+  "Nano Banana quickstart": {
+    "ar": "البداية السريعة لـ Nano Banana",
+    "es": "el inicio rápido de Nano Banana"
+  },
+  "and the": {
+    "ar": "و",
+    "es": "y"
+  },
+  "how-to-run-locally guide": {
+    "ar": "دليل التشغيل المحلي",
+    "es": "la guía de ejecución en local"
+  },
+  "for context on cloud API versus local open-weight models.": {
+    "ar": "للسياق حول API السحابية مقابل النماذج المحلية مفتوحة الأوزان.",
+    "es": "para el contexto sobre la API en la nube frente a los modelos locales de pesos abiertos."
+  },
+  "The bytes returned in": {
+    "ar": "البايتات المعادة في",
+    "es": "Los bytes devueltos en"
+  },
+  "are base64-encoded; the helper above decodes and writes them to disk. Confirm the exact field names and supported tokens against the live reference at": {
+    "ar": "مرمّزة بصيغة base64؛ والمساعد أعلاه يفك ترميزها ويكتبها على القرص. وأكّد أسماء الحقول الدقيقة والرموز المدعومة مقابل المرجع الحي على",
+    "es": "están codificados en base64; el auxiliar de arriba los descodifica y los escribe en disco. Confirma los nombres exactos de los campos y los tokens admitidos frente a la referencia en vivo en"
+  },
+  "before shipping, since model field names can shift between releases.": {
+    "ar": "قبل الشحن، لأن أسماء حقول النموذج قد تتغيّر بين الإصدارات.",
+    "es": "antes de publicar, porque los nombres de campo del modelo pueden cambiar entre versiones."
+  },
+  "Editing across turns": {
+    "ar": "التحرير عبر الجولات",
+    "es": "Edición a lo largo de los turnos"
+  },
+  "For multi-turn edits, pass": {
+    "ar": "للتعديلات متعددة الجولات، مرّر",
+    "es": "Para ediciones de varios turnos, pasa"
+  },
+  "instead of re-uploading the image, as shown in the official infographic-to-Spanish example. You can still set": {
+    "ar": "بدل إعادة رفع الصورة، كما في المثال الرسمي لتحويل الرسم المعلوماتي إلى الإسبانية. وما زال يمكنك ضبط",
+    "es": "en lugar de volver a subir la imagen, como se muestra en el ejemplo oficial de infografía a español. Aun así puedes fijar"
+  },
+  "on the follow-up call, which is how the official docs convert an English infographic to a 16:9, 2K Spanish version without re-prompting the layout. If a turn returns a ratio or size you did not expect, note that the documentation states that without": {
+    "ar": "في الاستدعاء اللاحق، وهكذا تحوّل الوثائق الرسمية رسماً معلوماتياً إنجليزياً إلى نسخة إسبانية 16:9 و2K دون إعادة طلب التخطيط. وإذا أعادت جولة نسبة أو حجماً لم تتوقعه، فلاحظ أن الوثائق تنص على أنه من دون",
+    "es": "en la llamada de seguimiento, que es como la documentación oficial convierte una infografía en inglés a una versión en español 16:9 y 2K sin volver a indicar el diseño. Si un turno devuelve una relación o un tamaño que no esperabas, ten en cuenta que la documentación afirma que, sin"
+  },
+  ", the output size automatically matches the input image size or defaults to 1:1 squares; it does not state that it inherits the previous turn's shape in a multi-turn edit. To ensure the desired output, explicitly set": {
+    "ar": "، يطابق حجم الإخراج تلقائياً حجم صورة الإدخال أو يعود إلى مربعات 1:1؛ ولا تنص على أنه يرث شكل الجولة السابقة في تحرير متعدد الجولات. ولضمان الإخراج المطلوب، اضبط صراحةً",
+    "es": ", el tamaño de salida coincide automáticamente con el tamaño de la imagen de entrada o vuelve a cuadrados 1:1; no afirma que herede la forma del turno anterior en una edición de varios turnos. Para asegurar la salida deseada, fija explícitamente"
+  },
+  "on each call.": {
+    "ar": "في كل استدعاء.",
+    "es": "en cada llamada."
+  },
+  "Quick checklist before you ship": {
+    "ar": "قائمة تحقق سريعة قبل الشحن",
+    "es": "Lista rápida antes de publicar"
+  },
+  "Confirm the model name in the model reference at": {
+    "ar": "أكّد اسم النموذج في مرجع النموذج على",
+    "es": "Confirma el nombre del modelo en la referencia de modelos en"
+  },
+  ". The example below stays on": {
+    "ar": ". ويبقى المثال أدناه على",
+    "es": ". El ejemplo de abajo se mantiene en"
+  },
+  ". Google's image docs recommend": {
+    "ar": ". وتوصي وثائق الصور لدى Google بـ",
+    "es": ". La documentación de imágenes de Google recomienda"
+  },
+  "for new projects.": {
+    "ar": "للمشاريع الجديدة.",
+    "es": "para proyectos nuevos."
+  },
+  "Always pass": {
+    "ar": "مرّر دائماً",
+    "es": "Pasa siempre"
+  },
+  "for asset-style output rather than relying on defaults.": {
+    "ar": "لإخراج بأسلوب الأصول بدل الاعتماد على الافتراضيات.",
+    "es": "para una salida de tipo recurso, en lugar de depender de los valores predeterminados."
+  },
+  "Set": {
+    "ar": "اضبط",
+    "es": "Fija"
+  },
+  "on": {
+    "ar": "على",
+    "es": "en"
+  },
+  "when you do not want a text reply, or use an array form for text-plus-image.": {
+    "ar": "عندما لا تريد رداً نصياً، أو استخدم صيغة مصفوفة للنص مع الصورة.",
+    "es": "cuando no quieras una respuesta de texto, o usa una forma de array para texto más imagen."
+  },
+  "Remember that every generated image carries a SynthID watermark, per the image-generation documentation.": {
+    "ar": "تذكّر أن كل صورة مولَّدة تحمل علامة SynthID المائية، بحسب وثائق توليد الصور.",
+    "es": "Recuerda que cada imagen generada lleva una marca de agua SynthID, según la documentación de generación de imágenes."
+  },
+  "If something looks off, the": {
+    "ar": "إذا بدا شيء غير سليم، فإن",
+    "es": "Si algo no cuadra, las"
+  },
+  "Nano Banana FAQ": {
+    "ar": "أسئلة Nano Banana الشائعة",
+    "es": "preguntas frecuentes de Nano Banana"
+  },
+  "covers environment variable setup and common request shape mistakes.": {
+    "ar": "تغطي إعداد متغيرات البيئة وأخطاء شكل الطلب الشائعة.",
+    "es": "cubren la configuración de variables de entorno y los errores habituales de forma de la petición."
+  },
+  "https://ai.google.dev/gemini-api/docs/image-generation": {
+    "ar": "https://ai.google.dev/gemini-api/docs/image-generation",
+    "es": "https://ai.google.dev/gemini-api/docs/image-generation"
+  },
+  "https://ai.google.dev/gemini-api/docs/models": {
+    "ar": "https://ai.google.dev/gemini-api/docs/models",
+    "es": "https://ai.google.dev/gemini-api/docs/models"
+  },
+  "How Gemini image_size tokens map to pixels. Nano Banana 2.1 documents 1K, 2K, and 4K, and 4K is not one fixed pixel size.": {
+    "ar": "كيف تُقابل رموز image_size في Gemini البكسل. يوثّق Nano Banana 2.1 أحجام 1K و2K و4K، و4K ليس مقاساً واحداً ثابتاً بالبكسل.",
+    "es": "Cómo se corresponden los tokens image_size de Gemini con los píxeles. Nano Banana 2.1 documenta 1K, 2K y 4K, y 4K no es un único tamaño fijo en píxeles."
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

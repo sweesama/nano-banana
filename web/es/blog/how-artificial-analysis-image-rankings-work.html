@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cómo funciona una comparativa de modelos de imagen con IA: Elo y confianza | Nano Banana</title>
+  <meta name="description" content="Aprende cómo los rankings de imagen de Artificial Analysis usan votos ciegos por pares, puntuaciones Elo, intervalos del 95% y datos de API para comparar modelos de texto a imagen.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/blog/how-artificial-analysis-image-rankings-work.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/how-artificial-analysis-image-rankings-work.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/how-artificial-analysis-image-rankings-work.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/how-artificial-analysis-image-rankings-work.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/how-artificial-analysis-image-rankings-work.html">
+  <!-- PAGE-METADATA:START -->
+<meta property="og:title" content="Cómo funciona una comparativa de modelos de imagen con IA: Elo y confianza | Nano Banana">
+<meta property="og:description" content="Aprende cómo los rankings de imagen de Artificial Analysis usan votos ciegos por pares, puntuaciones Elo, intervalos del 95% y datos de API para comparar modelos de texto a imagen.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/how-artificial-analysis-image-rankings-work.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cómo funciona una comparativa de modelos de imagen con IA: Elo y confianza | Nano Banana">
+<meta name="twitter:description" content="Aprende cómo los rankings de imagen de Artificial Analysis usan votos ciegos por pares, puntuaciones Elo, intervalos del 95% y datos de API para comparar modelos de texto a imagen.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"Cómo funciona una comparativa de modelos de imagen con IA: Elo y confianza","description":"Aprende cómo los rankings de imagen de Artificial Analysis usan votos ciegos por pares, puntuaciones Elo, intervalos del 95% y datos de API para comparar modelos de texto a imagen.","datePublished":"2026-11-04","dateModified":"2026-11-04","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/how-artificial-analysis-image-rankings-work.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"Cómo funciona una comparativa de modelos de imagen con IA: Elo y confianza","item":"https://www.nano-banana.live/es/blog/how-artificial-analysis-image-rankings-work.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="../guides/quickstart.html">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../blog.html" class="active">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/how-artificial-analysis-image-rankings-work.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/how-artificial-analysis-image-rankings-work.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="how-artificial-analysis-image-rankings-work.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">Cómo funciona una comparativa de modelos de imagen con IA: Elo y confianza</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">← Volver al blog</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Comparativas • 4 nov 2026</div>
+        <h1>Cómo funciona una comparativa de modelos de imagen con IA: Elo y confianza</h1>
+        <p class="lead" style="margin:20px auto;">Aprende cómo los rankings de imagen de Artificial Analysis usan votos ciegos por pares, puntuaciones Elo, intervalos del 95% y datos de API para comparar modelos de texto a imagen.</p>
+      </header>
+      <div class="article-content">
+        <p>Artificial Analysis ordena los modelos de texto a imagen por Elo, una puntuación de preferencia derivada de votos humanos ciegos por pares. Quienes votan comparan dos imágenes generadas con la misma indicación sin saber qué modelo produjo cada imagen; un Elo más alto indica que un modelo fue preferido con más frecuencia. Ese es el núcleo de la <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">tabla de clasificación de imágenes de Artificial Analysis</a>. Entender el método es más útil que memorizar un orden en vivo, porque la lista, las puntuaciones y los intervalos pueden cambiar.</p>
+
+<h2>Qué mide realmente la tabla de clasificación</h2>
+<p>La página identifica la tabla como AA-Image-T2I v2.1 y dice que ordena los modelos según la generación de una imagen a partir de una indicación de texto. Sus rankings usan comparaciones ciegas juzgadas por evaluadores privados validados. La tabla se limita a la generación de texto a imagen y no a la edición de imágenes.</p>
+<p>Elo es una medida de preferencia relativa dentro de la comparativa. Describe lo que los evaluadores prefirieron en las indicaciones probadas; no garantiza un resultado concreto con una indicación distinta. Si tu trabajo depende de un texto preciso o de conservar la identidad, usa el ranking general como filtro inicial y prueba los candidatos con tus propias entradas.</p>
+<p>La página ofrece las vistas General y Pesos abiertos, junto con controles para ocultar vistas previas de investigación y modelos derivados. Esos controles cambian las entradas que ves, así que aplica los mismos ajustes a cada candidato de una comparación.</p>
+
+<h2>Cómo leer la puntuación Elo y su intervalo de confianza</h2>
+<p>Cada fila de la tabla empareja Elo con un margen, un intervalo del 95% y un recuento de comparaciones. El intervalo da contexto a la incertidumbre alrededor de la puntuación puntual, y un puesto puede mostrarse como un rango cuando su posición no es precisa.</p>
+<p>Usa los intervalos como una comprobación conservadora de separación. Si dos intervalos del 95% se solapan, trata el orden como no concluyente en lugar de declarar un ganador. Un rango de puesto amplio también señala incertidumbre de posición. El solapamiento de intervalos es una ayuda de lectura, no una prueba formal de significación estadística.</p>
+<ul>
+  <li><strong>Compara los intervalos, no solo las puntuaciones puntuales.</strong> Un Elo más alto no establece por sí solo una diferencia decisiva.</li>
+  <li><strong>Revisa el recuento de comparaciones.</strong> Tómalo como contexto junto al intervalo; la página no fija un umbral para una muestra significativa.</li>
+  <li><strong>Anota la versión de la tabla.</strong> Los valores de una tabla en vivo y versionada pueden variar, así que anota la versión y la fecha usadas en cualquier comparación.</li>
+  <li><strong>Mantén los filtros coherentes.</strong> No mezcles vistas filtradas y sin filtrar sin identificar claramente la diferencia.</li>
+</ul>
+<p>Para evitar presentar información desactualizada, este artículo no reproduce los valores actuales de la tabla. Consulta en vivo la <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">tabla de clasificación de texto a imagen</a> para ver las entradas, puntuaciones, intervalos, recuentos de comparaciones y filtros actuales.</p>
+
+<h3>Por qué se usa el voto ciego por pares</h3>
+<p>La metodología es explícitamente por pares: quienes votan ven dos imágenes generadas con la misma indicación y no saben qué modelo creó cada una. Esos resultados se agregan en una puntuación Elo, y el recuento de comparaciones y el intervalo del 95% se publican junto a la puntuación. El resultado debe leerse como preferencia comparativa dentro del grupo de evaluadores de la comparativa y del conjunto de indicaciones probadas, no como una garantía para cada indicación.</p>
+
+<h2>El precio de la API del creador es un eje aparte</h2>
+<p>La tabla incluye una columna de precio de API. Su nota define esa cifra como el coste de generar 1,000 imágenes en la API del creador del modelo a 1024x1024 con la configuración predeterminada del modelo. Usa la cifra solo dentro de ese alcance; no es una cotización para otro proveedor ni para una configuración no predeterminada. Consulta la nota de precios de la tabla junto a sus <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">listados actuales de modelos</a>.</p>
+<p>Para una comparación de calidad frente a presupuesto, lee juntos Elo y la cifra de precio de la API del creador. Un modelo con una puntuación algo menor pero un precio listado mucho más bajo puede encajar mejor en algunas restricciones, y un modelo de mayor puntuación puede convenir a otras. Esto es un marco de comparación y no una recomendación, y los valores mostrados pueden cambiar.</p>
+
+<h2>Obtener los datos por la API</h2>
+<p>Artificial Analysis publica una Data API con un punto de conexión documentado de texto a imagen. La <a href="https://artificialanalysis.ai/data-api/docs" target="_blank" rel="noopener">documentación de la Data API</a> indica la ruta como <code>/media/text-to-image/models/free</code> y afirma que el acceso al punto de conexión depende de la suscripción. Consulta la sección Tiers de la documentación para las reglas actuales de acceso a la ruta.</p>
+<p>El fragmento de documentación suministrado no muestra un esquema de respuesta completo para esta ruta, así que los nombres exactos de los campos de Elo, los intervalos y el precio no se confirman aquí. Obtén el punto de conexión e inspecciona la respuesta, o usa la especificación OpenAPI enlazada desde la documentación; no adivines los nombres de los campos.</p>
+<p>La documentación dice que las respuestas comparten un sobre que contiene <code>tier</code>, paginación en las listas, y <code>data</code>. Las solicitudes se autentican con <code>x-api-key</code> como cabecera. Las claves pertenecen a organizaciones, regenerar una clave revoca la anterior de inmediato, y la documentación aconseja mantener las claves en el servidor y fuera del control del código fuente.</p>
+<p>Para la atribución, la <a href="https://artificialanalysis.ai/data-api/docs" target="_blank" rel="noopener">documentación de la API</a> exige que se acredite a Artificial Analysis cuando se muestran o comparten datos de la API; una firma visible o un enlace en el pie se describen como suficientes. Incluye ese crédito si publicas una tabla de comparación construida desde la API.</p>
+<p>Las convenciones de datos de la API indican que los nulos significan no medido o no aplicable y nunca significan cero. Filtra las puntuaciones nulas de una comparación en lugar de tratarlas como el resultado más bajo. Los nombres de campo usan <code>snake_case</code>, y los campos obsoletos quedan obsoletos en lugar de renombrarse. Al guardar las respuestas, sigue el esquema OpenAPI actual en lugar de suponer que un campo de reemplazo tiene un nombre nuevo.</p>
+
+<h2>Un flujo práctico para comparar modelos</h2>
+<ol>
+  <li>Abre la <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">tabla de clasificación de imágenes de Artificial Analysis</a> y selecciona la categoría y los filtros que coincidan con tu caso de uso.</li>
+  <li>Anota el Elo de cada candidato, el intervalo del 95%, el rango de puesto y el recuento de comparaciones en lugar de fiarte solo del puesto.</li>
+  <li>Trata los intervalos solapados como no concluyentes, no como prueba de que los modelos son equivalentes.</li>
+  <li>Revisa la nota de precio de la API del creador junto a la puntuación de preferencia.</li>
+  <li>Prueba los candidatos restantes con tus propias indicaciones, porque la comparativa refleja preferencias en su conjunto de indicaciones probadas.</li>
+</ol>
+<p>La lectura relacionada incluye la <a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">guía de inicio rápido</a> y la <a href="https://www.nano-banana.live/es/benchmarks/" target="_blank" rel="noopener">sección de comparativas</a>. Un resultado de la tabla debe seguir siendo un dato para elegir el modelo, no un sustituto de probar tus propias cargas de trabajo.</p>
+
+<h2>Límites que conviene tener presentes</h2>
+<p>La tabla suministrada mide la preferencia en las indicaciones probadas. No establece la corrección, el seguimiento de instrucciones complejas, el renderizado de texto, la conservación de la identidad, la latencia ni el rendimiento; evalúa esas cuestiones por separado.</p>
+<p>El grupo de evaluadores se describe como validado y privado, pero el material suministrado no indica su tamaño ni su composición. Mantén explícita esa limitación y trata Elo como el resultado de preferencia comparativa de la comparativa, no como una garantía para un caso de uso concreto.</p>
+<p>Como la página está en vivo y versionada, cualquier comparación publicada debe registrar su fecha, la versión de la tabla, los filtros y el enlace de la fuente. No debe suponerse que los valores de instantáneas distintas son intercambiables.</p>
+        <h2>Fuentes</h2>
+        <ul><li><a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">https://artificialanalysis.ai/image/leaderboard/text-to-image</a></li><li><a href="https://artificialanalysis.ai/data-api/docs" target="_blank" rel="noopener">https://artificialanalysis.ai/data-api/docs</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

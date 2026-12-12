@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>¿Cuánta VRAM necesita un modelo local de imágenes? HunyuanImage, Qwen | Nano Banana</title>
+  <meta name="description" content="Guía práctica de VRAM para modelos locales de imágenes: qué exigen de verdad los pesos abiertos de HunyuanImage 3.0, Qwen-Image-Edit-2511 y la clase FLUX, y por qué varían las cifras.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/blog/local-ai-image-model-vram-requirements.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/local-ai-image-model-vram-requirements.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/local-ai-image-model-vram-requirements.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/local-ai-image-model-vram-requirements.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/local-ai-image-model-vram-requirements.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="¿Cuánta VRAM necesita un modelo local de imágenes? HunyuanImage, Qwen | Nano Banana">
+<meta property="og:description" content="Guía práctica de VRAM para modelos locales de imágenes: qué exigen de verdad los pesos abiertos de HunyuanImage 3.0, Qwen-Image-Edit-2511 y la clase FLUX, y por qué varían las cifras.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/local-ai-image-model-vram-requirements.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="¿Cuánta VRAM necesita un modelo local de imágenes? HunyuanImage, Qwen | Nano Banana">
+<meta name="twitter:description" content="Guía práctica de VRAM para modelos locales de imágenes: qué exigen de verdad los pesos abiertos de HunyuanImage 3.0, Qwen-Image-Edit-2511 y la clase FLUX, y por qué varían las cifras.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"¿Cuánta VRAM necesita un modelo local de imágenes? HunyuanImage, Qwen","description":"Guía práctica de VRAM para modelos locales de imágenes: qué exigen de verdad los pesos abiertos de HunyuanImage 3.0, Qwen-Image-Edit-2511 y la clase FLUX, y por qué varían las cifras.","datePublished":"2026-09-16","dateModified":"2026-09-16","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/local-ai-image-model-vram-requirements.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"¿Cuánta VRAM necesita un modelo local de imágenes? HunyuanImage, Qwen","item":"https://www.nano-banana.live/es/blog/local-ai-image-model-vram-requirements.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="../guides/quickstart.html">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../blog.html" class="active">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/local-ai-image-model-vram-requirements.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/local-ai-image-model-vram-requirements.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="local-ai-image-model-vram-requirements.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">¿Cuánta VRAM necesita un modelo local de imágenes? HunyuanImage, Qwen</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">← Volver al blog</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Modelos locales • 16 de septiembre de 2026</div>
+        <h1>¿Cuánta VRAM necesita un modelo local de imágenes? HunyuanImage, Qwen</h1>
+        <p class="lead" style="margin:20px auto;">Guía práctica de VRAM para modelos locales de imágenes: qué exigen de verdad los pesos abiertos de HunyuanImage 3.0, Qwen-Image-Edit-2511 y la clase FLUX, y por qué varían las cifras.</p>
+      </header>
+      <div class="article-content">
+        <p>No hay una sola cifra de VRAM para un modelo local de imágenes. La respuesta honesta es que los requisitos de VRAM los fijan el número de parámetros, la precisión numérica, los núcleos de atención y de MoE que actives, y si descargas los pesos a la RAM del sistema. Un checkpoint pequeño de clase SDXL puede caber en una tarjeta de 8GB, mientras que el propio repositorio de Tencent recomienda al menos 3 × 80GB de VRAM para la base de HunyuanImage 3.0 y al menos 8 × 80GB para los checkpoints Instruct y Distil. Esos dos hechos describen la misma categoría de software, por eso conviene planificar desde la ficha del modelo y no desde un nombre de producto.</p>
+
+<p>Este artículo recorre las cifras concretas que sí están publicadas, explica por qué difieren tanto y luego da rutas de instalación para los dos modelos por los que más gente pregunta: <strong>HunyuanImage en local</strong> para el despliegue y <strong>Qwen Image en local</strong> para la edición. Si quieres primero la versión breve, el <a href="https://www.nano-banana.live/es/blog/hardware-requirements.html" target="_blank" rel="noopener">desglose de requisitos de hardware</a> cubre lo mismo en forma de tabla.</p>
+
+<h2>Empieza por las cifras publicadas, no por suposiciones</h2>
+
+<p>El error más habitual es suponer que todo modelo de imagen con pesos abiertos cabe en una GPU de juegos. La <a href="https://www.nano-banana.live/es/blog/hardware-requirements.html" target="_blank" rel="noopener">guía de hardware de Nano Banana</a> separa tres situaciones que a menudo se confunden:</p>
+
+<ul>
+  <li><strong>Clientes en la nube</strong> como Nano Banana 2 envían texto e imágenes a una API remota. No hace falta una GPU; bastan una CPU moderna y unos 4GB de RAM, y el almacenamiento ronda los 100MB para las bibliotecas de Python.</li>
+  <li><strong>Modelos cerrados solo en la nube</strong> como GPT Image 2 no tienen pesos públicos, así que la inferencia local no es una opción.</li>
+  <li><strong>Modelos de pesos abiertos</strong> incluyen pesos que descargas y ejecutas tú, y sus requisitos de hardware difieren en órdenes de magnitud de un proyecto a otro.</li>
+</ul>
+
+<p>Esa tercera categoría es donde de verdad importa planificar la VRAM. Un cliente de API en la nube no vuelve local ni sin conexión a un modelo alojado, y una descarga de pesos abiertos no se vuelve barata solo porque un producto de aspecto parecido funcione en el navegador.</p>
+
+<h3>Requisitos mínimos para un montaje local básico</h3>
+
+<p>Para la generación de clase SDXL y el inpainting básico, el mínimo publicado en la misma guía es una NVIDIA RTX 3060 con 8GB de VRAM y 16GB de RAM del sistema. Tómalo como el suelo de la generación local de entrada, no como objetivo para modelos multimodales grandes.</p>
+
+<h3>Ejemplos de modelos grandes y sus recomendaciones oficiales</h3>
+
+<p>Dos modelos actuales de pesos abiertos muestran lo amplio que es el rango:</p>
+
+<ul>
+  <li><strong>Qwen-Image-Edit-2511</strong> figura en su ficha como un modelo de 20B parámetros en BF16. La ficha no publica una cifra mínima universal de VRAM, así que lo correcto es usar el ejemplo oficial de Diffusers y medir tu propia configuración con la optimización que elijas.</li>
+  <li><strong>HunyuanImage 3.0</strong> es un modelo MoE grande. El repositorio oficial recomienda al menos 3 × 80GB de VRAM para el checkpoint base de texto a imagen y al menos 8 × 80GB para los checkpoints Instruct y Distil.</li>
+</ul>
+
+<p>Un detalle que conviene repetir porque sorprende: la destilación reduce los pasos de muestreo, no la recomendación de VRAM publicada. El checkpoint Distil se recomienda para un muestreo de 8 pasos, pero la tabla de modelos de Tencent sigue indicando la misma orientación de 8 × 80GB. Las cuantizaciones de la comunidad pueden cambiar el requisito práctico, pero hay que evaluarlas como artefactos aparte y no presentarlas como especificaciones oficiales.</p>
+
+<h2>Por qué la misma categoría tiene requisitos tan distintos</h2>
+
+<p>Tres factores explican casi toda la variación.</p>
+
+<h3>1. Número de parámetros y precisión</h3>
+
+<p>Los pesos dominan la memoria. Un modelo de 20B en BF16 almacena unos 40GB de parámetros antes de sumar activaciones, búferes de atención y el codificador de texto. Por eso la ficha de Qwen te señala el pipeline de Diffusers y te pide medir, en lugar de citar una sola cifra. HunyuanImage 3.0 es aún mayor, y su repositorio describe un modelo con 13 mil millones de parámetros activados por token dentro de un total MoE mucho más grande, lo que encaja con la recomendación de varias GPU.</p>
+
+<h3>2. Núcleos de atención y de MoE</h3>
+
+<p>HunyuanImage 3.0 expone <code>--attn-impl</code> y <code>--moe-impl</code> como indicadores. La implementación de atención documentada es <code>sdpa</code>, y la implementación de MoE es o bien <code>eager</code> o <code>flashinfer</code>. Instalar FlashInfer se describe como habilitar una inferencia hasta 3 veces más rápida, con un coste único de compilación de núcleos de unos 10 minutos en la primera ejecución. La velocidad y el comportamiento de la memoria dependen de qué núcleos actives, así que dos máquinas con GPU idénticas pueden informar de un pico de uso distinto.</p>
+
+<h3>3. Descarga y cuantización</h3>
+
+<p>La descarga mueve los pesos a la RAM del sistema y los envía a la GPU cuando hace falta. La guía de inicio rápido señala una referencia oficial de descarga para GLM-Image Knowledge 9B de unos 23GB de memoria de GPU con descarga a la CPU, a menor velocidad. Es una ilustración útil del intercambio: puedes bajar la VRAM por debajo del tamaño ingenuo de los pesos, pero pagas en latencia y necesitas RAM de sistema suficiente para el resto.</p>
+
+<blockquote>Regla práctica: encuentra la ficha del modelo, lee la recomendación oficial y luego decide si compras hardware, alquilas una instancia de varias GPU o eliges un modelo más pequeño.</blockquote>
+
+<h2>Instalar HunyuanImage 3.0 en local</h2>
+
+<p>El <a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">repositorio de HunyuanImage 3.0</a> documenta Python 3.12+ y CUDA 12.8 como entorno probado. La secuencia de preparación es explícita:</p>
+
+<pre><code># 1. Install PyTorch (CUDA 12.8 build)
+pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+
+# 2. Install tencentcloud-sdk for Prompt Enhancement (base model only)
+pip install -i https://mirrors.tencent.com/pypi/simple/ --upgrade tencentcloud-sdk-python
+
+# 3. Install remaining dependencies
+pip install -r requirements.txt
+
+# Optional: FlashInfer for optimized MoE inference (v0.5.0 tested)
+pip install flashinfer-python==0.5.0</code></pre>
+
+<p>El repositorio advierte que la versión de CUDA que usa PyTorch debe coincidir con la versión de CUDA del sistema, porque FlashInfer compila núcleos en tiempo de ejecución contra ella. Se recomienda GCC 9 o más reciente para compilar FlashAttention y FlashInfer.</p>
+
+<p>Después clona y descarga los pesos:</p>
+
+<pre><code>git clone https://github.com/Tencent-Hunyuan/HunyuanImage-3.0.git
+cd HunyuanImage-3.0/
+hf download tencent/HunyuanImage-3.0-Instruct --local-dir ./HunyuanImage-3-Instruct
+export MODEL_PATH="./HunyuanImage-3-Instruct"
+bash run_demo_instruct.sh</code></pre>
+
+<p>La ruta de Transformers que muestran el repositorio y la <a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">guía rápida de instalación local</a> se ve así:</p>
+
+<pre><code>from transformers import AutoModelForCausalLM
+
+model_id = "./HunyuanImage-3-Instruct"
+kwargs = dict(
+    attn_implementation="sdpa",
+    trust_remote_code=True,
+    torch_dtype="auto",
+    device_map="auto",
+    moe_impl="eager",  # use "flashinfer" if installed
+    moe_drop_tokens=True,
+)
+model = AutoModelForCausalLM.from_pretrained(model_id, **kwargs)
+model.load_tokenizer(model_id)
+
+prompt = "A futuristic city at sunset with flying vehicles"
+cot_text, samples = model.generate_image(
+    prompt=prompt,
+    seed=42,
+    image_size="1024x1024",
+    use_system_prompt="en_unified",
+    bot_task="think_recaption",
+    diff_infer_steps=50,
+    verbose=2,
+)
+samples[0].save("output.png")</code></pre>
+
+<p>Los argumentos de línea de comandos documentados incluyen <code>--diff-infer-steps</code> (se recomiendan 50), <code>--image-size</code> (acepta <code>auto</code> o valores como <code>1280x768</code> o <code>16:9</code>), <code>--use-system-prompt</code> (las opciones incluyen <code>None</code>, <code>dynamic</code>, <code>en_vanilla</code>, <code>en_recaption</code>, <code>en_think_recaption</code>, <code>en_unified</code>, y <code>custom</code>), y <code>--bot-task</code> (<code>image</code>, <code>auto</code>, <code>recaption</code>, o <code>think_recaption</code>). El checkpoint Distil se recomienda con 8 pasos de muestreo.</p>
+
+<p>La licencia importa aquí: HunyuanImage 3.0 usa la Tencent Hunyuan Community License, y el repositorio pide revisar los términos y las restricciones vigentes antes de un despliegue comercial.</p>
+
+<h2>Instalar Qwen-Image-Edit-2511 en local</h2>
+
+<p>El <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">Ficha del modelo Qwen-Image-Edit-2511</a> indica el modelo con 20B parámetros en BF16 bajo Apache 2.0, y ofrece un pipeline oficial de Diffusers. La ficha indica instalar la versión más reciente de Diffusers desde el código fuente:</p>
+
+<pre><code>pip install git+https://github.com/huggingface/diffusers</code></pre>
+
+<p>El patrón de uso documentado emplea <code>QwenImageEditPlusPipeline</code>:</p>
+
+<pre><code>import os
+import torch
+from PIL import Image
+from diffusers import QwenImageEditPlusPipeline
+
+pipeline = QwenImageEditPlusPipeline.from_pretrained(
+    "Qwen/Qwen-Image-Edit-2511",
+    torch_dtype=torch.bfloat16,
+)
+print("pipeline loaded")
+pipeline.to("cuda")
+pipeline.set_progress_bar_config(disable=None)
+
+image1 = Image.open("input1.png")
+image2 = Image.open("input2.png")
+prompt = "The magician bear is on the left, the alchemist bear is on the right, facing each other in the central park square."
+
+inputs = {
+    "image": [image1, image2],
+    "prompt": prompt,
+    "generator": torch.manual_seed(0),
+    "true_cfg_scale": 4.0,
+    "negative_prompt": " ",
+    "num_inference_steps": 40,
+    "guidance_scale": 1.0,
+    "num_images_per_prompt": 1,
+}
+
+with torch.inference_mode():
+    output = pipeline(**inputs)
+
+output_image = output.images[0]
+output_image.save("output_image_edit_2511.png")
+print("image saved at", os.path.abspath("output_image_edit_2511.png"))</code></pre>
+
+<p>Observa lo que la ficha <em>no</em> dice. No hay una cifra mínima única de VRAM publicada para este modelo. La ficha también muestra uno más simple, <code>DiffusionPipeline</code> ejemplo con <code>device_map="cuda"</code>, y menciona cambiar a <code>"mps"</code> para dispositivos Apple. A partir de ahí, lo correcto es ejecutar el ejemplo oficial y medir tu propio pico de memoria con la optimización que elijas. Cualquier cifra concreta que veas en otro sitio debe tratarse como un informe de la comunidad no verificado, salvo que proceda de la ficha del modelo o del repositorio.</p>
+
+<h2>Elegir entre ellos</h2>
+
+<p>Usa esta lista de decisión antes de descargar nada:</p>
+
+<ol>
+  <li><strong>¿Tienes una sola GPU de consumo?</strong> Empieza con modelos de clase SDXL en el suelo de 8GB, o con un modelo abierto más pequeño. No empieces por la base de HunyuanImage 3.0.</li>
+  <li><strong>¿Necesitas editar imágenes con imágenes de referencia?</strong> Qwen-Image-Edit-2511 tiene un pipeline oficial de Diffusers y licencia Apache 2.0, y su ficha documenta entrada de varias imágenes y mejoras de consistencia del personaje.</li>
+  <li><strong>¿Necesitas mejora de la indicación guiada por razonamiento y fusión de varias imágenes?</strong> HunyuanImage 3.0-Instruct admite hasta tres imágenes de referencia y un flujo think-then-recaption, pero la recomendación oficial de VRAM es de varias GPU.</li>
+  <li><strong>¿No tienes ninguna GPU?</strong> Un cliente de API en la nube es la única ruta realista. La <a href="https://www.nano-banana.live/es/blog/hardware-requirements.html" target="_blank" rel="noopener">guía de hardware</a> documenta que un cliente no necesita GPU, y que las instancias alquiladas en la nube son la alternativa cuando un modelo exige una configuración de varias GPU.</li>
+  <li><strong>¿Estás comparando la velocidad?</strong> Consulta las <a href="https://www.nano-banana.live/es/benchmarks/" target="_blank" rel="noopener">páginas de comparativas</a> en lugar de suponer que un checkpoint más pequeño es siempre más rápido; la elección del núcleo y el número de pasos cambian el resultado.</li>
+</ol>
+
+<h2>Preguntas frecuentes</h2>
+
+<h3>¿Cuánta VRAM necesita un modelo local de imágenes, en una frase?</h3>
+
+<p>Depende del modelo: 8GB es el suelo publicado para el trabajo de clase SDXL, Qwen-Image-Edit-2511 no publica un mínimo único y hay que medirlo, y HunyuanImage 3.0 recomienda oficialmente al menos 3 × 80GB para el checkpoint base y al menos 8 × 80GB para Instruct y Distil.</p>
+
+<h3>¿La destilación reduce el requisito de VRAM?</h3>
+
+<p>No. La destilación reduce los pasos de muestreo. La recomendación de VRAM publicada por Tencent para el checkpoint Distil sigue siendo 8 × 80GB.</p>
+
+<h3>¿Puedo ejecutar estos modelos en un Mac?</h3>
+
+<p>La ficha del modelo Qwen menciona cambiar el dispositivo a <code>"mps"</code> para dispositivos Apple. El repositorio de HunyuanImage documenta CUDA 12.8 y no describe una ruta de macOS, así que trata el soporte de Mac para ese modelo como desconocido.</p>
+
+<h3>¿Cabrá en mi tarjeta una compilación cuantizada de la comunidad?</h3>
+
+<p>Puede, pero una cuantización es un artefacto aparte con su propio comportamiento. No es una especificación oficial, y las recomendaciones publicadas arriba siguen describiendo los checkpoints originales.</p>
+
+<p>Planifica desde la ficha del modelo, mide tu propio pico de memoria y elige el modelo más pequeño que resuelva tu tarea real. Ese enfoque te ahorrará más tiempo que cualquier cifra única de VRAM.</p>
+        <h2>Fuentes</h2>
+        <ul><li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">https://github.com/Tencent-Hunyuan/HunyuanImage-3.0</a></li><li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">https://huggingface.co/Qwen/Qwen-Image-Edit-2511</a></li><li><a href="https://www.nano-banana.live/es/blog/hardware-requirements.html" target="_blank" rel="noopener">https://www.nano-banana.live/es/blog/hardware-requirements.html</a></li><li><a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">https://www.nano-banana.live/es/guides/quickstart.html</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

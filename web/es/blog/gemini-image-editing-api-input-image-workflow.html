@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>API de imágenes de Gemini: flujo de la imagen de entrada para editar imágenes | Nano Banana</title>
+  <meta name="description" content="Una guía práctica de Python para el flujo de imagen de entrada de la API de imágenes de Gemini, que cubre subidas en base64, edición de varios turnos, relaciones de aspecto, tamaños de imagen y el tratamiento de la salida.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/blog/gemini-image-editing-api-input-image-workflow.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/gemini-image-editing-api-input-image-workflow.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/gemini-image-editing-api-input-image-workflow.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/gemini-image-editing-api-input-image-workflow.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/gemini-image-editing-api-input-image-workflow.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="API de imágenes de Gemini: flujo de la imagen de entrada para editar imágenes | Nano Banana">
+<meta property="og:description" content="Una guía práctica de Python para el flujo de imagen de entrada de la API de imágenes de Gemini, que cubre subidas en base64, edición de varios turnos, relaciones de aspecto, tamaños de imagen y el tratamiento de la salida.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/gemini-image-editing-api-input-image-workflow.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="API de imágenes de Gemini: flujo de la imagen de entrada para editar imágenes | Nano Banana">
+<meta name="twitter:description" content="Una guía práctica de Python para el flujo de imagen de entrada de la API de imágenes de Gemini, que cubre subidas en base64, edición de varios turnos, relaciones de aspecto, tamaños de imagen y el tratamiento de la salida.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"API de imágenes de Gemini: flujo de la imagen de entrada para editar imágenes","description":"Una guía práctica de Python para el flujo de imagen de entrada de la API de imágenes de Gemini, que cubre subidas en base64, edición de varios turnos, relaciones de aspecto, tamaños de imagen y el tratamiento de la salida.","datePublished":"2026-08-31","dateModified":"2026-08-31","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/gemini-image-editing-api-input-image-workflow.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"API de imágenes de Gemini: flujo de la imagen de entrada para editar imágenes","item":"https://www.nano-banana.live/es/blog/gemini-image-editing-api-input-image-workflow.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="../guides/quickstart.html">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../blog.html" class="active">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/gemini-image-editing-api-input-image-workflow.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/gemini-image-editing-api-input-image-workflow.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="gemini-image-editing-api-input-image-workflow.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">API de imágenes de Gemini: flujo de la imagen de entrada para editar imágenes</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">← Volver al blog</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Tutorial de API • 31 de agosto de 2026</div>
+        <h1>API de imágenes de Gemini: flujo de la imagen de entrada para editar imágenes</h1>
+        <p class="lead" style="margin:20px auto;">Una guía práctica de Python para el flujo de imagen de entrada de la API de imágenes de Gemini, que cubre subidas en base64, edición de varios turnos, relaciones de aspecto, tamaños de imagen y el tratamiento de la salida.</p>
+      </header>
+      <div class="article-content">
+        <p>Cuando quieres <strong>editar imágenes con Gemini</strong>, el flujo de la imagen de entrada es cómo entregas una imagen de referencia al modelo junto con tu indicación de texto y recibes una imagen modificada. La superficie actual para esto es la Interactions API con el modelo <code>gemini-3.1-flash-image</code> : <code>input</code> es una lista de bloques de contenido con tipo, la respuesta son datos de imagen en base64 y las ediciones de seguimiento se encadenan mediante <code>previous_interaction_id</code>. Este recorrido cubre la versión en Python de ese flujo, las <strong>variables de entorno de la API de Gemini</strong> que necesitas, la <strong>relación de aspecto de la API de imágenes de Gemini</strong> y los controles de tamaño de imagen, y los puntos en los que la superficie documentada aún deja huecos a quien implementa.</p>
+
+<h2>La forma de una petición con imagen de entrada</h2>
+
+<p>Una petición de edición de imagen es solo una llamada Interactions normal cuya matriz <code>input</code> mezcla bloques con tipo. Un bloque de texto lleva la instrucción y un bloque de imagen lleva la imagen de referencia. El bloque de imagen tiene tres campos obligatorios según Google, en la <a href="https://ai.google.dev/gemini-api/docs/image-generation?hl=en" target="_blank" rel="noopener">documentación de generación de imágenes</a>:</p>
+
+<ul>
+<li><code>type</code> — la cadena literal <code>"image"</code></li>
+<li><code>data</code> — la imagen codificada como una cadena base64</li>
+<li><code>mime_type</code> — por ejemplo <code>"image/png"</code> o <code>"image/jpeg"</code></li>
+</ul>
+
+<p>El modelo devuelve <code>interaction.output_image</code> con un campo <code>data</code> que a su vez es base64, así que el viaje de ida y vuelta es simétrico: lee bytes, codifica en base64 para la entrada y descodifica el base64 para la salida. La <strong>API de imágenes de Gemini</strong> incluye ejemplos de SDK en Python, JavaScript, Java y REST directo, y los cuatro siguen esta misma forma de lista de bloques, que es lo que hace portable el flujo de imagen de entrada entre lenguajes.</p>
+
+<h2>Un ejemplo de Python ejecutable para editar</h2>
+
+<p>El <strong>ejemplo de la API de imágenes de Gemini</strong> en la documentación oficial lee un archivo local, lo codifica en base64 dentro de la lista de entrada y descodifica la imagen devuelta directo al disco. La estructura es:</p>
+
+<pre><code>from google import genai
+import base64
+
+client = genai.Client()
+
+with open("/path/to/cat_image.png", "rb") as f:
+    image_bytes = f.read()
+
+interaction = client.interactions.create(
+    model="gemini-3.1-flash-image",
+    input=[
+        {"type": "text", "text": "Create a picture of a nano banana dish in a fancy restaurant with a Gemini theme"},
+        {"type": "image", "data": base64.b64encode(image_bytes).decode("utf-8"), "mime_type": "image/png"},
+    ],
+)
+
+with open("generated_image.png", "wb") as f:
+    f.write(base64.b64decode(interaction.output_image.data))
+</code></pre>
+
+<p>Hay tres cosas que conviene señalar porque son fuentes habituales de <strong>errores de la API de imágenes de Gemini</strong> :</p>
+
+<ol>
+<li>La imagen entra como un valor base64 de tipo <em>cadena</em>, no como un búfer de bytes en bruto. El <code>b64encode(...).decode("utf-8")</code> es el paso que cambia el tipo de <code>bytes</code> a <code>str</code>; el ejemplo oficial usa exactamente este patrón.</li>
+<li>El <code>mime_type</code> debe coincidir con los bytes que enviaste. Pasar <code>image/png</code> con bytes JPEG (o al revés) es una forma fácil de obtener una petición rechazada.</li>
+<li>Lee siempre <code>interaction.output_image</code> de forma defensiva. El ejemplo de JavaScript en la documentación solo escribe el archivo dentro de una <code>if (generatedImage)</code> guarda, y ese es el patrón seguro aunque el fragmento de Python mostrado en la guía escribe sin condición.</li>
+</ol>
+
+<p>Si quieres el equivalente REST con los mismos nombres de campo, la guía oficial muestra el cuerpo de la petición como un array JSON con <code>type</code>, <code>mime_type</code>, y <code>data</code> claves, enviado a <code>https://generativelanguage.googleapis.com/v1beta/interactions</code> con la clave de API en <code>x-goog-api-key</code> como cabecera.</p>
+
+<h2>Encadenar ediciones con previous_interaction_id</h2>
+
+<p>La forma recomendada de iterar sobre una imagen es en varios turnos. La primera llamada genera la imagen y cada llamada posterior la referencia mediante <code>previous_interaction_id</code> y aporta una instrucción nueva. El modelo trata la llamada encadenada como un seguimiento de la anterior y no como un comienzo nuevo, lo que mantiene estables los elementos visuales entre rondas.</p>
+
+<pre><code>interaction_2 = client.interactions.create(
+    model="gemini-3.1-flash-image",
+    input="Update this infographic to be in Spanish. Do not change any other elements of the image.",
+    previous_interaction_id=interaction.id,
+    response_format={
+        "type": "image",
+        "mime_type": "image/jpeg",
+        "aspect_ratio": "16:9",
+        "image_size": "2K",
+    },
+)
+</code></pre>
+
+<p>Este patrón es lo que la <a href="https://ai.google.dev/gemini-api/docs/image-generation?hl=en" target="_blank" rel="noopener">página de generación de imágenes de Gemini</a> recomienda frente a regenerar desde cero en cada iteración, porque conserva el personaje, la paleta y el diseño y solo cambia lo que apunta tu instrucción nueva. La <strong>API de edición de imágenes de Gemini</strong> se entiende mejor como una conversación con un lienzo, no como un extremo de texto a imagen de un solo disparo.</p>
+
+<h2>Controlar la salida: relación de aspecto y tamaño de imagen</h2>
+
+<p>La forma de la salida no se negocia con la indicación. Se fija de forma explícita mediante <code>response_format</code>, que ahora admite cuatro campos en los ejemplos documentados:</p>
+
+<ul>
+<li><code>type</code> — fijado en <code>"image"</code></li>
+<li><code>mime_type</code> — formato de salida como <code>"image/png"</code> o <code>"image/jpeg"</code></li>
+<li><code>aspect_ratio</code> — una cadena como <code>"16:9"</code></li>
+<li><code>image_size</code> — una cadena como <code>"2K"</code></li>
+</ul>
+
+<p>La lista exacta de la <strong>relación de aspecto de la API de imágenes de Gemini</strong> en cadenas válidas y los <code>image_size</code> valores más allá de <code>"16:9"</code> y <code>"2K"</code> mostrados en los ejemplos oficiales no está enumerada en la fuente obtenida, así que consulta el documento en vivo antes de fiarte de un valor concreto.</p>
+
+<h2>Variables de entorno y configuración local</h2>
+
+<p>El cliente de Python exige una clave de la API de Gemini. En Nano Banana, la <a href="https://www.nano-banana.live/es/blog/how-to-run-locally.html" target="_blank" rel="noopener">guía del cliente local</a> lo explica paso a paso:</p>
+
+<pre><code>export GEMINI_API_KEY="your-key-here"
+</code></pre>
+
+<p>El flujo local completo es:</p>
+
+<ol>
+<li>Consigue una clave en Google AI Studio y guárdala en <code>GEMINI_API_KEY</code>.</li>
+<li>Crea un entorno virtual de Python con <code>python -m venv venv</code> y actívalo.</li>
+<li>Instala el SDK con <code>pip install -U google-genai</code>.</li>
+<li>Ejecuta el ejemplo de imagen de entrada de arriba contra <code>gemini-3.1-flash-image</code>.</li>
+</ol>
+
+<p>Una aclaración práctica que la misma guía hace explícita, y que conviene repetir aquí: aunque tu script corre en tu máquina, el modelo central es de código cerrado y se ejecuta en la infraestructura actual de imágenes de Gemini de Google. Ejecutar la <strong>API de imágenes de Gemini</strong> como cliente Python en local no hace que el modelo sea local ni funcione sin conexión — tu ordenador actúa como controlador, no como anfitrión. La misma guía también señala que la superficie de la API cambia con el tiempo, así que vuelve a comprobar el tutorial de Python mantenido de Nano Banana y, de Google, la <a href="https://ai.google.dev/gemini-api/docs/image-generation?hl=en" target="_blank" rel="noopener">documentación de generación de imágenes</a> antes de depender de nombres de campo o de formas de código concretas.</p>
+
+<p>Si de verdad necesitas edición de imágenes sin conexión, el inicio rápido de Nano Banana señala alternativas abiertas como HunyuanImage 3.0 y Qwen-Image-Edit-2511, con la contrapartida anotada en la guía de que suelen exigir una GPU más potente y más configuración que el cliente en la nube.</p>
+
+<h2>Huecos conocidos en la documentación pública</h2>
+<p>Algunos detalles que los principiantes suelen necesitar no quedan fijados en los fragmentos obtenidos, y la página oficial misma es la fuente de verdad, no los tutoriales de terceros:</p>
+
+<ul>
+<li>La enumeración completa de los <code>mime_type</code> valores admitidos más allá de <code>image/png</code> y <code>image/jpeg</code> se delega a la página de comprensión de imágenes y no se detalla en la página de generación de imágenes. La guía te dice explícitamente que consultes esa página para "varias imágenes, cargas más grandes y tipos MIME admitidos."</li>
+<li>Los valores válidos de <code>aspect_ratio</code> y <code>image_size</code> fuera del <code>"16:9"</code> y <code>"2K"</code> ejemplo no están listados en el contenido obtenido. No inventes valores; tómalos del documento en vivo.</li>
+</ul>
+
+<h2>Adónde ir después</h2>
+<p>Para un recorrido práctico que refleje los fragmentos de arriba y siga la superficie actual de <strong>Python de la API de imágenes de Gemini</strong> , sigue en Nano Banana el <a href="https://www.nano-banana.live/es/blog/how-to-run-locally.html" target="_blank" rel="noopener">recorrido del cliente Python local</a>. Si eliges entre la nube y los modelos abiertos, la <a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">guía de inicio rápido</a> compara la API cerrada de Gemini con opciones sin conexión como HunyuanImage 3.0 y Qwen-Image-Edit-2511. Y si te encuentras con un <strong>error de la API de imágenes de Gemini</strong> que la página oficial no documenta, en Nano Banana las <a href="https://www.nano-banana.live/es/faq.html" target="_blank" rel="noopener">Preguntas</a> recogen los fallos más habituales de intentos reales de instalación, incluidos problemas de clave de API y desajustes de tipo MIME que coinciden con el escollo de base64 señalado antes.</p>
+        <h2>Fuentes</h2>
+        <ul><li><a href="https://ai.google.dev/gemini-api/docs/image-generation?hl=en" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/image-generation?hl=en</a></li><li><a href="https://www.nano-banana.live/es/blog/how-to-run-locally.html" target="_blank" rel="noopener">https://www.nano-banana.live/es/blog/how-to-run-locally.html</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

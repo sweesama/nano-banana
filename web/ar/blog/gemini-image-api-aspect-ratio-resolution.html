@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>API صور Gemini: نسبة الأبعاد ودقة 4K | Nano Banana</title>
+  <meta name="description" content="كيف تُقابل رموز image_size في Gemini البكسل. يوثّق Nano Banana 2.1 أحجام 1K و2K و4K، و4K ليس مقاساً واحداً ثابتاً بالبكسل.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/gemini-image-api-aspect-ratio-resolution.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/gemini-image-api-aspect-ratio-resolution.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/gemini-image-api-aspect-ratio-resolution.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/gemini-image-api-aspect-ratio-resolution.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/gemini-image-api-aspect-ratio-resolution.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="API صور Gemini: نسبة الأبعاد ودقة 4K | Nano Banana">
+<meta property="og:description" content="كيف تُقابل رموز image_size في Gemini البكسل. يوثّق Nano Banana 2.1 أحجام 1K و2K و4K، و4K ليس مقاساً واحداً ثابتاً بالبكسل.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/gemini-image-api-aspect-ratio-resolution.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="API صور Gemini: نسبة الأبعاد ودقة 4K | Nano Banana">
+<meta name="twitter:description" content="كيف تُقابل رموز image_size في Gemini البكسل. يوثّق Nano Banana 2.1 أحجام 1K و2K و4K، و4K ليس مقاساً واحداً ثابتاً بالبكسل.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"API صور Gemini: نسبة الأبعاد ودقة 4K","description":"كيف تُقابل رموز image_size في Gemini البكسل. يوثّق Nano Banana 2.1 أحجام 1K و2K و4K، و4K ليس مقاساً واحداً ثابتاً بالبكسل.","datePublished":"2026-09-04","dateModified":"2026-10-20","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/gemini-image-api-aspect-ratio-resolution.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"API صور Gemini: نسبة الأبعاد ودقة 4K","item":"https://www.nano-banana.live/ar/blog/gemini-image-api-aspect-ratio-resolution.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/gemini-image-api-aspect-ratio-resolution.html" hreflang="en" lang="en">English</a>
+      <a href="gemini-image-api-aspect-ratio-resolution.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/gemini-image-api-aspect-ratio-resolution.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">API صور Gemini: نسبة الأبعاد ودقة 4K</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">درس API • 4 سبتمبر 2026 • محدَّث 20 أكتوبر 2026</div>
+        <h1>API صور Gemini: نسبة الأبعاد ودقة 4K</h1>
+        <p class="lead" style="margin:20px auto;">كيف يعمل aspect_ratio وimage_size في API صور Gemini، بما في ذلك أحجام 1K و2K و4K الموثّقة لـ Nano Banana 2.1.</p>
+      </header>
+      <div class="article-content">
+        <p>إذا كنت قد أرسلت بالفعل استدعاء <strong>API صور Gemini</strong> وانتهى الأمر بشكل خاطئ أو بمخرجات ناعمة المظهر، فالإصلاح يكون عادةً في مكان واحد: الكائن <code>response_format</code> الذي يُمرَّر إلى <code>interactions.create()</code>. حقلان متداخلان، <code>aspect_ratio</code> و <code>image_size</code>، يتحكمان في الصورة المُصيَّرة، وضبطهما صراحةً هو الفرق بين أصل يمكن توقعه وتوليد لمرة واحدة. والسلوك أدناه مأخوذ من وثائق توليد الصور لدى Google، حتى تطابقه مع الصفحة الحية إذا تغيّر رمز.</p>
+
+<h2>أين تعيش نسبة الأبعاد والدقة في الطلب</h2>
+<p>إن <strong>API صور Gemini</strong> تعرض عناصر التحكم في مخرجات الصورة من خلال <code>response_format</code> كائن واحد. وداخل هذا الكائن، <code>aspect_ratio</code> يقبل سلسلة مثل <code>"16:9"</code> و <code>image_size</code> يقبل رمزاً مثل <code>"2K"</code>. وبحسب <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">ai.google.dev/gemini-api/docs/image-generation</a>، يمكنك التحكم في «نسبة الأبعاد وحجم صورة الإخراج باستخدام <code>aspect_ratio</code> و <code>image_size</code> الحقول داخل <code>response_format</code>". إذا حذفت الاثنين، فالسلوك الافتراضي الموثّق هو أن حجم الإخراج يطابق تلقائياً صورة الإدخال، أو يعود النموذج إلى مربعات 1:1 عند غياب الإدخال.</p>
+
+<h2>حقل response_format بإيجاز</h2>
+<p><code>response_format</code> يقبل إما كائناً واحداً أو مصفوفة. مرّر كائناً واحداً عندما تريد صورة فقط، ومرّر مصفوفة عندما تريد نصاً مع صورة. والشكل المستخدم في مثال Python الرسمي لصورة 2K بنسبة 16:9 هو:</p>
+<pre><code>response_format = {
+    "type": "image",
+    "mime_type": "image/jpeg",
+    "aspect_ratio": "16:9",
+    "image_size": "2K",
+}</code></pre>
+<p>عند ضبط <code>type</code> على <code>"image"</code> يُكبت رد النص الحواري وتُعاد الصورة المولَّدة فقط، وهو الأنظف لمسار توليد فقط. وإذا احتجت إلى تعليق مع صورة، فاستبدل الكائن الواحد بقائمة مثل <code>[{"type": "text"}, {"type": "image"}]</code>، كما هو موضّح في صفحة الوثائق نفسها.</p>
+
+<h2>اختيار aspect_ratio</h2>
+<p>القيمة الوحيدة لنسبة الأبعاد المعروضة صراحةً في وثائق توليد الصور الحالية هي <code>"16:9"</code>، وتُستخدم داخل <code>response_format</code> لمثال الرسم المعلوماتي الأفقي الرسمي. وبالنسبة إلى الطلبات التي لا تحتوي إلا على أمر ومن دون <code>response_format</code> مُمرَّراً، فالافتراضي الموثّق هو مربعات 1:1. ولا تسرد الوثائق قائمة أوسع من رموز نسبة الأبعاد المدعومة في هذه الصفحة، لذا المسار الأسلم هو البدء من المثال الرسمي وتأكيد أي رموز إضافية في مرجع النموذج على <a href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener">ai.google.dev/gemini-api/docs/models</a> قبل استخدامها. مرّر القيمة كسلسلة تماماً كما تظهر في مرجع النموذج، لا كرقم ولا كاختصار بلا نقطتين.</p>
+
+<h2>اختيار image_size</h2>
+<p>فُحص في <time datetime="2026-10-20">20 أكتوبر 2026</time> مقابل <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">وثائق توليد الصور لدى Google</a>: تولّد نماذج صور Gemini 3 صور 1K افتراضياً ويمكنها أيضاً إخراج 2K و4K. وقيمة <code>image_size</code> يجب أن تستخدم حرف K كبيراً، مثل <code>"1K"</code>, <code>"2K"</code>، أو <code>"4K"</code>. وتُرفض القيم بحرف صغير. وحجم 512px موثّق لـ Gemini 3.1 Flash Image فقط، ونموذج صور Gemini 3.1 Flash Lite موثّق لـ 1K فقط.</p>
+<p>يبقى مثال Python لاحقاً في هذه الصفحة مثبتاً على <code>gemini-3.1-flash-image</code> و <code>"2K"</code>، وهو ما يزال رمزاً موثّقاً. ولمشروع جديد، توصي قائمة نماذج Google بـ Nano Banana 2.1، <code>gemini-nano-banana-2.1</code>.</p>
+
+<h2>دقة 4K الأصلية ليست مقاساً واحداً بالبكسل</h2>
+<p>في جدول Nano Banana 2.1 ضمن تلك الوثائق، صف 1:1 هو 1024×1024 عند 1K، و2048×2048 عند 2K، و4096×4096 عند 4K. وتسمية "4K" نفسها في صف 16:9 هي 5504×3072، لا 4096×4096. إذن 4K هو رمز <code>image_size</code> تعتمد أبعاد البكسل فيه على نسبة الأبعاد. وتسرد الوثائق النسب الأخرى؛ وهذه الملاحظة لا تعيد كل خلية.</p>
+<p>وحجم API هذا يختلف أيضاً عن الدقة الأصلية لنموذج محلي. وتصف البداية السريعة HiDream-O1-Image بأنه نموذج 8B بتوليد أصلي بدقة 2048px. وتلك الجملة عن نقطة تحقق مفتوحة الأوزان، لا عن رمز 4K في Gemini، وليست مقارنة جودة.</p>
+
+<h2>الافتراضيات ومتى تبدأ</h2>
+<p>تنص وثائق Google على أن حجم الإخراج "يطابق تلقائياً حجم صورة الإدخال، أو يُولَّد كمربعات 1:1." ولهذا نتيجتان عمليتان:</p>
+<ol>
+<li>إذا أرسلت طلب تحرير مع صورة مرجعية ولم تمرّر <code>response_format</code>، يرث الإخراج دقة المرجع ونسبة أبعاده.</li>
+<li>إذا أرسلت طلب نص إلى صورة بلا إدخال صورة وبلا <code>response_format</code>، تحصل على صورة 1:1 يقرّر النموذج دقتها.</li>
+</ol>
+<p>ولنتائج يمكن توقعها وتكرارها، مثل أصل لافتة أو بطاقة منتج، اضبط الاثنين <code>aspect_ratio</code> و <code>image_size</code> صراحةً في كل استدعاء.</p>
+
+<h2>مثال Python خطوة بخطوة</h2>
+<p>والمثال التالي لـ <strong>API صور Gemini</strong> يعكس نمط "تحديث رسم معلوماتي" الرسمي، مكثّفاً للتركيز على حقلي الدقة ونسبة الأبعاد. ويفترض أن الحزمة <code>google-genai</code> مثبّتة وأن <code>GEMINI_API_KEY</code> متاحة كمتغير بيئة؛ ولإعداد جديد، انظر <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">البداية السريعة لـ Nano Banana</a> و <a href="https://www.nano-banana.live/ar/blog/how-to-run-locally.html" target="_blank" rel="noopener">دليل التشغيل المحلي</a> للسياق حول API السحابية مقابل النماذج المحلية مفتوحة الأوزان.</p>
+<pre><code>import base64
+from google import genai
+
+client = genai.Client()  # reads GEMINI_API_KEY from the environment
+
+interaction = client.interactions.create(
+    model="gemini-3.1-flash-image",
+    input="Update this infographic to be in Spanish. Do not change any other elements of the image.",
+    previous_interaction_id="&lt;PREVIOUS_INTERACTION_ID&gt;",
+    response_format={
+        "type": "image",
+        "mime_type": "image/jpeg",
+        "aspect_ratio": "16:9",
+        "image_size": "2K",
+    },
+)
+
+if interaction.output_image:
+    with open("hero.jpg", "wb") as f:
+        f.write(base64.b64decode(interaction.output_image.data))
+</code></pre>
+<p>البايتات المعادة في <code>interaction.output_image.data</code> مرمّزة بصيغة base64؛ والمساعد أعلاه يفك ترميزها ويكتبها على القرص. وأكّد أسماء الحقول الدقيقة والرموز المدعومة مقابل المرجع الحي على <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">ai.google.dev/gemini-api/docs/image-generation</a> قبل الشحن، لأن أسماء حقول النموذج قد تتغيّر بين الإصدارات.</p>
+
+<h2>التحرير عبر الجولات</h2>
+<p>للتعديلات متعددة الجولات، مرّر <code>previous_interaction_id</code> بدل إعادة رفع الصورة، كما في المثال الرسمي لتحويل الرسم المعلوماتي إلى الإسبانية. وما زال يمكنك ضبط <code>response_format</code> في الاستدعاء اللاحق، وهكذا تحوّل الوثائق الرسمية رسماً معلوماتياً إنجليزياً إلى نسخة إسبانية 16:9 و2K دون إعادة طلب التخطيط. وإذا أعادت جولة نسبة أو حجماً لم تتوقعه، فلاحظ أن الوثائق تنص على أنه من دون <code>response_format</code>، يطابق حجم الإخراج تلقائياً حجم صورة الإدخال أو يعود إلى مربعات 1:1؛ ولا تنص على أنه يرث شكل الجولة السابقة في تحرير متعدد الجولات. ولضمان الإخراج المطلوب، اضبط صراحةً <code>response_format</code> في كل استدعاء.</p>
+
+<h2>قائمة تحقق سريعة قبل الشحن</h2>
+<ul>
+<li>أكّد اسم النموذج في مرجع النموذج على <a href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener">ai.google.dev/gemini-api/docs/models</a>. ويبقى المثال أدناه على <code>gemini-3.1-flash-image</code>. وتوصي وثائق الصور لدى Google بـ <code>gemini-nano-banana-2.1</code> للمشاريع الجديدة.</li>
+<li>مرّر دائماً <code>aspect_ratio</code> و <code>image_size</code> لإخراج بأسلوب الأصول بدل الاعتماد على الافتراضيات.</li>
+<li>اضبط <code>type: "image"</code> على <code>response_format</code> عندما لا تريد رداً نصياً، أو استخدم صيغة مصفوفة للنص مع الصورة.</li>
+<li>تذكّر أن كل صورة مولَّدة تحمل علامة SynthID المائية، بحسب وثائق توليد الصور.</li>
+<li>إذا بدا شيء غير سليم، فإن <a href="https://www.nano-banana.live/ar/faq.html" target="_blank" rel="noopener">أسئلة Nano Banana الشائعة</a> تغطي إعداد متغيرات البيئة وأخطاء شكل الطلب الشائعة.</li>
+</ul>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/image-generation</a></li><li><a href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/models</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>كم VRAM يحتاج نموذج صور محلي؟ HunyuanImage وQwen | Nano Banana</title>
+  <meta name="description" content="دليل عملي لـ VRAM في نماذج الصور المحلية: ما الذي تطلبه فعلاً أوزان HunyuanImage 3.0 وQwen-Image-Edit-2511 المفتوحة وأوزان فئة FLUX، ولماذا تتفاوت الأرقام.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/local-ai-image-model-vram-requirements.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/local-ai-image-model-vram-requirements.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/local-ai-image-model-vram-requirements.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/local-ai-image-model-vram-requirements.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/local-ai-image-model-vram-requirements.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="كم VRAM يحتاج نموذج صور محلي؟ HunyuanImage وQwen | Nano Banana">
+<meta property="og:description" content="دليل عملي لـ VRAM في نماذج الصور المحلية: ما الذي تطلبه فعلاً أوزان HunyuanImage 3.0 وQwen-Image-Edit-2511 المفتوحة وأوزان فئة FLUX، ولماذا تتفاوت الأرقام.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/local-ai-image-model-vram-requirements.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="كم VRAM يحتاج نموذج صور محلي؟ HunyuanImage وQwen | Nano Banana">
+<meta name="twitter:description" content="دليل عملي لـ VRAM في نماذج الصور المحلية: ما الذي تطلبه فعلاً أوزان HunyuanImage 3.0 وQwen-Image-Edit-2511 المفتوحة وأوزان فئة FLUX، ولماذا تتفاوت الأرقام.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"كم VRAM يحتاج نموذج صور محلي؟ HunyuanImage وQwen","description":"دليل عملي لـ VRAM في نماذج الصور المحلية: ما الذي تطلبه فعلاً أوزان HunyuanImage 3.0 وQwen-Image-Edit-2511 المفتوحة وأوزان فئة FLUX، ولماذا تتفاوت الأرقام.","datePublished":"2026-09-16","dateModified":"2026-09-16","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/local-ai-image-model-vram-requirements.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"كم VRAM يحتاج نموذج صور محلي؟ HunyuanImage وQwen","item":"https://www.nano-banana.live/ar/blog/local-ai-image-model-vram-requirements.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/local-ai-image-model-vram-requirements.html" hreflang="en" lang="en">English</a>
+      <a href="local-ai-image-model-vram-requirements.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/local-ai-image-model-vram-requirements.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">كم VRAM يحتاج نموذج صور محلي؟ HunyuanImage وQwen</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">نماذج محلية • 16 سبتمبر 2026</div>
+        <h1>كم VRAM يحتاج نموذج صور محلي؟ HunyuanImage وQwen</h1>
+        <p class="lead" style="margin:20px auto;">دليل عملي لـ VRAM في نماذج الصور المحلية: ما الذي تطلبه فعلاً أوزان HunyuanImage 3.0 وQwen-Image-Edit-2511 المفتوحة وأوزان فئة FLUX، ولماذا تتفاوت الأرقام.</p>
+      </header>
+      <div class="article-content">
+        <p>لا يوجد رقم VRAM واحد لنموذج صور محلي. الجواب الصادق أن متطلبات VRAM لنموذج الصور تتحدد بعدد المعاملات، والدقة العددية، ونوى الانتباه وMoE التي تفعّلها، وما إذا كنت تفرّغ الأوزان إلى ذاكرة النظام. يمكن أن يتسع checkpoint صغير من فئة SDXL على بطاقة 8GB، بينما يوصي مستودع Tencent نفسه بما لا يقل عن 3 × 80GB من VRAM لأساس HunyuanImage 3.0 وبما لا يقل عن 8 × 80GB لملفات Instruct وDistil. هاتان الحقيقتان تصفان الفئة نفسها من البرمجيات، ولذلك ينبغي أن تخطط من بطاقة النموذج لا من اسم منتج.</p>
+
+<p>يستعرض هذا المقال الأرقام الملموسة المنشورة فعلاً، ويشرح لماذا تتباعد إلى هذا الحد، ثم يعطيك مسارات تثبيت للنموذجين اللذين يسأل عنهما أكثر الناس: <strong>HunyuanImage المحلي</strong> للنشر و <strong>Qwen Image المحلي</strong> للتحرير. إذا أردت النسخة المختصرة أولاً، فإن <a href="https://www.nano-banana.live/ar/blog/hardware-requirements.html" target="_blank" rel="noopener">تفصيل متطلبات العتاد</a> يعرض المحتوى نفسه في شكل جدول.</p>
+
+<h2>ابدأ من الأرقام المنشورة، لا من التخمين</h2>
+
+<p>الخطأ الأكثر شيوعاً هو افتراض أن كل نموذج صور بأوزان مفتوحة يتسع على بطاقة رسوم للألعاب. إن <a href="https://www.nano-banana.live/ar/blog/hardware-requirements.html" target="_blank" rel="noopener">دليل عتاد Nano Banana</a> يفصل ثلاثة سيناريوهات كثيراً ما تُخلط:</p>
+
+<ul>
+  <li><strong>العملاء السحابيون</strong> مثل Nano Banana 2 يرسلون النص والصور إلى API بعيدة. لا تلزم بطاقة رسوم؛ يكفي معالج حديث ونحو 4GB من الذاكرة، والتخزين نحو 100MB لمكتبات Python.</li>
+  <li><strong>النماذج المغلقة السحابية فقط</strong> مثل GPT Image 2 ليست لها أوزان عامة، فالاستدلال المحلي ليس خياراً أصلاً.</li>
+  <li><strong>النماذج ذات الأوزان المفتوحة</strong> تأتي بأوزان تنزّلها وتشغّلها بنفسك، ومتطلبات عتادها تتفاوت بمقادير كبيرة من مشروع إلى آخر.</li>
+</ul>
+
+<p>الفئة الثالثة هي حيث يهم تخطيط VRAM فعلاً. عميل API سحابي لا يجعل نموذجاً مستضافاً محلياً أو دون اتصال، وتنزيل أوزان مفتوحة لا يصبح رخيصاً لمجرد أن منتجاً شبيهاً يعمل في المتصفح.</p>
+
+<h3>الحد الأدنى لإعداد محلي أساسي</h3>
+
+<p>لتوليد فئة SDXL والترميم الأساسي، الحد الأدنى المنشور في الدليل نفسه هو NVIDIA RTX 3060 بذاكرة VRAM قدرها 8GB وذاكرة نظام 16GB. عامل ذلك كأرضية للتوليد المحلي المبتدئ، لا كهدف للنماذج الكبيرة متعددة الوسائط.</p>
+
+<h3>أمثلة النماذج الكبيرة وتوصياتها الرسمية</h3>
+
+<p>نموذجان حاليان بأوزان مفتوحة يوضّحان مدى اتساع النطاق:</p>
+
+<ul>
+  <li><strong>Qwen-Image-Edit-2511</strong> مدرج في بطاقة نموذجه كنموذج بمعاملات 20B بصيغة BF16. لا تنشر البطاقة رقماً واحداً عاماً للحد الأدنى من VRAM، فالطريقة الصحيحة هي استخدام مثال Diffusers الرسمي وقياس إعدادك مع التحسين الذي تختاره.</li>
+  <li><strong>HunyuanImage 3.0</strong> نموذج MoE كبير. يوصي المستودع الرسمي بما لا يقل عن 3 × 80GB من VRAM لـ checkpoint النص-إلى-صورة الأساسي، وبما لا يقل عن 8 × 80GB لملفات Instruct وDistil.</li>
+</ul>
+
+<p>تفصيل يستحق التكرار لأنه يفاجئ الناس: التقطير يقلل خطوات أخذ العينات، لا توصية VRAM المنشورة. يُوصى بـ checkpoint المسمى Distil لأخذ عينات من 8 خطوات، لكن جدول نماذج Tencent ما زال يذكر التوجيه نفسه 8 × 80GB. قد تغيّر تكميمات المجتمع المتطلب العملي، لكن يجب تقييمها كملفات منفصلة لا تقديمها كمواصفات رسمية.</p>
+
+<h2>لماذا للفئة نفسها متطلبات بهذا الاختلاف</h2>
+
+<p>ثلاثة عوامل تفسّر كل التفاوت تقريباً.</p>
+
+<h3>1. عدد المعاملات والدقة</h3>
+
+<p>الأوزان تسيطر على الذاكرة. نموذج 20B بصيغة BF16 يخزّن نحو 40GB من المعاملات قبل أن تضيف التنشيطات ومخازن الانتباه ومرمّز النص. لذلك توجّهك بطاقة نموذج Qwen إلى pipeline في Diffusers وتطلب منك القياس، بدل اقتباس رقم واحد. HunyuanImage 3.0 أكبر من ذلك، ويصف مستودعه نموذجاً فيه 13 مليار معامل مُفعَّل لكل رمز ضمن إجمالي MoE أكبر بكثير، وهذا ينسجم مع توصية عدة بطاقات رسوم.</p>
+
+<h3>2. نوى الانتباه وMoE</h3>
+
+<p>يكشف HunyuanImage 3.0 <code>--attn-impl</code> و <code>--moe-impl</code> أعلاماً. تنفيذ الانتباه الموثّق هو <code>sdpa</code>، وتنفيذ MoE هو إما <code>eager</code> أو <code>flashinfer</code>. يُوصَف تثبيت FlashInfer بأنه يتيح استدلالاً أسرع بما يصل إلى 3 أضعاف، مع كلفة تجميع للنواة مرة واحدة بنحو 10 دقائق في التشغيل الأول. السرعة وسلوك الذاكرة يعتمدان على النوى التي تفعّلها، لذلك قد تسجّل آلتان ببطاقات رسوم متطابقة ذروة استخدام مختلفة.</p>
+
+<h3>3. التفريغ والتكميم</h3>
+
+<p>ينقل التفريغ الأوزان إلى ذاكرة النظام ويبثّها إلى بطاقة الرسوم عند الحاجة. تذكر البداية السريعة مرجعاً رسمياً للتفريغ لنموذج GLM-Image Knowledge 9B بنحو 23GB من ذاكرة بطاقة الرسوم مع تفريغ إلى CPU، وبسرعة أبطأ. هذا توضيح مفيد للمقايضة: يمكنك خفض VRAM دون الحجم الساذج للأوزان، لكنك تدفع تأخيراً وتحتاج ذاكرة نظام كافية لحمل الباقي.</p>
+
+<blockquote>قاعدة عملية: اعثر على بطاقة النموذج، واقرأ التوصية الرسمية، ثم قرر هل تشتري العتاد، أم تستأجر مثيلاً بعدة بطاقات رسوم، أم تختار نموذجاً أصغر.</blockquote>
+
+<h2>تثبيت HunyuanImage 3.0 محلياً</h2>
+
+<p>ال <a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">مستودع HunyuanImage 3.0</a> يوثّق Python 3.12+ وCUDA 12.8 كبيئة مختبَرة. تسلسل الإعداد صريح:</p>
+
+<pre><code># 1. Install PyTorch (CUDA 12.8 build)
+pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+
+# 2. Install tencentcloud-sdk for Prompt Enhancement (base model only)
+pip install -i https://mirrors.tencent.com/pypi/simple/ --upgrade tencentcloud-sdk-python
+
+# 3. Install remaining dependencies
+pip install -r requirements.txt
+
+# Optional: FlashInfer for optimized MoE inference (v0.5.0 tested)
+pip install flashinfer-python==0.5.0</code></pre>
+
+<p>يحذّر المستودع من أن إصدار CUDA الذي يستخدمه PyTorch يجب أن يطابق إصدار CUDA في النظام، لأن FlashInfer يجمّع النوى وقت التشغيل مقابله. يُوصى بـ GCC 9 أو أحدث لتجميع FlashAttention وFlashInfer.</p>
+
+<p>ثم استنسخ المستودع ونزّل الأوزان:</p>
+
+<pre><code>git clone https://github.com/Tencent-Hunyuan/HunyuanImage-3.0.git
+cd HunyuanImage-3.0/
+hf download tencent/HunyuanImage-3.0-Instruct --local-dir ./HunyuanImage-3-Instruct
+export MODEL_PATH="./HunyuanImage-3-Instruct"
+bash run_demo_instruct.sh</code></pre>
+
+<p>مسار Transformers الظاهر في المستودع وفي <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">البداية السريعة للتثبيت المحلي</a> يبدو كالتالي:</p>
+
+<pre><code>from transformers import AutoModelForCausalLM
+
+model_id = "./HunyuanImage-3-Instruct"
+kwargs = dict(
+    attn_implementation="sdpa",
+    trust_remote_code=True,
+    torch_dtype="auto",
+    device_map="auto",
+    moe_impl="eager",  # use "flashinfer" if installed
+    moe_drop_tokens=True,
+)
+model = AutoModelForCausalLM.from_pretrained(model_id, **kwargs)
+model.load_tokenizer(model_id)
+
+prompt = "A futuristic city at sunset with flying vehicles"
+cot_text, samples = model.generate_image(
+    prompt=prompt,
+    seed=42,
+    image_size="1024x1024",
+    use_system_prompt="en_unified",
+    bot_task="think_recaption",
+    diff_infer_steps=50,
+    verbose=2,
+)
+samples[0].save("output.png")</code></pre>
+
+<p>تشمل وسائط سطر الأوامر الموثّقة <code>--diff-infer-steps</code> (يُوصى بـ 50)، <code>--image-size</code> (تقبل <code>auto</code> أو قيماً مثل <code>1280x768</code> أو <code>16:9</code>), <code>--use-system-prompt</code> (تشمل الخيارات <code>None</code>, <code>dynamic</code>, <code>en_vanilla</code>, <code>en_recaption</code>, <code>en_think_recaption</code>, <code>en_unified</code>، و <code>custom</code>)، و <code>--bot-task</code> (<code>image</code>, <code>auto</code>, <code>recaption</code>، أو <code>think_recaption</code>). يُوصى بـ checkpoint المسمى Distil عند 8 خطوات أخذ عينات.</p>
+
+<p>الترخيص مهم هنا: يستخدم HunyuanImage 3.0 ترخيص Tencent Hunyuan Community License، ويطلب منك المستودع مراجعة الشروط والقيود الحالية قبل النشر التجاري.</p>
+
+<h2>تثبيت Qwen-Image-Edit-2511 محلياً</h2>
+
+<p>ال <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">بطاقة نموذج Qwen-Image-Edit-2511</a> تذكر النموذج عند معاملات 20B بصيغة BF16 تحت Apache 2.0، وتقدّم pipeline رسمي في Diffusers. توجّهك البطاقة إلى تثبيت أحدث Diffusers من المصدر:</p>
+
+<pre><code>pip install git+https://github.com/huggingface/diffusers</code></pre>
+
+<p>يستخدم نمط الاستخدام الموثّق <code>QwenImageEditPlusPipeline</code>:</p>
+
+<pre><code>import os
+import torch
+from PIL import Image
+from diffusers import QwenImageEditPlusPipeline
+
+pipeline = QwenImageEditPlusPipeline.from_pretrained(
+    "Qwen/Qwen-Image-Edit-2511",
+    torch_dtype=torch.bfloat16,
+)
+print("pipeline loaded")
+pipeline.to("cuda")
+pipeline.set_progress_bar_config(disable=None)
+
+image1 = Image.open("input1.png")
+image2 = Image.open("input2.png")
+prompt = "The magician bear is on the left, the alchemist bear is on the right, facing each other in the central park square."
+
+inputs = {
+    "image": [image1, image2],
+    "prompt": prompt,
+    "generator": torch.manual_seed(0),
+    "true_cfg_scale": 4.0,
+    "negative_prompt": " ",
+    "num_inference_steps": 40,
+    "guidance_scale": 1.0,
+    "num_images_per_prompt": 1,
+}
+
+with torch.inference_mode():
+    output = pipeline(**inputs)
+
+output_image = output.images[0]
+output_image.save("output_image_edit_2511.png")
+print("image saved at", os.path.abspath("output_image_edit_2511.png"))</code></pre>
+
+<p>لاحظ ما <em>لا</em> تقوله البطاقة. لا يوجد رقم واحد منشور للحد الأدنى من VRAM لهذا النموذج. تعرض البطاقة أيضاً شكلاً أبسط، <code>DiffusionPipeline</code> كمثال مع <code>device_map="cuda"</code>، وتذكر التبديل إلى <code>"mps"</code> لأجهزة Apple. بعد ذلك، الطريقة الصحيحة هي تشغيل المثال الرسمي وقياس ذروة ذاكرتك مع التحسين الذي تختاره. أي رقم محدد تراه في مكان آخر ينبغي أن يُعامل كتقرير من المجتمع غير متحقَّق منه، إلا إذا جاء من بطاقة النموذج أو المستودع.</p>
+
+<h2>الاختيار بينهما</h2>
+
+<p>استخدم قائمة القرار هذه قبل أن تنزّل أي شيء:</p>
+
+<ol>
+  <li><strong>هل لديك بطاقة رسوم استهلاكية واحدة؟</strong> ابدأ بنماذج فئة SDXL عند أرضية 8GB، أو بنموذج مفتوح أصغر. لا تبدأ بأساس HunyuanImage 3.0.</li>
+  <li><strong>هل تحتاج تحرير الصور مع صور مرجعية؟</strong> لدى Qwen-Image-Edit-2511 pipeline رسمي في Diffusers وترخيص Apache 2.0، وتوثّق بطاقته إدخال عدة صور وتحسينات في ثبات الشخصية.</li>
+  <li><strong>هل تحتاج تحسين الأمر بالاستدلال ودمج عدة صور؟</strong> يدعم HunyuanImage 3.0-Instruct ما يصل إلى ثلاث صور مرجعية ومسار think-then-recaption، لكن توصية VRAM الرسمية هي عدة بطاقات رسوم.</li>
+  <li><strong>هل ليست لديك بطاقة رسوم أصلاً؟</strong> عميل API سحابي هو المسار الواقعي الوحيد. إن <a href="https://www.nano-banana.live/ar/blog/hardware-requirements.html" target="_blank" rel="noopener">دليل العتاد</a> يوثّق أن العميل لا يحتاج بطاقة رسوم، وأن المثيلات السحابية المستأجرة هي البديل عندما يتطلب النموذج إعداداً بعدة بطاقات رسوم.</li>
+  <li><strong>هل تقارن السرعة؟</strong> راجع <a href="https://www.nano-banana.live/ar/benchmarks/" target="_blank" rel="noopener">صفحات المقارنات</a> بدل افتراض أن checkpoint الأصغر أسرع دائماً؛ فاختيار النواة وعدد الخطوات يغيّران النتيجة.</li>
+</ol>
+
+<h2>أسئلة شائعة</h2>
+
+<h3>كم VRAM يحتاج نموذج صور محلي في جملة واحدة؟</h3>
+
+<p>يعتمد على النموذج: 8GB هي الأرضية المنشورة لعمل فئة SDXL، وQwen-Image-Edit-2511 لا ينشر حداً أدنى واحداً ويجب قياسه، وHunyuanImage 3.0 يوصي رسمياً بما لا يقل عن 3 × 80GB لـ checkpoint الأساسي وبما لا يقل عن 8 × 80GB لـ Instruct وDistil.</p>
+
+<h3>هل يخفّض التقطير متطلب VRAM؟</h3>
+
+<p>لا. التقطير يقلل خطوات أخذ العينات. تبقى توصية VRAM المنشورة من Tencent لـ checkpoint المسمى Distil عند 8 × 80GB.</p>
+
+<h3>هل يمكنني تشغيل هذه النماذج على Mac؟</h3>
+
+<p>تذكر بطاقة نموذج Qwen تبديل الجهاز إلى <code>"mps"</code> لأجهزة Apple. يوثّق مستودع HunyuanImage الإصدار CUDA 12.8 ولا يصف مساراً لـ macOS، لذلك عامل دعم Mac لذلك النموذج على أنه غير معروف.</p>
+
+<h3>هل يتسع بناء مُكمَّم من المجتمع على بطاقتي؟</h3>
+
+<p>ربما، لكن التكميم ملف منفصل بسلوكه الخاص. ليس مواصفة رسمية، والتوصيات المنشورة أعلاه ما زالت تصف ملفات checkpoint الأصلية.</p>
+
+<p>خطّط من بطاقة النموذج، وقس ذروة ذاكرتك، واختر أصغر نموذج يحل مهمتك الفعلية. هذا النهج يوفّر عليك وقتاً أكثر من أي رقم VRAM واحد.</p>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">https://github.com/Tencent-Hunyuan/HunyuanImage-3.0</a></li><li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">https://huggingface.co/Qwen/Qwen-Image-Edit-2511</a></li><li><a href="https://www.nano-banana.live/ar/blog/hardware-requirements.html" target="_blank" rel="noopener">https://www.nano-banana.live/ar/blog/hardware-requirements.html</a></li><li><a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">https://www.nano-banana.live/ar/guides/quickstart.html</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

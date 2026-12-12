@@ -433,7 +433,7 @@ code {
   background: rgba(255, 255, 255, 0.05);
   color: var(--text-muted);
   border: 1px solid var(--glass-border);
-  margin-right: 8px;
+  margin-inline-end: 8px;
   text-decoration: none;
   transition: 0.2s;
 }
@@ -794,7 +794,7 @@ details[open]>div {
 .route-heading { font-size: 40px; line-height: 1.2; margin-bottom: 12px; }
 .route-table-wrap { max-width: 100%; overflow-x: auto; }
 .route-table { width: 100%; min-width: 660px; border-collapse: collapse; font-size: 0.95rem; }
-.route-table th, .route-table td { padding: 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--glass-border); }
+.route-table th, .route-table td { padding: 14px; text-align: start; vertical-align: top; border-bottom: 1px solid var(--glass-border); }
 .route-table th { color: var(--text); }
 .route-table a { color: var(--secondary); text-decoration: underline; }
 .guide-index-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 40px; }
@@ -976,6 +976,10 @@ html[dir="rtl"] .lang-switch {
 html[dir="rtl"] pre,
 html[dir="rtl"] .ltr {
   text-align: left;
+}
+
+html[dir="rtl"] .ltr {
+  white-space: nowrap;
 }
 
 .callout {

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758496128431673" crossorigin="anonymous"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0f14">
+  <meta name="color-scheme" content="dark">
+  <title>تخطيط GPU سحابية لنماذج الصور المفتوحة | دليل RunPod</title>
+  <meta name="description" content="اختر GPU سحابية حسب النموذج's official VRAM requirement, compare single- and multi-GPU routes, and avoid paying for the wrong RunPod configuration.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/guides/cloud-deployment.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/guides/cloud-deployment.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/guides/cloud-deployment.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/guides/cloud-deployment.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/guides/cloud-deployment.html">
+  <link rel="icon" href="../../favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+  <style>
+    .tutorial-step { background: rgba(255,255,255,.02); border: 1px solid var(--glass-border); border-radius: 12px; padding: 24px; margin-bottom: 24px; }
+    .step-number { display: inline-block; width: 32px; height: 32px; background: var(--primary); color: #0b0f14; border-radius: 50%; text-align: center; line-height: 32px; font-weight: bold; margin-right: 12px; }
+  </style>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="تخطيط GPU سحابية لنماذج الصور المفتوحة | دليل RunPod">
+<meta property="og:description" content="اختر GPU سحابية حسب النموذج&#39;s official VRAM requirement, compare single- and multi-GPU routes, and avoid paying for the wrong RunPod configuration.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/guides/cloud-deployment.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تخطيط GPU سحابية لنماذج الصور المفتوحة | دليل RunPod">
+<meta name="twitter:description" content="اختر GPU سحابية حسب النموذج&#39;s official VRAM requirement, compare single- and multi-GPU routes, and avoid paying for the wrong RunPod configuration.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"Choose a Cloud GPU Without Renting the Wrong Machine","description":"اختر GPU سحابية حسب النموذج's official VRAM requirement, compare single- and multi-GPU routes, and avoid paying for the wrong RunPod configuration.","url":"https://www.nano-banana.live/guides/cloud-deployment.html","headline":"اختر GPU سحابية من دون استئجار الجهاز الخطأ","dateModified":"2026-10-22","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/guides/cloud-deployment.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"البداية السريعة","item":"https://www.nano-banana.live/ar/guides/quickstart.html"},{"@type":"ListItem","position":3,"name":"اختر GPU سحابية من دون استئجار الجهاز الخطأ","item":"https://www.nano-banana.live/ar/guides/cloud-deployment.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html" class="logo"><img src="../../favicon.png" alt="Nano Banana" width="24" height="24">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="quickstart.html" class="active">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../guides/cloud-deployment.html" hreflang="en" lang="en">English</a>
+      <a href="cloud-deployment.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/guides/cloud-deployment.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="quickstart.html">البداية السريعة</a></li><li><span aria-current="page">اختر GPU سحابية من دون استئجار الجهاز الخطأ</span></li></ol></nav>
+
+    <header style="max-width:800px;margin:40px auto 0;">
+      <h1 style="font-size:2.8em;margin-bottom:16px;line-height:1.2;">اختر GPU سحابية من دون استئجار الجهاز الخطأ</h1>
+      <p class="lead">ابدأ من المتطلب الرسمي للنموذج، ثم قارن مخزون الأجهزة الحالي والكلفة الإجمالية.</p>
+    </header>
+
+    <section class="section" style="max-width:800px;margin:0 auto;">
+      <div class="highlight-box">
+        <strong>لا تبدأ بمزوّد أو بسعر.</strong> Nano Banana 2 لا يحتاج GPU مستأجرة لأنه API سحابية من Google. لنماذج الأوزان المفتوحة متطلبات مختلفة، وHunyuanImage 3.0 نشر من فئة عدة GPU في الجدول الرسمي لدى Tencent.
+      </div>
+
+      <h2>التخطيط بدءاً من النموذج</h2>
+      <table class="data-table">
+        <thead><tr><th>المسار</th><th>ما يثبته المصدر الرسمي</th><th>إجراء التخطيط</th></tr></thead>
+        <tbody>
+          <tr><td>Nano Banana 2</td><td>مستضاف لدى Google <code>gemini-3.1-flash-image</code></td><td>استخدم API؛ لا تستأجر GPU من أجل النموذج</td></tr>
+          <tr><td>Qwen-Image-Edit-2511</td><td>20B BF16؛ البطاقة الرسمية لا تعطي حد VRAM أدنى عاماً</td><td>اختر مرشحاً بـ CUDA وذاكرة عالية وقس خط المعالجة بعينه</td></tr>
+          <tr><td>HunyuanImage-3.0 base</td><td>التوصية الرسمية ≥3 × 80GB</td><td>ابحث عن إعداد متعدد GPU متوافق</td></tr>
+          <tr><td>HunyuanImage-3.0 Instruct</td><td>التوصية الرسمية ≥8 × 80GB</td><td>سعّر الإعداد كاملاً، لا بطاقة A100 واحدة</td></tr>
+        </tbody>
+      </table>
+
+      <p>للنماذج الأخرى، افتح المستودع أو بطاقة النموذج عينها من <a href="quickstart.html">البداية السريعة</a>. التكميمات المجتمعية قد تقلل الذاكرة، لكنها قطع منفصلة وينبغي اختبارها قبل أن تنشر متطلباً.</p>
+
+      <h2>ماذا تقارن في سوق سحابي</h2>
+      <ul>
+        <li><strong>مجموع بطاقات GPU وVRAM:</strong> عُدّ كل GPU مطلوبة، لا ذاكرة بطاقة واحدة فقط.</li>
+        <li><strong>الربط البيني والطوبولوجيا:</strong> أحمال العمل متعددة GPU قد تعتمد على طريقة تواصل البطاقات.</li>
+        <li><strong>صورة البرمجيات:</strong> طابق متطلبات المستودع من Python وCUDA وPyTorch والتعريفات.</li>
+        <li><strong>التخزين:</strong> أدرج أوزان النموذج وذاكرات التخزين المؤقت والحاويات والمخرجات.</li>
+        <li><strong>حالة الفوترة:</strong> تأكد مما يواصل الفوترة بينما الجهاز متوقف.</li>
+        <li><strong>السعر الحالي:</strong> المخزون والأسعار تتغيّر؛ اعتبر شاشة الدفع مصدر الحقيقة.</li>
+      </ul>
+
+      <h2>قائمة إعداد RunPod</h2>
+      <div class="tutorial-step">
+        <h3><span class="step-number">1</span>افتح المخزون الحالي</h3>
+        <p><a href="https://runpod.io?ref=jcni0c53" target="_blank" rel="noopener" data-track="runpod_signup">افتح RunPod عبر رابط الإحالة في هذا الموقع</a>، ثم قارن إعدادات GPU المتاحة والأسعار الحالية. الاستخدام المؤهل قد يدعم هذا الموقع من دون كلفة إضافية عليك.</p>
+      </div>
+
+      <div class="tutorial-step">
+        <h3><span class="step-number">2</span>طابق النموذج بعينه</h3>
+        <p>دوّن نقطة الحفظ والمتغير والدقة وعدد المدخلات ودقة الهدف. لـ Hunyuan، راجع <a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">جدول Tencent الرسمي</a>. لـ Qwen، ابدأ من <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">بطاقة النموذج الرسمية</a>.</p>
+      </div>
+
+      <div class="tutorial-step">
+        <h3><span class="step-number">3</span>شغّل بيئة نظيفة</h3>
+        <p>اختر صورة PyTorch موثّقة بتعريفات متوافقة. ثبّت المشروع الرسمي أولاً وولّد مخرجاً أساسياً واحداً قبل إضافة عُقد ComfyUI أو التكميم أو نوى مخصصة.</p>
+      </div>
+
+      <div class="tutorial-step">
+        <h3><span class="step-number">4</span>قس قبل التوسيع</h3>
+        <p>سجّل ذروة VRAM وزمن التحميل وزمن التوليد وإعدادات الإخراج والفاتورة الإجمالية لمهمة واحدة. ذلك الدليل يخبرك هل تبقي الجهاز أو تغيّر الدقة أو تختار نموذجاً آخر.</p>
+      </div>
+
+      <div class="tutorial-step">
+        <h3><span class="step-number">5</span>أوقف الفوترة عن قصد</h3>
+        <p>احفظ المخرجات، وأزل الأسرار من دفاتر الملاحظات، وأوقف أو أنهِ الموارد التي لم تعد تحتاجها. تحقق هل يواصل التخزين وعناوين IP العامة الفوترة بعد توقف الحوسبة.</p>
+      </div>
+
+      <h2>المصادر الأولية</h2>
+      <!-- TOPIC-LINKS:START -->
+<section class="section guide-index" id="related-guides"><h2>أدلة حسب المهمة</h2><div class="guide-index-grid">
+<div><h3>بطاقات الرسوم السحابية وخيارات النشر</h3><ul><li><a href="../blog/stop-cloud-gpu-avoid-charges.html">كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي وتتجنب الرسوم</a></li><li><a href="../blog/local-gpu-versus-api-cost-image-editing.html">GPU سحابية لتوليد الصور بالذكاء الاصطناعي: كلفة المحلي مقابل API</a></li><li><a href="../blog/cloud-gpu-security-checklist-ai-images.html">GPU سحابية لتوليد الصور بالذكاء الاصطناعي: قائمة أمان</a></li><li><a href="../blog/rent-gpu-for-one-ai-image-project.html">استئجار GPU سحابية لتوليد الصور بالذكاء الاصطناعي: الإعداد والاعتمادية</a></li><li><a href="../blog/runpod-versus-vastai-image-generation.html">RunPod مقابل Vast.ai: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي</a></li></ul></div>
+<div><h3>النماذج دون اتصال والعتاد</h3><ul><li><a href="../blog/open-weights-versus-open-source-image-models.html">الأوزان المفتوحة مقابل المصدر المفتوح: اختيار نموذج صور محلي بالذكاء الاصطناعي</a></li><li><a href="../blog/install-local-ai-image-model-diffusers.html">كيف تثبّت نموذج صور محلياً بالذكاء الاصطناعي باستخدام Diffusers</a></li><li><a href="../blog/flux-hunyuanimage-qwen-image-comparison.html">مقارنة نماذج الصور المحلية بالذكاء الاصطناعي: VRAM والسرعة والترخيص</a></li><li><a href="../blog/local-ai-image-model-vram-requirements.html">كم VRAM يحتاج نموذج صور محلي بالذكاء الاصطناعي؟ HunyuanImage وQwen</a></li><li><a href="../blog/hunyuanimage-versus-qwen-image-local-editing.html">HunyuanImage مقابل Qwen Image: اختيار نموذج صور محلي بالذكاء الاصطناعي</a></li><li><a href="local-ai-image-generator.html">دليل مولّد الصور بالذكاء الاصطناعي المحلي</a></li><li><a href="hidream-o1-image.html">دليل تثبيت HiDream-O1-Image</a></li><li><a href="z-image.html">دليل نموذج Z-Image</a></li><li><a href="minimax-h3-locally.html">تشغيل MiniMax H3 محلياً</a></li><li><a href="first-last-frame-video.html">فيديو الإطار الأول والأخير</a></li></ul></div>
+</div></section>
+<!-- TOPIC-LINKS:END -->
+
+      <h3>وثائق المزود والنموذج</h3>
+      <ul>
+        <li><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">وثائق API صور Gemini من Google</a></li>
+        <li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">مستودع HunyuanImage-3.0 لدى Tencent</a></li>
+        <li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">بطاقة نموذج Qwen-Image-Edit-2511</a></li>
+      </ul>
+
+      <p class="disclosure"><strong>إفصاح:</strong> رابط RunPod أعلاه رابط إحالة. هذه الصفحة لا تدّعي سعراً ثابتاً للساعة ولا أن مزوداً واحداً هو الأرخص دائماً؛ تحقق من المخزون الحالي والشروط قبل الدفع.</p>
+    </section>
+
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

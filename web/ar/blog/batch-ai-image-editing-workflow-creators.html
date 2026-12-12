@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>سير عمل تحرير الصور بالذكاء الاصطناعي على دفعات: دليل Python عملي | Nano Banana</title>
+  <meta name="description" content="ابنِ سير عمل موثوقاً لتحرير الصور بالذكاء الاصطناعي على دفعات في Python، وقارن المعالجة السحابية والمحلية، واضبط نواتج الصور، وأصلح أعطال API الشائعة.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/batch-ai-image-editing-workflow-creators.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/batch-ai-image-editing-workflow-creators.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/batch-ai-image-editing-workflow-creators.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/batch-ai-image-editing-workflow-creators.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/batch-ai-image-editing-workflow-creators.html">
+  <!-- PAGE-METADATA:START -->
+<meta property="og:title" content="سير عمل تحرير الصور بالذكاء الاصطناعي على دفعات: دليل Python عملي | Nano Banana">
+<meta property="og:description" content="ابنِ سير عمل موثوقاً لتحرير الصور بالذكاء الاصطناعي على دفعات في Python، وقارن المعالجة السحابية والمحلية، واضبط نواتج الصور، وأصلح أعطال API الشائعة.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/batch-ai-image-editing-workflow-creators.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="سير عمل تحرير الصور بالذكاء الاصطناعي على دفعات: دليل Python عملي | Nano Banana">
+<meta name="twitter:description" content="ابنِ سير عمل موثوقاً لتحرير الصور بالذكاء الاصطناعي على دفعات في Python، وقارن المعالجة السحابية والمحلية، واضبط نواتج الصور، وأصلح أعطال API الشائعة.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"سير عمل تحرير الصور بالذكاء الاصطناعي على دفعات: دليل Python عملي","description":"ابنِ سير عمل موثوقاً لتحرير الصور بالذكاء الاصطناعي على دفعات في Python، وقارن المعالجة السحابية والمحلية، واضبط نواتج الصور، وأصلح أعطال API الشائعة.","datePublished":"2026-11-02","dateModified":"2026-11-02","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/batch-ai-image-editing-workflow-creators.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"سير عمل تحرير الصور بالذكاء الاصطناعي على دفعات: دليل Python عملي","item":"https://www.nano-banana.live/ar/blog/batch-ai-image-editing-workflow-creators.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/batch-ai-image-editing-workflow-creators.html" hreflang="en" lang="en">English</a>
+      <a href="batch-ai-image-editing-workflow-creators.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/batch-ai-image-editing-workflow-creators.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار التنقل"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">سير عمل تحرير الصور بالذكاء الاصطناعي على دفعات: دليل Python عملي</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">سير العمل • 2 نوفمبر 2026</div>
+        <h1>سير عمل تحرير الصور بالذكاء الاصطناعي على دفعات: دليل Python عملي</h1>
+        <p class="lead" style="margin:20px auto;">ابنِ سير عمل موثوقاً لتحرير الصور بالذكاء الاصطناعي على دفعات في Python، وقارن المعالجة السحابية والمحلية، واضبط نواتج الصور، وأصلح أعطال API الشائعة.</p>
+      </header>
+      <div class="article-content">
+        <p>هذا <strong>سير عمل تحرير الصور بالذكاء الاصطناعي على دفعات</strong> يُكمل مهمة المنشئ من البداية إلى النهاية: يرسل كل صورة محلية مع تعليمة تحرير إلى API الصور المستضافة لدى Nano Banana، ويحفظ نتيجة واحدة لكل إدخال، ويواصل بعد فشل طلب فردي. ويمنحك أيضاً طريقة مركّزة لـ <strong>إصلاح أخطاء API لصور الذكاء الاصطناعي</strong> بدل إعادة تشغيل المجموعة. والخطوات مأخوذة من <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">أمثلة Google الرسمية لتوليد الصور</a> و <a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">عميل Python لدى Nano Banana</a>؛ «محلي» يصف السكربت والملفات، لا النموذج المستضاف.</p>
+
+<h2>حوّل تعديلاً واحداً إلى تحرير صور بالذكاء الاصطناعي على دفعات</h2>
+<p>أداة المستودع <code>edit_image()</code> توفّر وحدة أتمتة مفيدة. تتحقق من مفتاح API ومسار الإدخال، وتقرأ بايتات الملف، وتخمّن نوع MIME، وترمّز الصورة بـ base64، وترسل النص مع الصورة عبر <code>client.interactions.create</code>، وتتحقق من <code>output_image</code>، وتفك ترميز البيانات المعادة إلى ملف إخراج. يُبقي سير الدفعة هذا العقد لكل أصل، لكنه يعزل الطلب الفاشل حتى تظل بقية الملفات قادرة على العمل. <a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">التنفيذ المرجعي</a> يوفّر بنية العميل الدقيقة المستخدمة أدناه.</p>
+<ul>
+<li><strong>المدخلات:</strong> ضع صور المصدر في مجلد واحد واحفظ الأصول خارج التشغيل.</li>
+<li><strong>التعليمة:</strong> ابدأ بتعديل واحد قابل للتكرار، مثل استبدال خلفية مضبوط.</li>
+<li><strong>الطلبات:</strong> رمّز كل ملف بـ base64 وأرفقه بتعليمة نصية في <code>input</code> المصفوفة نفسها.</li>
+<li><strong>النواتج:</strong> فك ترميز <code>output_image.data</code> واحفظ ملفاً باسم واضح لكل تعديل ناجح.</li>
+<li><strong>حالات الفشل:</strong> سجّل اسم الملف والاستثناء كاملاً، وتابع مع الأصل التالي، وقدّم ملخصاً بعد الحلقة.</li>
+</ul>
+<p>يفيد هذا الفصل عندما يعالج المنشئ مجموعة منتجات أو سلسلة صور شخصية أو تنويعات حملة. توضّح أمثلة Google الرسمية الصور الفردية والتفاعلات متعددة الجولات، بينما يبيّن المستودع كيف تُغلَّف ملف محلي واحد لـ API المستضافة. <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">الوثائق الرسمية</a> توفّر تنسيق الطلب والاستجابة الأساسي.</p>
+
+<h2>API صور الذكاء الاصطناعي مقابل النموذج المحلي: اختر مسار التنفيذ</h2>
+<p>يحرص العميل المذكور على معنى «محلي». يذكر تعليقه أنه يرسل صورة وتعليمة تحرير إلى نموذج صور Gemini المستضاف لدى Google، وأن النموذج نفسه لا يعمل على الجهاز المحلي. يحتوي الطلب على بيانات صورة بـ base64، لا على مسار تستطيع الخدمة المستضافة فتحه. وذلك هو الفرق الجوهري في قرار <strong>API صور الذكاء الاصطناعي مقابل النموذج المحلي</strong> . <a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">عميل Nano Banana</a> يرسل الطلب، ولا يحوّل Gemini إلى مولّد دون اتصال.</p>
+<ul>
+<li><strong>مسار API السحابية:</strong> يعمل عميل SDK على حاسوبك، لكن <code>interactions.create</code> يرسل الأمر والصورة المرمّزة إلى خدمة Google المستضافة. تُفك الاستجابة وتُكتب إلى التخزين المحلي.</li>
+<li><strong>مسار محلي بأوزان مفتوحة:</strong> يستخدم المسار المحلي أوزان نموذج وبيئة استدلال على الجهاز الذي يجري التعديل. لا ينفّذ أي من المصدرين المذكورين ذلك المسار، لذا يبقى تكافؤ الناتج والتبعيات ومتطلبات العتاد غير معروف هنا.</li>
+</ul>
+<p>عند المقارنة بين <strong>مولّد صور بالذكاء الاصطناعي في السحابة وآخر محلي</strong> ، لا تستنتج القدرات من اسم الملف <code>nano_api.py</code>. إذا كان التنفيذ المحلي مطلوباً، ابدأ بـ <a href="https://www.nano-banana.live/ar/blog/troubleshooting-install.html" target="_blank" rel="noopener">دليل تثبيت Nano Banana وحل مشكلاته</a>. للمسار المستضاف، استخدم <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">البداية السريعة لـ Nano Banana</a>. عميل API المذكور لا يثبت توفر نموذج محلي أو إجراء من دون اتصال.</p>
+
+<h2>جهّز الدفعة من دون تغيير عقد API</h2>
+<p>ثبّت SDK واكشف المفتاح في البيئة المستخدمة لتشغيل Python. يسرد المستودع <code>google-genai</code> ويقبل إما <code>GOOGLE_API_KEY</code> أو <code>GEMINI_API_KEY</code>. يقرأ هذين المتغيرين مباشرة ولا يحمّل ملف مفتاح تلقائياً. <a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">متطلبات المستودع المسبقة</a> تعرض الإعداد المدعوم.</p>
+<pre><code>python -m pip install -U google-genai
+export GEMINI_API_KEY='your-key-here'</code></pre>
+<p>أبقِ المدخلات والنواتج منفصلة. على سبيل المثال:</p>
+<pre><code>inputs/
+  portrait.jpg
+  product.jpg
+outputs/</code></pre>
+<p>يستخدم عميل المصدر <code>mimetypes.guess_type()</code>، وتعرض الأمثلة الرسمية مدخلات صور JPEG و PNG. اجعل الامتدادات تعكس الملفات الفعلية بدل الاعتماد على بديل PNG لدى العميل لنوع مجهول. وللتعليمة نفسها، توفّر <a href="https://www.nano-banana.live/ar/prompts/" target="_blank" rel="noopener">مكتبة أوامر Nano Banana</a> مكاناً مفيداً لتطوير تعديل دقيق وقابل للتكرار قبل تطبيقه على مجموعة.</p>
+
+<h2>شغّل دفعة Python تتحمّل الأعطال</h2>
+<p>قبل نسخ الشفرة، لاحظ فرقاً بين المصادر المذكورة. يستخدم مثال التفاعل الرسمي لدى Google <code>gemini-nano-banana-2.1</code>، بينما تستدعي لقطة المستودع <code>gemini-3.1-flash-image</code>. لا تشرح الأدلة التوافق بين هذين المعرّفين. تُبقي العيّنة أدناه القيمة الظاهرة في مثال Google المذكور باستخدام <code>MODEL</code> ثابتاً؛ أكّد المعرّف في <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">وثائق Gemini الرسمية</a> قبل تشغيل طويل.</p>
+<p>تستخدم الشفرة سطح API الموضَّح فقط وترسل ملفاً واحداً في كل مرة. وهي تتعمّد عدم إضافة إعادة محاولة تلقائية لأن المصادر المذكورة لا تعرّف سياسة إعادة المحاولة.</p>
+<pre><code>import base64
+import mimetypes
+import os
+from pathlib import Path
+
+from google import genai
+
+MODEL = 'gemini-nano-banana-2.1'
+
+
+def edit_batch(input_dir, output_dir, prompt):
+    api_key = os.getenv('GOOGLE_API_KEY') or os.getenv('GEMINI_API_KEY')
+    if not api_key:
+        raise RuntimeError(
+            'Set GOOGLE_API_KEY or GEMINI_API_KEY before running this script.'
+        )
+
+    client = genai.Client(api_key=api_key)
+    input_dir = Path(input_dir)
+    output_dir = Path(output_dir)
+    output_dir.mkdir(parents=True, exist_ok=True)
+    failures = []
+
+    for input_file in sorted(input_dir.iterdir()):
+        if not input_file.is_file():
+            continue
+
+        mime_type = mimetypes.guess_type(input_file.name)[0] or 'image/png'
+        if not mime_type.startswith('image/'):
+            failures.append(input_file.name)
+            print(f'[!] Unsupported input type: {mime_type}')
+            continue
+
+        image_bytes = input_file.read_bytes()
+        try:
+            interaction = client.interactions.create(
+                model=MODEL,
+                input=[
+                    {'type': 'text', 'text': prompt},
+                    {
+                        'type': 'image',
+                        'data': base64.b64encode(image_bytes).decode('utf-8'),
+                        'mime_type': mime_type,
+                    },
+                ],
+                response_format={
+                    'type': 'image',
+                    'mime_type': 'image/png',
+                },
+            )
+        except Exception as error:
+            failures.append(input_file.name)
+            print(f'[!] API Error for {input_file.name}: {error}')
+            continue
+
+        if not interaction.output_image:
+            failures.append(input_file.name)
+            print('[!] No image returned. Check the prompt and safety filters.')
+            continue
+
+        output_path = output_dir / f'{input_file.stem}_edited.png'
+        output_path.write_bytes(
+            base64.b64decode(interaction.output_image.data)
+        )
+        print(f'[+] Saved: {output_path}')
+
+    if failures:
+        raise RuntimeError(
+            f'{len(failures)} image(s) failed: {failures}'
+        )
+
+
+edit_batch(
+    'inputs',
+    'outputs',
+    'Replace the background with a neon cyberpunk city while preserving subject lighting.',
+)</code></pre>
+<p>تطبّق الاستدعاء الأخير التعليمة نفسها على كل صورة. يُسجَّل استثناء الطلب مع اسم ملفه، وإذا غاب <code>output_image</code> يُبلَّغ عنه، وتُفك البيانات الناجحة إلى ناتج PNG المطابق. يظهر خطأ الملخص فقط بعد محاولة كل الملفات، لذا لا يزيل طلب سيئ واحد النواتج الأخرى بصمت.</p>
+
+<h2>اضبط تنسيقات ناتج صور الذكاء الاصطناعي والمراجعات</h2>
+<p>تعرض أمثلة Google الرسمية <code>response_format</code> من النوع <code>image</code>، وأنواع MIME <code>image/jpeg</code> و <code>image/png</code>، ونسبة أبعاد <code>16:9</code>، وحجم صورة <code>2K</code>. لا ينشر المقتطف المذكور المصفوفة المسموحة كاملة، لذا عامل هذه القيم كقيم موضَّحة لا كقائمة توافق شاملة. راجع <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">وثائق توليد الصور الرسمية الحالية</a> قبل تغيير التنسيق أو النسبة أو الحجم.</p>
+<ul>
+<li>أبقِ نوع MIME المطلوب وامتداد الملف متوافقين؛ المثال يطلب PNG ويكتب الناتج <code>.png</code> في ملف.</li>
+<li>فك ترميز <code>output_image.data</code> قبل كتابته بدل حفظ نص base64 كصورة.</li>
+<li>سجّل النموذج والأمر واسم ملف الإدخال مع كل نتيجة حتى يمكن إعادة إنتاج تصحيح لاحق عن قصد.</li>
+</ul>
+<p>للتغييرات اللاحقة، يصف Google الحوار متعدد الجولات بأنه الطريقة الموصى بها لتكرار العمل على صورة. احتفظ بـ <code>interaction.id</code> مع اسم ملف المصدر، ثم مرّره كـ <code>previous_interaction_id</code> في الطلب التالي:</p>
+<pre><code>revision = client.interactions.create(
+    model=MODEL,
+    input='Update this infographic to be in Spanish. Do not change other elements.',
+    previous_interaction_id=interaction.id,
+    response_format={
+        'type': 'image',
+        'mime_type': 'image/png',
+        'aspect_ratio': '16:9',
+        'image_size': '2K',
+    },
+)</code></pre>
+<p>يربط هذا التصحيح بالتفاعل المولَّد بدل إعادة تشغيل صورة المصدر الأصلية عشوائياً. ويمكن لخطوة فك base64 نفسها حفظ الناتج المنقّح.</p>
+
+<h2>أصلح أخطاء API لصور الذكاء الاصطناعي من دون إعادة البدء</h2>
+<p>توفّر فحوصات المستودع ورسائل خطئه تسلسل استكشاف عملي:</p>
+<ol>
+<li><strong>مفتاح API مفقود:</strong> إذا أثار Python <code>Set GOOGLE_API_KEY or GEMINI_API_KEY before running this script.</code>، عيّن أحد هذين المتغيرين في العملية التي تشغّل السكربت. لا تضع المفتاح في الشفرة المصدرية ولا في ناتج التشخيص.</li>
+<li><strong>ملف الإدخال غير موجود:</strong> يرفع المساعد المرجعي <code>FileNotFoundError</code> مع المسار المفقود. تحقق من أن المسار نسبي إلى المجلد الذي أُطلق منه Python، وليس بالضرورة المجلد الذي يحتوي السكربت.</li>
+<li><strong>نوع إدخال غير مدعوم:</strong> يرفض المساعد نوع MIME المكتشف الذي لا يبدأ بـ <code>image/</code>. إذا لم يُرجع الاكتشاف شيئاً، يعود المصدر إلى <code>image/png</code>؛ لا تستخدم ذلك البديل لإخفاء ملف مجهول أو ذي اسم غير صحيح.</li>
+<li><strong>لا صورة معادة:</strong> عندما يكون <code>interaction.output_image</code> غائباً، يقول المستودع أن تتحقق من الأمر ومرشحات السلامة. اجعل تعليمة التحرير أكثر تحديداً واختبر ذلك الملف وحده قبل إعادة تشغيل المجموعة.</li>
+<li><strong>استثناء API آخر:</strong> يلتقط المستودع الاستثناء ويطبع <code>[!] API Error</code> متبوعاً برسالته. احتفظ بذلك النص كاملاً. ثم أعد إنتاج المشكلة بملف واحد باستخدام المرجع <code>edit_image()</code> كمساعد: طلب الملف الواحد الذي ينجح يشير إلى منطق الدفعة، بينما الفشل نفسه في المسارين يشير إلى الطلب نفسه.</li>
+<li><strong>خطأ وكيل API صور Python:</strong> الملف <code>nano_api.py</code> المذكور عميل SDK، وليس وكيلاً موثّقاً. لذا لا تستطيع الأدلة تحديد سبب خاص بالوكيل. إذا توسط غلاف Python آخر أمامه، احتفظ باستثناء الغلاف الكامل ونص التشخيص، ثم قارن طلباً مباشراً بالطلب المار عبر الوكيل قبل أن تقرر أي طبقة فشلت.</li>
+</ol>
+<p>لا توفّر المصادر المذكورة علاجات خاصة بالحالة أو حدود طلبات أو قواعد إعادة محاولة، لذا تجنّب اختراعها من رسالة خطأ عامة. استخدم وثائق API الرسمية الحالية لتلك الحالات. ولأعطال الإعداد قبل إرسال الطلب، <a href="https://www.nano-banana.live/ar/blog/troubleshooting-install.html" target="_blank" rel="noopener">دليل التثبيت وحل المشكلات</a> هو المرجع المناسب؛ ولطلب صالح لا يعيد صورة، عُد إلى <a href="https://www.nano-banana.live/ar/prompts/" target="_blank" rel="noopener">مكتبة الأوامر</a> واعزل التعليمة على إدخال واحد معروف بأنه سليم.</p>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/image-generation</a></li><li><a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>الأوزان المفتوحة مقابل المصدر المفتوح: اختيار نموذج صور محلي | Nano Banana</title>
+  <meta name="description" content="الأوزان المفتوحة والمصدر المفتوح ليسا الشيء نفسه. تعرّف إلى كيف ينطبق تعريف OSI على نماذج الصور، ثم قارن HunyuanImage وQwen Image كخيارين محليين.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/open-weights-versus-open-source-image-models.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/open-weights-versus-open-source-image-models.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/open-weights-versus-open-source-image-models.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/open-weights-versus-open-source-image-models.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/open-weights-versus-open-source-image-models.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="الأوزان المفتوحة مقابل المصدر المفتوح: اختيار نموذج صور محلي | Nano Banana">
+<meta property="og:description" content="الأوزان المفتوحة والمصدر المفتوح ليسا الشيء نفسه. تعرّف إلى كيف ينطبق تعريف OSI على نماذج الصور، ثم قارن HunyuanImage وQwen Image كخيارين محليين.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/open-weights-versus-open-source-image-models.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="الأوزان المفتوحة مقابل المصدر المفتوح: اختيار نموذج صور محلي | Nano Banana">
+<meta name="twitter:description" content="الأوزان المفتوحة والمصدر المفتوح ليسا الشيء نفسه. تعرّف إلى كيف ينطبق تعريف OSI على نماذج الصور، ثم قارن HunyuanImage وQwen Image كخيارين محليين.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"الأوزان المفتوحة مقابل المصدر المفتوح: اختيار نموذج صور محلي","description":"الأوزان المفتوحة والمصدر المفتوح ليسا الشيء نفسه. تعرّف إلى كيف ينطبق تعريف OSI على نماذج الصور، ثم قارن HunyuanImage وQwen Image كخيارين محليين.","datePublished":"2026-09-25","dateModified":"2026-09-25","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/open-weights-versus-open-source-image-models.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"الأوزان المفتوحة مقابل المصدر المفتوح: اختيار نموذج صور محلي","item":"https://www.nano-banana.live/ar/blog/open-weights-versus-open-source-image-models.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/open-weights-versus-open-source-image-models.html" hreflang="en" lang="en">English</a>
+      <a href="open-weights-versus-open-source-image-models.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/open-weights-versus-open-source-image-models.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">الأوزان المفتوحة مقابل المصدر المفتوح: اختيار نموذج صور محلي</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">نماذج محلية • 25 سبتمبر 2026</div>
+        <h1>الأوزان المفتوحة مقابل المصدر المفتوح: اختيار نموذج صور محلي</h1>
+        <p class="lead" style="margin:20px auto;">الأوزان المفتوحة والمصدر المفتوح ليسا الشيء نفسه. تعرّف إلى كيف ينطبق تعريف OSI على نماذج الصور، ثم قارن HunyuanImage وQwen Image كخيارين محليين.</p>
+      </header>
+      <div class="article-content">
+        <p>إذا كنت تقارن نموذج صور محلياً للتوليد دون اتصال، فالقرار الأول ليس أي checkpoint يبدو أفضل في معرض — بل ما تستلمه فعلاً عند تنزيله. يُستعمل «أوزان مفتوحة» و«مصدر مفتوح» كأنهما مترادفان في التدوينات، لكن Open Source Initiative ترسم خطاً حاسماً بينهما في <a href="https://opensource.org/ai/open-source-ai-definition" target="_blank" rel="noopener">تعريف الذكاء الاصطناعي مفتوح المصدر 1.0</a>. هذا التمييز يحدد ما إذا كنت تستطيع فحص بيانات التدريب، أو إعادة تدريب النموذج، أو تشغيل الأوزان التي نشرها غيرك فقط. يشرح هذا المقال الفرق، ثم يمر بما يعنيه لتثبيت HunyuanImage المحلي وتثبيت Qwen Image المحلي.</p>
+
+<h2>ماذا يتطلب «المصدر المفتوح» وفق OSAID 1.0</h2>
+
+<p>يمنح تعريف OSI أربع حريات: استخدام النظام لأي غرض، ودراسة كيفية عمله وفحص مكوّناته، وتعديله لأي غرض (بما في ذلك تغيير مخرجاته)، ومشاركته مع تعديلات أو من دونها. تنطبق هذه الحريات على نظام كامل وعلى عناصر منفصلة مثل نموذج أو أوزان أو معاملات.</p>
+
+<p>الجزء الحاسم هو «الشكل المفضّل لإجراء التعديلات». لنظام تعلّم آلي، تقول OSI إن هذا الشكل يجب أن يتضمن ثلاثة أشياء:</p>
+
+<ul>
+  <li><strong>معلومات البيانات</strong> — تفصيل كافٍ عن بيانات التدريب يمكّن شخصاً ماهراً من بناء نظام مكافئ إلى حد كبير، بما في ذلك الأصل والنطاق والخصائص وكيف جُمعت البيانات واختيرت وإجراءات الوسم وطرق التصفية.</li>
+  <li><strong>الشفرة</strong> — الشفرة المصدرية الكاملة المستخدمة لتدريب النظام وتشغيله، وتشمل معالجة البيانات ووسائط التدريب وإعداداته والتحقق والمُرمِّزات والبحث في المعاملات الفائقة وشفرة الاستدلال وبنية النموذج.</li>
+  <li><strong>المعاملات</strong> — الأوزان وإعدادات الضبط الأخرى، وقد تشمل نقاط checkpoint الوسيطة وحالة المحسّن النهائية.</li>
+</ul>
+
+<p>التعريف صريح في أن «النماذج مفتوحة المصدر» و«الأوزان مفتوحة المصدر» يجب أن تتضمنا معلومات البيانات والشفرة المستخدمة لاشتقاق تلك المعاملات. مستودع يُرفق <code>.safetensors</code> ملفاً وسكربت استدلال من دون الإفصاح عن بيانات التدريب هو، بهذا المعيار، أوزان مفتوحة — وليس مصدراً مفتوحاً.</p>
+
+<blockquote>
+  <p>«النماذج مفتوحة المصدر» و«الأوزان مفتوحة المصدر» يجب أن تتضمنا معلومات البيانات والشفرة المستخدمة لاشتقاق تلك المعاملات.</p>
+</blockquote>
+
+<p>تلاحظ OSI أيضاً أنها لا تشترط آلية قانونية محددة لإبقاء المعاملات متاحة بحرية، وتتوقع أن تتضح الصورة القانونية مع الوقت. عملياً، يعني ذلك أن تقرأ بطاقة النموذج والترخيص لكل checkpoint بدل افتراض قاعدة لكل العائلة. إن <a href="https://www.nano-banana.live/ar/faq.html" target="_blank" rel="noopener">أسئلة Nano Banana</a> توضح النقطة نفسها عن الاستخدام التجاري: لا تفترض أن ترخيص عائلة نماذج واحدة ينطبق على كل checkpoint أو LoRA أو عرض أو خدمة مستضافة.</p>
+
+<h2>لماذا يهم التمييز عند التثبيت محلياً</h2>
+
+<p>لمعظم من يشغّل نموذج صور محلياً، يظهر الفرق العملي في ثلاثة مواضع.</p>
+
+<h3>1. قابلية إعادة الإنتاج والأصل</h3>
+<p>إذا غاب وصف بيانات التدريب، لا تستطيع التحقق مما تعلّم منه النموذج، ولا تستطيع إعادة بنائه. هذه فجوة في الأصل، لا مجرد تفصيل ترخيص. عندما تغفل بطاقة النموذج معلومات البيانات، عامل النموذج كأوزان مفتوحة وسمّه كذلك في ملاحظاتك.</p>
+
+<h3>2. حقوق التعديل</h3>
+<p>الضبط الدقيق والتقطير وتغيير البنية تتطلب الشفرة والمعاملات. إذا نُشرت الأوزان فقط، تستطيع تشغيل الاستدلال وغالباً تدريب المحوّلات، لكنك لا تستطيع إعادة تشغيل التدريب الأصلي. هل يهم ذلك يعتمد على هدفك: مسارات الاستدلال فقط نادراً ما تحتاج حزمة التدريب الكاملة.</p>
+
+<h3>3. تخطيط العتاد</h3>
+<p>لا يخبرك أي من التسميتين بكمية VRAM التي تحتاجها. ذلك يعتمد على الـ checkpoint والدقة ودرجة الوضوح وبيئة التشغيل. إن <a href="https://www.nano-banana.live/ar/blog/hardware-requirements.html" target="_blank" rel="noopener">دليل متطلبات العتاد</a> مذكور في الأسئلة كمكان للبحث عن نماذج بديلة دون اتصال مثل Z-Image وQwen-Image وHunyuanImage. إن <a href="https://www.nano-banana.live/ar/benchmarks/" target="_blank" rel="noopener">صفحة المقارنات</a> تعرض درجات Elo مع فواصل ثقة 95% وتلاحظ أن البيانات الوصفية غير المتاحة تُحذف بدل عرضها كعمود فارغ.</p>
+
+<h2>مقارنة HunyuanImage وQwen Image للاستخدام المحلي</h2>
+
+<p>توجّه أسئلة Nano Banana من يحتاج حلاً دون اتصال بالكامل نحو بدائل مثل Z-Image وQwen-Image وHunyuanImage، وتوصي بـ Qwen-Image-Edit-2511 أو HunyuanImage 3.0 في <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> لتوليد الصور دون اتصال. إليك كيف تفكر في المقارنة من دون اختراع مواصفات لا تؤكدها المصادر.</p>
+
+<ul>
+  <li><strong>HunyuanImage المحلي</strong> — مذكور في الأسئلة كبديل بأوزان مفتوحة. المواصفات الدقيقة تعتمد على الـ checkpoint والدقة ودرجة الوضوح؛ راجع بطاقة النموذج لا منشوراً في منتدى.</li>
+  <li><strong>Qwen Image المحلي</strong> — مذكور أيضاً في الأسئلة كبديل بأوزان مفتوحة، ويتضمن ملفات checkpoint موجهة للتحرير مثل Qwen-Image-Edit-2511. متطلبات Qwen Image تتفاوت كذلك حسب الـ checkpoint والتكميم.</li>
+</ul>
+
+<p>لا ينبغي وصف أي منهما بأنه «مصدر مفتوح» إلا إذا قدّم الناشر فعلاً معلومات البيانات وشفرة التدريب. التسمية الصادقة لمعظم ملفات checkpoint الصور القابلة للتنزيل اليوم هي <em>نماذج صور بأوزان مفتوحة</em>.</p>
+
+<h2>كيف تتحقق من checkpoint قبل تثبيته</h2>
+
+<ol>
+  <li><strong>افتح بطاقة النموذج.</strong> ابحث عن قسم لبيانات التدريب، لا عن مثال استخدام فقط.</li>
+  <li><strong>اعثر على ملف الترخيص.</strong> تحقق مما إذا كان ترخيصاً معتمداً من OSI أو ترخيص مجتمع مخصصاً.</li>
+  <li><strong>ابحث عن شفرة التدريب.</strong> شفرة الاستدلال وحدها لا تفي بالشكل المفضّل في OSAID.</li>
+  <li><strong>دوّن اسم الـ checkpoint وتاريخه.</strong> قد تختلف التراخيص بين إصدارات العائلة نفسها.</li>
+  <li><strong>قدّر VRAM لديك.</strong> اختبر بدرجة وضوح منخفضة أولاً، وراجع بطاقة النموذج للـ checkpoint الذي تنوي تشغيله.</li>
+  <li><strong>اتبع دليل البداية السريعة.</strong> تربط الأسئلة بـ <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> لتوصيات توليد الصور دون اتصال مثل Qwen-Image-Edit-2511 وHunyuanImage 3.0.</li>
+</ol>
+
+<p>إذا غابت خطوة من الدليل — مثلاً مواصفة دقيقة لتكميم محدد — فقل ذلك واربط بطاقة النموذج بدل التخمين. أسئلة Nano Banana حذرة في هذا: توسم المدخلات أو المعاملات الناقصة بدل أن تسمي مقارنة ناقصة قابلة لإعادة الإنتاج. إن <a href="https://www.nano-banana.live/ar/benchmarks/" target="_blank" rel="noopener">صفحة المقارنات</a> تتخذ نهجاً مشابهاً بعدم استنتاج ترخيص النموذج أو توفره محلياً أو خصوصيته أو كلفة تشغيله الإجمالية عندما تغيب تلك الحقول.</p>
+
+<h2>واجهات API السحابية ليست نماذج محلية</h2>
+
+<p>توضيح يتكرر باستمرار: تشغيل عميل Python على حاسوبك المحمول لا يجعل نموذجاً مستضافاً محلياً. تقول أسئلة Nano Banana بوضوح إن Nano Banana 2 لا يمكن تنزيله أو تشغيله دون اتصال، وإن عميلاً محلياً ما زال يرسل الصورة والأمر إلى Gemini API المستضافة لدى Google. المنطق نفسه ينطبق على ChatGPT Image 2 — استدعاء API من شفرة محلية ليس استدلالاً محلياً. إذا كان مطلبك مساراً دون اتصال بنسبة 100% ومعزولاً عن الشبكة، فأنت تحتاج ملفات checkpoint بأوزان مفتوحة، لا غلافاً لـ API.</p>
+
+<h2>قراءة الترتيب من دون مبالغة في الادعاء</h2>
+
+<p>إن <a href="https://www.nano-banana.live/ar/benchmarks/" target="_blank" rel="noopener">صفحة مقارنات Nano Banana</a> تستمد لوحات ترتيبها من Artificial Analysis وتُحدَّث بمزامنة مجدولة. تعرض الصفحة درجات Elo إلى جانب فواصل ثقة 95%، وتلاحظ أن العينات وتواريخ الإصدار والأسعار تُعرض فقط عندما تعيد Artificial Analysis تلك الحقول — والبيانات الوصفية غير المتاحة تُحذف بدل عرضها كعمود فارغ. لأن اللقطات تتغير، عامل أي رقم Elo واحد كملاحظة مؤرخة لا كحقيقة دائمة. تحذّر أسئلة Nano Banana على حدة من أن النماذج المستضافة قد تتغير وأن الاستدلال المستضاف والمحلي قد يكون غير حتمي بين التشغيلات أو العتاد. عندما تقارن نموذج صور محلياً بنموذج مستضاف، قارن المسار الذي تنوي استخدامه بالضبط — الأمر نفسه ودرجة الوضوح نفسها والإعدادات نفسها — لا درجة عنوان.</p>
+
+<h2>النسخة المختصرة</h2>
+
+<p>تعطيك الأوزان المفتوحة معاملات تستطيع تشغيلها وغالباً ضبطها. المصدر المفتوح، وفق OSAID 1.0، يتطلب إضافة إلى ذلك معلومات البيانات والشفرة المستخدمة لاشتقاق تلك المعاملات. معظم ملفات checkpoint الصور القابلة للتنزيل أوزان مفتوحة. قبل تثبيت HunyuanImage أو Qwen Image محلياً، اقرأ بطاقة النموذج وتأكد من ترخيص ذلك الـ checkpoint بعينه. إذا كنت تحتاج pipeline دون اتصال بالكامل، فاختر checkpoint بأوزان مفتوحة وتحقق من أصله — ولا تصف عميل API أبداً بأنه استدلال محلي.</p>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://opensource.org/ai/open-source-ai-definition" target="_blank" rel="noopener">https://opensource.org/ai/open-source-ai-definition</a></li><li><a href="https://www.nano-banana.live/ar/faq.html" target="_blank" rel="noopener">https://www.nano-banana.live/ar/faq.html</a></li><li><a href="https://www.nano-banana.live/ar/benchmarks/" target="_blank" rel="noopener">https://www.nano-banana.live/ar/benchmarks/</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Requisitos de hardware de HunyuanImage 3.0 | VRAM oficial</title>
+  <meta name="description" content="Lee Tencent's official HunyuanImage 3.0 VRAM recommendations, understand the base and Instruct variants, and plan a realistic multi-GPU deployment.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/blog/hunyuanimage-local-deployment-requirements.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/hunyuanimage-local-deployment-requirements.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/hunyuanimage-local-deployment-requirements.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/hunyuanimage-local-deployment-requirements.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/hunyuanimage-local-deployment-requirements.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="Requisitos de hardware de HunyuanImage 3.0 | VRAM oficial">
+<meta property="og:description" content="Lee Tencent&#39;s official HunyuanImage 3.0 VRAM recommendations, understand the base and Instruct variants, and plan a realistic multi-GPU deployment.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/hunyuanimage-local-deployment-requirements.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Requisitos de hardware de HunyuanImage 3.0 | VRAM oficial">
+<meta name="twitter:description" content="Lee Tencent&#39;s official HunyuanImage 3.0 VRAM recommendations, understand the base and Instruct variants, and plan a realistic multi-GPU deployment.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","headline":"Requisitos de hardware de HunyuanImage 3.0","description":"Lee Tencent's official HunyuanImage 3.0 VRAM recommendations, understand the base and Instruct variants, and plan a realistic multi-GPU deployment.","datePublished":"2026-08-03","dateModified":"2026-08-13","author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/hunyuanimage-local-deployment-requirements.html"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"Requisitos de hardware de HunyuanImage 3.0","item":"https://www.nano-banana.live/es/blog/hunyuanimage-local-deployment-requirements.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="../guides/quickstart.html">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../blog.html" class="active">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/hunyuanimage-local-deployment-requirements.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/hunyuanimage-local-deployment-requirements.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="hunyuanimage-local-deployment-requirements.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">Requisitos de hardware de HunyuanImage 3.0</span></li></ol></nav>
+
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">← Volver al blog</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Modelos locales • Actualizado el 13 ago 2026</div>
+        <h1>Requisitos de hardware de HunyuanImage 3.0</h1>
+        <p class="lead" style="margin:20px auto;">Las cifras oficiales son mucho mayores que una sola GPU de 48GB o 80GB.</p>
+      </header>
+
+      <div class="article-content">
+        <div class="highlight-box">
+          <strong>Recomendación oficial:</strong> El repositorio actual de Tencent indica al menos <strong>3 × 80GB VRAM</strong> para la base de HunyuanImage-3.0 y <strong>8 × 80GB VRAM</strong> para ambas variantes Instruct. Un tutorial de una sola A100 no es un plan de despliegue predeterminado preciso.
+        </div>
+
+        <h2>Variantes del modelo y VRAM publicada</h2>
+        <table class="data-table">
+          <thead>
+            <tr><th>Variante</th><th>Uso</th><th>VRAM recomendada oficialmente</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>HunyuanImage-3.0</td><td>Texto a imagen</td><td>≥ 3 × 80GB</td></tr>
+            <tr><td>HunyuanImage-3.0-Instruct</td><td>Generación, edición, razonamiento, entrada de varias imágenes</td><td>≥ 8 × 80GB</td></tr>
+            <tr><td>HunyuanImage-3.0-Instruct-Distil</td><td>Funciones Instruct con muestreo de 8 pasos</td><td>≥ 8 × 80GB</td></tr>
+          </tbody>
+        </table>
+
+        <p>La familia usa una arquitectura de mezcla de expertos con 80B en total y 13B parámetros activos por token. «13B activo» no significa que solo deban almacenarse 13B parámetros. La tabla oficial debe seguir siendo la base de planificación salvo que hayas medido una cuantización comunitaria concreta o una configuración de descarga.</p>
+
+        <h2>Entorno de software</h2>
+        <p>El repositorio de Tencent recomienda actualmente Python 3.12 y CUDA 12.8, con paquetes de PyTorch equivalentes. FlashInfer y FlashAttention son componentes opcionales de rendimiento y añaden requisitos de compatibilidad propios.</p>
+
+        <pre><code>pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 \
+  --index-url https://download.pytorch.org/whl/cu128
+pip install -r requirements.txt</code></pre>
+
+        <p>No copies a ciegas esas versiones fijadas en un entorno ya existente. Primero confirma el controlador NVIDIA del host y la compatibilidad con CUDA, y luego sigue los comandos actuales del repositorio oficial.</p>
+
+        <h2>Esquema oficial de configuración de Instruct</h2>
+        <ol>
+          <li>Clona el repositorio oficial.</li>
+          <li>Instala las dependencias documentadas en un entorno dedicado.</li>
+          <li>Descarga el punto de control en un directorio local cuyo nombre no contenga puntos.</li>
+          <li>Apunta <code>MODEL_PATH</code> a ese directorio y ejecuta el script incluido.</li>
+        </ol>
+
+        <pre><code>git clone https://github.com/Tencent-Hunyuan/HunyuanImage-3.0.git
+cd HunyuanImage-3.0
+
+hf download tencent/HunyuanImage-3.0-Instruct \
+  --local-dir ./HunyuanImage-3-Instruct
+
+export MODEL_PATH="./HunyuanImage-3-Instruct"
+bash run_demo_instruct.sh</code></pre>
+
+        <h2>Qué cambia el punto de control destilado</h2>
+        <p>El punto de control Instruct-Distil está pensado para menos pasos de muestreo; Tencent recomienda 8. Eso puede reducir el tiempo de inferencia. La tabla oficial del modelo sigue indicando ≥8 × 80GB VRAM, así que «destilado» no debe entenderse como «cabe en una GPU de juegos» sin evidencia medida.</p>
+
+        <h2>Lista de comprobación del despliegue en la nube</h2>
+        <ul>
+          <li>Elige un proveedor que pueda suministrar el número necesario de GPU de 80GB en una instancia o un clúster compatibles.</li>
+          <li>Verifica la interconexión, la capacidad de disco, la imagen del contenedor, la versión de CUDA y el coste horario total.</li>
+          <li>Usa el precio del proveedor que se muestra en el momento de la compra; no te fíes de un precio fijo copiado de un artículo antiguo.</li>
+          <li>Fija un límite de gasto y detén o termina la instancia después de la prueba.</li>
+          <li>Empieza por la demo oficial antes de añadir cuantización, descarga de memoria o una interfaz web.</li>
+        </ul>
+
+        <p>Si esa configuración es desproporcionada para tu caso de uso, compara rutas más pequeñas en la <a href="../guides/quickstart.html">guía rápida del modelo</a> o usa la API alojada de Nano Banana 2. Resuelven problemas de infraestructura distintos.</p>
+
+        <h2>Fuentes primarias</h2>
+        <ul>
+          <li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">Repositorio Tencent HunyuanImage-3.0: entorno, comandos y tabla de VRAM</a></li>
+          <li><a href="https://huggingface.co/tencent/HunyuanImage-3.0-Instruct" target="_blank" rel="noopener">Página del modelo HunyuanImage-3.0-Instruct</a></li>
+        </ul>
+      </div>
+    </article>
+
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

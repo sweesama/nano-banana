@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cómo leer los intervalos de confianza en las comparativas de modelos de imagen con IA | Nano Banana</title>
+  <meta name="description" content="Aprende a interpretar las estimaciones Elo, los intervalos del 95%, los rangos de puesto y la evidencia de muestras en la tabla de clasificación de imágenes de Artificial Analysis antes de comparar modelos.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/blog/read-confidence-intervals-ai-leaderboards.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/read-confidence-intervals-ai-leaderboards.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/read-confidence-intervals-ai-leaderboards.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/read-confidence-intervals-ai-leaderboards.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/read-confidence-intervals-ai-leaderboards.html">
+  <!-- PAGE-METADATA:START -->
+<meta property="og:title" content="Cómo leer los intervalos de confianza en las comparativas de modelos de imagen con IA | Nano Banana">
+<meta property="og:description" content="Aprende a interpretar las estimaciones Elo, los intervalos del 95%, los rangos de puesto y la evidencia de muestras en la tabla de clasificación de imágenes de Artificial Analysis antes de comparar modelos.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/read-confidence-intervals-ai-leaderboards.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cómo leer los intervalos de confianza en las comparativas de modelos de imagen con IA | Nano Banana">
+<meta name="twitter:description" content="Aprende a interpretar las estimaciones Elo, los intervalos del 95%, los rangos de puesto y la evidencia de muestras en la tabla de clasificación de imágenes de Artificial Analysis antes de comparar modelos.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"Cómo leer los intervalos de confianza en las comparativas de modelos de imagen con IA","description":"Aprende a interpretar las estimaciones Elo, los intervalos del 95%, los rangos de puesto y la evidencia de muestras en la tabla de clasificación de imágenes de Artificial Analysis antes de comparar modelos.","datePublished":"2026-11-09","dateModified":"2026-11-09","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/read-confidence-intervals-ai-leaderboards.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"Cómo leer los intervalos de confianza en las comparativas de modelos de imagen con IA","item":"https://www.nano-banana.live/es/blog/read-confidence-intervals-ai-leaderboards.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="../guides/quickstart.html">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../blog.html" class="active">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/read-confidence-intervals-ai-leaderboards.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/read-confidence-intervals-ai-leaderboards.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="read-confidence-intervals-ai-leaderboards.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">Cómo leer los intervalos de confianza en las comparativas de modelos de imagen con IA</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">← Volver al blog</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Comparativas • 9 nov 2026</div>
+        <h1>Cómo leer los intervalos de confianza en las comparativas de modelos de imagen con IA</h1>
+        <p class="lead" style="margin:20px auto;">Aprende a interpretar las estimaciones Elo, los intervalos del 95%, los rangos de puesto y la evidencia de muestras en la tabla de clasificación de imágenes de Artificial Analysis antes de comparar modelos.</p>
+      </header>
+      <div class="article-content">
+        <p>Para leer un intervalo de confianza en una tabla de clasificación de modelos de imagen con IA, trata el número Elo como el centro de una estimación y el intervalo como la incertidumbre declarada, no como una garantía de que un modelo gane en cada indicación. La <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">tabla de clasificación de imágenes de Artificial Analysis</a> dice que clasifica sistemas de texto a imagen con una puntuación Elo derivada de votos de preferencia humana por pares, y muestra un margen ± y un intervalo del 95%. En modelos cercanos, lee juntos el intervalo, el número de muestras y el rango de puesto mostrado antes de declarar un ganador.</p>
+
+<h2>Puntuación Elo y calidad de imagen: ¿qué se está midiendo?</h2>
+<p>Una puntuación Elo de un modelo de imagen en esta tabla es una medida de preferencia relativa: ordena los sistemas según elecciones humanas entre imágenes generadas. No es un porcentaje, ni un valor de resolución, ni un pronóstico para una indicación concreta. La instantánea de la fuente consultada para este artículo denomina la comparativa <strong>AA-Image-T2I v2.1</strong>. Compara los valores dentro de esa comparativa, salvo que una fuente aporte una correspondencia válida con otra versión.</p>
+<p>Para una fila mostrada como <code>Elo ± margin</code>, los límites inferior y superior son la estimación menos o más ese margen. La tabla etiqueta esos límites como un intervalo del 95%. Un intervalo de confianza del 95% describe la incertidumbre de una cantidad poblacional estimada según el procedimiento de cálculo; no es una probabilidad del 95% de que la siguiente imagen generada caiga dentro de él. El extracto proporcionado no revela el cálculo del intervalo, la mezcla de indicaciones, la ponderación de los votos ni la unidad representada por «Muestras», así que esos detalles metodológicos siguen siendo desconocidos.</p>
+<ul>
+<li><strong>Estimación puntual:</strong> el valor Elo central que se usa para ordenar.</li>
+<li><strong>± margen:</strong> la cantidad que se suma y se resta para obtener los límites mostrados.</li>
+<li><strong>intervalo del 95%:</strong> el rango de incertidumbre de la tabla alrededor de la estimación.</li>
+<li><strong>Muestras:</strong> el recuento de evidencia visible en la tabla; el texto proporcionado no define su unidad.</li>
+<li><strong>Rango:</strong> la ubicación propia de la tabla, que puede abarcar más de un puesto en las entradas de ranking cercano.</li>
+</ul>
+<blockquote>
+<p><strong>Regla práctica:</strong> Un Elo más alto es una estimación puntual más alta, no automáticamente una victoria decisiva. Cuando los intervalos se solapan, no presentes el orden como algo cerrado; cuando no se solapan, trata la separación como evidencia que conviene comprobar, no como una garantía para cada carga de trabajo.</p>
+</blockquote>
+
+<h2>Cómo funcionan los rankings de imágenes con IA: un flujo de comparación</h2>
+<ol>
+<li><strong>Confirma la comparativa y la versión.</strong> Empieza en la misma tabla de clasificación. La instantánea proporcionada es AA-Image-T2I v2.1; no juntes valores Elo de una comparativa de imágenes no relacionada ni compares en silencio versiones distintas.</li>
+<li><strong>Mide la brecha de la puntuación puntual.</strong> Una diferencia muy pequeña y una diferencia mucho mayor no son igual de significativas, aunque ambas ocupen filas vecinas. La fuente no define una diferencia mínima de importancia práctica, así que indica la brecha en bruto en lugar de inventar un umbral.</li>
+<li><strong>Inspecciona ambos intervalos.</strong> <em>Ejemplo hipotético, no un ranking actual:</em> El modelo A está en 1200 ±10 y el modelo B en 1198 ±15. Sus rangos del 95% mostrados son 1190–1210 y 1183–1213. La brecha central de dos puntos es pequeña y los rangos se solapan. La conclusión defendible es «demasiado cerca para decidirlo desde esta vista», no «el modelo A está demostrado estadísticamente como mejor» ni «los modelos son idénticos».</li>
+<li><strong>Revisa la columna Muestras.</strong> Mantén el recuento de evidencia junto al rango de incertidumbre. La fuente proporcionada no dice si «Muestras» significa votos individuales, indicaciones, enfrentamientos u otra unidad, y no publica la fórmula que relaciona el número de muestras con la anchura del intervalo; evita hacer cualquiera de esas afirmaciones.</li>
+<li><strong>Usa el rango mostrado.</strong> La tabla muestra rangos de puesto, como posiciones agrupadas, y no solo un entero único. Usa la ubicación de la tabla tal como se aporta, pero ten en cuenta que el extracto no define cómo se calculan esos rangos.</li>
+</ol>
+<p>Un matiz: el solapamiento de intervalos advierte contra exagerar un orden pequeño; no es una prueba formal de igualdad. A la inversa, unos intervalos que no se solapan no demuestran que un modelo vaya a ganar en tus indicaciones, restricciones de producción o comprobaciones de seguridad. El resultado Elo es evidencia sobre la preferencia humana relativa en esta comparativa, no una decisión de compra completa.</p>
+
+<h2>Separa la calidad, el precio por 1000 imágenes y el despliegue</h2>
+<p>La instantánea de la tabla consultada para este artículo presenta Elo, Muestras, la información de publicación y los precios en columnas separadas. Por eso conviene usar el precio como una variable de decisión aparte, en lugar de incorporarlo a la calidad de imagen. Cuando cites un <strong>precio de modelo de imagen por 1000 imágenes</strong>, anota la fecha de recuperación y enlaza a la <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">tabla de clasificación de imágenes de Artificial Analysis</a>; este artículo no reproduce precios volátiles ni una tabla de ranking en vivo.</p>
+<p>La tabla también muestra un filtro de «pesos abiertos». Esa etiqueta describe la distribución del modelo, no dónde se ejecuta. Una API en la nube sigue alojada en remoto aunque el modelo nombrado tenga pesos abiertos, mientras que un flujo local de pesos abiertos se ejecuta en infraestructura que tú controlas. No des a entender que una puntuación de la tabla o un cliente de API convierte un modelo alojado en un modelo sin conexión. Para una vista más amplia en paralelo, usa la <a href="https://www.nano-banana.live/es/benchmarks/" target="_blank" rel="noopener">guía de Nano Banana para comparar comparativas</a>; para empezar un flujo de trabajo con la API, consulta la <a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">guía de inicio rápido de Nano Banana</a>.</p>
+
+<h2>Lee la misma evidencia a través de la Data API</h2>
+<p>La <a href="https://artificialanalysis.ai/data-api/docs" target="_blank" rel="noopener">documentación de la Data API de Artificial Analysis</a> enumera un punto de conexión de modelos de texto a imagen y muestra que las llamadas autenticadas usan <code>x-api-key</code> como encabezado. La solicitud documentada es:</p>
+<pre><code>curl "https://artificialanalysis.ai/api/v2/media/text-to-image/models/free" \
+  -H "x-api-key: YOUR_API_KEY"</code></pre>
+<p>La documentación de la API dice que las respuestas de lista comparten un sobre que contiene <code>tier</code>, <code>data</code>, y la paginación, mientras que la clave de la API debe permanecer en el servidor. La documentación proporcionada no muestra los nombres exactos de los campos del registro de medios para Elo, su intervalo, Muestras o Rango. No adivines esas claves en el código de producción; inspecciona la referencia del punto de conexión enlazado y la especificación OpenAPI del esquema actual. La documentación también dice que <code>null</code> significa «no medido» o «no aplicable», nunca cero, así que conserva esa distinción al normalizar los registros.</p>
+<p>El uso de la API exige atribución en todos los niveles. Si muestras o compartes datos recuperados, incluye una firma visible o un enlace en el pie que acredite a <a href="https://artificialanalysis.ai/data-api/docs" target="_blank" rel="noopener">Artificial Analysis</a> como la fuente.</p>
+
+<h2>Una lista práctica para el intervalo de confianza de una tabla de clasificación de IA</h2>
+<ul>
+<li><strong>Fija la fuente:</strong> anota la tabla de clasificación, la versión de la comparativa y la fecha de recuperación.</li>
+<li><strong>Escribe la estimación:</strong> informa el Elo central y su margen ± juntos.</li>
+<li><strong>Muestra el rango:</strong> incluye el intervalo del 95% declarado, no solo un puesto.</li>
+<li><strong>Mantén la evidencia visible:</strong> incluye Muestras, pero etiqueta su unidad como desconocida salvo que la metodología la defina.</li>
+<li><strong>Usa un lenguaje cauteloso:</strong> di «cercano» o «provisional» cuando la evidencia mostrada no respalde un orden decisivo.</li>
+<li><strong>Separa las dimensiones:</strong> valora por separado Elo, el ajuste a la indicación, el precio por 1000 imágenes, el modelo de despliegue y las necesidades operativas.</li>
+</ul>
+<p>La conclusión es directa: una comparativa de modelos de imagen con IA resulta útil cuando la puntuación se trata como una estimación, no como un hecho separado de la incertidumbre. Empieza por la estimación puntual de Elo, lee el intervalo del 95%, inspecciona Muestras y el rango de puesto mostrado, y declara lo que la fuente no establece. Ese método mantiene honestos los rankings cercanos de imágenes con IA y hace las comparaciones más fáciles de auditar.</p>
+        <h2>Fuentes</h2>
+        <ul><li><a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">https://artificialanalysis.ai/image/leaderboard/text-to-image</a></li><li><a href="https://artificialanalysis.ai/data-api/docs" target="_blank" rel="noopener">https://artificialanalysis.ai/data-api/docs</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

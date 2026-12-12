@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>كيف يعمل معيار نموذج صور بالذكاء الاصطناعي: Elo والثقة | Nano Banana</title>
+  <meta name="description" content="تعرّف كيف تستخدم تصنيفات صور Artificial Analysis التصويتات العمياء الثنائية ودرجات Elo وفواصل 95% وبيانات API لمقارنة نماذج النص إلى الصورة.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/how-artificial-analysis-image-rankings-work.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/how-artificial-analysis-image-rankings-work.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/how-artificial-analysis-image-rankings-work.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/how-artificial-analysis-image-rankings-work.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/how-artificial-analysis-image-rankings-work.html">
+  <!-- PAGE-METADATA:START -->
+<meta property="og:title" content="كيف يعمل معيار نموذج صور بالذكاء الاصطناعي: Elo والثقة | Nano Banana">
+<meta property="og:description" content="تعرّف كيف تستخدم تصنيفات صور Artificial Analysis التصويتات العمياء الثنائية ودرجات Elo وفواصل 95% وبيانات API لمقارنة نماذج النص إلى الصورة.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/how-artificial-analysis-image-rankings-work.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="كيف يعمل معيار نموذج صور بالذكاء الاصطناعي: Elo والثقة | Nano Banana">
+<meta name="twitter:description" content="تعرّف كيف تستخدم تصنيفات صور Artificial Analysis التصويتات العمياء الثنائية ودرجات Elo وفواصل 95% وبيانات API لمقارنة نماذج النص إلى الصورة.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"كيف يعمل معيار نموذج صور بالذكاء الاصطناعي: Elo والثقة","description":"تعرّف كيف تستخدم تصنيفات صور Artificial Analysis التصويتات العمياء الثنائية ودرجات Elo وفواصل 95% وبيانات API لمقارنة نماذج النص إلى الصورة.","datePublished":"2026-11-04","dateModified":"2026-11-04","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/how-artificial-analysis-image-rankings-work.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"كيف يعمل معيار نموذج صور بالذكاء الاصطناعي: Elo والثقة","item":"https://www.nano-banana.live/ar/blog/how-artificial-analysis-image-rankings-work.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/how-artificial-analysis-image-rankings-work.html" hreflang="en" lang="en">English</a>
+      <a href="how-artificial-analysis-image-rankings-work.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/how-artificial-analysis-image-rankings-work.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">كيف يعمل معيار نموذج صور بالذكاء الاصطناعي: Elo والثقة</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">المقارنات • 4 نوفمبر 2026</div>
+        <h1>كيف يعمل معيار نموذج صور بالذكاء الاصطناعي: Elo والثقة</h1>
+        <p class="lead" style="margin:20px auto;">تعرّف كيف تستخدم تصنيفات صور Artificial Analysis التصويتات العمياء الثنائية ودرجات Elo وفواصل 95% وبيانات API لمقارنة نماذج النص إلى الصورة.</p>
+      </header>
+      <div class="article-content">
+        <p>ترتّب Artificial Analysis نماذج النص إلى الصورة حسب Elo، وهي درجة تفضيل مستمدة من تصويتات بشرية عمياء ثنائية. يقارن المصوّتون صورتين وُلّدتا من الأمر نفسه دون معرفة أي نموذج أنتج كل صورة؛ وارتفاع Elo يعني أن النموذج فُضّل في مرات أكثر. هذا هو جوهر <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">لوحة ترتيب صور Artificial Analysis</a>. وفهم المنهج أنفع من حفظ ترتيب مباشر، لأن القائمة والدرجات والفواصل قد تتغير.</p>
+
+<h2>ما الذي تقيسه لوحة الترتيب فعلًا</h2>
+<p>تعرّف الصفحة اللوحة بأنها AA-Image-T2I v2.1 وتقول إنها ترتّب النماذج حسب توليد صورة من أمر نصي. وتستخدم تصنيفاتها مقارنات عمياء يحكمها مقيّمون خاصون معتمدون. ونطاق اللوحة هو توليد النص إلى الصورة لا تحرير الصور.</p>
+<p>Elo مقياس تفضيل نسبي داخل المقارنة. وهو يصف ما فضّله المقيّمون في الأوامر المختبرة؛ ولا يضمن نتيجة معيّنة لأمر مختلف. إذا كان عملك يعتمد على رسم النص بدقة أو حفظ الهوية، فاستخدم الترتيب العام كمرشّح أولي واختبر المرشحين على مدخلاتك.</p>
+<p>توفّر الصفحة عرضي الإجمالي والأوزان المفتوحة، مع عناصر تحكم لإخفاء معاينات البحث والنماذج المشتقة. وتؤثر هذه العناصر في المدخلات التي تراها، لذا طبّق الإعدادات نفسها على كل مرشح في المقارنة.</p>
+
+<h2>قراءة درجة Elo وفاصل الثقة</h2>
+<p>يقرن كل صف في لوحة الترتيب Elo بهامش وفاصل 95% وعدد مقارنات. ويوفّر الفاصل سياقًا لعدم اليقين حول الدرجة النقطية، وقد يُعرض الترتيب كنطاق عندما لا يكون موضعه دقيقًا.</p>
+<p>استخدم الفواصل كفحص متحفّظ للفصل. إذا تداخل فاصلان من 95%، فعامل الترتيب على أنه غير حاسم بدل إعلان فائز. وكذلك ينبّه نطاق الترتيب الواسع إلى عدم يقين الموضع. وتداخل الفواصل أداة قراءة، لا اختبار دلالة إحصائية رسمي.</p>
+<ul>
+  <li><strong>قارن الفواصل، لا الدرجات النقطية فقط.</strong> لا يثبت ارتفاع Elo وحده فرقًا حاسمًا.</li>
+  <li><strong>تحقق من عدد المقارنات.</strong> عامله كسياق إلى جانب الفاصل؛ ولا تحدد الصفحة حدًا ثابتًا لعينة ذات معنى.</li>
+  <li><strong>سجّل إصدار اللوحة.</strong> قد تنحرف القيم في لوحة ترتيب مباشرة وذات إصدار، لذا دوّن الإصدار والتاريخ المستخدمين في أي مقارنة.</li>
+  <li><strong>أبقِ المرشحات متسقة.</strong> لا تخلط العروض المرشّحة وغير المرشّحة دون توضيح الفرق.</li>
+</ul>
+<p>لتجنّب عرض معلومات قديمة، لا يعيد هذا المقال إنتاج قيم لوحة الترتيب الحالية. اقرأ النسخة المباشرة من <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">لوحة ترتيب النص إلى الصورة</a> للاطلاع على المدخلات والدرجات والفواصل وأعداد المقارنات والمرشحات الحالية.</p>
+
+<h3>لماذا يُستخدم التصويت الثنائي الأعمى</h3>
+<p>المنهج ثنائي صراحة: يرى المصوّتون صورتين وُلّدتا من الأمر نفسه ولا يعرفون أي نموذج أنشأ كل واحدة. وتُجمع هذه النتائج في تقييم Elo، مع نشر عدد المقارنات وفاصل 95% إلى جانب الدرجة. لذا ينبغي قراءة النتيجة كتفضيل مقارن داخل مجموعة مقيّمي المقارنة ومجموعة الأوامر المختبرة، لا كضمان لكل أمر.</p>
+
+<h2>تسعير API المنشئ محور منفصل</h2>
+<p>تتضمن لوحة الترتيب عمود تسعير API. وتعرّف الملاحظة هذا الرقم بأنه تكلفة توليد 1,000 صورة على API منشئ النموذج بدقة 1024x1024 مع الإعدادات الافتراضية للنموذج. استخدم الرقم داخل هذا النطاق فقط؛ فهو ليس عرض سعر لمزوّد آخر أو لإعداد غير افتراضي. راجع ملاحظة التسعير في لوحة الترتيب إلى جانب <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">قوائم النماذج الحالية</a>.</p>
+<p>لمقارنة الجودة بالميزانية، اقرأ Elo ورقم تسعير API المنشئ معًا. قد يناسب نموذج بدرجة أقل قليلًا وسعر مدرج أقل بكثير بعض القيود أكثر، بينما قد يناسب نموذج أعلى درجة قيودًا أخرى. هذا إطار مقارنة لا توصية، والقيم المعروضة قد تتغير.</p>
+
+<h2>سحب البيانات عبر API</h2>
+<p>تنشر Artificial Analysis واجهة Data API بنقطة نهاية موثّقة للنص إلى الصورة. إن <a href="https://artificialanalysis.ai/data-api/docs" target="_blank" rel="noopener">توثيق Data API</a> يذكر المسار على أنه <code>/media/text-to-image/models/free</code> ويذكر أن الوصول إلى نقطة النهاية يعتمد على الاشتراك. راجع قسم Tiers في التوثيق لقواعد الوصول الحالية إلى المسار.</p>
+<p>لا يُظهر المقتطف المرفق من التوثيق مخطط استجابة كاملًا لهذا المسار، لذا فأسماء الحقول الدقيقة لـ Elo والفواصل والتسعير غير مؤكدة هنا. اجلب نقطة النهاية وافحص الاستجابة، أو استخدم مواصفة OpenAPI المرتبطة من التوثيق؛ ولا تخمّن أسماء الحقول.</p>
+<p>تقول الوثائق إن الاستجابات تشترك في غلاف واحد يحتوي على <code>tier</code>، وترقيم الصفحات في القوائم، و <code>data</code>. تتم المصادقة على الطلبات باستخدام <code>x-api-key</code> كترويسة. تنتمي المفاتيح إلى مؤسسات، وإعادة توليد مفتاح تلغي القديم فورًا، وتنصح الوثائق بإبقاء المفاتيح على جانب الخادم وخارج التحكم في المصدر.</p>
+<p>وللإسناد، تشترط <a href="https://artificialanalysis.ai/data-api/docs" target="_blank" rel="noopener">وثائق API</a> ذكر Artificial Analysis عند عرض بيانات API أو مشاركتها؛ ويُوصف سطر توقيع ظاهر أو رابط في التذييل بأنه كافٍ. أدرج هذا الإسناد إذا نشرت جدول مقارنة مبنيًا من API.</p>
+<p>تنص أعراف بيانات API على أن القيم الفارغة تعني غير مقيس أو غير منطبق ولا تعني صفرًا أبدًا. استبعد الدرجات الفارغة من المقارنة بدل معاملتها كأدنى نتيجة. تستخدم أسماء الحقول <code>snake_case</code>، والحقول المهملة تبقى مهملة ولا يُعاد تسميتها. عند تخزين الاستجابات، اتبع مخطط OpenAPI الحالي بدل افتراض أن الحقل البديل يحمل اسمًا جديدًا.</p>
+
+<h2>سير عمل عملي لمقارنة النماذج</h2>
+<ol>
+  <li>افتح <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">لوحة ترتيب صور Artificial Analysis</a> واختر الفئة والمرشحات التي تطابق حالة استخدامك.</li>
+  <li>سجّل Elo لكل مرشح وفاصل 95% ونطاق الترتيب وعدد المقارنات بدل الاعتماد على الترتيب وحده.</li>
+  <li>عامل الفواصل المتداخلة على أنها غير حاسمة، لا على أنها دليل على تكافؤ النماذج.</li>
+  <li>راجع ملاحظة تسعير API المنشئ إلى جانب درجة التفضيل.</li>
+  <li>اختبر المرشحين المتبقين على أوامرك، لأن المقارنة تعكس التفضيلات في مجموعة الأوامر التي اختبرتها.</li>
+</ol>
+<p>تشمل القراءات ذات الصلة <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> و <a href="https://www.nano-banana.live/ar/benchmarks/" target="_blank" rel="noopener">قسم المقارنات</a>. وينبغي أن تبقى نتيجة لوحة الترتيب أحد مدخلات اختيار النموذج لا بديلًا عن اختبار أحمال عملك.</p>
+
+<h2>حدود ينبغي تذكّرها</h2>
+<p>تقيس لوحة الترتيب المرفقة التفضيل في الأوامر المختبرة. وهي لا تثبت الصحة ولا اتباع التعليمات المعقدة ولا رسم النص ولا حفظ الهوية ولا زمن الاستجابة ولا الإنتاجية؛ فقيّم هذه الجوانب على حدة.</p>
+<p>توصف مجموعة المقيّمين بأنها معتمدة وخاصة، لكن المادة المرفقة لا تذكر حجمها ولا تكوينها. أبقِ هذا القيد صريحًا وعامل Elo كنتيجة التفضيل المقارن لهذه المقارنة لا كضمان لحالة استخدام معيّنة.</p>
+<p>ولأن الصفحة مباشرة وذات إصدار، ينبغي لأي مقارنة منشورة أن تسجّل تاريخها وإصدار اللوحة والمرشحات ورابط المصدر. ولا ينبغي افتراض أن القيم من لقطات مختلفة قابلة للتبادل.</p>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">https://artificialanalysis.ai/image/leaderboard/text-to-image</a></li><li><a href="https://artificialanalysis.ai/data-api/docs" target="_blank" rel="noopener">https://artificialanalysis.ai/data-api/docs</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

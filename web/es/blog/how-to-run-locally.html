@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758496128431673"
+    crossorigin="anonymous"></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Modelo local de Nano Banana 2: guía de instalación del cliente de API</title>
+    <meta name="description"
+        content="No hay un modelo local de Nano Banana 2 para descargar. Esta guía instala el cliente de API de Python en tu equipo; la generación de imágenes sigue ejecutándose en Google's cloud." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.nano-banana.live/es/blog/how-to-run-locally.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/how-to-run-locally.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/how-to-run-locally.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/how-to-run-locally.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/how-to-run-locally.html">
+    <link rel="stylesheet" href="../../styles.css" />
+    <script src="../../analytics.js" defer></script>
+    <style>
+        body {
+            background-image: radial-gradient(circle at 50% 0%, rgba(192, 235, 117, 0.05) 0%, transparent 50%);
+        }
+    </style>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="Modelo local de Nano Banana 2: guía de instalación del cliente de API">
+<meta property="og:description" content="No hay un modelo local de Nano Banana 2 para descargar. Esta guía instala el cliente de API de Python en tu equipo; la generación de imágenes sigue ejecutándose en Google&#39;s cloud.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/how-to-run-locally.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Modelo local de Nano Banana 2: guía de instalación del cliente de API">
+<meta name="twitter:description" content="No hay un modelo local de Nano Banana 2 para descargar. Esta guía instala el cliente de API de Python en tu equipo; la generación de imágenes sigue ejecutándose en Google&#39;s cloud.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","name":"Nano Banana 2 Local Model: API Client Install Guide","description":"No hay un modelo local de Nano Banana 2 para descargar. Esta guía instala el cliente de API de Python en tu equipo; la generación de imágenes sigue ejecutándose en Google's cloud.","url":"https://www.nano-banana.live/blog/how-to-run-locally.html","headline":"Modelo local de Nano Banana 2: guía de instalación del cliente de API","datePublished":"2026-01-20","dateModified":"2026-11-02","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/how-to-run-locally.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"Modelo local de Nano Banana 2: guía de instalación del cliente de API","item":"https://www.nano-banana.live/es/blog/how-to-run-locally.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+
+<body>
+    <div class="container">
+        <nav class="nav">
+            <a href="../index.html" class="logo"><img src="../../favicon.png" alt="Nano" width="24" height="24">Nano Banana</a>
+            <div class="nav-links">
+                <a href="../benchmarks/index.html">Comparativas</a>
+                <a href="../prompts/index.html">Indicaciones</a>
+                <a href="../guides/quickstart.html">Inicio rápido</a>
+                <a href="../blog.html" class="active">Blog</a>
+            </div>
+        </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/how-to-run-locally.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/how-to-run-locally.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="how-to-run-locally.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">Modelo local de Nano Banana 2: guía de instalación del cliente de API</span></li></ol></nav>
+
+        <article class="article-container">
+            <a href="../blog.html" class="article-back">← Volver al blog</a>
+            <header class="article-header">
+                <div class="meta" style="justify-content: center; display: flex;">Integración • 20 ene 2026 • Actualizado el 2 nov 2026</div>
+                <h1>Modelo local de Nano Banana 2: guía de instalación del cliente de API</h1>
+                <p class="lead" style="margin: 20px auto;"><strong>No: no existe un modelo local de Nano Banana 2, y Nano Banana 2 no realiza la inferencia en tu PC.</strong> Puedes instalar su cliente de API de Python en local sin una GPU local, pero la generación se ejecuta en la nube de Google y requiere conexión. Para la inferencia sin conexión hace falta otro modelo de pesos abiertos.</p>
+            </header>
+
+            <div class="article-content">
+                <p class="source-note">Selección de modelo comprobada <time datetime="2026-10-09">9 de octubre de 2026</time>: Google recomienda <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Nano Banana 2.1 para proyectos nuevos</a>. El tutorial enlazado de Nano Banana 2 sigue fijado a <code>gemini-3.1-flash-image</code>. Esta página explica la configuración del cliente, no una conversión del modelo de Google en pesos locales.</p>
+                <div
+                    style="background: rgba(255, 0, 0, 0.1); border-left: 4px solid #f87171; padding: 20px; margin-bottom: 30px; border-radius: 0 8px 8px 0;">
+                    <h3 style="margin-top: 0; color: #f87171;">La realidad del «código cerrado»</h3>
+                    <p>Antes de empezar, una aclaración crucial: <strong>Nano Banana 2 no puede ejecutarse realmente sin conexión.</strong></p>
+                    <p>¿Por qué? Porque el modelo central es <strong>de código cerrado</strong>. Se ejecuta en la infraestructura actual de imágenes Gemini de Google, mientras que tu equipo solo actúa como controlador local. Cuando «lo ejecutas localmente», en realidad ejecutas un <strong>cliente local</strong> que envía instrucciones al modelo en la nube.</p>
+                </div>
+
+                <h2>Paso 1: obtén tu clave de API</h2>
+                <p>Como la inferencia ocurre en la nube de Google, el cliente de Python necesita una clave de API de Gemini.</p>
+                <ol>
+                    <li>Visita <a href="https://aistudio.google.com/" target="_blank" rel="noopener" data-track="aistudio_cta">Google AI Studio</a>.</li>
+                    <li>Haz clic en «Get API Key».</li>
+                    <li>Cópiala en un lugar seguro.</li>
+                </ol>
+                <p>Antes de enviar imágenes, consulta <a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">los precios actuales</a> del modelo y de la cuenta exactos. Esta guía de configuración no promete un nivel gratuito ni un coste fijo de generación.</p>
+
+                <h2>Paso 2: prepara tu entorno</h2>
+                <p>No necesitas una GPU, pero sí necesitas Python.</p>
+                <pre><code class="language-bash"># Check if you have Python installed
+python --version
+
+# Create a clean workspace
+mkdir nano-client
+cd nano-client
+python -m venv venv
+# On Windows:
+.\venv\Scripts\activate
+# On Mac/Linux:
+source venv/bin/activate</code></pre>
+
+                <h2>Paso 3: instala el SDK del cliente</h2>
+                <p>Usamos el SDK oficial Google GenAI para comunicarnos con el modelo Nano Banana 2.</p>
+                <pre><code class="language-bash">python -m pip install --upgrade google-genai
+python -c "from google import genai; print('SDK import OK')"</code></pre>
+                <p>La comprobación de importación no llama a Google ni prueba el acceso al modelo. Si falla, confirma que el entorno activado y <code>python -m pip</code> se refieren a la misma instalación de Python.</p>
+
+                <h2>Paso 4: configura la clave de API</h2>
+                <p>De Google, la <a href="https://ai.google.dev/gemini-api/docs/api-key" target="_blank" rel="noopener">documentación de la clave de API</a> admite <code>GEMINI_API_KEY</code> o <code>GOOGLE_API_KEY</code>; cuando existen ambas, <code>GOOGLE_API_KEY</code> tiene prioridad. Mantén las claves fuera de los repositorios públicos y del código del lado del navegador.</p>
+                <p>Para la sesión actual de PowerShell:</p>
+                <pre><code class="language-powershell">$env:GEMINI_API_KEY = "YOUR_API_KEY"</code></pre>
+                <p>Para la sesión actual de Bash o Zsh:</p>
+                <pre><code class="language-bash">export GEMINI_API_KEY="YOUR_API_KEY"</code></pre>
+                <p>Comprueba que hay una clave sin imprimir su valor:</p>
+                <pre><code class="language-bash">python -c "import os; print(bool(os.getenv('GOOGLE_API_KEY') or os.getenv('GEMINI_API_KEY')))"</code></pre>
+                <p>Para la configuración persistente de Windows y el comportamiento al actualizar la terminal, consulta <a href="gemini-image-api-environment-variables-windows.html">la guía de variables de entorno de Windows</a>.</p>
+
+                <h2>Paso 5: envía una imagen con un ejemplo versionado</h2>
+                <p>La superficie de la API cambia con el tiempo, así que usa el <a href="nano-banana-api-image-editing-python.html">tutorial de Python mantenido de Nano Banana 2</a>. Sigue el actual de Google, <code>gemini-3.1-flash-image</code> Interactions API, mantiene la clave en una variable de entorno, sube la entrada con su tipo MIME y decodifica la imagen devuelta.</p>
+                <p>Para la fuente de verdad subyacente, compara el ejemplo con <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">la documentación de generación de imágenes de Google</a>.</p>
+                <p>Empieza con una entrada y guarda el ID del modelo, la versión del SDK, la indicación, la salida y cualquier error. Luego continúa con <a href="gemini-image-editing-api-input-image-workflow.html">el flujo de entrada de imagen</a> o <a href="gemini-image-api-aspect-ratio-resolution.html">los ajustes de relación de aspecto y resolución</a>.</p>
+
+                <h2>Si falla la configuración</h2>
+                <ul>
+                    <li><strong>Errores de importación o del intérprete:</strong> vuelve al entorno virtual y a la <a href="troubleshooting-install.html">guía de solución de problemas de instalación</a>.</li>
+                    <li><strong>Errores de autenticación, de cuota o de acceso al modelo:</strong> usa la respuesta de error exacta y la <a href="gemini-image-api-403-quota-model-errors.html">guía de solución de problemas 403/429</a>; una instalación correcta del SDK no establece el acceso a la cuenta.</li>
+                    <li><strong>Preguntas sobre el tratamiento de datos:</strong> revisa <a href="gemini-image-api-privacy-cloud-processing.html">el procesamiento en la nube y la privacidad de la API</a> antes de subir imágenes privadas.</li>
+                </ul>
+
+                <h2>¿Y ChatGPT Image 2?</h2>
+                <p><strong>El mismo límite:</strong> OpenAI documenta <a
+                    href="https://developers.openai.com/api/docs/models/gpt-image-2" target="_blank"
+                    rel="noopener">GPT Image 2</a> como un modelo de API para generar y editar imágenes. No hay pesos públicos de GPT Image 2 listados para inferencia autoalojada.</p>
+                <p>Un tutorial puede ejecutar un cliente de API en tu equipo, pero eso no hace local el modelo subyacente.</p>
+
+                <h2>¿Quieres estar realmente sin conexión?</h2>
+                <p>Elige un modelo distinto en el <a href="../guides/quickstart.html#installation-guides">selector de rutas de modelos sin conexión</a>. Empieza por <a href="qwen-image-local-image-editing-guide.html">la edición de imágenes Qwen</a>, <a href="hunyuanimage-local-deployment-requirements.html">los requisitos de hardware de HunyuanImage</a>, o <a href="../guides/z-image.html">la generación con Z-Image</a>, según la tarea.</p>
+                <p>Prepara el punto de control y las dependencias antes de desconectarte, comprueba la licencia exacta y valida el pipeline sin acceso a la red. Una precisión, resolución y entradas distintas pueden cambiar el uso de memoria; consulta <a href="local-ai-image-model-vram-requirements.html">la guía de planificación de VRAM</a> en lugar de suponer que un mínimo de GPU vale para todos los modelos.</p>
+            </div>
+        </article>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Producto</h4>
+                    <ul>
+                        <li><a href="../benchmarks/index.html">Comparativas</a></li>
+                        <li><a href="../prompts/index.html">Recetas de indicaciones</a></li>
+                        <li><a href="../guides/quickstart.html">Guía de inicio rápido</a></li>
+                        <li><a href="../faq.html">Preguntas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="../blog.html">Blog</a></li>
+                        <li><a href="../about.html">Acerca de</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="../privacy.html">Política de privacidad</a></li>
+                        <li><a href="../terms.html">Condiciones del servicio</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>©
+                    <script>document.write(new Date().getFullYear())</script> Nano Banana
+                </p>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758496128431673"
+    crossorigin="anonymous"></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Resolución de problemas de la instalación local | Soporte de Nano Banana</title>
+    <meta name="description"
+        content="Corrige errores habituales al ejecutar el cliente de Nano Banana. Soluciones para ModuleNotFoundError, errores de clave de API y problemas de 403 Forbidden." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.nano-banana.live/es/blog/troubleshooting-install.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/troubleshooting-install.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/troubleshooting-install.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/troubleshooting-install.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/troubleshooting-install.html">
+    <link rel="stylesheet" href="../../styles.css" />
+    <script src="../../analytics.js" defer></script>
+    <style>
+        body {
+            background-image: radial-gradient(circle at 50% 0%, rgba(214, 51, 108, 0.05) 0%, transparent 50%);
+        }
+    </style>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="Resolución de problemas de la instalación local | Soporte de Nano Banana">
+<meta property="og:description" content="Corrige errores habituales al ejecutar el cliente de Nano Banana. Soluciones para ModuleNotFoundError, errores de clave de API y problemas de 403 Forbidden.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/troubleshooting-install.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Resolución de problemas de la instalación local | Soporte de Nano Banana">
+<meta name="twitter:description" content="Corrige errores habituales al ejecutar el cliente de Nano Banana. Soluciones para ModuleNotFoundError, errores de clave de API y problemas de 403 Forbidden.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","name":"Troubleshooting Your Local Install","description":"Corrige errores habituales al ejecutar el cliente de Nano Banana. Soluciones para ModuleNotFoundError, errores de clave de API y problemas de 403 Forbidden.","url":"https://www.nano-banana.live/blog/troubleshooting-install.html","headline":"Resolución de problemas de tu instalación local","datePublished":"2026-01-12","dateModified":"2026-01-12","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/troubleshooting-install.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"Resolución de problemas de tu instalación local","item":"https://www.nano-banana.live/es/blog/troubleshooting-install.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+
+<body>
+    <div class="container">
+        <nav class="nav">
+            <a href="../index.html" class="logo"><img src="../../favicon.png" alt="Nano" width="24" height="24">Nano Banana</a>
+            <div class="nav-links">
+                <a href="../benchmarks/index.html">Comparativas</a>
+                <a href="../prompts/index.html">Indicaciones</a>
+                <a href="../guides/quickstart.html">Inicio rápido</a>
+                <a href="../blog.html" class="active">Blog</a>
+            </div>
+        </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/troubleshooting-install.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/troubleshooting-install.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="troubleshooting-install.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">Resolución de problemas de tu instalación local</span></li></ol></nav>
+
+        <article class="article-container">
+            <a href="../blog.html" class="article-back">← Volver al blog</a>
+            <header class="article-header">
+                <div class="meta" style="justify-content: center; display: flex;">Soporte • 12 ene 2026</div>
+                <h1>Resolución de problemas de tu instalación local</h1>
+                <p class="lead" style="margin: 20px auto;">¿Atascado en «pip install»? Aquí están las soluciones.</p>
+                <div class="article-image bg-gradient-3"
+                    style="height: 400px; margin-top: 40px; display: flex; align-items: center; justify-content: center;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 4em; margin-bottom: 0px;">🔧</div>
+                        <div style="font-family: monospace; color: rgba(255,255,255,0.7);">Error: 403</div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="article-content">
+                <h2>1. «ModuleNotFoundError: no hay ningún módulo llamado 'google'»</h2>
+                <p><strong>La causa:</strong> Es probable que omitieras la configuración del entorno, o que instalaras los paquetes de forma global y ejecutaras dentro de un venv (o al revés).</p>
+                <p><strong>La solución:</strong> Fuerza de nuevo la instalación del paquete en tu terminal actual:</p>
+                <pre><code>pip install --upgrade google-genai</code></pre>
+
+                <h2>2. Errores de clave de API (403 / 401)</h2>
+                <p><strong>La causa:</strong> El cliente no puede autenticarse con el backend de código cerrado.</p>
+                <p><strong>Lista de comprobación:</strong></p>
+                <ul>
+                    <li>¿Creaste de verdad una clave en Google AI Studio?</li>
+                    <li>¿Activaste la facturación si tu ruta actual de imágenes de Gemini la exige? La disponibilidad y los límites del nivel gratuito pueden cambiar con el tiempo.</li>
+                    <li><strong>Disponibilidad:</strong> Comprueba la disponibilidad regional y de cuenta actual de Google. No intentes eludir las restricciones del servicio.</li>
+                </ul>
+
+                <h3>Configurar un proxy en Python</h3>
+                <p>Si te aparecen tiempos de espera de conexión:</p>
+                <pre><code class="language-python">import os
+# Set this BEFORE importing google.genai
+os.environ["http_proxy"] = "http://127.0.0.1:7890"
+os.environ["https_proxy"] = "http://127.0.0.1:7890"
+
+from google import genai</code></pre>
+
+                <h2>3. «RuntimeError: CUDA sin memoria»</h2>
+                <p><strong>La causa:</strong> Un momento, ¿por qué ves esto? ¡El cliente de Nano Banana 2 NO usa CUDA!
+                </p>
+                <div style="background: rgba(43, 116, 255, 0.1); border-left: 4px solid #3b82f6; padding: 20px; margin-bottom: 24px; border-radius: 0 8px 8px 0;">
+                    <h4 style="margin-top: 0; color: #60a5fa;">💡 ¿Te falta VRAM de 24GB para modelos sin conexión?</h4>
+                    <p style="margin-bottom: 12px; font-size: 0.95em;">Si ejecutas un modelo de pesos abiertos, ajusta el alquiler al número oficial de GPU y a la VRAM de ese modelo. HunyuanImage 3.0, por ejemplo, está documentado como un despliegue de clase multi-GPU, no como una configuración universal de una sola A100.</p>
+                    <a href="../guides/cloud-deployment.html" class="btn btn-primary" style="font-size: 0.85em; padding: 8px 16px;">Lee la guía del entorno de despliegue en la nube &rarr;</a>
+                </div>
+                <p>Si ves esto, es probable que intentes ejecutar un <strong>modelo sin conexión</strong> como Hunyuan 3.0, Qwen-Image, Z-Image, SDXL o FLUX en tu propia GPU. Como se menciona en nuestra guía de hardware, estas rutas locales tienen requisitos específicos del modelo y de la implementación. Si tu hardware es limitado, usa <code>nano_api.py</code> como cliente en la nube, o sigue la guía de planificación en la nube basada en la evidencia que aparece arriba.</p>
+            </div>
+        </article>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Producto</h4>
+                    <ul>
+                        <li><a href="../benchmarks/index.html">Comparativas</a></li>
+                        <li><a href="../prompts/index.html">Recetas de indicaciones</a></li>
+                        <li><a href="../guides/quickstart.html">Guía de inicio rápido</a></li>
+                        <li><a href="../faq.html">Preguntas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="../blog.html">Blog</a></li>
+                        <li><a href="../about.html">Acerca de</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="../privacy.html">Política de privacidad</a></li>
+                        <li><a href="../terms.html">Condiciones del servicio</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>©
+                    <script>document.write(new Date().getFullYear())</script> Nano Banana
+                </p>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

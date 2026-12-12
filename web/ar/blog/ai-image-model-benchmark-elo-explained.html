@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>شرح درجة Elo في مقارنة نماذج الصور بالذكاء الاصطناعي | Nano Banana</title>
+  <meta name="description" content="تعرّف كيف تعمل درجات Elo في لوحة صور Artificial Analysis، وماذا تعني فترات الثقة، وكيف تستخدم مقارنات Nano Banana للمقارنة بين النماذج.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/ai-image-model-benchmark-elo-explained.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/ai-image-model-benchmark-elo-explained.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/ai-image-model-benchmark-elo-explained.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/ai-image-model-benchmark-elo-explained.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/ai-image-model-benchmark-elo-explained.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="شرح درجة Elo في مقارنة نماذج الصور بالذكاء الاصطناعي | Nano Banana">
+<meta property="og:description" content="تعرّف كيف تعمل درجات Elo في لوحة صور Artificial Analysis، وماذا تعني فترات الثقة، وكيف تستخدم مقارنات Nano Banana للمقارنة بين النماذج.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/ai-image-model-benchmark-elo-explained.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="شرح درجة Elo في مقارنة نماذج الصور بالذكاء الاصطناعي | Nano Banana">
+<meta name="twitter:description" content="تعرّف كيف تعمل درجات Elo في لوحة صور Artificial Analysis، وماذا تعني فترات الثقة، وكيف تستخدم مقارنات Nano Banana للمقارنة بين النماذج.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"شرح درجة Elo في مقارنة نماذج الصور بالذكاء الاصطناعي","description":"تعرّف كيف تعمل درجات Elo في لوحة صور Artificial Analysis، وماذا تعني فترات الثقة، وكيف تستخدم مقارنات Nano Banana للمقارنة بين النماذج.","datePublished":"2026-08-21","dateModified":"2026-08-21","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/ai-image-model-benchmark-elo-explained.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"شرح درجة Elo في مقارنة نماذج الصور بالذكاء الاصطناعي","item":"https://www.nano-banana.live/ar/blog/ai-image-model-benchmark-elo-explained.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/ai-image-model-benchmark-elo-explained.html" hreflang="en" lang="en">English</a>
+      <a href="ai-image-model-benchmark-elo-explained.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/ai-image-model-benchmark-elo-explained.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار التنقل"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">شرح درجة Elo في مقارنة نماذج الصور بالذكاء الاصطناعي</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">المقارنات • 21 أغسطس 2026</div>
+        <h1>شرح درجة Elo في مقارنة نماذج الصور بالذكاء الاصطناعي</h1>
+        <p class="lead" style="margin:20px auto;">تعرّف كيف تعمل درجات Elo في لوحة صور Artificial Analysis، وماذا تعني فترات الثقة، وكيف تستخدم مقارنات Nano Banana للمقارنة بين النماذج.</p>
+      </header>
+      <div class="article-content">
+        <p>عندما تنظر إلى لوحة ترتيب لنماذج النص إلى الصورة، كثيراً ما تكون الأرقام التي تراها درجات Elo. يحوّل Elo التفضيلات الزوجية إلى تقييم نسبي: الدرجة الأعلى تعني أن النموذج فُضّل مرات أكثر ضمن إعداد التصويت في تلك المقارنة، لا أنه أفضل على نحو مطلق. فهم الدرجة وعدم يقينها وعمر اللقطة يساعدك على مقارنة النماذج من دون المبالغة في قراءة ترتيب واحد.</p>
+
+<h2>ماذا تمثّل درجة Elo في مقارنات نماذج الصور</h2>
+<p>في لوحة صور Artificial Analysis يحصل كل نموذج على تقييم Elo يعكس أداءه المتوقع في مبارزات زوجية يختار فيها حكّام بشريون الصورة التي يفضّلونها <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">[المصدر]</a>. الدرجة ليست مقياساً مطلقاً للجودة، بل ترتيباً نسبياً. يُتوقَّع أن يفوز نموذج ذو Elo أعلى مرات أكثر أمام خصم ذي تقييم أقل. ويمكن تحويل الفرق بين درجتين إلى احتمال فوز متوقع باستخدام صيغة Elo المعتادة.</p>
+<p>ولأن المباريات مبنية على عيّنات محدودة، تأتي كل درجة Elo مع فترة ثقة 95 % (تظهر كقيمة ±). تداخل الفترات تحذير مفيد من المبالغة في ترتيب النماذج، لكن التداخل وحده ليس اختبار دلالة كاملاً بين تقييمين. والفترة الضيقة تشير عموماً إلى تقدير أدق ضمن افتراضات المقارنة.</p>
+<p>صفحة Nano Banana لقطة مؤرخة لبيانات متزامنة من Artificial Analysis <a href="https://www.nano-banana.live/ar/benchmarks/" target="_blank" rel="noopener">[المصدر]</a>. قد تتأخر قيمها أو تختلف قليلاً عن اللوحة الحية، لذا استخدم المصدر الحي للرقم الحالي وسجّل التاريخ كلما استشهدت برقم.</p>
+
+<h2>كيف تقرأ لقطة مقارنات Nano Banana</h2>
+<p>تعرض صفحة مقارنات Nano Banana لقطة موجزة فيها Elo وفترات الثقة وعدد العيّنات وتواريخ الإصدار وتسعير API عندما تتوفر تلك الحقول. الحقل الفارغ ليس دليلاً على أن النموذج بلا سعر أو تاريخ إصدار أو API، بل يعني فقط أن تلك القيمة لم تكن موجودة في البيانات المتزامنة.</p>
+<p>عندما تتفحص الجدول، ركّز على ثلاثة أعمدة:</p>
+<ul>
+  <li><strong>Elo</strong> – التقدير المركزي لقوة النموذج.</li>
+  <li><strong>فترة الثقة 95 %</strong> – نطاق عدم اليقين المُبلَّغ عنه لذلك التقييم؛ الفترات الأضيق تشير إلى تقدير أدق وفق المنهج المذكور.</li>
+  <li><strong>العيّنات</strong> – عدد المقارنات الزوجية التي أسهمت في الدرجة؛ عدد العيّنات سياق مفيد، لكنه لا يغني عن التحقق من طريقة جمع الأصوات.</li>
+</ul>
+<p>إذا أردت مقارنة القيمة، انظر إلى سعر API المؤرخ بجانب Elo بدل معاملة السعر كجزء من التقييم. أسعار المزوّدين ومواقع المقارنة يمكن أن تتغير معاً، وسعر API وحده لا يشمل كل كلفة سير العمل أو النشر المحلي.</p>
+
+<h2>خطوات عملية لمقارنة النماذج باستخدام المقارنات</h2>
+<ol>
+  <li><strong>حدّد حالة استخدامك</strong> – قرّر إن كنت تحتاج نواتج واقعية أو أساليب فنية أو توليداً سريعاً.</li>
+  <li><strong>صفِّ لوحة الترتيب</strong> – في صفحة مقارنات Nano Banana يمكنك تبديل «الحالي فقط» أو «الأوزان المفتوحة» أو مزوّدين محددين لتضييق القائمة.</li>
+  <li><strong>قارن Elo وعدم اليقين</strong> – عامل الفجوة الصغيرة ذات الفترات المتداخلة كترتيب غير مؤكد. للمقارنة الرسمية، استخدم المنهج الإحصائي الذي تذكره المقارنة بدل استنتاج الدلالة من تداخل الفترات وحده.</li>
+  <li><strong>تحقق من حجم العيّنة والحداثة</strong> – قد يكون نموذج ذو Elo مرتفع وعيّنات قليلة جداً أقل موثوقية من نموذج ذي Elo أقل قليلاً ومباريات كثيرة.</li>
+  <li><strong>راجع التسعير المؤرخ</strong> – قدّر الكلفة عند الحجم الذي تتوقعه باستخدام السعر الحالي للمزوّد، ثم قارنها بالجودة وزمن الاستجابة والترخيص واحتياجات النشر.</li>
+  <li><strong>راجع أدلة النشر</strong> – إذا كنت تخطط لتشغيل النموذج محلياً، اتبع دليل البداية السريعة لـ Nano Banana <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">[رابط داخلي]</a> للتحقق من متطلبات العتاد وخطوات الإعداد.</li>
+</ol>
+
+<p>باتباع هذه الخطوات تحوّل أرقام Elo الخام إلى رؤية يمكن العمل بها. تذكّر أن درجة Elo مقياس نسبي مشتق من تفضيلات البشر، ولا يلتقط كل جانب مثل السلامة أو التحيز أو الالتزام بأمر محدد. استخدم المقارنة كنقطة بداية، ثم أجرِ اختباراتك على الأوامر التي تهم تطبيقك أكثر.</p>
+
+        <h2>المصادر</h2>
+        <ul><li><a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">https://artificialanalysis.ai/image/leaderboard/text-to-image</a></li><li><a href="https://www.nano-banana.live/ar/benchmarks/" target="_blank" rel="noopener">https://www.nano-banana.live/ar/benchmarks/</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

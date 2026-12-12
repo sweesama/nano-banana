@@ -5,6 +5,8 @@ const path = require('node:path');
 const { SITE_URL } = require('./content-metadata.cjs');
 const { IMAGE_URL, HUBS, applyPageSeo, buildPageMetadata, breadcrumbsFor, renderBreadcrumbs, updateTopicHub } = require('./page-seo.cjs');
 const { syncPageSeo } = require('./sync-page-seo.cjs');
+const { LOCALE_FILES, renderLocaleHomepage } = require('./home-locale.cjs');
+const { syncLocaleSite, missingKeys, renderLocalePage, englishRelativeFromAbsolute } = require('./locale-site.cjs');
 const web = path.resolve(__dirname, '..', 'web');
 const articles = JSON.parse(fs.readFileSync(path.join(web, 'blog', 'articles.json'), 'utf8'));
 const graphFor = html => JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
@@ -41,6 +43,111 @@ for (const hub of HUBS) {
   const added = [...articles, { slug: 'newly-published', title: 'A new Gemini image API guide', publishDate: '2026-10-10', category: 'API Tutorial' }];
   if (hub.groups.includes('api')) assert.match(updateTopicHub(source, added, hub), /newly-published\.html/);
 }
+assert.ok(!HUBS.some(hub => hub.file === 'ar/index.html' || hub.file === 'es/index.html'));
+const englishHome = fs.readFileSync(path.join(web, 'index.html'), 'utf8').replace(/\r\n/g, '\n');
+const homeHub = HUBS.find(hub => hub.file === 'index.html');
+function guideHrefs(html) {
+  const block = html.match(/<!-- TOPIC-LINKS:START -->[\s\S]*?<!-- TOPIC-LINKS:END -->/)[0];
+  return [...block.matchAll(/href="([^"]+)"/g)].map(match => match[1].replace(/^\.\.\//, ''));
+}
+for (const locale of ['ar', 'es']) {
+  const rendered = renderLocaleHomepage(englishHome, locale, articles);
+  assert.equal(renderLocaleHomepage(englishHome, locale, articles), rendered, locale + ' homepage render is idempotent');
+  assert.equal(rendered, fs.readFileSync(path.join(web, LOCALE_FILES[locale]), 'utf8').replace(/\r\n/g, '\n'), locale);
+  assert.equal(applyPageSeo(rendered, LOCALE_FILES[locale], articles), rendered);
+  assert.match(rendered, new RegExp('property="og:locale" content="' + (locale === 'ar' ? 'ar_AR' : 'es_ES') + '"'));
+  assert.match(rendered, /<nav class="breadcrumbs"/);
+  assert.doesNotMatch(rendered, /"name":"Home"/);
+  assert.doesNotMatch(rendered, />Guides by task</);
+  assert.doesNotMatch(rendered, />Cloud API and troubleshooting</);
+  assert.equal((rendered.match(/<section\b/g) || []).length, (englishHome.match(/<section\b/g) || []).length);
+  assert.equal((rendered.match(/class="tag"/g) || []).length, (englishHome.match(/class="tag"/g) || []).length);
+  assert.equal((rendered.match(/class="card"/g) || []).length, (englishHome.match(/class="card"/g) || []).length);
+  assert.match(rendered, /class="art"/);
+  assert.match(rendered, /class="route-table"/);
+  assert.deepEqual(guideHrefs(rendered), guideHrefs(englishHome));
+  if (locale === 'ar') assert.match(rendered, /<html lang="ar" dir="rtl">/);
+}
+const extraArticle = { slug: 'newly-published-locale', title: 'A new Gemini image API guide', publishDate: '2099-01-01', category: 'API Tutorial' };
+const articlesWithExtra = [...articles, extraArticle];
+const englishWithExtra = updateTopicHub(englishHome, articlesWithExtra, homeHub);
+assert.match(englishWithExtra, /newly-published-locale\.html/, 'English homepage lists the new article');
+for (const locale of ['ar', 'es']) {
+  const omitted = renderLocaleHomepage(englishWithExtra, locale, articlesWithExtra);
+  assert.doesNotMatch(omitted, /newly-published-locale\.html/);
+  assert.doesNotMatch(omitted, /A new Gemini image API guide/);
+  assert.match(omitted, new RegExp(`locale-warning: omitted newly-published-locale from the ${locale} homepage`));
+  assert.doesNotMatch(omitted, />Guides by task</);
+  assert.equal((omitted.match(/<section\b/g) || []).length, 11);
+  assert.match(omitted, /class="art"/);
+  assert.match(omitted, /class="route-table"/);
+  assert.equal((omitted.match(/class="card"/g) || []).length, 11);
+  assert.equal((omitted.match(/class="tag"/g) || []).length, (englishHome.match(/class="tag"/g) || []).length);
+}
+const translatedHome = renderLocaleHomepage(englishWithExtra, 'ar', articlesWithExtra, {
+  articles: { 'newly-published-locale': { ar: 'دليل جديد لواجهة صور Gemini', es: 'Una guía nueva de la API de imágenes de Gemini' } },
+});
+assert.match(translatedHome, /دليل جديد لواجهة صور Gemini/);
+assert.match(translatedHome, /newly-published-locale\.html/);
+assert.doesNotMatch(translatedHome, /A new Gemini image API guide/);
+assert.doesNotMatch(translatedHome, /locale-warning: omitted newly-published-locale/);
+assert.doesNotMatch(translatedHome, />Guides by task</);
+const workflow = fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'weekly-blog.yml'), 'utf8');
+assert.match(workflow, /git add [^\n]*\bweb\/ar\b [^\n]*\bweb\/es\b/);
+const localeSync = syncLocaleSite({ webDir: web, write() { throw new Error('unexpected locale write'); } });
+assert.deepEqual(localeSync.written, []);
+assert.deepEqual(localeSync.warnings, []);
+for (const rel of ['about.html', 'faq.html', 'blog.html', 'guides/quickstart.html', 'blog/nano-banana-api-image-editing-python.html']) {
+  const english = fs.readFileSync(path.join(web, rel), 'utf8');
+  for (const locale of ['ar', 'es']) {
+    const localized = fs.readFileSync(path.join(web, locale, rel), 'utf8');
+    assert.equal((localized.match(/<section\b/g) || []).length, (english.match(/<section\b/g) || []).length, rel + ' ' + locale);
+    assert.equal((localized.match(/<img\b/g) || []).length, (english.match(/<img\b/g) || []).length, rel);
+    assert.doesNotMatch(localized, /\.\.\/\//);
+    assert.match(localized, /property="og:locale"/);
+    assert.match(localized, /class="lang-switch"/);
+  }
+  assert.match(english, /hreflang="ar"/);
+  assert.match(english, /hreflang="es"/);
+}
+function englishAnchorsWithLocaleCopy(locale) {
+  const dir = path.join(web, locale);
+  const files = [];
+  const walkLocale = (folder) => {
+    for (const entry of fs.readdirSync(folder, { withFileTypes: true })) {
+      const target = path.join(folder, entry.name);
+      if (entry.isDirectory()) walkLocale(target);
+      else if (entry.name.endsWith('.html')) files.push(target);
+    }
+  };
+  walkLocale(dir);
+  let count = 0;
+  for (const file of files) {
+    const html = fs.readFileSync(file, 'utf8').replace(/<pre\b[\s\S]*?<\/pre>/gi, '').replace(/<code\b[\s\S]*?<\/code>/gi, '');
+    for (const match of html.matchAll(/<a\b[^>]*\bhref="(https:\/\/www\.nano-banana\.live\/[^"]*)"/gi)) {
+      const target = englishRelativeFromAbsolute(match[1]);
+      if (!target) continue;
+      const localeFile = target.rel === 'index.html' ? path.join(web, locale, 'index.html') : path.join(web, locale, target.rel);
+      if (fs.existsSync(localeFile)) count++;
+    }
+  }
+  return count;
+}
+const zoomImages = ['motorbike-original.jpg', 'motorbike-gemini.jpg', 'motorbike-nanobanana.jpg'];
+for (const locale of ['ar', 'es']) {
+  const portrait = fs.readFileSync(path.join(web, locale, 'benchmarks/portrait-editing.html'), 'utf8');
+  const full = [...portrait.matchAll(/data-fullsrc="([^"]+)"/g)].map(match => match[1]);
+  assert.deepEqual(full, zoomImages.map(name => '../../assets/ab/' + name));
+  for (const name of zoomImages) assert.ok(fs.existsSync(path.join(web, 'assets/ab', name)), name);
+}
+assert.equal(englishAnchorsWithLocaleCopy('ar'), 0);
+assert.equal(englishAnchorsWithLocaleCopy('es'), 0);
+const futureHtml = fs.readFileSync(path.join(web, 'blog/how-to-run-locally.html'), 'utf8');
+assert.ok(missingKeys(futureHtml, 'blog/future-untranslated-article.html').length > 0);
+const skipped = renderLocalePage(futureHtml, 'blog/future-untranslated-article.html', 'ar', new Set());
+assert.equal(skipped.html, '');
+assert.ok(skipped.missing.length > 0);
+assert.deepEqual(syncPageSeo({ webDir: web, write() { throw new Error('unexpected homepage write'); } }), []);
 function walk(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).filter(entry => !['node_modules', '.diagnostics'].includes(entry.name))
     .flatMap(entry => entry.isDirectory() ? walk(path.join(dir, entry.name)) : [path.join(dir, entry.name)]);

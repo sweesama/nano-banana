@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>API en la nube frente a modelos locales de imagen con IA: una guía práctica | Nano Banana</title>
+  <meta name="description" content="Elige entre Nano Banana 2's hosted Gemini API and open-weight local image models using privacy, hardware, cost, and maintenance criteria.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/blog/cloud-api-versus-local-ai-image-models.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/cloud-api-versus-local-ai-image-models.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/cloud-api-versus-local-ai-image-models.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/cloud-api-versus-local-ai-image-models.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/cloud-api-versus-local-ai-image-models.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="API en la nube frente a modelos locales de imagen con IA: una guía práctica | Nano Banana">
+<meta property="og:description" content="Elige entre Nano Banana 2&#39;s hosted Gemini API and open-weight local image models using privacy, hardware, cost, and maintenance criteria.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/cloud-api-versus-local-ai-image-models.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="API en la nube frente a modelos locales de imagen con IA: una guía práctica | Nano Banana">
+<meta name="twitter:description" content="Elige entre Nano Banana 2&#39;s hosted Gemini API and open-weight local image models using privacy, hardware, cost, and maintenance criteria.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"API en la nube frente a modelos locales de imagen con IA: una guía práctica","description":"Elige entre Nano Banana 2's hosted Gemini API and open-weight local image models using privacy, hardware, cost, and maintenance criteria.","datePublished":"2026-08-17","dateModified":"2026-08-18","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/cloud-api-versus-local-ai-image-models.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"API en la nube frente a modelos locales de imagen con IA: una guía práctica","item":"https://www.nano-banana.live/es/blog/cloud-api-versus-local-ai-image-models.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="../guides/quickstart.html">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../blog.html" class="active">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/cloud-api-versus-local-ai-image-models.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/cloud-api-versus-local-ai-image-models.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="cloud-api-versus-local-ai-image-models.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">API en la nube frente a modelos locales de imagen con IA: una guía práctica</span></li></ol></nav>
+
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">← Volver al blog</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Comparaciones • Actualizado el 18 ago 2026</div>
+        <h1>API en la nube frente a modelos locales de imagen con IA: una guía práctica</h1>
+        <p class="lead" style="margin:20px auto;">Elige primero el límite del despliegue; compara la calidad del modelo después.</p>
+      </header>
+
+      <div class="article-content">
+        <p><strong>Nano Banana 2 es un modelo de API en la nube, no un modelo local descargable.</strong> Google documenta Nano Banana 2 como <code>gemini-3.1-flash-image</code>, un modelo alojado de generación y edición de imágenes. Un script de Python puede ejecutarse en tu portátil, pero la imagen y la indicación siguen enviándose a los servidores de Google. La
+          <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">documentación oficial de generación de imágenes</a> muestra el formato actual de solicitud de Interactions API.</p>
+
+        <p>Un modelo local de imagen con IA es distinto: sus pesos publicados se cargan en hardware que controlas. Entre los ejemplos de este sitio están <a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank"
+            rel="noopener">HunyuanImage 3.0</a> y
+          <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">Qwen-Image-Edit-2511</a>. Sus repositorios oficiales ofrecen pesos, licencias e instrucciones de despliegue. Son rutas locales de verdad, pero exigen mucho más hardware y mantenimiento que un cliente de API.</p>
+
+        <h2>Elige una API en la nube cuando las operaciones son el cuello de botella</h2>
+        <p>Una API alojada suele ser la ruta más simple cuando quieres probar un flujo de edición sin comprar ni configurar hardware de GPU. El proveedor gestiona el servicio del modelo, las actualizaciones y la capacidad. Tu aplicación se ocupa de la autenticación, las subidas, las solicitudes, las respuestas, los reintentos y la facturación.</p>
+
+        <ul>
+          <li><strong>Buen encaje:</strong> prototipos, ediciones ocasionales, demanda variable o equipos sin experiencia en operaciones de GPU.</li>
+          <li><strong>Principales contrapartidas:</strong> cada solicitud necesita acceso a la red; el contenido subido cruza tu límite local; el precio y el comportamiento del modelo pueden cambiar.</li>
+          <li><strong>Comprobación del coste:</strong> según la revisión del 18 de agosto de 2026, la <a
+              href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">página de precios en vivo</a>
+            no indica un nivel gratuito estándar para <code>gemini-3.1-flash-image</code>. No planifiques en torno a una afirmación antigua de «nivel gratuito».</li>
+        </ul>
+
+        <h2>Elige un modelo local cuando importa el límite de los datos</h2>
+        <p>Los pesos locales son útiles cuando las imágenes deben permanecer en infraestructura que controlas, cuando no hay acceso a internet o cuando un uso sostenido hace que merezca la pena el trabajo de autoalojar. «Pesos abiertos» no significa automáticamente que sean ligeros: el tamaño del modelo, la precisión, la implementación de la atención, la resolución y la concurrencia afectan a la memoria de GPU necesaria.</p>
+
+        <p>Por ejemplo, el repositorio actual de HunyuanImage 3.0 de Tencent enumera una arquitectura de mezcla de expertos de 80B y recomendaciones de clase multi-GPU. La ficha oficial Image Edit 2511 de Qwen describe un checkpoint BF16 de 20B y un flujo de Diffusers, pero no da una cifra única y universal de VRAM mínima. Empieza por la ficha oficial exacta del modelo y luego mide el checkpoint y los ajustes que elegiste. Nuestro <a href="../guides/quickstart.html">inicio rápido de modelos locales</a> mantiene separadas las rutas de despliegue.</p>
+
+        <h2>Una prueba de decisión de cinco preguntas</h2>
+        <ol>
+          <li><strong>¿Puede la imagen de origen salir de tu entorno?</strong> Si no, descarta las API alojadas antes de comparar la calidad.</li>
+          <li><strong>¿Con qué frecuencia se ejecutará el modelo?</strong> Una solicitud ocasional y una GPU ocupada de continuo tienen una economía muy distinta.</li>
+          <li><strong>¿Puedes operar el hardware documentado?</strong> Cuenta cada GPU necesaria, el almacenamiento, el controlador, la dependencia y la hora de inactividad.</li>
+          <li><strong>¿Necesitas una versión fija del modelo?</strong> Los checkpoints locales son más fáciles de fijar; el comportamiento alojado puede cambiar detrás de un nombre de producto estable.</li>
+          <li><strong>¿Qué evidencia importa?</strong> Prueba tus entradas reales. Una instantánea de clasificación no sustituye tu tarea de edición, tu latencia y tu tasa de fallos.</li>
+        </ol>
+
+        <h2>Usa el patrón actual de solicitud de Gemini</h2>
+        <p>Si la ruta en la nube es adecuada, este patrón breve de Python sigue la Interactions API actual de Google. Codifica la entrada en base64 y decodifica la imagen devuelta. El ejemplo más completo que mantenemos está en nuestro
+          <a href="nano-banana-api-image-editing-python.html">tutorial de Python de Nano Banana 2</a>.</p>
+
+        <pre><code>import base64
+from pathlib import Path
+
+from google import genai
+
+source = Path("input.png")
+client = genai.Client()
+interaction = client.interactions.create(
+    model="gemini-3.1-flash-image",
+    input=[
+        {"type": "text", "text": "Replace the background with a quiet library."},
+        {
+            "type": "image",
+            "mime_type": "image/png",
+            "data": base64.b64encode(source.read_bytes()).decode("utf-8"),
+        },
+    ],
+    response_format={"type": "image"},
+)
+
+Path("edited.png").write_bytes(
+    base64.b64decode(interaction.output_image.data)
+)</code></pre>
+
+        <h2>Diagnostica el límite antes de cambiar de modelo</h2>
+        <ul>
+          <li><strong>Error de autenticación o de permiso:</strong> comprueba la clave, el proyecto, el estado de facturación, el acceso al modelo y el identificador actual del modelo en Google AI Studio.</li>
+          <li><strong>Error de cuota o de tasa:</strong> inspecciona los límites y el precio actuales de la cuenta en lugar de suponer un cupo ilimitado o gratuito.</li>
+          <li><strong>Error de red o de proxy:</strong> prueba si el mismo entorno puede alcanzar la API de Gemini por HTTPS.</li>
+          <li><strong>No se devolvió imagen:</strong> inspecciona la respuesta completa de la API y el resultado de seguridad; no supongas que cada solicitud contiene <code>output_image</code>.</li>
+          <li><strong>Desajuste de privacidad:</strong> deja de enviar la imagen a una API en la nube y pasa a un modelo de pesos abiertos con una licencia distinta.</li>
+        </ul>
+
+        <p>La respuesta práctica no es que una forma de producto sea siempre mejor. Usa Nano Banana 2 cuando una API gestionada es el límite adecuado. Usa un modelo local publicado cuando el control de los datos, la versión o la infraestructura merezca el trabajo extra. Nunca llames «sin conexión» a un envoltorio de API solo porque el envoltorio se ejecuta en tu propio ordenador.</p>
+
+        <h2>Fuentes principales</h2>
+        <ul>
+          <li><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Documentación de Google Gemini para generar y editar imágenes</a></li>
+          <li><a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">Precios de la API para desarrolladores de Google Gemini</a></li>
+          <li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">Repositorio HunyuanImage 3.0 de Tencent</a></li>
+          <li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">Ficha del modelo Qwen-Image-Edit-2511</a></li>
+        </ul>
+      </div>
+    </article>
+
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

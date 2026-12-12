@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cómo detener una GPU en la nube para la generación de imágenes con IA y evitar cargos | Nano Banana</title>
+  <meta name="description" content="Aprende a detener una GPU en la nube para la generación de imágenes con IA en RunPod, qué sigue facturando después de detenerla y cómo terminar de forma segura para evitar cargos sorpresa.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/blog/stop-cloud-gpu-avoid-charges.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/stop-cloud-gpu-avoid-charges.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/stop-cloud-gpu-avoid-charges.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/stop-cloud-gpu-avoid-charges.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/stop-cloud-gpu-avoid-charges.html">
+  <!-- PAGE-METADATA:START -->
+<meta property="og:title" content="Cómo detener una GPU en la nube para la generación de imágenes con IA y evitar cargos | Nano Banana">
+<meta property="og:description" content="Aprende a detener una GPU en la nube para la generación de imágenes con IA en RunPod, qué sigue facturando después de detenerla y cómo terminar de forma segura para evitar cargos sorpresa.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/stop-cloud-gpu-avoid-charges.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cómo detener una GPU en la nube para la generación de imágenes con IA y evitar cargos | Nano Banana">
+<meta name="twitter:description" content="Aprende a detener una GPU en la nube para la generación de imágenes con IA en RunPod, qué sigue facturando después de detenerla y cómo terminar de forma segura para evitar cargos sorpresa.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"Cómo detener una GPU en la nube para la generación de imágenes con IA y evitar cargos","description":"Aprende a detener una GPU en la nube para la generación de imágenes con IA en RunPod, qué sigue facturando después de detenerla y cómo terminar de forma segura para evitar cargos sorpresa.","datePublished":"2026-10-16","dateModified":"2026-10-16","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/stop-cloud-gpu-avoid-charges.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"Cómo detener una GPU en la nube para la generación de imágenes con IA y evitar cargos","item":"https://www.nano-banana.live/es/blog/stop-cloud-gpu-avoid-charges.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="../guides/quickstart.html">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../blog.html" class="active">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/stop-cloud-gpu-avoid-charges.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/stop-cloud-gpu-avoid-charges.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="stop-cloud-gpu-avoid-charges.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">Cómo detener una GPU en la nube para la generación de imágenes con IA y evitar cargos</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">← Volver al blog</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">GPU en la nube • 16 oct 2026</div>
+        <h1>Cómo detener una GPU en la nube para la generación de imágenes con IA y evitar cargos</h1>
+        <p class="lead" style="margin:20px auto;">Aprende a detener una GPU en la nube para la generación de imágenes con IA en RunPod, qué sigue facturando después de detenerla y cómo terminar de forma segura para evitar cargos sorpresa.</p>
+      </header>
+      <div class="article-content">
+        <p>Detener una GPU en la nube para la generación de imágenes con IA significa liberar la GPU para que termine la facturación de cómputo, conservando los datos de tu <code>/workspace</code> en el disco de volumen. En RunPod, la acción Stop hace exactamente eso, pero no es un apagado completo. Según la <a href="https://docs.runpod.io/pods/manage-pods" target="_blank" rel="noopener">documentación de gestión de Pods de RunPod</a>, detener un Pod libera la GPU y conserva los datos en <code>/workspace</code>, se borran los datos del disco del contenedor, y <strong>se te sigue cobrando el almacenamiento del disco de volumen mientras el Pod está detenido</strong>. Si no necesitas conservar el entorno, termina el Pod en su lugar.</p>
+
+<h2>Detener frente a terminar: qué hace cada acción</h2>
+<p>Las dos acciones no son intercambiables, y elegir la equivocada es la fuente más habitual de cargos inesperados.</p>
+<ul>
+  <li><strong>Detener</strong> — libera la GPU y conserva <code>/workspace</code> en el disco de volumen, borra los datos del disco del contenedor. El almacenamiento del disco de volumen sigue facturando.</li>
+  <li><strong>Terminar</strong> — borra de forma permanente todos los datos que no están guardados en un volumen de red. Exporta primero los datos importantes.</li>
+  <li><strong>Volumen de red</strong> — si conectaste uno, los datos de tu <code>/workspace</code> se conservan tanto si detienes el Pod como si lo terminas.</li>
+</ul>
+<p>Ese último punto importa en los flujos de generación de imágenes: los pesos del modelo son grandes, y volver a descargarlos después de cada sesión hace perder tiempo. Un volumen de red te permite terminar la GPU sin perder el checkpoint, así que solo pagas por el almacenamiento entre trabajos.</p>
+
+<h2>Cómo detener un Pod de RunPod</h2>
+<p>La <a href="https://docs.runpod.io/pods/manage-pods" target="_blank" rel="noopener">página oficial de gestión de Pods</a> documenta tres rutas equivalentes. Elige la que encaje con tu flujo de trabajo.</p>
+
+<h3>Interfaz web</h3>
+<ol>
+  <li>Abre la página de Pods.</li>
+  <li>Expande tu Pod.</li>
+  <li>Haz clic en el botón Stop (icono cuadrado) y confirma.</li>
+</ol>
+
+<h3>CLI</h3>
+<p>Instala y configura primero la CLI de RunPod, y luego detén por el ID del Pod:</p>
+<pre><code>runpodctl config --apiKey RUNPOD_API_KEY
+runpodctl pod stop $RUNPOD_POD_ID</code></pre>
+<p>También puedes programar una detención, lo que resulta útil cuando sabes que un trabajo por lotes terminará pronto:</p>
+<pre><code>sleep 2h ; runpodctl pod stop $RUNPOD_POD_ID &amp;</code></pre>
+
+<h3>REST API</h3>
+<pre><code>curl --request POST \
+  --url "https://rest.runpod.io/v1/pods/$RUNPOD_POD_ID/stop" \
+  --header 'Authorization: Bearer RUNPOD_API_KEY'</code></pre>
+<p>Para eliminar de forma permanente el Pod y sus datos que no están en un volumen de red, usa <code>runpodctl pod delete $RUNPOD_POD_ID</code> o la solicitud DELETE correspondiente que muestra la misma documentación.</p>
+
+<h2>Qué sigue facturando después de detener</h2>
+<p>Detener pone fin a la facturación de cómputo de la GPU, pero la documentación es explícita en que el almacenamiento del disco de volumen sigue facturando mientras el Pod está detenido. Los datos del disco del contenedor se borran al detener, así que todo lo que escribiste fuera de <code>/workspace</code> desaparece. Antes de irte, confirma dos cosas: que tus salidas y puntos de control estén en <code>/workspace</code> o en un volumen de red, y que el almacenamiento que conservas es almacenamiento que de verdad necesitas.</p>
+<blockquote>Si no necesitas conservar el entorno, termina el Pod en lugar de dejarlo detenido.</blockquote>
+<p>Esta es la misma comprobación del estado de facturación recomendada en la <a href="https://www.nano-banana.live/es/guides/cloud-deployment.html" target="_blank" rel="noopener">guía de planificación del despliegue en la nube</a>: confirma qué sigue facturando mientras una instancia está detenida, y trata la pantalla de pago como la fuente de verdad de las tarifas actuales. Esa guía no afirma un precio fijo por hora para ningún proveedor, y tú tampoco deberías suponer uno: el inventario y las tarifas cambian.</p>
+
+<h2>Reiniciar más tarde: una salvedad</h2>
+<p>Iniciar un Pod detenido lo reanuda, pero la documentación señala que <strong>puede que se te asignen cero GPU si la capacidad ha cambiado</strong>. En la práctica, un Pod detenido no es una reserva. Si tu canal de generación de imágenes depende de un tipo de GPU concreto, prevé la posibilidad de que no esté disponible cuando vuelvas. Si solo necesitas inferencia ocasional y no quieres gestionar la capacidad en absoluto, el <a href="https://www.nano-banana.live/es/blog/run-without-gpu.html" target="_blank" rel="noopener">flujo de trabajo sin GPU</a> merece una lectura antes de que alquiles nada.</p>
+
+<h2>Una lista práctica de apagado</h2>
+<ol>
+  <li>Guarda las salidas y los puntos de control en <code>/workspace</code> o en un volumen de red.</li>
+  <li>Quita los secretos de los cuadernos y de las variables de entorno.</li>
+  <li>Decide: detener (conservar el disco de volumen y seguir pagando el almacenamiento) o terminar (borrar los datos que no están en un volumen de red).</li>
+  <li>Ejecuta el comando de detener o de borrar, o usa la interfaz web.</li>
+  <li>Verifica el estado del Pod en la página de Pods.</li>
+</ol>
+<p>Si todavía estás eligiendo una máquina, empieza por los requisitos oficiales del modelo y no por un proveedor o un precio — el <a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">inicio rápido</a> enlaza los repositorios y las fichas de modelo exactos. Ten en cuenta que los modelos alojados, como Nano Banana 2, son API en la nube de Google y no requieren en absoluto una GPU alquilada; los modelos de pesos abiertos, como HunyuanImage 3.0, tienen requisitos de clase multi-GPU indicados en la tabla oficial de Tencent. La distinción importa porque solo la ruta de pesos abiertos implica un Pod que tienes que detener.</p>
+
+<h2>RunPod frente a Vast.ai en esta pregunta concreta</h2>
+<p>Para las comparaciones de coste, configuración y fiabilidad, la <a href="https://www.nano-banana.live/es/guides/cloud-deployment.html" target="_blank" rel="noopener">guía de despliegue en la nube</a> del sitio cubre qué comparar en un mercado: el total de GPU y de VRAM, la interconexión y la topología, la compatibilidad de la imagen de software, el almacenamiento, el estado de facturación y el precio actual. En la pregunta concreta de detener los cargos, la documentación de RunPod es inequívoca sobre la distinción entre detener y terminar y sobre la facturación de almacenamiento que continúa después de una detención. El comportamiento equivalente en otros mercados no queda establecido por las fuentes aportadas, así que verifica la documentación de cada proveedor antes de suponer que una instancia detenida es gratuita.</p>
+<p>La versión breve: detén para pausar el cómputo y conservar tu espacio de trabajo, termina para acabar con todo salvo los datos del volumen de red, y no supongas nunca que una instancia detenida no cuesta nada.</p>
+        <h2>Fuentes</h2>
+        <ul><li><a href="https://docs.runpod.io/pods/manage-pods" target="_blank" rel="noopener">https://docs.runpod.io/pods/manage-pods</a></li><li><a href="https://www.nano-banana.live/es/guides/cloud-deployment.html" target="_blank" rel="noopener">https://www.nano-banana.live/es/guides/cloud-deployment.html</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

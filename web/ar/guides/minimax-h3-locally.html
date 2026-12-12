@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758496128431673"
+    crossorigin="anonymous"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0f14">
+  <meta name="color-scheme" content="dark">
+  <title>تشغيل MiniMax H3 محلياً: العتاد وحد API</title>
+  <meta name="description" content="كيف تشغّل MiniMax H3 محلياً، مع ملاحظات العتاد وأسعار الصور الثابتة المنشورة لـ API لدى MiniMax وfal.ai وOpenRouter وReplicate وNano Banana.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/guides/minimax-h3-locally.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/guides/minimax-h3-locally.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://www.nano-banana.live/zh/guides/minimax-h3-locally.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://www.nano-banana.live/zh-hant/guides/minimax-h3-locally.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/guides/minimax-h3-locally.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/guides/minimax-h3-locally.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/guides/minimax-h3-locally.html">
+  <link rel="icon" href="../../favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+  <style>
+    .table-wrap { overflow-x: auto; margin: 0 0 24px; }
+    .table-wrap table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+    .table-wrap th, .table-wrap td { border-bottom: 1px solid var(--glass-border); text-align: left; vertical-align: top; padding: 12px; color: var(--text-muted); }
+    .table-wrap th { color: #fff; }
+  </style>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="تشغيل MiniMax H3 محلياً: العتاد وحد API">
+<meta property="og:description" content="كيف تشغّل MiniMax H3 محلياً، مع ملاحظات العتاد وأسعار الصور الثابتة المنشورة لـ API لدى MiniMax وfal.ai وOpenRouter وReplicate وNano Banana.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/guides/minimax-h3-locally.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تشغيل MiniMax H3 محلياً: العتاد وحد API">
+<meta name="twitter:description" content="كيف تشغّل MiniMax H3 محلياً، مع ملاحظات العتاد وأسعار الصور الثابتة المنشورة لـ API لدى MiniMax وfal.ai وOpenRouter وReplicate وNano Banana.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"How to Run MiniMax H3 Locally","description":"كيف تشغّل MiniMax H3 محلياً، مع ملاحظات العتاد وأسعار الصور الثابتة المنشورة لـ API لدى MiniMax وfal.ai وOpenRouter وReplicate وNano Banana.","url":"https://www.nano-banana.live/guides/minimax-h3-locally.html","headline":"كيف تشغّل MiniMax H3 محلياً","dateModified":"2026-11-13","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/guides/minimax-h3-locally.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"البداية السريعة","item":"https://www.nano-banana.live/ar/guides/quickstart.html"},{"@type":"ListItem","position":3,"name":"كيف تشغّل MiniMax H3 محلياً","item":"https://www.nano-banana.live/ar/guides/minimax-h3-locally.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../about.html">عن الموقع</a>
+        <a href="../blog.html">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../guides/minimax-h3-locally.html" hreflang="en" lang="en">English</a>
+      <a href="../../zh/guides/minimax-h3-locally.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+      <a href="../../zh-hant/guides/minimax-h3-locally.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+      <a href="minimax-h3-locally.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/guides/minimax-h3-locally.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="quickstart.html">البداية السريعة</a></li><li><span aria-current="page">كيف تشغّل MiniMax H3 محلياً</span></li></ol></nav>
+    <article class="article-container">
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">نماذج محلية • رُوجعت ملاحظات العتاد في 22 أكتوبر 2026 • رُوجعت API صور H3 في 12 نوفمبر 2026 • قورنت الأسعار في نوفمبر 2026</div>
+        <h1>كيف تشغّل MiniMax H3 محلياً</h1>
+        <p class="lead" style="margin:20px auto;">يمكن تشغيل MiniMax H3 كأوزان فيديو مفتوحة من H3-Base على عتاد تتحكم فيه، أو كـ API مستضافة لدى MiniMax. هذان نظامان مختلفان. ملاحظات العتاد أدناه تبقى على حد الفيديو ذاك. قسم لاحق يغطي نموذج الصور الثابتة المنفصل، MiniMax-H3-Image، عبر API المستضافة. هذا الموقع لم يقارن أياً منهما.</p>
+      </header>
+      <div class="article-content">
+        <p>nano-banana.live ليس موقع MiniMax، ولا يوزّع أوزان H3، ولم يقارن H3. الأرقام أدناه منقولة من بطاقة نموذج MiniMax ومستودعه ودليل النشر المحلي، وأُعيدت قراءتها في 22 أكتوبر 2026. دليل النشر نفسه يقول إن آخر مراجعة له كانت في 26 أغسطس 2026. أعد فحص تلك الصفحات قبل شراء العتاد أو تثبيت التزام.</p>
+
+        <h2 id="cloud-versus-local">العميل المحلي ليس استدلالاً محلياً</h2>
+        <p>تسرد <a href="https://huggingface.co/MiniMaxAI/MiniMax-H3" target="_blank" rel="noopener">بطاقة نموذج MiniMax-H3</a> طريقتين مستضافتين لاستخدام المنتج الكامل: API المنصة المفتوحة على platform.minimax.io (عالمياً) أو platform.minimaxi.com (الصين)، وتطبيقات Hailuo على hailuoai.video وhailuoai.com. سكربت Python على حاسوبك المحمول يستدعي تلك النقاط هو عميل. النموذج ما زال يعمل على خدمة MiniMax.</p>
+        <p>الاستدلال المحلي حقاً يعني أن الأوزان المفتوحة تُنفَّذ على جهاز تتحكم فيه. تقول البطاقة نفسها إن نظام H3 الكامل فيه ثلاث وحدات، وواحدة فقط منها في الإصدار المفتوح:</p>
+        <ul>
+          <li><strong>H3-Context-IR</strong> تحوّل التعليمات متعددة الوسائط الحرة إلى تمثيل منظّم. تقول MiniMax إنها تعتمد على نماذج مستضافة وليست في الإصدار مفتوح المصدر.</li>
+          <li><strong>H3-Base</strong> يولّد فيديو 768p مع صوت مجسم متزامن. هذا هو الجزء الذي يمكنك تنزيله.</li>
+          <li><strong>H3-Regenerate-2K</strong> يعيد توليد نتيجة 2K من إخراج 768p والسياق الأصلي. تقول MiniMax إن هذه الوحدة لم تُفتح مصدرها بعد. سطر «2K» في البطاقة هو هذه الخطوة المستضافة، وليس خياراً على نقطة الحفظ المحلية.</li>
+        </ul>
+        <p>لدى MiniMax، <a href="https://platform.minimax.io/docs/guides/local-deploy-h3" target="_blank" rel="noopener">دليل النشر المحلي</a> ينص على النتيجة مباشرة: خدمة H3-Base التي تستضيفها بنفسك لا تعيد مسار Context-IR و2K الكامل في المنصة. «مسار 2K الكامل» في بطاقة النموذج يخلط عملية SGLang محلية مع هاتين الواجهتين المستضافتين. ذلك الخليط ليس دون اتصال.</p>
+
+        <h2 id="what-is-released">ماذا يحتوي الإصدار المفتوح</h2>
+        <p>تصف بطاقة النموذج و <a href="https://github.com/MiniMax-AI/MiniMax-H3" target="_blank" rel="noopener">مستودع MiniMax-H3</a> نقطتي حفظ لمهمتين. كلتاهما أوزان Omni Transformer مقطّرة بـ CFG، وتُشحن مع معالج ومرمّز ومشفّر نص وVAE بصري وVAE صوتي.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>نقطة الحفظ</th><th>المهام</th><th>المدخلات</th><th>الإخراج</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>H3-Base FL2VA</td>
+                <td><code>t2va</code> من نص إلى فيديو مع صوت، و <code>fl2va</code> من الإطار الأول أو الأخير إلى فيديو مع صوت</td>
+                <td>نص. واختيارياً إطار أول أو إطار أخير أو كلاهما.</td>
+                <td>فيديو وصوت، BF16</td>
+              </tr>
+              <tr>
+                <td>H3-Base Ref2VA</td>
+                <td><code>ref2va</code> من مرجع إلى فيديو مع صوت</td>
+                <td>نص مع صور مرجعية أو فيديو أو صوت أو بعضها. تضع البطاقة حداً عند 9 صور و3 مقاطع فيديو و3 مقاطع صوت، وبما لا يزيد على 12 ملفاً مجتمعة. كل مقطع من 2 إلى 15 ثانية، والمدة المجمّعة لكل وسيط 15 ثانية على الأكثر.</td>
+                <td>فيديو وصوت، BF16</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>عقد الإخراج المنشور في البطاقة، الذي رُوجع في اليوم نفسه، هو 4–15 ثانية، وضلع قصير من 768 بكسل افتراضياً، و24 FPS، وصوت مجسم 32 kHz. نسب الأبعاد التي تسمّيها تشمل 21:9 و16:9 و4:3 و1:1 و3:4 و9:16. للحوار دعم مستقر للعربية والصينية والإنجليزية والفرنسية والألمانية والإيطالية واليابانية والكورية والبرتغالية والروسية والإسبانية. FL2VA وRef2VA غير قابلين للتبادل: يقول دليل النشر إن خادم FL2VA لن يقدّم <code>ref2va</code>.</p>
+        <p>في المعمارية، تقول البطاقة إن H3-Omni-Transformer نموذج كثيف من 33 مليار معامل، منها نحو 13 ملياراً في فروع AdaLN لا يلزم تحميلها لنشر الاستدلال فقط. يستخدم مشفّر النص أوزان Qwen3-VL-32B كاملة ويقرأ الحالات المخفية من الطبقة 50. تلك أعداد معاملات، وليست حد VRAM أدنى مقيساً.</p>
+        <p>الأوزان تحت اتفاقية ترخيص مجتمع MiniMax H3. نص الترخيص في بطاقة النموذج وفي المستودع هو المرجع للإقليم والاستخدام التجاري والاستخدام المقبول. هذه الصفحة لا تعيد صياغة تلك الشروط.</p>
+
+        <h2 id="run-locally">كيف تشغّل MiniMax H3 محلياً</h2>
+        <p>تسمّي بطاقة النموذج أربعة أطر استدلال وتوجّه كل واحد إلى دليله: SGLang وvLLM وDiffusers وComfyUI. يقسم دليل النشر لدى MiniMax، الذي رُوجع آخر مرة في 26 أغسطس 2026، ذلك إلى مسار ComfyUI بصري وخدمة SGLang مثبّتة. ويعامل وصفة vLLM-Omni كأنها يصونها المجتمع، لا كخط أساس قابل للإعادة في تلك الصفحة.</p>
+
+        <h3>ComfyUI على محطة عمل</h3>
+        <p>هذا هو المسار الذي يوصي به دليل النشر للاستخدام المحلي التفاعلي. يظل استدلالاً محلياً فقط للأوزان المحوّلة التي ينزّلها ComfyUI. تلك الملفات تأتي من <code>Comfy-Org/MiniMax-H3</code>، بما فيها مكونات INT8 وNVFP4. تقول MiniMax إنها ليست خط الأساس العددي نفسه لنقطة الحفظ الرسمية المختلطة BF16/FP32، لذلك قد تختلف الذاكرة والجودة.</p>
+        <p>خط الأساس الذي راجعه الدليل هو ComfyUI <code>0.30.0</code> أو أحدث، مع قوالب T2V وI2V وR2V المدمجة. ويقول أيضاً إن رقم ذاكرة GPU الأدنى غير منشور لدليل ComfyUI ذاك. الخطوات التي يسردها هي:</p>
+        <ol>
+          <li>حدّث ComfyUI إلى <code>0.30.0</code> أو أحدث ثم شغّله.</li>
+          <li>افتح مكتبة القوالب، ثم الفيديو.</li>
+          <li>اختر MiniMax H3 بصيغة T2V أو I2V أو R2V. يستخدم T2V وI2V نموذج انتشار FL2VA. يستخدم R2V نموذج Ref2VA المنفصل.</li>
+          <li>دع نافذة فحص النموذج تنزّل الملفات التي يطلبها القالب. أعد تشغيل ComfyUI إذا لم تتحدّث قائمة النماذج.</li>
+          <li>اضبط الأمر وأي مراجع صورة أو فيديو أو صوت. يأخذ I2V صورة مدخل، مع إطار أول وإطار أخير اختياريين.</li>
+          <li>في محدّد الدقة، استخدم 0.98 ميغابكسل بأبعاد من مضاعفات 32، أو اضبط 1344×768 مباشرة. يقول الدليل ألا تستخدم خطوة 1.0 ميغابكسل، لأنها تصير 1376×768، فوق حد مساحة البكسل 768×1344 في H3-Base.</li>
+          <li>أدرج مسار العمل في الطابور. النتيجة الموثقة هي MP4 ببث فيديو 24 FPS وصوت مجسم متزامن.</li>
+        </ol>
+        <p>تُضبط المدة على شبكة <code>17k + 5</code> إطارات النموذج عند 24 FPS، لذلك قد تنتقل المدة المطلوبة إلى عدد إطارات مسموح. يستخدم مثال مسار FL2VA ‏20 خطوة، مع LoRA اختياري من 8 خطوات باسم Turbo يقول الدليل إنه قد يقلل جودة الحركة والصوت. سجّل الـ LoRA إذا قارنت المخرجات.</p>
+
+        <h3>SGLang لـ API تستضيفها بنفسك</h3>
+        <p>مثال FL2VA القصير في بطاقة النموذج أمر تقديم بأربع GPU. وهو لا يسمّي الـ GPU:</p>
+        <pre><code>sglang serve \
+  --model-path MiniMaxAI/MiniMax-H3 \
+  --num-gpus 4 \
+  --ulysses-degree 4 \
+  --performance-mode speed \
+  --host 0.0.0.0 \
+  --port 30010 \
+  --model-variant fl2va</code></pre>
+        <p>اقرأ علامة المضيف تلك بعناية. البداية السريعة المثبّتة في دليل النشر تربط <code>127.0.0.1</code> بدلاً من ذلك، ويقول إن تضع المصادقة وTLS والحصص وضمانات الخدمة المستضافة في الترخيص أمام المنفذ قبل أن يغيّر أحد الربط إلى <code>0.0.0.0</code>. نسخ أمر بطاقة النموذج إلى واجهة عامة ليس خط أساس الدليل.</p>
+        <p>خط الأساس القابل للإعادة في الدليل نفسه، الذي رُوجع في 26 أغسطس 2026، أضيق من «ثبّت SGLang وانطلق»:</p>
+        <ul>
+          <li>النموذج <code>MiniMaxAI/MiniMax-H3</code> عند المراجعة <code>42ed227ee7df40d41602854ae760620d6eb651fe</code>.</li>
+          <li>التزام شفرة SGLang <code>2511743bd784e69e5a81ca3d926a000711dae4ab</code>. تقول الصفحة إن دعم H3 يُشحن في SGLang v0.5.17 وما بعده على PyPI، وإن تثبيت الانتشار ما زال يستخدم <code>--prerelease=allow</code>. وتقول أيضاً إن تقديم انتشار H3 ليس بعد عقد إصدار مستقر من SGLang.</li>
+          <li>نزّل القسم الذي ستقدّمه فقط. لـ FL2VA ذلك هو <code>model_index.json</code> مع <code>FL2VA/*</code>. أبقِ جذر المستودع كـ <code>--model-path</code> واختر القسم بواسطة <code>--model-variant fl2va</code>. لا توجّه الخادم إلى <code>FL2VA/</code> الدليل الفرعي.</li>
+          <li>سطر عتاد البداية السريعة هو عقدة واحدة بـ 8× NVIDIA B200، ودرجة Ulysses ‏8، ومكونات مقيمة. تسمي الصفحة هذا إعداداً مرجعياً، لا حداً أدنى.</li>
+          <li>الجاهزية هي <code>/health</code> التي تعيد <code>{"status":"ok"}</code>. <code>/liveness</code> يعني فقط أن عملية HTTP تعمل.</li>
+        </ul>
+        <p>تنزيل بطاقة النموذج لعائلة مهام واحدة هو:</p>
+        <pre><code>hf download MiniMaxAI/MiniMax-H3 --include "model_index.json" "FL2VA/*" --local-dir MiniMax-H3</code></pre>
+        <p>للجهاز المعزول عن الشبكة، يقول دليل النشر أن تشغّل ذلك التنزيل على حاسوب متصل، وتنسخ المجلد، وتتأكد من <code>model_index.json</code> وأن المجلد المختار <code>FL2VA/</code> أو <code>Ref2VA/</code> موجود، وابدأ بـ <code>HF_HUB_OFFLINE=1</code>. مرآة بر الصين الرئيسي <code>MiniMax/MiniMax-H3</code> مذكورة، ويقول الدليل إن تكافؤ المراجعة مع التزام Hugging Face المثبّت لم يُوثَّق، لذلك لا يستخدمها خط الأساس المثبّت.</p>
+        <p>تشير بطاقة النموذج أيضاً إلى Diffusers وإلى وصفة vLLM. Diffusers محمّل للمستودع نفسه على Hugging Face، وليس نموذجاً ثانياً. قسم vLLM-Omni في صفحة النشر لدى MiniMax موسوم بأنه تجريبي ويصونه المجتمع. لا أحد منهما يحوّل وحدتي Context-IR أو 2K المستضافتين إلى شفرة محلية.</p>
+
+        <h2 id="hardware">متطلبات العتاد والنظام</h2>
+        <p>لا يوجد «حاسوب أدنى» واحد في المصادر التي قُرئت في 22 أكتوبر 2026. يقول دليل النشر إن متطلباً غير منشور ليس كغياب المتطلب. استخدم الصف الذي يطابق المسار الذي تثبّته فعلاً.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>المسار</th><th>ما نشرته MiniMax</th><th>كيف تقرأه</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>البداية السريعة لـ SGLang</td>
+                <td>‏8× NVIDIA B200 على عقدة واحدة، ودرجة Ulysses ‏8، وأوزان BF16/FP32 المختلطة الرسمية، ومكونات مقيمة. Linux وPython 3.12 لتثبيت المصدر في تلك الصفحة.</td>
+                <td>طوبولوجيا مرجعية في دليل النشر، رُوجعت آخر مرة في 26 أغسطس 2026. ليست حداً أدنى. ذاكرة RAM للمضيف في هذه الوصفة غير منشورة. لا يوجد حد أدنى منشور لـ CUDA أو التعريف خاص بـ H3.</td>
+              </tr>
+              <tr>
+                <td>مثال SGLang في بطاقة النموذج</td>
+                <td><code>--num-gpus 4</code> و <code>--ulysses-degree 4</code>.</td>
+                <td>يقول دليل النشر إن هذا الأمر لا يسمّي الـ GPU ولا ينشر ذروة VRAM ولا ذاكرة المضيف ولا القرص ولا الربط البيني ولا التعريف ولا CUDA ولا زمن الاستجابة لذلك الأمر.</td>
+              </tr>
+              <tr>
+                <td>القرص للأوزان الرسمية</td>
+                <td>يقول قسم SGLang إن المتطلب الدقيق غير منشور، وإن كتاب الطبخ في المنبع يذكر نحو 108 GB من أوزان النموذج. يقول قسم vLLM في الصفحة نفسها نحو 135 GiB لكل قسم من نقطة الحفظ، أو نحو 270 GiB إذا أبقيت الاثنين.</td>
+                <td>كتابتان مختلفتان من المنبع. احجز مساحة إضافية لذاكرات التخزين المؤقت والمخرجات. لا تجمع الرقمين.</td>
+              </tr>
+              <tr>
+                <td>ComfyUI</td>
+                <td>ComfyUI 0.30.0 أو أحدث. ذاكرة GPU الدنيا والأداء غير منشورين في دليل H3 لـ ComfyUI.</td>
+                <td>تحقق من القالب المختار على جهازك. ملفات Comfy-Org المشذّبة والمكمّمة قطعة مختلفة عن خط الأساس BF16/FP32.</td>
+              </tr>
+              <tr>
+                <td>منبع SGLang، وGPU استهلاكية</td>
+                <td>‏2× RTX 5090 ‏32 GB، وTP 2 مع تفريغ طبقة بطبقة، ومن دون فقد، وملف البداية السريعة عند 50 خطوة: 559.67 ثانية من الطرف إلى الطرف و26.3 GiB ذروة مأخوذة لكل GPU. و1× RTX 4090 ‏24 GB مع تفريغ طبقة بطبقة و <code>kitchen_int8</code>: نحو 18 GB ذروة على GPU، مع زمن استجابة يعتمد على ذاكرة المضيف وعرض نطاق التفريغ.</td>
+                <td>منقول في صفحة MiniMax من منبع SGLang. تقول الصفحة أن تُعامل وصفات الاستهلاك والتفريغ والتكميم وAMD والعقد المتعددة كإعدادات منبع، لا كعتاد تحققته MiniMax، إلى أن تنشر MiniMax مصفوفة اختبار.</td>
+              </tr>
+              <tr>
+                <td>منبع vLLM-Omni</td>
+                <td>تتطلب وصفة التفريغ ببطاقتين 200 GiB على الأقل من ذاكرة النظام المتاحة، ويُستحسن مضيف بـ 384 GiB. صف استهلاكي منشور واحد هو 2× RTX 5090 ‏32 GB، وTP 2 مع تفريغ طبقي موزّع، وT2VA عند 1344×768 و124 إطاراً و50 خطوة: 8 دقائق و38 ثانية من طرف العميل إلى الطرف ونحو 22.6 GiB ذروة مأخوذة لكل GPU، من تشغيل تحقق واحد.</td>
+                <td>وصفة مجتمع رُوجعت في 26 أغسطس 2026. ليست خط أساس SGLang المثبّت، ولا تُقارن بصفوف SGLang إلا إذا تطابق الحمل. <code>ffmpeg</code> و <code>ffprobe</code> يجب أن يكونا على <code>PATH</code>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>ينقل دليل النشر أيضاً أزمنة مراكز البيانات، ومنها متوسط 4× H200 من دون فقد قدره 75.10 ثانية لحمل T2VA بأبعاد 1344×768 و124 إطاراً و24 FPS و50 خطوة و5 ثوانٍ. قِيست تلك الصفوف على بناءات المنبع، لا على الالتزام الذي تثبّته الصفحة بالضبط. هي ملاحظات سعة من تلك الصفحة، وليست نتيجة من هذا الموقع.</p>
+        <p>إذا كان شكل تعدد GPU المنشور لا يناسب الحاسوب الذي تملكه، فالجهاز المستأجر يظل عتاداً بعيداً. يشرح <a href="cloud-deployment.html">دليل GPU السحابية</a> في هذا الموقع تخطيط استئجار لنقاط حفظ الصور. وهو لا يضيف رقم VRAM لـ H3، والاستئجار لا يجعل H3-Context-IR أو H3-Regenerate-2K محليين.</p>
+
+        <h2 id="versus-alternatives">MiniMax H3 مقابل API المستضافة</h2>
+        <p>المقارنة المفيدة هي حد النظام، لا ترتيب جودة. هذا الموقع لم يُجرِ مقارنة جنباً إلى جنب.</p>
+        <ul>
+          <li><strong>API مستضافة أو تطبيق Hailuo.</strong> ترسل الطلب إلى MiniMax. قد تشمل الحزمة الكاملة Context-IR وإعادة توليد 2K. أنت لا تثبّت أوزاناً. الاستدلال ليس محلياً.</li>
+          <li><strong>H3-Base المحلي.</strong> تنزّل FL2VA أو Ref2VA أو كليهما، وتشغّل SGLang أو vLLM أو Diffusers أو تحويل Comfy-Org. يبقى الإخراج في عقد 768p أعلاه إلا إذا استدعيت API ‏2K المستضافة بعد ذلك.</li>
+          <li><strong>أوزان Comfy-Org مقابل نقطة الحفظ الرسمية.</strong> كلاهما يمكن أن يعمل على جهازك. تقول MiniMax إنهما قطعتان مختلفتان. لا تخلط ادعاءات المقارنة بينهما.</li>
+        </ul>
+        <p>نماذج الصور الموثقة هنا أصلاً مهمة مختلفة، وليست نقطة حفظ بديلة عن H3. <a href="local-ai-image-generator.html">FLUX.1-dev</a>, <a href="hidream-o1-image.html">HiDream-O1-Image</a>, <a href="z-image.html">Z-Image</a>, <a href="../blog/qwen-image-local-image-editing-guide.html">Qwen-Image-Edit-2511</a>، و <a href="../blog/hunyuanimage-local-deployment-requirements.html">HunyuanImage 3.0</a> تولّد صوراً ثابتة أو تحرّرها. وهي لا تنفّذ مهمة <code>fl2va</code> للفيديو والصوت لدى H3. لا يُدّعى هنا أي زمن استجابة أو درجة تفضيل بين تلك النماذج وH3.</p>
+
+        <h2 id="prompts">بنية الأمر من المهارة الرسمية</h2>
+        <p>توفّر MiniMax مهارة لكتابة الأوامر في <a href="https://github.com/MiniMax-AI/MiniMax-H3/blob/main/skills/h3-prompt-writing/SKILL.md" target="_blank" rel="noopener">مستودع H3</a>. هي دليل تنسيق، وليست درجة جودة مقيسة. لأوضاع الأساس تقول المهارة أن تُبقى ثلاثة حقول بهذا الترتيب: <code>integrated_multimodal_description</code>, <code>overall_soundscape</code>، ثم <code>non_diegetic_music</code>. الأوضاع التي تسمّيها هي:</p>
+        <ul>
+          <li><strong>T2VA:</strong> ابنِ الخط الزمني السمعي البصري من النص.</li>
+          <li><strong>I2VA:</strong> ابدأ من الإطار الأول وتقدّم إلى الأمام.</li>
+          <li><strong>FL2VA:</strong> صِف مساراً متصلاً بين الإطار الأول والإطار الأخير.</li>
+          <li><strong>L2VA:</strong> استنتج بداية معقولة تنتهي على الإطار الأخير المعطى.</li>
+        </ul>
+        <p>Ref2VA إعادة كتابة منفصلة من ستة أجزاء: <code>subject_definitions</code>, <code>summary</code>, <code>retention_analysis</code>, <code>detailed_description</code>, <code>overall_soundscape</code>، و <code>non_diegetic_music</code>. تقول المهارة أن تكتب الإعادة بالإنجليزية، وأن تبقي الحوار والنص الظاهر بلغتهما الأصلية، وأن تطابق الوصف مع المدة المطلوبة (4–15 ثانية)، وأن تذكر كيف يتصل الإطار المفتاح بالخط الزمني. القوالب الكاملة هي <code>references/base-en.txt</code> و <code>references/ref-en.txt</code> بجانب تلك المهارة. هذه الصفحة لا تضيف أوامر من عندها.</p>
+
+        <h2 id="first-last-frame">الإطار الأول والأخير</h2>
+        <p>FL2VA هي نقطة الحفظ المحلية لتلك المهمة. تقول بطاقة النموذج إن صفر صور يعني من نص إلى فيديو، وصورة واحدة تعني شرط الإطار الأول أو الأخير، وصورتان تعنيان توليد الإطار الأول والأخير. يقابل دليل النشر الفكرة نفسها بمهمة SGLang <code>fl2va</code> مع شرط صورة واحد أو اثنين ودوره <code>keyframe</code>، وإلى قالب I2V في ComfyUI.</p>
+        <p>هذا الموقع لا يستطيع تشغيل ذلك التوليد. إذا كان لديك مقطع أصلاً وتحتاج صورتي البداية والنهاية كملفات، فإن صفحة <a href="first-last-frame-video.html">فيديو الإطار الأول والأخير</a> تستخرجها في المتصفح. وهي لا تستدعي MiniMax.</p>
+
+        <h2 id="h3-image-api">MiniMax-H3-Image عبر API المستضافة</h2>
+        <p>MiniMax-H3-Image هو نموذج الصور الثابتة: من نص إلى صورة وتحرير الصور. ليس نقطة حفظ فيديو من H3-Base، واستدعاء API الصور المستضافة ليس استدلالاً محلياً. قُرئت وقائع هذا القسم في 12 نوفمبر 2026 من مرجع API لدى MiniMax وصفحة الأسعار و <a href="https://huggingface.co/MiniMaxAI/MiniMax-H3-Image" target="_blank" rel="noopener">بطاقة نموذج MiniMax-H3-Image</a>. قُرئت أسعار الصور لدى Google في اليوم نفسه من صفحة أسعار Gemini.</p>
+
+        <h3>نقطة النهاية ومفتاح API</h3>
+        <p>تسمّي بطاقة النموذج مضيفين. الطلبات العالمية تستخدم <code>https://api.minimax.io</code>. مضيف الصين في البطاقة نفسها هو <code>https://api.minimax.cn</code>. من نص إلى صورة هو <code>POST /v1/images/generations</code>. تحرير الصور، من صورة مرجعية واحدة إلى 16، هو <code>POST /v1/images/edits</code>. كلاهما يقبل <code>MiniMax-H3-Image</code> و <code>MiniMax-H3-Image-Highspeed</code>. مخطط أمان OpenAPI هو <code>Authorization: Bearer</code> إضافة إلى مفتاح API.</p>
+        <p>لدى MiniMax، <a href="https://platform.minimax.io/docs/guides/quickstart-preparation" target="_blank" rel="noopener">دليل التحضير</a> يقول أن تسجّل أو تدخل إلى منصة API، ثم تفتح مفاتيح API وتختار «إنشاء مفتاح سرّي جديد» للدفع حسب الاستخدام. يقول ذلك الدليل إن الدفع حسب الاستخدام يغطي نماذج الصور. المفتاح اعتماد:  <a href="https://platform.minimax.io/docs/faq/about-apis" target="_blank" rel="noopener">أسئلة API الشائعة</a> يقول ألا تشاركه وألا تضعه في المتصفح أو في شفرة أخرى على جهة العميل. خزنه في متغير بيئة مثل <code>MINIMAX_API_KEY</code>. تستخدم M Plan مفتاح اشتراك منفصلاً؛ لا تعامل المفتاحين كأنهما قابلان للتبادل. الدفع حسب الاستخدام يخصم من رصيد الحساب. هذا الموقع لا يصدر مفتاح MiniMax ولا يضيف رصيداً إلى حساب.</p>
+        <p>يقول مرجع التوليد إن الخادم ينتظر حتى 600 ثانية، لذلك ينبغي أن يكون انتهاء مهلة العميل بذلك الطول على الأقل. النقطة ليست متماثلة المفعول: بعد إرسال الطلب، تُنهي MiniMax التوليد وتحاسب على الصور الناجحة حتى إذا انقطع العميل، وإعادة المحاولة تولّد وتحاسب من جديد.</p>
+
+        <h3>طلب أساسي من نص إلى صورة</h3>
+        <p>تحدد المرجعية <code>model</code> و <code>prompt</code> كمطلوبين. <code>n</code> قيمته الافتراضية 1. يستخدم المتن أدناه الأمر و <code>2720x1536</code> المقاس من المثال الموثق، مع صورة واحدة واستجابة برابط. لا تستبدل شيئاً سوى المفتاح، الذي ينبغي أن يكون في البيئة أصلاً.</p>
+        <pre><code>curl --max-time 600 https://api.minimax.io/v1/images/generations \
+  -H "Authorization: Bearer $MINIMAX_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "MiniMax-H3-Image",
+    "prompt": "An orange cat lying on a windowsill basking in the sun, warm afternoon light, film texture",
+    "size": "2720x1536",
+    "n": 1,
+    "response_format": "url"
+  }'</code></pre>
+        <p>لمضيف الصين، غيّر الأصل إلى <code>https://api.minimax.cn</code> وأبقِ المسار نفسه. نزّل الصورة من الرابط المعاد بنفسك؛ تقول المرجعية إن ذلك الرابط غير مضمون البقاء. التحرير يستخدم المسار الآخر وهو موثّق على حدة.</p>
+
+        <h3>السعر: API المستضافة، والأوزان المحلية، وNano Banana</h3>
+        <p>تحاسب MiniMax على API الصور المستضافة بالرموز، وتنشر أيضاً مجاميع توضيحية لكل صورة. في <a href="https://platform.minimax.io/docs/pricing/overview" target="_blank" rel="noopener">نظرة الأسعار</a>، القياسي <code>MiniMax-H3-Image</code> هو $2.30 لكل مليون رمز نصي في الإدخال، و$1.50 لكل مليون رمز صورة في الإدخال، و$3.80 لكل مليون رمز صورة في الإخراج. <code>MiniMax-H3-Image-Highspeed</code> هو $2.30 و$3.00 و$7.60 على العدادات الثلاثة نفسها. تقول الصفحة إن مبالغ كل صورة تقديرات لصورة واحدة وقد تتغيّر مع عدد رموز النص، بما فيها الرموز التي تضيفها تحسينات الأمر.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>مثال مستضاف، قُرئ في 12 نوفمبر 2026</th><th>MiniMax-H3-Image القياسي</th><th>MiniMax-H3-Image-Highspeed</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>من نص إلى صورة، بلا صورة مدخل، 1K ‏(1024×1024)</td><td>$0.02179</td><td>$0.03529</td></tr>
+              <tr><td>من نص إلى صورة، بلا صورة مدخل، 2K ‏(2048×2048)</td><td>$0.02333</td><td>$0.03622</td></tr>
+              <tr><td>من نص إلى صورة، بلا صورة مدخل، 4K ‏(4096×4096)</td><td>$0.06879، أو $0.03439 بينما يسري العرض المذكور بنسبة 50%</td><td>$0.13001، أو $0.06501 بينما يسري العرض المذكور بنسبة 50%</td></tr>
+              <tr><td>تحرير، مرجع واحد بدقة 1K، وإخراج 1K</td><td>$0.02654</td><td>$0.04525</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>تقول الصفحة نفسها إن التخفيض بنسبة 50% يسري حتى 17 نوفمبر 2026 عند الساعة 16:00 UTC، دون شمول تلك اللحظة، وفقط حين تكون الصورة المسلّمة 16,600,000 بكسل على الأقل. يطبّق جدول المثال تلك الملاحظة على صفوف 4K. هو عرض مؤرخ، وليس معدل الرموز الأساسي. صورة 4096×4096 هي 16,777,216 بكسل، وهو ما يستوفي اختبار البكسل الذي دوّنته MiniMax؛ وصورة 2048×2048 لا تستوفيه.</p>
+        <p>تشغيل الأوزان بنفسك ليس له سعر بالدولار في بطاقة النموذج ولا في صفحة الأسعار تلك. تذكر البطاقة مستودع الصور عند 68.65 GB، منها ملفات DiT بـ 66.28 GB وVAE الصورة بـ 2.34 GB، إضافة إلى مشفّر نص من 66.7 GB يُحمّل من <code>MiniMaxAI/MiniMax-H3</code> بدلاً من مستودع الصور. مُوسّع أوامر اختياري مذكور عند 17.9 GB. تلك أحجام تنزيل. لا تنشر MiniMax الكهرباء ولا سعر شراء GPU ولا كلفة محلية لكل صورة، وهذه الصفحة لا تخترع واحدة. GPU مستأجرة تكون فاتورة ثالثة، من مزود الاستئجار، وتظل عتاداً بعيداً.</p>
+        <p>لدى Google، <a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">أسعار Gemini API</a>، التي قُرئت في اليوم نفسه، تسعّر Nano Banana بالرموز أيضاً، وتطبع مكافئات إخراج الصورة وهي ليست من نوع المجموع نفسه كأمثلة MiniMax. للقياسي <code>gemini-nano-banana-2.1</code> (Nano Banana 2.1)، الطبقة المجانية مذكورة كغير متاحة. الإدخال $1.50 لكل مليون رمز للنص والصورة والفيديو. إخراج الصورة $30 لكل مليون رمز، وتعادله الحاشية بـ $0.0336 لصورة 1K ‏(1024×1024، ‏1120 رمزاً)، و$0.0504 لـ 2K ‏(2048×2048، ‏1680 رمزاً)، و$0.113 لـ 4K ‏(4096×4096، ‏3780 رمزاً). إخراج النص والتفكير منفصل بـ $7.50 لكل مليون رمز. تسعّر الحاشية نفسها إخراج الصورة بالدفعات عند $15 لكل مليون رمز. أسطر كل صورة تلك مكافئات لإخراج الصورة. رموز الإدخال، وأي تأريض بحث، إضافية.</p>
+        <p>Nano Banana 2، <code>gemini-3.1-flash-image</code>، صف آخر. إخراج الصورة القياسي $60 لكل مليون رمز: تعادل الحاشية ذلك بـ $0.067 عند 1K، و$0.101 عند 2K، و$0.151 عند 4K، مع إدخال $0.50 لكل مليون رمز نص أو صورة، والطبقة المجانية مذكورة مرة أخرى كغير متاحة. تقول النظرة الإنجليزية في هذا الموقع إن Google توصي بـ Nano Banana 2.1 للمشاريع الجديدة، كما رُوجع في 9 أكتوبر 2026. تلك ملاحظة اختيار نموذج، وليست قولاً إن 2.1 يكلف مثل Nano Banana 2.</p>
+        <p>لا تطرح مثال MiniMax البالغ $0.02179 من مكافئ إخراج الصورة لدى Google البالغ $0.0336 وتسمِّ الفارق توفيراً. رقم هو المجموع التوضيحي لدى MiniMax لأمر عيّنة. والآخر هو سعر رمز إخراج الصورة لدى Google قبل الإدخال. استخدم صفحة البائع لمعرّف النموذج والدقة والأمر الذي سترسله بالضبط.</p>
+
+        <h2 id="price-comparison">ماذا يكلف كل مسار</h2>
+        <p>يقارن هذا الجدول صورة ثابتة واحدة من MiniMax-H3-Image. قُرأ كل رقم من صفحة الأسعار العامة لدى ذلك المزود في نوفمبر 2026 (2026-11). إذا لم تذكر الصفحة سعراً، تقول الخلية «غير منشور». هذا الموقع لم يستدعِ واجهات API. نقطة حفظ الفيديو أعلى الصفحة منتج مختلف عن أسعار الصور الثابتة هذه.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>المسار</th>
+                <th>السعر المنشور</th>
+                <th>المصدر، رُوجع 2026-11</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>MiniMax-H3-Image المحلي</td>
+                <td>رسوم API قدرها $0 لكل صورة. الكهرباء إضافية، وكلفة بالدولار لكل صورة غير منشورة. القرص لنقطة الحفظ الأصلية مع مشفّر النص MiniMax-H3 نحو 135 GB. مستودع Hugging Face الكامل، بما فيه نسخة diffusers، نحو 204 GB. مُوسّع الأوامر الاختياري 17.9 GB. في vLLM-Omni: بطاقة B200 أو B300 واحدة تحمل النموذج كله في نحو 135 GiB، وبطاقة H200 واحدة تفرّغ مشفّر النص. يفرّغ SGLang المكونات حين يقل المتاح عن 130 GiB. رقم VRAM أدنى واحد لـ GPU استهلاكية غير منشور في ذلك README.</td>
+                <td><a href="https://github.com/MiniMax-AI/MiniMax-H3-Image/blob/main/README.md" target="_blank" rel="noopener">https://github.com/MiniMax-AI/MiniMax-H3-Image/blob/main/README.md</a></td>
+              </tr>
+              <tr>
+                <td>MiniMax API، القياسي <code>MiniMax-H3-Image</code></td>
+                <td>$2.30 لكل مليون رمز نصي في الإدخال، و$1.50 لكل مليون رمز صورة في الإدخال، و$3.80 لكل مليون رمز صورة في الإخراج. مجاميع توضيحية لصورة واحدة: من نص إلى صورة بدقة 1K ‏$0.02179، و2K ‏$0.02333، و4K ‏$0.06879 أو $0.03439 بينما يسري عرض 50%. مرجع واحد بدقة 1K يُحرَّر إلى 1K: ‏$0.02654. يسري عرض 50% حتى 17 نوفمبر 2026 عند الساعة 16:00 UTC، دون شمول تلك اللحظة، وفقط حين تكون الصورة المسلّمة 16,600,000 بكسل على الأقل.</td>
+                <td><a href="https://platform.minimax.io/docs/pricing/overview" target="_blank" rel="noopener">https://platform.minimax.io/docs/pricing/overview</a></td>
+              </tr>
+              <tr>
+                <td>MiniMax API، <code>MiniMax-H3-Image-Highspeed</code></td>
+                <td>$2.30 و$3.00 و$7.60 لكل مليون على العدادات الثلاثة نفسها. المجموع التوضيحي من نص إلى صورة بدقة 1K: ‏$0.03529. المجموع التوضيحي من نص إلى صورة بدقة 4K: ‏$0.13001، أو $0.06501 أثناء عرض 50% نفسه.</td>
+                <td><a href="https://platform.minimax.io/docs/pricing/overview" target="_blank" rel="noopener">https://platform.minimax.io/docs/pricing/overview</a></td>
+              </tr>
+              <tr>
+                <td>fal.ai، من نص إلى صورة وتحرير، القياسي</td>
+                <td>$2.30 لكل مليون رمز نصي في الإدخال، و$1.50 لكل مليون رمز صورة في الإدخال، و$3.80 لكل مليون رمز صورة في الإخراج. مجموع لكل صورة غير منشور.</td>
+                <td><a href="https://fal.ai/models/minimax/h3-image/text-to-image/llms.txt" target="_blank" rel="noopener">نص إلى صورة</a>, <a href="https://fal.ai/models/minimax/h3-image/edit/llms.txt" target="_blank" rel="noopener">تحرير</a></td>
+              </tr>
+              <tr>
+                <td>fal.ai، عالي السرعة</td>
+                <td>من نص إلى صورة: $23 لكل 10 ملايين رمز نصي في الإدخال و$76 لكل 10 ملايين رمز صورة في الإخراج، أي $2.30 و$7.60 لكل مليون. معدل صورة الإدخال غير منشور في صفحة النص إلى صورة تلك. التحرير: $23 و$30 و$76 لكل 10 ملايين من رموز النص الداخل وصورة الدخل وصورة الخرج، أي $2.30 و$3.00 و$7.60 لكل مليون. مجموع لكل صورة غير منشور.</td>
+                <td><a href="https://fal.ai/models/minimax/h3-image/highspeed/text-to-image/llms.txt" target="_blank" rel="noopener">نص إلى صورة عالي السرعة</a>, <a href="https://fal.ai/models/minimax/h3-image/highspeed/edit/llms.txt" target="_blank" rel="noopener">تحرير عالي السرعة</a></td>
+              </tr>
+              <tr>
+                <td>Replicate</td>
+                <td>سعر MiniMax-H3-Image لصورة ثابتة غير منشور. نموذج MiniMax H3 العام على Replicate فيديو: $0.08 للثانية عند 768P و$0.13 للثانية عند 2K.</td>
+                <td><a href="https://replicate.com/minimax/h3" target="_blank" rel="noopener">https://replicate.com/minimax/h3</a></td>
+              </tr>
+              <tr>
+                <td>OpenRouter، <code>minimax/minimax-h3-image</code></td>
+                <td>$2.30 لكل مليون رمز إدخال نص، و$1.50 لكل مليون رمز إدخال صورة، و$3.80 لكل مليون رمز إخراج صورة. مجموع لكل صورة غير منشور.</td>
+                <td><a href="https://openrouter.ai/minimax/minimax-h3-image" target="_blank" rel="noopener">https://openrouter.ai/minimax/minimax-h3-image</a></td>
+              </tr>
+              <tr>
+                <td>OpenRouter، <code>minimax/minimax-h3-image-highspeed</code></td>
+                <td>$2.30 و$3.00 و$7.60 لكل مليون على تلك العدادات الثلاثة. مجموع لكل صورة غير منشور.</td>
+                <td><a href="https://openrouter.ai/minimax/minimax-h3-image-highspeed" target="_blank" rel="noopener">https://openrouter.ai/minimax/minimax-h3-image-highspeed</a></td>
+              </tr>
+              <tr>
+                <td>Nano Banana 2.1، <code>gemini-nano-banana-2.1</code>، القياسي</td>
+                <td>الطبقة المجانية: غير متاحة. الإدخال $1.50 لكل مليون رمز للنص والصورة والفيديو. إخراج الصورة $30 لكل مليون رمز: $0.0336 لصورة 1K ‏(1024×1024، ‏1120 رمزاً)، و$0.0504 لـ 2K ‏(1680 رمزاً)، و$0.113 لـ 4K ‏(3780 رمزاً). إخراج النص والتفكير منفصل بـ $7.50 لكل مليون رمز. إخراج الصورة بالدفعات $15 لكل مليون رمز ($0.0168 و$0.0252 و$0.0567). أسطر كل صورة مكافئات لإخراج الصورة. رموز الإدخال إضافية.</td>
+                <td><a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/pricing</a></td>
+              </tr>
+              <tr>
+                <td>Nano Banana 2، <code>gemini-3.1-flash-image</code>، القياسي</td>
+                <td>الطبقة المجانية: غير متاحة. الإدخال $0.50 لكل مليون رمز نص أو صورة. إخراج الصورة $60 لكل مليون رمز: $0.045 عند 0.5K ‏(512px، ‏747 رمزاً)، و$0.067 عند 1K ‏(1120 رمزاً)، و$0.101 عند 2K ‏(1680 رمزاً)، و$0.151 عند 4K ‏(2520 رمزاً). إخراج النص والتفكير $3 لكل مليون رمز. رموز الإدخال إضافية.</td>
+                <td><a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/pricing</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>الأوزان المحلية تتقاضى $0 رسوم API لكل صورة، مع الكهرباء وGPU فوق ذلك، وذلك أرخص فقط بعد أن تملك أصلاً جهازاً في حدود البصمة المقيمة في README وهي 135 GiB على B200 أو B300 واحدة؛ لا تنشر MiniMax الكهرباء ككلفة بالدولار لكل صورة. لبضع صور ثابتة، مثال MiniMax القياسي بدقة 1K وهو $0.02179 هو أدنى مجموع عيّنة منشور هنا، وfal.ai وOpenRouter يسردان معدلات الرموز القياسية نفسها من دون سعر أقل لكل صورة، و$0.0336 لدى Nano Banana 2.1 عند 1K هو إخراج الصورة فقط، قبل رموز الإدخال، فالفارق ليس توفيراً متماثلاً. لا ينشر Replicate سعر H3 لصورة ثابتة، لأن صفحته لـ H3 تحاسب الفيديو بالثانية: استخدم مضيفاً حين تفتقد تلك GPU، ولا تعامل عرض 50% لدقة 4K، الذي ينتهي عند 16:00 UTC في 17 نوفمبر 2026، كأنه السعر الدائم.</p>
+
+        <h2>المصادر</h2>
+        <ul>
+          <li><a href="https://huggingface.co/MiniMaxAI/MiniMax-H3" target="_blank" rel="noopener">https://huggingface.co/MiniMaxAI/MiniMax-H3</a> — بطاقة نموذج الفيديو، أُعيدت قراءتها في 22 أكتوبر 2026.</li>
+          <li><a href="https://github.com/MiniMax-AI/MiniMax-H3" target="_blank" rel="noopener">https://github.com/MiniMax-AI/MiniMax-H3</a> — المستودع، بما فيه مهارة الأمر.</li>
+          <li><a href="https://platform.minimax.io/docs/guides/local-deploy-h3" target="_blank" rel="noopener">https://platform.minimax.io/docs/guides/local-deploy-h3</a> — دليل النشر المحلي، رُوجع آخر مرة في 26 أغسطس 2026، وأُعيدت قراءته في 22 أكتوبر 2026.</li>
+          <li><a href="https://github.com/MiniMax-AI/MiniMax-H3/blob/main/skills/h3-prompt-writing/SKILL.md" target="_blank" rel="noopener">https://github.com/MiniMax-AI/MiniMax-H3/blob/main/skills/h3-prompt-writing/SKILL.md</a></li>
+          <li><a href="https://huggingface.co/MiniMaxAI/MiniMax-H3-Image" target="_blank" rel="noopener">https://huggingface.co/MiniMaxAI/MiniMax-H3-Image</a> — بطاقة نموذج الصورة، قُرئت في 12 نوفمبر 2026.</li>
+          <li><a href="https://platform.minimax.io/docs/api-reference/image-generation-h3-generations" target="_blank" rel="noopener">https://platform.minimax.io/docs/api-reference/image-generation-h3-generations</a> — مرجع النص إلى صورة المستضاف.</li>
+          <li><a href="https://platform.minimax.io/docs/api-reference/image-generation-h3-edits" target="_blank" rel="noopener">https://platform.minimax.io/docs/api-reference/image-generation-h3-edits</a> — مرجع تحرير الصور المستضاف.</li>
+          <li><a href="https://platform.minimax.io/docs/guides/quickstart-preparation" target="_blank" rel="noopener">https://platform.minimax.io/docs/guides/quickstart-preparation</a> — الحساب ومفتاح API.</li>
+          <li><a href="https://github.com/MiniMax-AI/MiniMax-H3-Image/blob/main/README.md" target="_blank" rel="noopener">https://github.com/MiniMax-AI/MiniMax-H3-Image/blob/main/README.md</a> — ملاحظات القرص والذاكرة لنموذج الصورة، قُرئت في نوفمبر 2026.</li>
+          <li><a href="https://platform.minimax.io/docs/pricing/overview" target="_blank" rel="noopener">https://platform.minimax.io/docs/pricing/overview</a> — أسعار الصور المستضافة، قُرئت في 12 نوفمبر 2026 وأُعيد فحصها في نوفمبر 2026.</li>
+          <li><a href="https://fal.ai/models/minimax/h3-image/text-to-image/llms.txt" target="_blank" rel="noopener">https://fal.ai/models/minimax/h3-image/text-to-image/llms.txt</a> — سعر fal للنص إلى صورة القياسي، قُرئ في نوفمبر 2026.</li>
+          <li><a href="https://fal.ai/models/minimax/h3-image/edit/llms.txt" target="_blank" rel="noopener">https://fal.ai/models/minimax/h3-image/edit/llms.txt</a> — سعر التحرير القياسي في fal، قُرئ في نوفمبر 2026.</li>
+          <li><a href="https://fal.ai/models/minimax/h3-image/highspeed/text-to-image/llms.txt" target="_blank" rel="noopener">https://fal.ai/models/minimax/h3-image/highspeed/text-to-image/llms.txt</a> — سعر النص إلى صورة عالي السرعة في fal، قُرئ في نوفمبر 2026.</li>
+          <li><a href="https://fal.ai/models/minimax/h3-image/highspeed/edit/llms.txt" target="_blank" rel="noopener">https://fal.ai/models/minimax/h3-image/highspeed/edit/llms.txt</a> — سعر التحرير عالي السرعة في fal، قُرئ في نوفمبر 2026.</li>
+          <li><a href="https://replicate.com/minimax/h3" target="_blank" rel="noopener">https://replicate.com/minimax/h3</a> — يسرد Replicate فوترة الفيديو، لا سعر H3 لصورة ثابتة، قُرئ في نوفمبر 2026.</li>
+          <li><a href="https://openrouter.ai/minimax/minimax-h3-image" target="_blank" rel="noopener">https://openrouter.ai/minimax/minimax-h3-image</a> — سعر OpenRouter القياسي، قُرئ في نوفمبر 2026.</li>
+          <li><a href="https://openrouter.ai/minimax/minimax-h3-image-highspeed" target="_blank" rel="noopener">https://openrouter.ai/minimax/minimax-h3-image-highspeed</a> — سعر OpenRouter عالي السرعة، قُرئ في نوفمبر 2026.</li>
+          <li><a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/pricing</a> — أسعار API لدى Nano Banana، قُرئت في 12 نوفمبر 2026 وأُعيد فحصها في نوفمبر 2026.</li>
+        </ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana. ملاحظات مستقلة، وليس موقعاً رسمياً لـ MiniMax.</p></footer>
+  </div>
+</body>
+</html>

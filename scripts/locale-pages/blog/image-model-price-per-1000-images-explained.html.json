@@ -1,0 +1,238 @@
+{
+  "AI Image Model Benchmark: Cloud Price per 1000 Images | Nano Banana": {
+    "ar": "معيار نموذج صور بالذكاء الاصطناعي: السعر السحابي لكل 1000 صورة | Nano Banana",
+    "es": "Comparativa de modelos de imagen con IA: precio en la nube por 1000 imágenes | Nano Banana"
+  },
+  "AI Image Model Benchmark: Cloud Price per 1000 Images": {
+    "ar": "معيار نموذج صور بالذكاء الاصطناعي: السعر السحابي لكل 1000 صورة",
+    "es": "Comparativa de modelos de imagen con IA: precio en la nube por 1000 imágenes"
+  },
+  "Benchmarks • Nov 11, 2026": {
+    "ar": "المقارنات • 11 نوفمبر 2026",
+    "es": "Comparativas • 11 nov 2026"
+  },
+  "Compare cloud image models with Elo quality, 95% confidence intervals, generation time, and USD price per 1,000 images while keeping hosted APIs separate from local.": {
+    "ar": "قارن نماذج الصور السحابية بجودة Elo وفواصل ثقة 95% وزمن التوليد وسعر USD لكل 1,000 صورة، مع إبقاء API المستضافة منفصلة عن المحلي.",
+    "es": "Compara modelos de imagen en la nube con calidad Elo, intervalos de confianza del 95%, tiempo de generación y precio en USD por cada 1,000 imágenes, manteniendo las API alojadas separadas de lo local."
+  },
+  "To compare cloud image models, use quality and unit economics as two separate filters. The [Artificial Analysis API provider benchmark](https://artificialanalysis.ai/image/providers) defines price as USD per 1,000 image generations, while the [Nano Banana benchmark snapshot](https://www.nano-banana.live/benchmarks/) describes relative image quality using blind user votes, Elo ratings, and a 95% confidence interval. A low price does not prove better quality, and a high Elo score does not reveal the cheapest provider. In the supplied provider-page capture, no provider rows were available, so exact current prices are unknown; consult the live source before making a budget decision.": {
+    "ar": "لمقارنة نماذج الصور السحابية، استخدم الجودة واقتصاد الوحدة كعاملي تصفية منفصلين. يعرّف [معيار مزوّدي API لدى Artificial Analysis](https://artificialanalysis.ai/image/providers) السعر بأنه USD لكل 1,000 عملية توليد صورة، بينما يصف [لقطة مقارنات Nano Banana](https://www.nano-banana.live/benchmarks/) جودة الصورة النسبية باستخدام تصويتات المستخدمين العمياء وتقييمات Elo وفاصل ثقة 95%. لا يثبت السعر المنخفض جودة أفضل، ولا يكشف ارتفاع درجة Elo عن أرخص مزوّد. في لقطة صفحة المزوّدين المرفقة لم تتوفر صفوف المزوّدين، لذا فالأسعار الحالية الدقيقة غير معروفة؛ راجع المصدر المباشر قبل اتخاذ قرار الميزانية.",
+    "es": "Para comparar modelos de imagen en la nube, usa la calidad y la economía por unidad como dos filtros distintos. El [benchmark de proveedores de API de Artificial Analysis](https://artificialanalysis.ai/image/providers) define el precio como USD por cada 1,000 generaciones de imagen, mientras que la [instantánea de comparativas de Nano Banana](https://www.nano-banana.live/benchmarks/) describe la calidad relativa de la imagen mediante votos ciegos de usuarios, puntuaciones Elo y un intervalo de confianza del 95%. Un precio bajo no demuestra mejor calidad, y una puntuación Elo alta no revela el proveedor más barato. En la captura suministrada de la página de proveedores no había filas de proveedores, así que los precios actuales exactos se desconocen; consulta la fuente en vivo antes de decidir un presupuesto."
+  },
+  "What image model price per 1000 images means": {
+    "ar": "ماذا يعني سعر نموذج الصورة لكل 1000 صورة",
+    "es": "Qué significa el precio de un modelo de imagen por cada 1000 imágenes"
+  },
+  "Price per 1000 images is a unit price, not a quality score.": {
+    "ar": "السعر لكل 1000 صورة سعر وحدة، لا درجة جودة.",
+    "es": "El precio por cada 1000 imágenes es un precio unitario, no una puntuación de calidad."
+  },
+  "Artificial Analysis defines API Price as USD per 1,000 image generations and marks lower as better. It normalizes providers for the selected model; it does not transform price into an image-quality ranking.": {
+    "ar": "تعرّف Artificial Analysis سعر API بأنه USD لكل 1,000 عملية توليد صورة، وتعد الأقل أفضل. وهي توحّد المزوّدين للنموذج المختار؛ ولا تحوّل السعر إلى ترتيب لجودة الصورة.",
+    "es": "Artificial Analysis define el precio de API como USD por cada 1,000 generaciones de imagen y marca que menos es mejor. Normaliza a los proveedores para el modelo seleccionado; no convierte el precio en un ranking de calidad de imagen."
+  },
+  "For a hypothetical 25,000-image workload, multiply the listed per-1,000 price by 25. This is budget arithmetic, not API request syntax. The supplied evidence does not include a runnable request example, so use the linked provider benchmark and its methodology rather than inventing one.": {
+    "ar": "لعبء افتراضي من 25,000 صورة، اضرب السعر المدرج لكل 1,000 في 25. هذه حسابات ميزانية، لا صياغة طلب API. ولا يتضمن الدليل المرفق مثال طلب قابلًا للتشغيل، لذا استخدم معيار المزوّد المرتبط ومنهجيته بدل اختراع مثال.",
+    "es": "Para una carga hipotética de 25,000 imágenes, multiplica el precio listado por cada 1,000 por 25. Esto es aritmética de presupuesto, no sintaxis de una solicitud de API. La evidencia suministrada no incluye un ejemplo de solicitud ejecutable, así que usa el benchmark de proveedores enlazado y su metodología en lugar de inventar uno."
+  },
+  "Artificial Analysis links to its methodology for the price-per-image calculation and mentions inference time or steps as part of that explanation. The same provider view reports generation time in seconds per image, with lower being better. Its median covers the past three days and includes downloading from the provider where a URL is provided rather than receiving an image response. That makes the measure useful for cloud comparisons without pretending it isolates model inference from delivery.": {
+    "ar": "تربط Artificial Analysis بمنهجيتها لحساب السعر لكل صورة وتذكر زمن الاستدلال أو الخطوات ضمن ذلك الشرح. ويعرض عرض المزوّد نفسه زمن التوليد بالثواني لكل صورة، والأقل أفضل. ويغطي الوسيط الأيام الثلاثة الماضية ويشمل التنزيل من المزوّد عندما يُوفَّر URL بدل استلام استجابة صورة. وهذا يجعل المقياس مفيدًا للمقارنات السحابية دون الادعاء أنه يعزل استدلال النموذج عن التسليم.",
+    "es": "Artificial Analysis enlaza a su metodología para el cálculo del precio por imagen y menciona el tiempo de inferencia o los pasos como parte de esa explicación. La misma vista de proveedores informa el tiempo de generación en segundos por imagen, y menos es mejor. Su mediana cubre los tres días pasados e incluye la descarga desde el proveedor cuando se proporciona un URL en lugar de recibir una respuesta de imagen. Eso hace útil la medida para comparaciones en la nube sin pretender que aísla la inferencia del modelo de la entrega."
+  },
+  "In the supplied provider capture, rows were unavailable, so this article does not quote an invented price. Reopen the": {
+    "ar": "في لقطة المزوّدين المرفقة، لم تتوفر الصفوف، لذا لا يقتبس هذا المقال سعرًا مخترعًا. أعد فتح",
+    "es": "En la captura de proveedores suministrada, las filas no estaban disponibles, así que este artículo no cita un precio inventado. Vuelve a abrir el"
+  },
+  "live Artificial Analysis provider benchmark": {
+    "ar": "معيار مزوّدي Artificial Analysis المباشر",
+    "es": "benchmark en vivo de proveedores de Artificial Analysis"
+  },
+  "before using a number in a comparison.": {
+    "ar": "قبل استخدام رقم في مقارنة.",
+    "es": "antes de usar una cifra en una comparación."
+  },
+  "How AI image rankings work: Elo and confidence": {
+    "ar": "كيف تعمل تصنيفات صور الذكاء الاصطناعي: Elo والثقة",
+    "es": "Cómo funcionan los rankings de imágenes con IA: Elo y confianza"
+  },
+  "The": {
+    "ar": "إن",
+    "es": "La"
+  },
+  "Nano Banana benchmark page": {
+    "ar": "صفحة مقارنات Nano Banana",
+    "es": "página de comparativas de Nano Banana"
+  },
+  "describes its table as an automated Artificial Analysis snapshot built from blind user votes, Elo ratings, and a 95% confidence interval. For image quality, Elo is a relative, vote-based measure, not a percentage or a universal pass/fail grade. A model's position can change when the comparison set or a successful synchronization changes.": {
+    "ar": "تصف جدولها كلقطة آلية من Artificial Analysis مبنية من تصويتات مستخدمين عمياء وتقييمات Elo وفاصل ثقة 95%. ولجودة الصورة، Elo مقياس نسبي مبني على التصويت، لا نسبة مئوية ولا درجة نجاح أو رسوب عامة. ويمكن أن يتغير موضع النموذج عندما تتغير مجموعة المقارنة أو ينجح تزامن.",
+    "es": "describe su tabla como una instantánea automática de Artificial Analysis construida a partir de votos ciegos de usuarios, puntuaciones Elo y un intervalo de confianza del 95%. Para la calidad de imagen, Elo es una medida relativa basada en votos, no un porcentaje ni una nota universal de aprobado o suspenso. La posición de un modelo puede cambiar cuando cambia el conjunto de comparación o una sincronización correcta."
+  },
+  "Compare within the same task.": {
+    "ar": "قارن داخل المهمة نفسها.",
+    "es": "Compara dentro de la misma tarea."
+  },
+  "Text-to-image and image editing are separate tables, so a result in one does not establish performance in the other.": {
+    "ar": "النص إلى الصورة وتحرير الصور جدولان منفصلان، لذا لا تثبت نتيجة في أحدهما الأداء في الآخر.",
+    "es": "El texto a imagen y la edición de imágenes son tablas distintas, así que un resultado en una no establece el rendimiento en la otra."
+  },
+  "Read the score and interval together.": {
+    "ar": "اقرأ الدرجة والفاصل معًا.",
+    "es": "Lee la puntuación y el intervalo juntos."
+  },
+  "A wider 95% interval signals less precision. If intervals overlap heavily or nearly touch, treat a small ordering as uncertain rather than a decisive quality win.": {
+    "ar": "يشير فاصل 95% الأعرض إلى دقة أقل. إذا تداخلت الفواصل بقوة أو كادت تتلامس، فعامل الترتيب الصغير على أنه غير يقيني لا فوز جودة حاسم.",
+    "es": "Un intervalo del 95% más amplio señala menos precisión. Si los intervalos se solapan mucho o casi se tocan, trata un orden pequeño como incierto y no como una victoria decisiva de calidad."
+  },
+  "Check freshness.": {
+    "ar": "تحقق من الحداثة.",
+    "es": "Comprueba la actualidad."
+  },
+  "The supplied snapshot says its data was refreshed November 9, 2026, and warns that a later successful sync can change both scores and order.": {
+    "ar": "تقول اللقطة المرفقة إن بياناتها حُدّثت في 9 نوفمبر 2026، وتحذّر من أن تزامنًا ناجحًا لاحقًا قد يغيّر الدرجات والترتيب معًا.",
+    "es": "La instantánea suministrada dice que sus datos se actualizaron el 9 de noviembre de 2026, y advierte que una sincronización posterior correcta puede cambiar tanto las puntuaciones como el orden."
+  },
+  "Treat missing fields as unknown.": {
+    "ar": "عامل الحقول الناقصة على أنها مجهولة.",
+    "es": "Trata los campos ausentes como desconocidos."
+  },
+  "Samples, release dates, and pricing appear only when Artificial Analysis returns them; otherwise they are omitted, not zero.": {
+    "ar": "تظهر العينات وتواريخ الإصدار والتسعير فقط عندما تعيدها Artificial Analysis؛ وإلا تُحذف، ولا تُعد صفرًا.",
+    "es": "Las muestras, las fechas de lanzamiento y los precios aparecen solo cuando Artificial Analysis los devuelve; si no, se omiten, no son cero."
+  },
+  "Confidence intervals do not explain why a model wins; they quantify uncertainty around the estimate. Use them to temper a leaderboard story, not to replace inspection of the task and available metadata.": {
+    "ar": "لا تفسر فواصل الثقة سبب فوز نموذج؛ فهي تكمّم عدم اليقين حول التقدير. استخدمها لتهدئة قصة لوحة الترتيب، لا لاستبدال فحص المهمة والبيانات الوصفية المتاحة.",
+    "es": "Los intervalos de confianza no explican por qué gana un modelo; cuantifican la incertidumbre alrededor de la estimación. Úsalos para matizar un relato de la tabla, no para sustituir la inspección de la tarea y de los metadatos disponibles."
+  },
+  "A practical quality-and-price comparison": {
+    "ar": "مقارنة عملية للجودة والسعر",
+    "es": "Una comparación práctica de calidad y precio"
+  },
+  "Here is a repeatable process that keeps model quality, provider price, and latency separate:": {
+    "ar": "إليك عملية قابلة للتكرار تبقي جودة النموذج وسعر المزوّد وزمن الاستجابة منفصلة:",
+    "es": "Este es un proceso repetible que mantiene separados la calidad del modelo, el precio del proveedor y la latencia:"
+  },
+  "Choose the relevant leaderboard table.": {
+    "ar": "اختر جدول لوحة الترتيب المناسب.",
+    "es": "Elige la tabla de clasificación pertinente."
+  },
+  "Use text-to-image for generation comparisons or image editing for edit comparisons.": {
+    "ar": "استخدم النص إلى الصورة لمقارنات التوليد أو تحرير الصور لمقارنات التحرير.",
+    "es": "Usa texto a imagen para comparaciones de generación o edición de imágenes para comparaciones de edición."
+  },
+  "Record the model variant, Elo, 95% CI, sample field if present, and refresh date.": {
+    "ar": "سجّل نسخة النموذج وElo وفاصل 95% وحقل العينة إن وُجد وتاريخ التحديث.",
+    "es": "Anota la variante del modelo, Elo, el IC del 95%, el campo de muestra si está presente y la fecha de actualización."
+  },
+  "Keep these values attached to the task rather than treating them as universal properties.": {
+    "ar": "أبقِ هذه القيم مربوطة بالمهمة بدل معاملتها كخصائص عامة.",
+    "es": "Mantén estos valores unidos a la tarea en lugar de tratarlos como propiedades universales."
+  },
+  "Open the Artificial Analysis provider benchmark and select the same model.": {
+    "ar": "افتح معيار مزوّدي Artificial Analysis واختر النموذج نفسه.",
+    "es": "Abre el benchmark de proveedores de Artificial Analysis y selecciona el mismo modelo."
+  },
+  "This view compares providers across price and generation time.": {
+    "ar": "يقارن هذا العرض المزوّدين عبر السعر وزمن التوليد.",
+    "es": "Esta vista compara proveedores según el precio y el tiempo de generación."
+  },
+  "If rows exist, capture API Price and generation time.": {
+    "ar": "إذا وُجدت صفوف، فالتقط سعر API وزمن التوليد.",
+    "es": "Si hay filas, captura el precio de API y el tiempo de generación."
+  },
+  "If they do not, mark both as unavailable rather than estimating them.": {
+    "ar": "إذا لم توجد، فعلّم الاثنين كغير متاحين بدل تقديرهما.",
+    "es": "Si no las hay, marca ambos como no disponibles en lugar de estimarlos."
+  },
+  "Convert the planned workload into priced units.": {
+    "ar": "حوّل عبء العمل المخطط إلى وحدات مسعّرة.",
+    "es": "Convierte la carga de trabajo prevista en unidades con precio."
+  },
+  "A hypothetical 25,000-image run is 25 units, so multiply the current quoted per-1,000 price by 25.": {
+    "ar": "تشغيل افتراضي من 25,000 صورة يساوي 25 وحدة، لذا اضرب سعر كل 1,000 المقتبس حاليًا في 25.",
+    "es": "Una ejecución hipotética de 25,000 imágenes son 25 unidades, así que multiplica por 25 el precio actual cotizado por cada 1,000."
+  },
+  "Use the price-versus-time view as triage.": {
+    "ar": "استخدم عرض السعر مقابل الزمن للفرز.",
+    "es": "Usa la vista de precio frente a tiempo como triaje."
+  },
+  "Artificial Analysis labels the favorable area the Most attractive quadrant, but that chart says nothing about image quality.": {
+    "ar": "تسمّي Artificial Analysis المنطقة المفضلة الربع الأكثر جاذبية، لكن ذلك المخطط لا يقول شيئًا عن جودة الصورة.",
+    "es": "Artificial Analysis llama a la zona favorable el cuadrante Más atractivo, pero ese gráfico no dice nada sobre la calidad de la imagen."
+  },
+  "Then return to the Elo evidence. A cheaper provider becomes relevant only after the underlying model has cleared the quality threshold for the selected task and its confidence interval does not make the apparent advantage look fragile.": {
+    "ar": "ثم عُد إلى دليل Elo. ولا يصبح المزوّد الأرخص ذا صلة إلا بعد أن يجتاز النموذج الأساسي عتبة الجودة للمهمة المختارة وألا يجعل فاصل الثقة الميزة الظاهرة هشّة.",
+    "es": "Después vuelve a la evidencia de Elo. Un proveedor más barato solo es relevante cuando el modelo subyacente ha superado el umbral de calidad de la tarea elegida y su intervalo de confianza no hace que la ventaja aparente parezca frágil."
+  },
+  "Cloud APIs versus local open-weight models": {
+    "ar": "واجهات API السحابية مقابل نماذج الأوزان المفتوحة المحلية",
+    "es": "API en la nube frente a modelos locales de pesos abiertos"
+  },
+  "Cloud APIs and local open-weight models are different categories.": {
+    "ar": "واجهات API السحابية ونماذج الأوزان المفتوحة المحلية فئتان مختلفتان.",
+    "es": "Las API en la nube y los modelos locales de pesos abiertos son categorías distintas."
+  },
+  "The supplied Nano Banana page says Nano Banana 2.1 is Google's hosted model": {
+    "ar": "تقول صفحة Nano Banana المرفقة إن Nano Banana 2.1 هو النموذج المستضاف لدى Google",
+    "es": "La página suministrada de Nano Banana dice que Nano Banana 2.1 es el modelo alojado de Google"
+  },
+  ", while Nano Banana 2 remains": {
+    "ar": "، بينما يبقى Nano Banana 2",
+    "es": ", mientras que Nano Banana 2 sigue siendo"
+  },
+  "; it also says neither runs offline. Therefore, an API ranking for either service is not evidence that the model is locally available.": {
+    "ar": "؛ وتقول أيضًا إن أيًا منهما لا يعمل دون اتصال. لذا فإن ترتيب API لأي من الخدمتين ليس دليلًا على أن النموذج متاح محليًا.",
+    "es": "; también dice que ninguno funciona sin conexión. Por tanto, un ranking de API de cualquiera de los dos servicios no demuestra que el modelo esté disponible localmente."
+  },
+  "A local open-weight deployment does not inherit a cloud provider's API price per 1,000 images. If someone exposes that model through a hosted service, that service needs its own price and latency measurement. The benchmark snapshot explicitly does not infer total operating cost when fields are absent, so any local cost estimate requires separate assumptions. Readers continuing with setup can consult the site's": {
+    "ar": "لا يرث النشر المحلي ذو الأوزان المفتوحة سعر API لدى مزوّد سحابي لكل 1,000 صورة. إذا عرّض أحد ذلك النموذج عبر خدمة مستضافة، فتحتاج تلك الخدمة إلى قياس سعر وزمن استجابة خاصين بها. ولا تستنتج لقطة المقارنة صراحة التكلفة التشغيلية الكلية عندما تغيب الحقول، لذا فإن أي تقدير تكلفة محلي يتطلب افتراضات منفصلة. ويمكن للقراء الذين يتابعون الإعداد مراجعة",
+    "es": "Un despliegue local de pesos abiertos no hereda el precio de API de un proveedor en la nube por cada 1,000 imágenes. Si alguien expone ese modelo mediante un servicio alojado, ese servicio necesita su propia medición de precio y latencia. La instantánea de la comparativa no infiere explícitamente el coste operativo total cuando faltan campos, así que cualquier estimación de coste local requiere supuestos aparte. Quienes sigan con la configuración pueden consultar la"
+  },
+  "quickstart guide": {
+    "ar": "دليل البداية السريعة",
+    "es": "guía de inicio rápido"
+  },
+  ", while local deployment guidance is linked separately from the benchmark page.": {
+    "ar": "، بينما يُربط إرشاد النشر المحلي بشكل منفصل عن صفحة المقارنة.",
+    "es": ", mientras que la orientación de despliegue local se enlaza aparte desde la página de la comparativa."
+  },
+  "A defensible decision rule": {
+    "ar": "قاعدة قرار يمكن الدفاع عنها",
+    "es": "Una regla de decisión defendible"
+  },
+  "For quality, require a meaningful Elo separation in the correct task and keep the 95% confidence interval visible. For procurement, compare current USD-per-1,000 prices for the same model, then check median generation time over the stated three-day window. If the provider table has no data in the supplied capture, the honest result is price unknown, not a winner.": {
+    "ar": "للجودة، اشترط فصل Elo ذا معنى في المهمة الصحيحة وأبقِ فاصل الثقة 95% ظاهرًا. وللشراء، قارن أسعار USD الحالية لكل 1,000 للنموذج نفسه، ثم تحقق من وسيط زمن التوليد خلال نافذة الأيام الثلاثة المذكورة. إذا لم يكن لجدول المزوّد بيانات في اللقطة المرفقة، فالنتيجة الصادقة هي أن السعر مجهول، لا أن هناك فائزًا.",
+    "es": "Para la calidad, exige una separación de Elo significativa en la tarea correcta y mantén visible el intervalo de confianza del 95%. Para la compra, compara los precios actuales en USD por cada 1,000 del mismo modelo y luego comprueba la mediana del tiempo de generación en la ventana de tres días indicada. Si la tabla de proveedores no tiene datos en la captura suministrada, el resultado honesto es que el precio es desconocido, no que haya un ganador."
+  },
+  "Shortlist by task and quality first; among models with meaningful quality evidence, choose the lowest current price per 1,000 for the actual workload, then verify latency and freshness.": {
+    "ar": "اختصر القائمة حسب المهمة والجودة أولًا؛ وبين النماذج ذات دليل جودة ذي معنى، اختر أقل سعر حالي لكل 1,000 لعبء العمل الفعلي، ثم تحقق من زمن الاستجابة والحداثة.",
+    "es": "Haz primero una lista corta por tarea y calidad; entre los modelos con evidencia de calidad significativa, elige el precio actual más bajo por cada 1,000 para la carga real y luego verifica la latencia y la actualidad."
+  },
+  "This answers how AI image rankings work without confusing them with pricing: Elo summarizes relative blind preference, the confidence interval exposes uncertainty, and price per 1,000 is a separate provider metric. It also keeps hosted Gemini image APIs distinct from local open-weight deployment. Before publishing a numeric comparison, revisit the dated": {
+    "ar": "يجيب هذا عن كيفية عمل تصنيفات صور الذكاء الاصطناعي دون خلطها بالتسعير: يلخّص Elo التفضيل الأعمى النسبي، ويكشف فاصل الثقة عدم اليقين، والسعر لكل 1,000 مقياس مزوّد منفصل. ويبقي أيضًا واجهات API صور Gemini المستضافة منفصلة عن النشر المحلي ذي الأوزان المفتوحة. قبل نشر مقارنة رقمية، راجع من جديد، بتاريخها،",
+    "es": "Esto responde cómo funcionan los rankings de imágenes con IA sin confundirlos con el precio: Elo resume la preferencia ciega relativa, el intervalo de confianza muestra la incertidumbre y el precio por cada 1,000 es una métrica de proveedor aparte. También mantiene distintas las API de imagen Gemini alojadas del despliegue local de pesos abiertos. Antes de publicar una comparación numérica, consulta de nuevo, por su fecha, la"
+  },
+  "Nano Banana benchmark snapshot": {
+    "ar": "لقطة مقارنات Nano Banana",
+    "es": "instantánea de comparativas de Nano Banana"
+  },
+  "and the": {
+    "ar": "و",
+    "es": "y el"
+  },
+  "Artificial Analysis provider benchmark": {
+    "ar": "معيار مزوّدي Artificial Analysis",
+    "es": "benchmark de proveedores de Artificial Analysis"
+  },
+  "https://artificialanalysis.ai/image/providers": {
+    "ar": "https://artificialanalysis.ai/image/providers",
+    "es": "https://artificialanalysis.ai/image/providers"
+  },
+  "https://www.nano-banana.live/benchmarks/": {
+    "ar": "https://www.nano-banana.live/benchmarks/",
+    "es": "https://www.nano-banana.live/benchmarks/"
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

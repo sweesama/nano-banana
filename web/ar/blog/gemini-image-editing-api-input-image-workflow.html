@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>API صور Gemini: سير صورة الإدخال لتحرير الصور | Nano Banana</title>
+  <meta name="description" content="دليل Python عملي لسير صورة الإدخال في API صور Gemini، يغطي رفع base64 والتحرير متعدد الجولات ونسب الأبعاد وأحجام الصور والتعامل مع الإخراج.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/gemini-image-editing-api-input-image-workflow.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/gemini-image-editing-api-input-image-workflow.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/gemini-image-editing-api-input-image-workflow.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/gemini-image-editing-api-input-image-workflow.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/gemini-image-editing-api-input-image-workflow.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="API صور Gemini: سير صورة الإدخال لتحرير الصور | Nano Banana">
+<meta property="og:description" content="دليل Python عملي لسير صورة الإدخال في API صور Gemini، يغطي رفع base64 والتحرير متعدد الجولات ونسب الأبعاد وأحجام الصور والتعامل مع الإخراج.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/gemini-image-editing-api-input-image-workflow.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="API صور Gemini: سير صورة الإدخال لتحرير الصور | Nano Banana">
+<meta name="twitter:description" content="دليل Python عملي لسير صورة الإدخال في API صور Gemini، يغطي رفع base64 والتحرير متعدد الجولات ونسب الأبعاد وأحجام الصور والتعامل مع الإخراج.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"API صور Gemini: سير صورة الإدخال لتحرير الصور","description":"دليل Python عملي لسير صورة الإدخال في API صور Gemini، يغطي رفع base64 والتحرير متعدد الجولات ونسب الأبعاد وأحجام الصور والتعامل مع الإخراج.","datePublished":"2026-08-31","dateModified":"2026-08-31","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/gemini-image-editing-api-input-image-workflow.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"API صور Gemini: سير صورة الإدخال لتحرير الصور","item":"https://www.nano-banana.live/ar/blog/gemini-image-editing-api-input-image-workflow.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/gemini-image-editing-api-input-image-workflow.html" hreflang="en" lang="en">English</a>
+      <a href="gemini-image-editing-api-input-image-workflow.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/gemini-image-editing-api-input-image-workflow.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">API صور Gemini: سير صورة الإدخال لتحرير الصور</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">درس API • 31 أغسطس 2026</div>
+        <h1>API صور Gemini: سير صورة الإدخال لتحرير الصور</h1>
+        <p class="lead" style="margin:20px auto;">دليل Python عملي لسير صورة الإدخال في API صور Gemini، يغطي رفع base64 والتحرير متعدد الجولات ونسب الأبعاد وأحجام الصور والتعامل مع الإخراج.</p>
+      </header>
+      <div class="article-content">
+        <p>عندما تريد <strong>تحرير الصور باستخدام Gemini</strong>، فإن سير صورة الإدخال هو الطريقة التي تسلّم بها صورة مرجعية إلى النموذج إلى جانب أمرك النصي وتستعيد صورة معدَّلة. والسطح الحالي لذلك هو Interactions API مع نموذج <code>gemini-3.1-flash-image</code> : <code>input</code> هي قائمة من كتل محتوى ذات نوع، والرد بيانات صورة base64، وتُسلسَل تعديلات المتابعة عبر <code>previous_interaction_id</code>. ويغطي هذا الشرح نسخة Python من ذلك المسار، و <strong>متغيرات بيئة Gemini API</strong> التي تحتاج إليها، و <strong>نسبة أبعاد API صور Gemini</strong> ومقابض حجم الصورة، والمواضع التي ما تزال السطح الموثّقة تترك فيها فجوات للمنفّذين.</p>
+
+<h2>شكل طلب صورة الإدخال</h2>
+
+<p>طلب تحرير الصورة مجرد استدعاء Interactions عادي تمتزج في مصفوفته <code>input</code> كتل ذات نوع. وتحمل كتلة النص التعليمة وتحمل كتلة الصورة الصورة المرجعية. ولكتلة الصورة ثلاثة حقول مطلوبة بحسب Google، في <a href="https://ai.google.dev/gemini-api/docs/image-generation?hl=en" target="_blank" rel="noopener">وثائق توليد الصور</a>:</p>
+
+<ul>
+<li><code>type</code> — السلسلة الحرفية <code>"image"</code></li>
+<li><code>data</code> — الصورة مرمّزة كسلسلة base64</li>
+<li><code>mime_type</code> — على سبيل المثال <code>"image/png"</code> أو <code>"image/jpeg"</code></li>
+</ul>
+
+<p>يعيد النموذج <code>interaction.output_image</code> مع حقل <code>data</code> هو نفسه base64، فالرحلة ذهاباً وإياباً متناظرة: اقرأ البايتات، ورمّزها بـ base64 للإدخال، وفك base64 للإخراج. و <strong>API صور Gemini</strong> تقدّم أمثلة SDK في Python وJavaScript وJava وREST الخام، وتتبع الأربعة شكل قائمة الكتل نفسه، وهذا ما يجعل سير صورة الإدخال قابلاً للنقل بين اللغات.</p>
+
+<h2>مثال Python قابل للتشغيل للتحرير</h2>
+
+<p>يقرأ <strong>مثال API صور Gemini</strong> في الوثائق الرسمية ملفاً محلياً، ويرمّزه بـ base64 داخل قائمة الإدخال، ويفك الصورة المعادة مباشرة إلى القرص. والبنية هي:</p>
+
+<pre><code>from google import genai
+import base64
+
+client = genai.Client()
+
+with open("/path/to/cat_image.png", "rb") as f:
+    image_bytes = f.read()
+
+interaction = client.interactions.create(
+    model="gemini-3.1-flash-image",
+    input=[
+        {"type": "text", "text": "Create a picture of a nano banana dish in a fancy restaurant with a Gemini theme"},
+        {"type": "image", "data": base64.b64encode(image_bytes).decode("utf-8"), "mime_type": "image/png"},
+    ],
+)
+
+with open("generated_image.png", "wb") as f:
+    f.write(base64.b64decode(interaction.output_image.data))
+</code></pre>
+
+<p>ثمة ثلاثة أمور تستحق التنبيه لأنها مصادر شائعة لـ <strong>أخطاء API صور Gemini</strong> :</p>
+
+<ol>
+<li>تدخل الصورة كقيمة base64 من نوع <em>سلسلة</em>، لا كمخزن بايتات خام. و <code>b64encode(...).decode("utf-8")</code> هي الخطوة التي تقلب النوع من <code>bytes</code> إلى <code>str</code>؛ والمثال الرسمي يستخدم هذا النمط ذاته.</li>
+<li>يقرأ <code>mime_type</code> يجب أن يطابق البايتات التي أرسلتها. وتمرير <code>image/png</code> مع بايتات JPEG (أو العكس) طريقة سهلة للحصول على طلب مرفوض.</li>
+<li>اقرأ دائماً <code>interaction.output_image</code> بحذر. ومثال JavaScript في الوثائق لا يكتب الملف إلا داخل <code>if (generatedImage)</code> حارس، وهو النمط الآمن رغم أن مقطع Python المعروض في الدليل يكتب دون شرط.</li>
+</ol>
+
+<p>إذا أردت مكافئ REST بأسماء الحقول نفسها، تعرض الدليل الرسمي جسم الطلب كمصفوفة JSON فيها <code>type</code>, <code>mime_type</code>، و <code>data</code> مفاتيح، ويُرسل إلى <code>https://generativelanguage.googleapis.com/v1beta/interactions</code> مع مفتاح API في <code>x-goog-api-key</code> كترويسة.</p>
+
+<h2>سلسلة التعديلات باستخدام previous_interaction_id</h2>
+
+<p>الطريقة الموصى بها للتكرار على صورة هي جولات متعددة. يولّد الاستدعاء الأول الصورة، ويشير كل استدعاء لاحق إليها عبر <code>previous_interaction_id</code> ويقدّم تعليمة جديدة. ويعامل النموذج الاستدعاء المسلسل كمتابعة للسابق لا كبداية جديدة، وهذا يبقي العناصر البصرية ثابتة عبر الجولات.</p>
+
+<pre><code>interaction_2 = client.interactions.create(
+    model="gemini-3.1-flash-image",
+    input="Update this infographic to be in Spanish. Do not change any other elements of the image.",
+    previous_interaction_id=interaction.id,
+    response_format={
+        "type": "image",
+        "mime_type": "image/jpeg",
+        "aspect_ratio": "16:9",
+        "image_size": "2K",
+    },
+)
+</code></pre>
+
+<p>وهذا النمط هو ما توصي به <a href="https://ai.google.dev/gemini-api/docs/image-generation?hl=en" target="_blank" rel="noopener">صفحة توليد الصور في Gemini</a> بدل إعادة التوليد من الصفر في كل تكرار، لأنه يحفظ الشخصية ولوحة الألوان والتخطيط ولا يغيّر إلا ما تستهدفه تعليمك الجديدة. و <strong>API تحرير الصور في Gemini</strong> يُنظر إليها إذن كمحادثة مع لوحة، لا كنقطة نهاية لنص إلى صورة دفعة واحدة.</p>
+
+<h2>التحكم في الإخراج: نسبة الأبعاد وحجم الصورة</h2>
+
+<p>لا يُتفاوض على شكل الإخراج عبر الأمر. يُضبط صراحةً عبر <code>response_format</code>، ويدعم حالياً أربعة حقول في الأمثلة الموثّقة:</p>
+
+<ul>
+<li><code>type</code> — اضبطه على <code>"image"</code></li>
+<li><code>mime_type</code> — صيغة إخراج مثل <code>"image/png"</code> أو <code>"image/jpeg"</code></li>
+<li><code>aspect_ratio</code> — سلسلة مثل <code>"16:9"</code></li>
+<li><code>image_size</code> — سلسلة مثل <code>"2K"</code></li>
+</ul>
+
+<p>القائمة الدقيقة لـ <strong>نسبة أبعاد API صور Gemini</strong> كسلاسل صالحة و <code>image_size</code> قيم ما بعد <code>"16:9"</code> و <code>"2K"</code> المعروضة في الأمثلة الرسمية غير معدَّدة في المصدر المجلوب، لذا راجع الوثيقة الحية قبل الاعتماد على قيمة محددة.</p>
+
+<h2>متغيرات البيئة والإعداد المحلي</h2>
+
+<p>يتطلب عميل Python مفتاح Gemini API. وفي Nano Banana، <a href="https://www.nano-banana.live/ar/blog/how-to-run-locally.html" target="_blank" rel="noopener">دليل العميل المحلي</a> يشرح ذلك خطوة بخطوة:</p>
+
+<pre><code>export GEMINI_API_KEY="your-key-here"
+</code></pre>
+
+<p>مسار العمل المحلي الكامل هو:</p>
+
+<ol>
+<li>خذ مفتاحاً من Google AI Studio وخزّنه في <code>GEMINI_API_KEY</code>.</li>
+<li>أنشئ بيئة Python افتراضية باستخدام <code>python -m venv venv</code> وفعّلها.</li>
+<li>ثبّت SDK باستخدام <code>pip install -U google-genai</code>.</li>
+<li>شغّل مثال صورة الإدخال أعلاه على <code>gemini-3.1-flash-image</code>.</li>
+</ol>
+
+<p>توضيح عملي يجعله الدليل نفسه صريحاً، ويستحق التكرار هنا: رغم أن سكربتك يعمل على جهازك، فإن النموذج الأساسي مغلق المصدر ويعمل على بنية صور Gemini الحالية لدى Google. وتشغيل <strong>API صور Gemini</strong> كعميل Python محلياً لا يجعل النموذج محلياً ولا دون اتصال — جهازك يعمل كمتحكّم لا كمضيف. وينبّه الدليل نفسه أيضاً إلى أن سطح API يتغيّر مع الوقت، لذا أعد فحص درس Python المعتمد لدى Nano Banana وراجع، لدى Google، <a href="https://ai.google.dev/gemini-api/docs/image-generation?hl=en" target="_blank" rel="noopener">وثائق توليد الصور</a> قبل الاعتماد على أسماء حقول أو أشكال شفرة محددة.</p>
+
+<p>إذا كنت تحتاج فعلاً إلى تحرير صور دون اتصال، تشير البداية السريعة في Nano Banana إلى بدائل مفتوحة مثل HunyuanImage 3.0 وQwen-Image-Edit-2511، مع الموازنة المذكورة في الدليل بأنها تتطلب عادةً GPU أقوى وإعداداً أكثر من العميل السحابي.</p>
+
+<h2>فجوات معروفة في الوثائق العامة</h2>
+<p>بعض التفاصيل التي يحتاج إليها المبتدئون عادةً غير مثبّتة في المقاطع المجلوبة، والصفحة الرسمية نفسها هي مصدر الحقيقة لا الدروس الخارجية:</p>
+
+<ul>
+<li>التعداد الكامل لقيم <code>mime_type</code> المدعومة بعد <code>image/png</code> و <code>image/jpeg</code> مُحال إلى صفحة فهم الصور لا مفصّل في صفحة توليد الصور. ويطلب منك الدليل صراحةً مراجعة تلك الصفحة من أجل "عدة صور، وحمولات أكبر، وأنواع MIME المدعومة."</li>
+<li>القيم الصالحة لـ <code>aspect_ratio</code> و <code>image_size</code> خارج <code>"16:9"</code> و <code>"2K"</code> المثال غير مدرجة في المحتوى المجلوب. لا تخترع قيماً؛ خذها من الوثيقة الحية.</li>
+</ul>
+
+<h2>إلى أين بعد ذلك</h2>
+<p>لشرح عملي يماثل المقاطع أعلاه ويتابع سطح <strong>Python لـ API صور Gemini</strong> ، اتبع في Nano Banana <a href="https://www.nano-banana.live/ar/blog/how-to-run-locally.html" target="_blank" rel="noopener">شرح عميل Python المحلي</a>. وإذا كنت تختار بين السحابة والنماذج المفتوحة، فإن <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> يقارن Gemini API المغلقة بخيارات دون اتصال مثل HunyuanImage 3.0 وQwen-Image-Edit-2511. وإذا صادفت <strong>خطأ API صور Gemini</strong> لا توثّقه الصفحة الرسمية، ففي Nano Banana <a href="https://www.nano-banana.live/ar/faq.html" target="_blank" rel="noopener">الأسئلة</a> تجمع أكثر الإخفاقات شيوعاً من محاولات التثبيت الحقيقية، بما في ذلك مشكلات مفتاح API وعدم تطابق أنواع MIME التي تتفق مع فخ base64 المذكور سابقاً.</p>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://ai.google.dev/gemini-api/docs/image-generation?hl=en" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/image-generation?hl=en</a></li><li><a href="https://www.nano-banana.live/ar/blog/how-to-run-locally.html" target="_blank" rel="noopener">https://www.nano-banana.live/ar/blog/how-to-run-locally.html</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

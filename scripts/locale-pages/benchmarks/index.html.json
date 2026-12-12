@@ -1,0 +1,346 @@
+{
+  "Nano Banana 2.1 Benchmark | Image Model Rankings": {
+    "ar": "مقارنة Nano Banana 2.1 | ترتيبات نماذج الصور",
+    "es": "Comparativa de Nano Banana 2.1 | Clasificaciones de modelos de imagen"
+  },
+  "Text-to-Image": {
+    "ar": "نص إلى صورة",
+    "es": "Texto a imagen"
+  },
+  "Image Editing": {
+    "ar": "تحرير الصور",
+    "es": "Edición de imágenes"
+  },
+  "Open Weights": {
+    "ar": "أوزان مفتوحة",
+    "es": "Pesos abiertos"
+  },
+  "Nano Banana 2.1 Benchmark": {
+    "ar": "مقارنة Nano Banana 2.1",
+    "es": "Comparativa de Nano Banana 2.1"
+  },
+  "Nano Banana 2.1 is Google's hosted model": {
+    "ar": "Nano Banana 2.1 هو النموذج المستضاف من Google",
+    "es": "Nano Banana 2.1 es el modelo alojado de Google"
+  },
+  ". The rankings below are an automated snapshot from": {
+    "ar": ". الترتيبات أدناه لقطة آلية من",
+    "es": ". Las clasificaciones de abajo son una instantánea automatizada de"
+  },
+  "Artificial Analysis": {
+    "ar": "Artificial Analysis",
+    "es": "Artificial Analysis"
+  },
+  ": blind user votes, Elo ratings, and a 95% confidence interval. This page does not add a separate first-party speed or quality table.": {
+    "ar": ": أصوات مستخدمين عمياء، وتقييمات Elo، ومجال ثقة بنسبة 95%. هذه الصفحة لا تضيف جدول سرعة أو جودة منفصلاً من إعداد الموقع.",
+    "es": ": votos ciegos de usuarios, puntuaciones Elo y un intervalo de confianza del 95%. Esta página no añade una tabla propia aparte de velocidad o calidad."
+  },
+  "Google's": {
+    "ar": "لدى Google،",
+    "es": "En Google, la"
+  },
+  "image-generation docs": {
+    "ar": "وثائق توليد الصور",
+    "es": "documentación de generación de imágenes"
+  },
+  "recommend Nano Banana 2.1 for new projects and describe 1K, 2K, and 4K output. Nano Banana 2 remains": {
+    "ar": "توصي بـ Nano Banana 2.1 للمشاريع الجديدة وتصف مخرجات 1K و2K و4K. يبقى Nano Banana 2",
+    "es": "recomienda Nano Banana 2.1 para proyectos nuevos y describe salidas en 1K, 2K y 4K. Nano Banana 2 sigue siendo"
+  },
+  ". Neither model runs offline. Find the rows named Nano Banana 2.1 in the text-to-image and image-editing tables and read the Elo and confidence interval next to the refresh date; the next successful sync can change both the order and the scores. See": {
+    "ar": ". لا يعمل أي من النموذجين دون اتصال. ابحث عن الصفوف المسماة Nano Banana 2.1 في جدولي النص إلى صورة وتحرير الصور، واقرأ Elo ومجال الثقة إلى جانب تاريخ التحديث. قد تغيّر المزامنة الناجحة التالية الترتيب والدرجات معاً. انظر",
+    "es": ". Ninguno de los dos modelos funciona sin conexión. Busca las filas llamadas Nano Banana 2.1 en las tablas de texto a imagen y de edición de imágenes, y lee el Elo y el intervalo de confianza junto a la fecha de actualización; la próxima sincronización correcta puede cambiar tanto el orden como las puntuaciones. Consulta"
+  },
+  "how Elo works": {
+    "ar": "كيف يعمل Elo",
+    "es": "cómo funciona Elo"
+  },
+  "what 4K means in the API": {
+    "ar": "ماذا يعني 4K في API",
+    "es": "qué significa 4K en la API"
+  },
+  ", or the": {
+    "ar": "، أو",
+    "es": ", o la"
+  },
+  "local AI image generator guide": {
+    "ar": "دليل مولّد الصور بالذكاء الاصطناعي المحلي",
+    "es": "guía del generador local de imágenes con IA"
+  },
+  "if you needed an offline model instead.": {
+    "ar": "إذا كنت تحتاج نموذجاً دون اتصال بدلاً من ذلك.",
+    "es": "si necesitabas un modelo sin conexión en su lugar."
+  },
+  "🕐 Data refreshed:": {
+    "ar": "🕐 آخر تحديث للبيانات:",
+    "es": "🕐 Datos actualizados:"
+  },
+  "November 9, 2026": {
+    "ar": "9 نوفمبر 2026",
+    "es": "9 de noviembre de 2026"
+  },
+  "→ Deploy locally": {
+    "ar": "النشر محلياً ←",
+    "es": "→ Desplegar en local"
+  },
+  "Benchmarks and evidence": {
+    "ar": "المقارنات والدليل",
+    "es": "Comparativas y evidencia"
+  },
+  "AI Image Model Benchmark: Cloud Price per 1000 Images": {
+    "ar": "مقارنة نماذج الصور بالذكاء الاصطناعي: السعر السحابي لكل 1000 صورة",
+    "es": "Comparativa de modelos de imagen con IA: precio en la nube por 1000 imágenes"
+  },
+  "How to Read AI Image Model Benchmark Confidence Intervals": {
+    "ar": "كيف تقرأ مجالات الثقة في مقارنات نماذج الصور بالذكاء الاصطناعي",
+    "es": "Cómo leer los intervalos de confianza en las comparativas de modelos de imagen con IA"
+  },
+  "AI Image Model Benchmark: Elo vs Image Quality Scores": {
+    "ar": "مقارنة نماذج الصور بالذكاء الاصطناعي: Elo مقابل درجات جودة الصورة",
+    "es": "Comparativa de modelos de imagen con IA: Elo frente a las puntuaciones de calidad de imagen"
+  },
+  "How an AI image model benchmark works: Elo and confidence": {
+    "ar": "كيف تعمل مقارنة نماذج الصور بالذكاء الاصطناعي: Elo والثقة",
+    "es": "Cómo funciona una comparativa de modelos de imagen con IA: Elo y la confianza"
+  },
+  "AI image model benchmark Elo explained": {
+    "ar": "شرح Elo في مقارنة نماذج الصور بالذكاء الاصطناعي",
+    "es": "El Elo en las comparativas de modelos de imagen con IA, explicado"
+  },
+  "Inspect a disclosed image-editing example": {
+    "ar": "افحص مثالاً مكشوفاً لتحرير الصور",
+    "es": "Inspecciona un ejemplo divulgado de edición de imágenes"
+  },
+  "Text-to-Image Leaderboard": {
+    "ar": "لوحة ترتيب النص إلى صورة",
+    "es": "Clasificación de texto a imagen"
+  },
+  "TOP 10": {
+    "ar": "أفضل 10",
+    "es": "Los 10 mejores"
+  },
+  "Filter:": {
+    "ar": "تصفية:",
+    "es": "Filtro:"
+  },
+  "All models": {
+    "ar": "كل النماذج",
+    "es": "Todos los modelos"
+  },
+  "Current only": {
+    "ar": "الحالية فقط",
+    "es": "Solo actuales"
+  },
+  "○ Open weights": {
+    "ar": "○ أوزان مفتوحة",
+    "es": "○ Pesos abiertos"
+  },
+  "Creator": {
+    "ar": "المنشئ",
+    "es": "Creador"
+  },
+  "Model": {
+    "ar": "النموذج",
+    "es": "Modelo"
+  },
+  "Elo": {
+    "ar": "Elo",
+    "es": "Elo"
+  },
+  "95% CI": {
+    "ar": "مجال ثقة 95%",
+    "es": "IC 95%"
+  },
+  "Samples": {
+    "ar": "العينات",
+    "es": "Muestras"
+  },
+  "Released": {
+    "ar": "الإصدار",
+    "es": "Publicación"
+  },
+  "API Pricing": {
+    "ar": "تسعير API",
+    "es": "Precio de la API"
+  },
+  "O": {
+    "ar": "O",
+    "es": "O"
+  },
+  "= 20) this.previousElementSibling.style.display='none'; else this.style.display='none'\" onerror=\"this.style.display='none'\">OpenAI": {
+    "ar": "= 20) this.previousElementSibling.style.display='none'; else this.style.display='none'\" onerror=\"this.style.display='none'\">OpenAI",
+    "es": "= 20) this.previousElementSibling.style.display='none'; else this.style.display='none'\" onerror=\"this.style.display='none'\">OpenAI"
+  },
+  "GPT Image 2.6 Sunburst (max)": {
+    "ar": "GPT Image 2.6 Sunburst (max)",
+    "es": "GPT Image 2.6 Sunburst (max)"
+  },
+  "GPT Image 2.6 Flare (max)": {
+    "ar": "GPT Image 2.6 Flare (max)",
+    "es": "GPT Image 2.6 Flare (max)"
+  },
+  "GPT Image 2.5 Sunburst (max)": {
+    "ar": "GPT Image 2.5 Sunburst (max)",
+    "es": "GPT Image 2.5 Sunburst (max)"
+  },
+  "GPT Image 2.5 Flare (max)": {
+    "ar": "GPT Image 2.5 Flare (max)",
+    "es": "GPT Image 2.5 Flare (max)"
+  },
+  "GPT Image 2 (high)": {
+    "ar": "GPT Image 2 (high)",
+    "es": "GPT Image 2 (high)"
+  },
+  "G": {
+    "ar": "G",
+    "es": "G"
+  },
+  "= 20) this.previousElementSibling.style.display='none'; else this.style.display='none'\" onerror=\"this.style.display='none'\">Google": {
+    "ar": "= 20) this.previousElementSibling.style.display='none'; else this.style.display='none'\" onerror=\"this.style.display='none'\">Google",
+    "es": "= 20) this.previousElementSibling.style.display='none'; else this.style.display='none'\" onerror=\"this.style.display='none'\">Google"
+  },
+  "Nano Banana 2.1": {
+    "ar": "Nano Banana 2.1",
+    "es": "Nano Banana 2.1"
+  },
+  "MA": {
+    "ar": "MA",
+    "es": "MA"
+  },
+  "= 20) this.previousElementSibling.style.display='none'; else this.style.display='none'\" onerror=\"this.style.display='none'\">Microsoft AI": {
+    "ar": "= 20) this.previousElementSibling.style.display='none'; else this.style.display='none'\" onerror=\"this.style.display='none'\">Microsoft AI",
+    "es": "= 20) this.previousElementSibling.style.display='none'; else this.style.display='none'\" onerror=\"this.style.display='none'\">Microsoft AI"
+  },
+  "MAI-Image-2.6": {
+    "ar": "MAI-Image-2.6",
+    "es": "MAI-Image-2.6"
+  },
+  "S": {
+    "ar": "S",
+    "es": "S"
+  },
+  "SpaceXAI": {
+    "ar": "SpaceXAI",
+    "es": "SpaceXAI"
+  },
+  "Grok Imagine Image 2.0": {
+    "ar": "Grok Imagine Image 2.0",
+    "es": "Grok Imagine Image 2.0"
+  },
+  "Nano Banana 2 (Gemini 3.1 Flash Image)": {
+    "ar": "Nano Banana 2 (Gemini 3.1 Flash Image)",
+    "es": "Nano Banana 2 (Gemini 3.1 Flash Image)"
+  },
+  "M": {
+    "ar": "M",
+    "es": "M"
+  },
+  "Meta": {
+    "ar": "Meta",
+    "es": "Meta"
+  },
+  "Muse Image": {
+    "ar": "Muse Image",
+    "es": "Muse Image"
+  },
+  "The leaderboard always shows the verified Elo ranking and confidence interval. Samples, release dates, and pricing are displayed when Artificial Analysis returns those fields through the Pro media endpoint; unavailable metadata is omitted instead of showing an empty column. Open-weight deployment guidance is maintained separately in the": {
+    "ar": "تعرض لوحة الترتيب دائماً ترتيب Elo الموثّق ومجال الثقة. تُعرض العينات وتواريخ الإصدار والأسعار عندما تعيد Artificial Analysis تلك الحقول عبر نقطة نهاية Pro media، وتُحذف البيانات الوصفية غير المتاحة بدلاً من إظهار عمود فارغ. إرشادات نشر الأوزان المفتوحة محفوظة على حدة في",
+    "es": "La tabla muestra siempre la clasificación Elo verificada y el intervalo de confianza. Las muestras, las fechas de publicación y los precios se muestran cuando Artificial Analysis devuelve esos campos a través del endpoint Pro media; los metadatos que no están disponibles se omiten en lugar de mostrar una columna vacía. La orientación para desplegar pesos abiertos se mantiene aparte en las"
+  },
+  "local deployment guides →": {
+    "ar": "أدلة النشر المحلي ←",
+    "es": "guías de despliegue local →"
+  },
+  "Image Editing Leaderboard": {
+    "ar": "لوحة ترتيب تحرير الصور",
+    "es": "Clasificación de edición de imágenes"
+  },
+  "API/Local": {
+    "ar": "API/محلي",
+    "es": "API/En local"
+  },
+  "MAI-Image-2.7-Preview": {
+    "ar": "MAI-Image-2.7-Preview",
+    "es": "MAI-Image-2.7-Preview"
+  },
+  "K": {
+    "ar": "K",
+    "es": "K"
+  },
+  "Krea": {
+    "ar": "Krea",
+    "es": "Krea"
+  },
+  "Krea 3 (Ultra)": {
+    "ar": "Krea 3 (Ultra)",
+    "es": "Krea 3 (Ultra)"
+  },
+  "MAI-Image-2.6-Flash": {
+    "ar": "MAI-Image-2.6-Flash",
+    "es": "MAI-Image-2.6-Flash"
+  },
+  "Want to run these models locally?": {
+    "ar": "هل تريد تشغيل هذه النماذج محلياً؟",
+    "es": "¿Quieres ejecutar estos modelos en local?"
+  },
+  "See deployment guides →": {
+    "ar": "راجع أدلة النشر ←",
+    "es": "Ver las guías de despliegue →"
+  },
+  "Cloud APIs vs Open Weights": {
+    "ar": "API السحابية مقابل الأوزان المفتوحة",
+    "es": "API en la nube frente a pesos abiertos"
+  },
+  "This snapshot reports the ranking fields returned by Artificial Analysis. It does not infer a model's license, local availability, privacy, or total operating cost when those fields are absent; use the linked model cards and deployment guides for those questions.": {
+    "ar": "تنقل هذه اللقطة حقول الترتيب التي تعيدها Artificial Analysis. وهي لا تستنتج ترخيص النموذج ولا توفره محلياً ولا خصوصيته ولا كلفة التشغيل الكلية عندما تغيب تلك الحقول. استخدم بطاقات النموذج المرتبطة وأدلة النشر لتلك الأسئلة.",
+    "es": "Esta instantánea informa de los campos de clasificación que devuelve Artificial Analysis. No deduce la licencia de un modelo, ni su disponibilidad local, ni su privacidad, ni el coste total de funcionamiento cuando esos campos faltan; usa las fichas de modelo enlazadas y las guías de despliegue para esas preguntas."
+  },
+  "Explore Local Deployment Guides →": {
+    "ar": "استكشف أدلة النشر المحلي ←",
+    "es": "Explorar las guías de despliegue local →"
+  },
+  "Rankings": {
+    "ar": "الترتيبات",
+    "es": "Clasificaciones"
+  },
+  "AA Text-to-Image": {
+    "ar": "AA نص إلى صورة",
+    "es": "AA de texto a imagen"
+  },
+  "AA Image Editing": {
+    "ar": "AA تحرير الصور",
+    "es": "AA de edición de imágenes"
+  },
+  "Deploy Locally": {
+    "ar": "انشر محلياً",
+    "es": "Desplegar en local"
+  },
+  "Data from": {
+    "ar": "البيانات من",
+    "es": "Datos de"
+  },
+  "· Updated after successful scheduled sync": {
+    "ar": "· يُحدَّث بعد نجاح المزامنة المجدولة",
+    "es": "· Actualizado tras una sincronización programada correcta"
+  },
+  "What Nano Banana 2.1 is, and how to read its rows in this dated Artificial Analysis snapshot. No separate first-party speed table.": {
+    "ar": "ما هو Nano Banana 2.1، وكيف تقرأ صفوفه في لقطة Artificial Analysis المؤرخة هذه. لا يوجد جدول سرعة منفصل من إعداد هذا الموقع.",
+    "es": "Qué es Nano Banana 2.1 y cómo leer sus filas en esta instantánea fechada de Artificial Analysis. No hay una tabla de velocidad propia aparte."
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  },
+  "OpenAI": {
+    "ar": "OpenAI",
+    "es": "OpenAI"
+  },
+  "Google": {
+    "ar": "Google",
+    "es": "Google"
+  },
+  "Microsoft AI": {
+    "ar": "Microsoft AI",
+    "es": "Microsoft AI"
+  }
+}

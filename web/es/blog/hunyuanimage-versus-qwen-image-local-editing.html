@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HunyuanImage frente a Qwen Image: elegir un modelo local de imagen con IA | Nano Banana</title>
+  <meta name="description" content="Compara HunyuanImage 3.0 y Qwen-Image-Edit-2511 para la edición local. Conoce las necesidades de VRAM, los pasos de instalación y qué modelo de pesos abiertos encaja con tu GPU.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/blog/hunyuanimage-versus-qwen-image-local-editing.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/hunyuanimage-versus-qwen-image-local-editing.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/hunyuanimage-versus-qwen-image-local-editing.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/hunyuanimage-versus-qwen-image-local-editing.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/hunyuanimage-versus-qwen-image-local-editing.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="HunyuanImage frente a Qwen Image: elegir un modelo local de imagen con IA | Nano Banana">
+<meta property="og:description" content="Compara HunyuanImage 3.0 y Qwen-Image-Edit-2511 para la edición local. Conoce las necesidades de VRAM, los pasos de instalación y qué modelo de pesos abiertos encaja con tu GPU.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/hunyuanimage-versus-qwen-image-local-editing.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HunyuanImage frente a Qwen Image: elegir un modelo local de imagen con IA | Nano Banana">
+<meta name="twitter:description" content="Compara HunyuanImage 3.0 y Qwen-Image-Edit-2511 para la edición local. Conoce las necesidades de VRAM, los pasos de instalación y qué modelo de pesos abiertos encaja con tu GPU.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"HunyuanImage frente a Qwen Image: elegir un modelo local de imagen con IA","description":"Compara HunyuanImage 3.0 y Qwen-Image-Edit-2511 para la edición local. Conoce las necesidades de VRAM, los pasos de instalación y qué modelo de pesos abiertos encaja con tu GPU.","datePublished":"2026-09-14","dateModified":"2026-10-09","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/hunyuanimage-versus-qwen-image-local-editing.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"HunyuanImage frente a Qwen Image: elegir un modelo local de imagen con IA","item":"https://www.nano-banana.live/es/blog/hunyuanimage-versus-qwen-image-local-editing.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="../guides/quickstart.html">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../blog.html" class="active">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/hunyuanimage-versus-qwen-image-local-editing.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/hunyuanimage-versus-qwen-image-local-editing.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="hunyuanimage-versus-qwen-image-local-editing.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">HunyuanImage frente a Qwen Image: elegir un modelo local de imagen con IA</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">← Volver al blog</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Modelos locales • 14 sep 2026 • Actualizado el 9 oct 2026</div>
+        <h1>HunyuanImage frente a Qwen Image: elegir un modelo local de imagen con IA</h1>
+        <p class="lead" style="margin:20px auto;">Compara HunyuanImage 3.0 y Qwen-Image-Edit-2511 para la edición local. Conoce las necesidades de VRAM, los pasos de instalación y qué modelo de pesos abiertos encaja con tu GPU.</p>
+      </header>
+      <div class="article-content">
+        <p>Si quieres editar imágenes en tu propio hardware, dos opciones de pesos abiertos dominan los debates recientes: HunyuanImage 3.0 de Tencent y Qwen-Image-Edit-2511 de Alibaba. Este artículo los compara para la edición local, explica qué hace realmente cada modelo y te da pasos de instalación concretos. También trata la pregunta de VRAM que decide si un modelo local de imagen con IA llegará a funcionar en tu equipo.</p>
+
+<h2>Para qué está hecho cada modelo</h2>
+
+<p>HunyuanImage 3.0 es un modelo multimodal nativo para la generación de imágenes. Según su <a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">repositorio oficial de GitHub</a>, admite texto a imagen (T2I), imagen a imagen (TI2I) para edición creativa y fusión de varias imágenes con hasta tres imágenes de referencia. La variante Instruct añade razonamiento y mejora de la indicación, y hay un punto de control destilado (HunyuanImage-3.0-Instruct-Distil) para un despliegue eficiente con un muestreo de 8 pasos recomendado. El repositorio también menciona soporte de aceleración vLLM.</p>
+
+<p>Qwen-Image-Edit-2511 es un modelo dedicado a la edición de imágenes. Su <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">ficha del modelo en Hugging Face</a> lo describe como una versión mejorada respecto a Qwen-Image-Edit-2509, con mejor consistencia, mitigación de la deriva de la imagen, mejor consistencia de personajes, capacidades LoRA integradas, generación de diseño industrial mejorada y un razonamiento geométrico más sólido. Es un modelo de imagen a imagen, no un generador general de texto a imagen. La ficha lo lista como 20B parámetros en BF16, con licencia Apache 2.0.</p>
+
+<p>Así que la primera decisión no es «cuál es mejor», sino «qué tarea tienes». Si necesitas un solo modelo que genere desde texto y también edite, HunyuanImage 3.0 es la herramienta más amplia. Si tu trabajo es casi por completo editar imágenes existentes, Qwen-Image-Edit-2511 está hecho para eso.</p>
+
+<h2>VRAM y requisitos de hardware</h2>
+
+<p>Ninguna de las dos fuentes publica un número mínimo simple de VRAM. Ese es un límite importante: el repositorio de GitHub y la ficha del modelo en Hugging Face no indican requisitos oficiales de VRAM. Cualquier cifra concreta que veas en otro lugar debe tratarse como informada por la comunidad, no como oficial.</p>
+
+<p>Lo que sí nos dicen las fuentes:</p>
+
+<ul>
+  <li>HunyuanImage 3.0 usa una arquitectura de mezcla de expertos. El repositorio indica que tiene 13 mil millones de parámetros activados por token, lo que mide el cómputo por token, no el tamaño total del modelo. El recuento total de parámetros no aparece en la fuente obtenida.</li>
+  <li>Qwen-Image-Edit-2511 figura con 20B parámetros en BF16 en su ficha. Cargar 20B parámetros en BF16 requiere unos 40 GB solo para los pesos, antes de la memoria de activación o la sobrecarga del pipeline. Es una estimación aritmética aproximada, no un requisito oficial.</li>
+  <li>HunyuanImage 3.0 requiere Python 3.12+ y CUDA 12.8, con PyTorch 2.8.0, torchvision 0.23.0 y torchaudio 2.8.0 instalados desde el índice de CUDA 12.8. Se recomienda FlashInfer v0.5.0 para una inferencia MoE optimizada.</li>
+</ul>
+
+<p>Para un análisis más amplio de cómo se relaciona VRAM con el tamaño del modelo y la cuantización, consulta nuestra <a href="https://www.nano-banana.live/es/blog/hardware-requirements.html" target="_blank" rel="noopener">guía de requisitos de hardware</a>. Si estás decidiendo entre opciones locales y alojadas, la <a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">guía de inicio rápido</a> cubre la ruta de la API en la nube, que evita por completo los límites locales de VRAM.</p>
+
+<h2>Instalación: HunyuanImage 3.0</h2>
+
+<p>El repositorio ofrece una ruta de instalación local. Los pasos siguientes siguen las instrucciones oficiales.</p>
+
+<ol>
+  <li>Clona el repositorio:
+    <pre><code>git clone https://github.com/Tencent-Hunyuan/HunyuanImage-3.0.git
+cd HunyuanImage-3.0/</code></pre>
+  </li>
+  <li>Instala PyTorch con CUDA 12.8:
+    <pre><code>pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128</code></pre>
+  </li>
+  <li>Instala las demás dependencias:
+    <pre><code>pip install -r requirements.txt</code></pre>
+  </li>
+  <li>Opcionalmente, instala FlashInfer para una inferencia MoE más rápida:
+    <pre><code>pip install flashinfer-python==0.5.0</code></pre>
+    <p>El repositorio indica que, cuando FlashInfer está activado, la primera inferencia puede tardar unos 10 minutos por la compilación del núcleo. Las ejecuciones posteriores en la misma máquina son más rápidas.</p>
+  </li>
+  <li>Descarga los pesos del modelo. Para la variante Instruct:
+    <pre><code>hf download tencent/HunyuanImage-3.0-Instruct --local-dir ./HunyuanImage-3-Instruct</code></pre>
+  </li>
+  <li>Ejecuta la demo:
+    <pre><code>export MODEL_PATH="./HunyuanImage-3-Instruct"
+bash run_demo_instruct.sh</code></pre>
+  </li>
+</ol>
+
+<p>El repositorio también documenta argumentos de línea de comandos como <code>--prompt</code>, <code>--image</code>, <code>--diff-infer-steps</code> (predeterminado 50), <code>--image-size</code> (puede ser <code>auto</code> o explícito como <code>1280x768</code>), y <code>--bot-task</code> (las opciones incluyen <code>image</code>, <code>auto</code>, <code>recaption</code>, y <code>think_recaption</code>). Para la edición de imagen a imagen, el ejemplo del repositorio usa <code>bot_task="think_recaption"</code> y <code>infer_align_image_size=True</code> para alinear el tamaño de salida con la imagen de entrada.</p>
+
+<h2>Instalación: Qwen-Image-Edit-2511</h2>
+
+<p>La ficha del modelo ofrece un inicio rápido basado en Diffusers. Los pasos son más cortos porque el modelo está pensado para funcionar con el pipeline estándar de Diffusers.</p>
+
+<ol>
+  <li>Instala la última versión de Diffusers desde el código fuente:
+    <pre><code>pip install git+https://github.com/huggingface/diffusers</code></pre>
+  </li>
+  <li>Carga el pipeline y ejecuta una edición. La ficha del modelo muestra este ejemplo:
+    <pre><code>import os
+import torch
+from PIL import Image
+from diffusers import QwenImageEditPlusPipeline
+
+pipeline = QwenImageEditPlusPipeline.from_pretrained(
+    "Qwen/Qwen-Image-Edit-2511",
+    torch_dtype=torch.bfloat16)
+print("pipeline loaded")
+pipeline.to('cuda')
+pipeline.set_progress_bar_config(disable=None)
+
+image1 = Image.open("input1.png")
+image2 = Image.open("input2.png")
+prompt = "The magician bear is on the left, the alchemist bear is on the right, facing each other in the central park square."
+
+inputs = {
+    "image": [image1, image2],
+    "prompt": prompt,
+    "generator": torch.manual_seed(0),
+    "true_cfg_scale": 4.0,
+    "negative_prompt": " ",
+    "num_inference_steps": 40,
+    "guidance_scale": 1.0,
+    "num_images_per_prompt": 1,
+}
+
+with torch.inference_mode():
+    output = pipeline(**inputs)
+output_image = output.images[0]
+output_image.save("output_image_edit_2511.png")
+print("image saved at", os.path.abspath("output_image_edit_2511.png"))</code></pre>
+  </li>
+</ol>
+
+<p>Ten en cuenta que la ficha del modelo usa <code>QwenImageEditPlusPipeline</code>, no un <code>DiffusionPipeline</code>genérico. La ficha del modelo también muestra un ejemplo más simple con <code>DiffusionPipeline</code> para el uso básico, pero el ejemplo completo de edición usa el pipeline Plus. Usa el nombre del pipeline exactamente como aparece en la fuente.</p>
+
+<h2>Comparación de capacidades de edición</h2>
+
+<p>Ambos modelos admiten la edición de imagen a imagen, pero el énfasis difiere.</p>
+
+<p><strong>HunyuanImage 3.0</strong> destaca la fusión de varias imágenes con hasta tres entradas, la transferencia de estilo, la conservación de elementos y el reemplazo de fondo. El repositorio muestra edición precisa con conservación de elementos y transformación de estilo. También admite interacción de varios turnos según el plan de código abierto.</p>
+
+<p><strong>Qwen-Image-Edit-2511</strong> se centra en la consistencia. La ficha menciona en concreto una mejor consistencia de personajes, una mejor consistencia de varias personas (fusionar dos imágenes separadas de personas en una toma de grupo coherente) y la mitigación de la deriva de la imagen. También integra LoRA comunitarias seleccionadas directamente en el modelo base, de modo que efectos como la mejora de la iluminación y la generación de un nuevo punto de vista funcionan sin ajuste extra. También se destacan aplicaciones de diseño industrial como el diseño de productos por lotes y el reemplazo de materiales.</p>
+
+<p>Si tu edición consiste en mantener coherente un personaje o un producto a lo largo de muchas ediciones, las mejoras declaradas de Qwen-Image-Edit-2511 apuntan exactamente a eso. Si necesitas combinar varias imágenes de referencia o generar desde cero además de editar, HunyuanImage 3.0 cubre más terreno.</p>
+
+<h2>Lista práctica de decisión</h2>
+
+<ul>
+  <li><strong>Tarea:</strong> ¿Texto a imagen más edición? HunyuanImage 3.0. ¿Solo edición? Qwen-Image-Edit-2511.</li>
+  <li><strong>Consistencia:</strong> ¿Es crítica la consistencia de un personaje o de varias personas? Qwen-Image-Edit-2511 lo aborda de forma explícita.</li>
+  <li><strong>Fusión de varias imágenes:</strong> ¿Necesitas combinar hasta tres referencias? HunyuanImage 3.0 lo documenta.</li>
+  <li><strong>Complejidad de la instalación:</strong> Qwen usa Diffusers estándar y una configuración más corta. Hunyuan exige versiones concretas de PyTorch y CUDA, además de una compilación opcional de FlashInfer.</li>
+  <li><strong>VRAM:</strong> Ninguna fuente indica mínimos oficiales. Qwen figura con parámetros 20B en BF16; el tamaño total de Hunyuan no aparece en la fuente obtenida. Consulta los informes de la comunidad y tu propio hardware antes de comprometerte.</li>
+  <li><strong>Licencia:</strong> Qwen-Image es Apache 2.0 según la ficha del modelo. La licencia de HunyuanImage 3.0 está en su repositorio; consulta el archivo LICENSE para las condiciones.</li>
+</ul>
+
+<h2>¿Y FLUX y otros modelos de pesos abiertos?</h2>
+
+<p>FLUX es otra familia de modelos de imagen de pesos abiertos que suele mencionarse junto a estos dos. Las fuentes obtenidas para este artículo no cubren la instalación ni la VRAM de FLUX, así que no podemos compararlo aquí. Si evalúas varios modelos de imagen de pesos abiertos, trata el repositorio oficial de cada modelo como la autoridad para las afirmaciones de instalación y hardware.</p>
+
+<h2>API en la nube frente a modelos locales</h2>
+
+<p>Ejecutar cualquiera de los dos modelos en local significa que gestionas la GPU, la versión de CUDA y los pesos del modelo. Una API en la nube como la API de imágenes Gemini no hace que un modelo local se ejecute en tu equipo; envía tu solicitud a un servicio alojado. Si tu hardware no admite un modelo 20B en BF16, una API alojada es una alternativa práctica. De Nano Banana, la <a href="https://www.nano-banana.live/es/guides/quickstart.html" target="_blank" rel="noopener">guía de inicio rápido</a> recorre la ruta de la API, y la <a href="https://www.nano-banana.live/es/benchmarks/" target="_blank" rel="noopener">página de comparativas</a> explica cómo interpretar las comparaciones de modelos sin leer de más una sola puntuación.</p>
+
+<h2>En resumen</h2>
+
+<p>Elige HunyuanImage 3.0 si quieres un modelo local que genere y edite, admita la fusión de varias imágenes y ofrezca un punto de control destilado para un muestreo más rápido. Elige Qwen-Image-Edit-2511 si la edición es tu tarea principal y la consistencia entre personajes o grupos es lo que más importa. En ambos casos, verifica la VRAM con tu propio hardware, porque ninguna de las dos fuentes oficiales publica un requisito mínimo. Empieza por los pasos de instalación de arriba y recurre a una API alojada si tu GPU no puede con los pesos.</p>
+        <h2>Fuentes</h2>
+        <ul><li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">https://github.com/Tencent-Hunyuan/HunyuanImage-3.0</a></li><li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">https://huggingface.co/Qwen/Qwen-Image-Edit-2511</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

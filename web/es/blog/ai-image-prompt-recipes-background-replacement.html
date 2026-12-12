@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Indicaciones de edición de imágenes con IA para sustituir el fondo | Nano Banana</title>
+  <meta name="description" content="Indicaciones de edición de imágenes con IA para sustituir el fondo, organizadas como objetivo, conservación, integración y restricciones, con pasos documentados de la API de Gemini.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/blog/ai-image-prompt-recipes-background-replacement.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/ai-image-prompt-recipes-background-replacement.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/ai-image-prompt-recipes-background-replacement.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/ai-image-prompt-recipes-background-replacement.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/ai-image-prompt-recipes-background-replacement.html">
+  <!-- PAGE-METADATA:START -->
+<meta property="og:title" content="Indicaciones de edición de imágenes con IA para sustituir el fondo | Nano Banana">
+<meta property="og:description" content="Indicaciones de edición de imágenes con IA para sustituir el fondo, organizadas como objetivo, conservación, integración y restricciones, con pasos documentados de la API de Gemini.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/ai-image-prompt-recipes-background-replacement.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Indicaciones de edición de imágenes con IA para sustituir el fondo | Nano Banana">
+<meta name="twitter:description" content="Indicaciones de edición de imágenes con IA para sustituir el fondo, organizadas como objetivo, conservación, integración y restricciones, con pasos documentados de la API de Gemini.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"Indicaciones de edición de imágenes con IA para sustituir el fondo","description":"Indicaciones de edición de imágenes con IA para sustituir el fondo, organizadas como objetivo, conservación, integración y restricciones, con pasos documentados de la API de Gemini.","datePublished":"2026-10-23","dateModified":"2026-10-23","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/ai-image-prompt-recipes-background-replacement.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"Indicaciones de edición de imágenes con IA para sustituir el fondo","item":"https://www.nano-banana.live/es/blog/ai-image-prompt-recipes-background-replacement.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="../guides/quickstart.html">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../blog.html" class="active">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/ai-image-prompt-recipes-background-replacement.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/ai-image-prompt-recipes-background-replacement.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="ai-image-prompt-recipes-background-replacement.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">Indicaciones de edición de imágenes con IA para sustituir el fondo</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">← Volver al blog</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Indicaciones • 23 oct 2026</div>
+        <h1>Indicaciones de edición de imágenes con IA para sustituir el fondo</h1>
+        <p class="lead" style="margin:20px auto;">Indicaciones de edición de imágenes con IA para sustituir el fondo, organizadas como objetivo, conservación, integración y restricciones, con pasos documentados de la API de Gemini.</p>
+      </header>
+      <div class="article-content">
+        <p>Una indicación práctica de sustitución del fondo separa qué cambiar, qué pedir sin cambios y cómo debe conectar la escena nueva con el sujeto. La <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">documentación oficial de generación de imágenes de Gemini</a> muestra cómo se pasan una instrucción de texto y una imagen de origen codificada en base64 en la misma interacción. La <a href="https://www.nano-banana.live/es/blog/top-prompt-recipes.html" target="_blank" rel="noopener">guía de recetas</a> recomienda instrucciones concretas que describen qué cambiar y qué conservar, en lugar de una lista de etiquetas.</p>
+
+<h2>La indicación de objetivo, conservación, integración y restricción</h2>
+<p>La <a href="https://www.nano-banana.live/es/prompts/" target="_blank" rel="noopener">colección de recetas de sustitución del fondo</a> ofrece indicaciones copiables sobre la identidad del sujeto, la pose, la iluminación, las sombras y la geometría del producto. Esos elementos pueden organizarse en un encargo de edición de cuatro partes: objetivo, conservar, integrar y restringir.</p>
+
+<blockquote>Sustituye solo el fondo por [entorno nuevo]. Conserva [la identidad o la geometría del producto] y [la pose, el encuadre y otros detalles fijos]. Iguala la iluminación, el color, las sombras y la perspectiva del entorno nuevo con el sujeto. No recortes, no añadas objetos ni cambies el estilo del sujeto.</blockquote>
+
+<p>Aquí, «conserva» es una instrucción al editor, no una garantía de un resultado idéntico. Revisa los detalles que importan en la imagen final después de cada edición.</p>
+
+<ul>
+<li><strong>Objetivo:</strong> Nombra un solo entorno de sustitución y limita la edición pedida al fondo.</li>
+<li><strong>Conservar:</strong> Enumera la identidad, los rasgos faciales, la pose, la ropa, la geometría del producto, el ángulo de cámara, el encuadre u otros detalles que deban permanecer fijos.</li>
+<li><strong>Integrar:</strong> Especifica la nueva dirección de la luz, la temperatura de color, las sombras y la perspectiva para que el sujeto y el fondo queden conectados visualmente.</li>
+<li><strong>Restringir:</strong> Indica qué no debe cambiar el editor, incluidos los recortes, los objetos añadidos, la tipografía o el cambio de estilo.</li>
+</ul>
+
+<h2>Cómo ejecutar el flujo de edición</h2>
+<ol>
+<li><strong>Inspecciona el origen.</strong> Comprueba el pelo, las manos, los materiales transparentes, los bordes del producto, el texto existente, la pose y el encuadre antes de redactar la indicación.</li>
+<li><strong>Redacta la instrucción.</strong> Nombra el entorno de sustitución, enumera los detalles que pides sin cambios y describe la iluminación y las sombras que hay que igualar.</li>
+<li><strong>Elige una vía de ejecución.</strong> Usa la interacción de Gemini documentada para el flujo en la nube. Para una alternativa sin conexión compatible, usa la receta correspondiente y sus ajustes de partida declarados cuando proceda.</li>
+<li><strong>Compara y refina.</strong> Compara la salida con el origen a tamaño completo. La documentación oficial describe la conversación de varios turnos como la forma recomendada de iterar sobre imágenes.</li>
+</ol>
+
+<h2>Ejecuta la indicación con la API de imágenes de Gemini</h2>
+<p>Lo siguiente sigue la estructura de entrada y salida de Python mostrada en el <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">ejemplo oficial de generación de imágenes de Gemini</a>. El identificador del modelo y los nombres de campo de la API coinciden con el ejemplo suministrado; la redacción de la sustitución del fondo es la indicación usada en este flujo.</p>
+
+<pre><code>from google import genai
+import base64
+
+client = genai.Client()
+
+with open('input.png', 'rb') as f:
+    image_data = f.read()
+
+prompt = (
+    'Replace only the background with a bright modern studio. '
+    'Preserve the subject identity, face, expression, hairstyle, clothing, '
+    'pose, camera angle, and framing. Match the studio lighting, edge light, '
+    'and soft contact shadow to the subject. Do not change the subject.'
+)
+
+interaction = client.interactions.create(
+    model='gemini-nano-banana-2.1',
+    input=[
+        {'type': 'text', 'text': prompt},
+        {
+            'type': 'image',
+            'data': base64.b64encode(image_data).decode('utf-8'),
+            'mime_type': 'image/png'
+        }
+    ]
+)
+
+with open('background-replaced.png', 'wb') as f:
+    f.write(base64.b64decode(interaction.output_image.data))</code></pre>
+
+<p>Para una continuación, la documentación usa <code>previous_interaction_id</code> para continuar desde una interacción anterior. Una corrección estrecha puede centrarse en el desajuste visible: «Mantén el rostro, la pose, el encuadre y la ropa sin cambios. Corrige solo el borde del fondo e iguala la sombra del sujeto con la nueva dirección de la luz.»</p>
+
+<h2>API en la nube y flujos de modelos abiertos compatibles</h2>
+<p>La <a href="https://www.nano-banana.live/es/blog/top-prompt-recipes.html" target="_blank" rel="noopener">guía de recetas</a> describe el flujo de Nano Banana 2 del que trata como cerrado y alojado en la nube. La <a href="https://www.nano-banana.live/es/prompts/" target="_blank" rel="noopener">colección de indicaciones</a> indica que sus recetas pueden usarse con un cliente en la nube o con alternativas sin conexión compatibles. Identifica por separado <code>seed</code>, <code>steps</code>, <code>guidance</code>, y <code>strength</code> como puntos de partida para flujos de modelos abiertos compatibles, no como parámetros de la API de Gemini.</p>
+
+<ul>
+<li><strong>API de Gemini:</strong> Envía juntas la imagen de origen y la instrucción de texto, y usa una interacción posterior si hace falta otra edición.</li>
+<li><strong>Flujo de modelo abierto compatible:</strong> La receta de fondo citada empieza por «sustituye el fondo por una ciudad ciberpunk de neón y conserva la iluminación y la pose del sujeto». Su punto de partida declarado es <code>seed=42</code>, <code>steps=30</code>, <code>guidance=4.0</code>, y <code>strength=0.6</code>. No añadas esos parámetros de flujo a la solicitud de Gemini.</li>
+</ul>
+
+<h2>Cuatro recetas de indicaciones relacionadas con el fondo para adaptar</h2>
+
+<h3>1. Identidad de retrato o de personaje</h3>
+<blockquote>Cambia el fondo a una playa soleada. Conserva la identidad del personaje y los rasgos faciales, y mantén la pose. Iguala la iluminación y las sombras con la playa.</blockquote>
+<p>Esto combina el ejemplo de consistencia de identidad de la colección de indicaciones con su instrucción de iluminación del fondo. Indica qué detalles del personaje deben permanecer fijos antes de añadir peticiones de edición ajenas.</p>
+
+<h3>2. Producto sobre un fondo continuo</h3>
+<blockquote>Coloca el producto sobre un fondo blanco continuo con una sombra natural suave. Conserva la geometría del producto. No rediseñes el producto.</blockquote>
+<p>La colección de indicaciones identifica esto como una receta de sombra de producto. Compara la geometría y los detalles visibles del producto con el origen después de la generación, en lugar de suponer que el cambio de fondo los dejó intactos.</p>
+
+<h3>3. Indicación de imagen con IA para texto y logotipos</h3>
+<blockquote>Añade un rótulo de neón en la pared del edificio que diga «CAFE OPEN 24H» con tipografía de estilo Art Deco. Iguala la perspectiva y la iluminación de la escena. Mantén el sujeto del primer plano sin cambios.</blockquote>
+<p>La <a href="https://www.nano-banana.live/es/prompts/" target="_blank" rel="noopener">colección de indicaciones</a> incluye este ejemplo complejo de dibujo de texto. Si una edición incluye un logotipo u otro texto, aporta la cadena visible exacta, el estilo y la colocación, y revisa cada carácter. Las fuentes suministradas no prometen una reproducción de logotipo o texto exacta al píxel.</p>
+
+<h3>4. Entorno de neón con iluminación igualada</h3>
+<blockquote>Cambia el fondo a una calle ciberpunk lluviosa de noche. CRÍTICO: actualiza la iluminación del rostro del sujeto para que coincida con los rótulos de neón azul y rosa de la calle.</blockquote>
+<p>La guía de recetas presenta la consistencia de la iluminación como algo importante al cambiar fondos. En un encuadre más amplio, revisa también la iluminación y las sombras en el cuerpo y alrededor de los bordes del sujeto.</p>
+
+<h2>Revisa los fallos habituales</h2>
+<ul>
+<li><strong>Cambios de identidad:</strong> Repite la instrucción de cambiar solo el entorno y vuelve a indicar los bloqueos de identidad y de rostro que correspondan.</li>
+<li><strong>Desajustes de iluminación o de borde:</strong> Nombra la nueva dirección y el color de la luz, pide iluminación y sombras igualadas, y revisa los bordes del sujeto.</li>
+<li><strong>Cambios de pose o de recorte:</strong> Vuelve a indicar la pose original, el ángulo de cámara, el encuadre, la escala del sujeto y la instrucción de no recortar ni cambiar el estilo.</li>
+<li><strong>Objetos de fondo no deseados:</strong> Usa una orden directa como «Quita la multitud del fondo. Sustitúyela por sillas vacías. Asegúrate de que las sillas proyecten sombras coherentes con el sol.»</li>
+<li><strong>Diferencias en el texto:</strong> Cita la cadena exacta, el estilo de letra y la colocación, y revisa cada carácter visible en lugar de suponer que la tipografía es exacta.</li>
+</ul>
+
+<p>La redacción de la indicación describe la edición prevista; no garantiza un resultado perfecto. Compara el origen y la salida en identidad, geometría, bordes, sombras, encuadre, iluminación y cada carácter visible. Usa la <a href="https://www.nano-banana.live/es/prompts/" target="_blank" rel="noopener">colección de recetas de indicaciones para imágenes con IA</a> para más ejemplos, la <a href="https://www.nano-banana.live/es/blog/top-prompt-recipes.html" target="_blank" rel="noopener">guía de recetas</a> para ejemplos de iluminación y tipografía, y las <a href="https://www.nano-banana.live/es/faq.html" target="_blank" rel="noopener">preguntas frecuentes de Nano Banana</a> para información relacionada del proyecto.</p>
+        <h2>Fuentes</h2>
+        <ul><li><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/image-generation</a></li><li><a href="https://www.nano-banana.live/es/prompts/" target="_blank" rel="noopener">https://www.nano-banana.live/es/prompts/</a></li><li><a href="https://www.nano-banana.live/es/blog/top-prompt-recipes.html" target="_blank" rel="noopener">https://www.nano-banana.live/es/blog/top-prompt-recipes.html</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

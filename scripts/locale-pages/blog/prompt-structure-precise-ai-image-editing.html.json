@@ -1,0 +1,322 @@
+{
+  "AI image editing prompts: a four-clause structure | Nano Banana": {
+    "ar": "أوامر تحرير الصور: بنية من أربع عبارات | Nano Banana",
+    "es": "Indicaciones para editar imágenes: una estructura de cuatro cláusulas | Nano Banana"
+  },
+  "AI image editing prompts: a four-clause structure": {
+    "ar": "أوامر تحرير الصور: بنية من أربع عبارات",
+    "es": "Indicaciones para editar imágenes: una estructura de cuatro cláusulas"
+  },
+  "Prompting • Oct 19, 2026": {
+    "ar": "صياغة الأوامر • 19 أكتوبر 2026",
+    "es": "Indicaciones • 19 de octubre de 2026"
+  },
+  "A reusable four-clause structure for AI image editing prompts, covering background replacement, identity preservation, product edits, and multi-image inputs.": {
+    "ar": "بنية قابلة لإعادة الاستخدام من أربع عبارات لأوامر تحرير الصور، تغطي استبدال الخلفية والحفاظ على الهوية وتعديلات المنتج ومدخلات عدة صور.",
+    "es": "Una estructura reutilizable de cuatro cláusulas para indicaciones de edición de imágenes, que cubre la sustitución de fondo, la conservación de la identidad, las ediciones de producto y las entradas de varias imágenes."
+  },
+  "A precise AI image editing prompt is the difference between a clean background swap and a ruined portrait. The structure described below is a reusable template for edits requested through the": {
+    "ar": "أمر تحرير صور دقيق هو الفرق بين استبدال خلفية نظيف وصورة شخصية تالفة. البنية الموصوفة أدناه قالب قابل لإعادة الاستخدام للتعديلات المطلوبة عبر",
+    "es": "Una indicación precisa de edición de imágenes es la diferencia entre un cambio de fondo limpio y un retrato estropeado. La estructura descrita abajo es una plantilla reutilizable para ediciones pedidas a través de la"
+  },
+  "Gemini image generation API": {
+    "ar": "Gemini API لتوليد الصور",
+    "es": "API de generación de imágenes de Gemini"
+  },
+  "and for the recipes listed on the": {
+    "ar": "وللوصفات المدرجة في",
+    "es": "y para las recetas listadas en la"
+  },
+  "Nano Banana prompt recipes page": {
+    "ar": "صفحة وصفات أوامر Nano Banana",
+    "es": "página de recetas de indicaciones de Nano Banana"
+  },
+  ", which states that the seed, steps, guidance, and strength values it publishes are \"starting points for compatible open-model pipelines\" rather than API parameters.": {
+    "ar": "، والتي تنص على أن قيم seed وsteps وguidance وstrength التي تنشرها هي «نقاط بداية لخطوط pipeline متوافقة لنماذج مفتوحة» لا معاملات API.",
+    "es": ", que afirma que los valores de seed, steps, guidance y strength que publica son «puntos de partida para pipelines de modelos abiertos compatibles» y no parámetros de la API."
+  },
+  "The prompt structure that holds": {
+    "ar": "بنية الأمر التي تثبت",
+    "es": "La estructura de indicación que se sostiene"
+  },
+  "When you ask for an edit, give the model four things in this order:": {
+    "ar": "عندما تطلب تعديلاً، أعطِ النموذج أربعة أشياء بهذا الترتيب:",
+    "es": "Cuando pidas una edición, dale al modelo cuatro cosas en este orden:"
+  },
+  "Subject.": {
+    "ar": "العنصر.",
+    "es": "Sujeto."
+  },
+  "Identify what is being edited: the person, product, or region. Use specific names or roles (\"the woman in the red jacket\").": {
+    "ar": "حدّد ما يُحرَّر: الشخص أو المنتج أو المنطقة. استخدم أسماء أو أدواراً محددة («المرأة ذات السترة الحمراء»).",
+    "es": "Identifica qué se edita: la persona, el producto o la región. Usa nombres o papeles concretos («la mujer de la chaqueta roja»)."
+  },
+  "Change.": {
+    "ar": "التغيير.",
+    "es": "Cambio."
+  },
+  "State the one thing you want done (\"replace background\", \"swap jacket to red leather\").": {
+    "ar": "اذكر الشيء الواحد الذي تريده («استبدل الخلفية»، «بدّل السترة إلى جلد أحمر»).",
+    "es": "Indica la única cosa que quieres («sustituir el fondo», «cambiar la chaqueta a cuero rojo»)."
+  },
+  "Preservation.": {
+    "ar": "الحفاظ.",
+    "es": "Conservación."
+  },
+  "Explicitly list what must stay (\"preserve identity, hair, pose, lighting, geometry\").": {
+    "ar": "اسرد صراحة ما يجب أن يبقى («حافظ على الهوية والشعر والوضع والإضاءة والهندسة»).",
+    "es": "Enumera de forma explícita qué debe quedarse («conservar identidad, pelo, pose, iluminación y geometría»)."
+  },
+  "Style guard.": {
+    "ar": "حارس الأسلوب.",
+    "es": "Guarda de estilo."
+  },
+  "Add a quality boundary (\"match scene lighting\", \"soft natural shadow\", \"no new text\").": {
+    "ar": "أضف حداً للجودة («طابق إضاءة المشهد»، «ظل طبيعي ناعم»، «لا نص جديد»).",
+    "es": "Añade un límite de calidad («igualar la iluminación de la escena», «sombra natural suave», «sin texto nuevo»)."
+  },
+  "This order matters.": {
+    "ar": "هذا الترتيب مهم.",
+    "es": "Este orden importa."
+  },
+  "The Gemini image generation documentation": {
+    "ar": "وثائق توليد الصور في Gemini",
+    "es": "La documentación de generación de imágenes de Gemini"
+  },
+  "places the text prompt alongside one or more input images, and when chaining edits, you can pass a follow-up instruction through": {
+    "ar": "تضع الأمر النصي إلى جانب صورة إدخال واحدة أو أكثر، وعند ربط التعديلات يمكنك تمرير تعليمات متابعة عبر",
+    "es": "coloca la indicación de texto junto a una o más imágenes de entrada y, al encadenar ediciones, puedes pasar una instrucción de seguimiento mediante"
+  },
+  "to keep refining the same image without restating the subject. That makes the subject and preservation clauses load-bearing across turns, while the change and style guard rotate with each new request.": {
+    "ar": "لمواصلة تنقيح الصورة نفسها من دون إعادة ذكر العنصر. ذلك يجعل عبارتي العنصر والحفاظ حاملتين عبر الأدوار، بينما يتبدل التغيير وحارس الأسلوب مع كل طلب جديد.",
+    "es": "para seguir refinando la misma imagen sin repetir el sujeto. Eso hace que las cláusulas de sujeto y de conservación sostengan los turnos, mientras el cambio y la guarda de estilo rotan con cada petición nueva."
+  },
+  "Background replacement prompt": {
+    "ar": "أمر استبدال الخلفية",
+    "es": "Indicación de sustitución de fondo"
+  },
+  "A background replacement prompt fails when the model also rewrites the subject's lighting or pose. The fix is to spell out preservation as a constraint, not as a wish. Compare two phrasings:": {
+    "ar": "يفشل أمر استبدال الخلفية عندما يعيد النموذج أيضاً كتابة إضاءة العنصر أو وضعه. الإصلاح هو أن تكتب الحفاظ كقيد، لا كأمنية. قارن صياغتين:",
+    "es": "Una indicación de sustitución de fondo falla cuando el modelo también reescribe la iluminación o la pose del sujeto. La solución es expresar la conservación como una restricción, no como un deseo. Compara dos formulaciones:"
+  },
+  "Weak:": {
+    "ar": "ضعيفة:",
+    "es": "Débil:"
+  },
+  "\"Put her on a beach.\"": {
+    "ar": "«ضعها على شاطئ.»",
+    "es": "«Ponla en una playa.»"
+  },
+  "Strong:": {
+    "ar": "قوية:",
+    "es": "Fuerte:"
+  },
+  "\"Replace the background with a sunny beach. Keep the subject, facial features, hair, and pose unchanged. Match the existing lighting direction and shadow falloff.\"": {
+    "ar": "«استبدل الخلفية بشاطئ مشمس. أبقِ العنصر وملامح الوجه والشعر والوضع بلا تغيير. طابق اتجاه الإضاءة الحالي وتلاشي الظل.»",
+    "es": "«Sustituye el fondo por una playa soleada. Mantén sin cambios el sujeto, los rasgos faciales, el pelo y la pose. Iguala la dirección de luz existente y la caída de la sombra.»"
+  },
+  "The": {
+    "ar": "إن",
+    "es": "La"
+  },
+  "Nano Banana identity consistency recipe": {
+    "ar": "وصفة ثبات الهوية في Nano Banana",
+    "es": "receta de consistencia de identidad de Nano Banana"
+  },
+  "reads:": {
+    "ar": "نصها:",
+    "es": "dice:"
+  },
+  "\"keep character identity and facial features; change background to sunny beach, match lighting and shadows\"": {
+    "ar": "«حافظ على هوية الشخصية وملامح الوجه؛ غيّر الخلفية إلى شاطئ مشمس، وطابق الإضاءة والظلال»",
+    "es": "«conserva la identidad del personaje y los rasgos faciales; cambia el fondo a una playa soleada y iguala la iluminación y las sombras»"
+  },
+  ", and pairs the prompt with an open-model starting point of": {
+    "ar": "، وتقرن الأمر بنقطة بداية لنموذج مفتوح قدرها",
+    "es": ", y empareja la indicación con un punto de partida de modelo abierto de"
+  },
+  ". The recipes page is explicit that those four values are starting points for compatible open-model pipelines, not Gemini API parameters, so do not copy them into a Gemini API call. Use the prompt text; use your usual diffusion settings in your local pipeline.": {
+    "ar": ". صفحة الوصفات صريحة في أن تلك القيم الأربع نقاط بداية لخطوط pipeline متوافقة لنماذج مفتوحة، لا معاملات Gemini API، فلا تنسخها إلى استدعاء Gemini API. استخدم نص الأمر؛ واستخدم إعدادات الانتشار المعتادة في pipeline المحلي.",
+    "es": ". La página de recetas es explícita: esos cuatro valores son puntos de partida para pipelines de modelos abiertos compatibles, no parámetros de la API de Gemini, así que no los copies en una llamada a la API de Gemini. Usa el texto de la indicación; usa tus ajustes de difusión habituales en tu pipeline local."
+  },
+  "For Gemini image edits, the documentation shows the request built as an": {
+    "ar": "لتحرير صور Gemini، تعرض الوثائق الطلب مبنياً كـ",
+    "es": "Para ediciones de imagen con Gemini, la documentación muestra la solicitud construida como un"
+  },
+  "array containing separate entries: a text entry with the prompt and an image entry carrying the base64-encoded image data and its MIME type.": {
+    "ar": "مصفوفة تحتوي مدخلات منفصلة: مدخل نص فيه الأمر ومدخل صورة يحمل بيانات الصورة المرمّزة بـ base64 ونوع MIME الخاص بها.",
+    "es": "matriz que contiene entradas separadas: una entrada de texto con la indicación y una entrada de imagen que lleva los datos de la imagen codificados en base64 y su tipo MIME."
+  },
+  "also shows that every returned image carries a SynthID watermark and that you can steer toward a specific file type, aspect ratio, and size through the": {
+    "ar": "تبيّن أيضاً أن كل صورة معادة تحمل علامة مائية SynthID وأنه يمكنك التوجيه نحو نوع ملف ونسبة أبعاد وحجم محدد عبر",
+    "es": "también muestra que cada imagen devuelta lleva una marca de agua SynthID y que puedes orientar hacia un tipo de archivo, una relación de aspecto y un tamaño concretos mediante el"
+  },
+  "parameter (": {
+    "ar": "المعامل (",
+    "es": "parámetro ("
+  },
+  "Preserve identity AI image edit": {
+    "ar": "تحرير صورة يحافظ على الهوية",
+    "es": "Edición de imagen que conserva la identidad"
+  },
+  "Identity drift is a common failure mode of a character edit. Three structural habits help prevent it:": {
+    "ar": "انحراف الهوية نمط فشل شائع في تحرير الشخصية. ثلاث عادات بنيوية تساعد على منعه:",
+    "es": "La deriva de identidad es un fallo habitual en la edición de un personaje. Tres hábitos de estructura ayudan a evitarlo:"
+  },
+  "Anchor the subject first.": {
+    "ar": "ثبّت العنصر أولاً.",
+    "es": "Ancla primero el sujeto."
+  },
+  "\"the woman in image 1\" or \"the same character from the reference\" outperforms \"her\" or \"the person\".": {
+    "ar": "«المرأة في الصورة 1» أو «الشخصية نفسها من المرجع» يتفوق على «هي» أو «الشخص».",
+    "es": "«la mujer de la imagen 1» o «el mismo personaje de la referencia» funciona mejor que «ella» o «la persona»."
+  },
+  "List what must not change.": {
+    "ar": "اسرد ما يجب ألا يتغير.",
+    "es": "Enumera lo que no debe cambiar."
+  },
+  "Face, eye color, hair, body proportions, skin texture. The Nano Banana character tweak recipe demonstrates this with \"keep face identity and hair\" alongside a clothing change.": {
+    "ar": "الوجه ولون العينين والشعر ونسب الجسم وملمس الجلد. توضّح وصفة تعديل الشخصية في Nano Banana ذلك بـ «حافظ على هوية الوجه والشعر» إلى جانب تغيير الملابس.",
+    "es": "Rostro, color de ojos, pelo, proporciones del cuerpo, textura de la piel. La receta de retoque de personaje de Nano Banana lo demuestra con «conserva la identidad del rostro y el pelo» junto a un cambio de ropa."
+  },
+  "Separate change from preservation.": {
+    "ar": "افصل التغيير عن الحفاظ.",
+    "es": "Separa el cambio de la conservación."
+  },
+  "Never bundle them in the same sentence.": {
+    "ar": "لا تجمعهما أبداً في الجملة نفسها.",
+    "es": "No los juntes nunca en la misma frase."
+  },
+  "The Gemini documentation": {
+    "ar": "وثائق Gemini",
+    "es": "La documentación de Gemini"
+  },
+  "notes that gemini-nano-banana-2.1 and gemini-3.1-flash-image support likeness for up to four characters and object precision for up to ten objects in one workflow, which only helps if your prompt lists each one explicitly.": {
+    "ar": "تلاحظ أن gemini-nano-banana-2.1 وgemini-3.1-flash-image يدعمان الشبه لما يصل إلى أربع شخصيات ودقة الأجسام لما يصل إلى عشرة أجسام في مسار واحد، وهذا لا يفيد إلا إذا سرد أمرك كل واحد منها صراحة.",
+    "es": "señala que gemini-nano-banana-2.1 y gemini-3.1-flash-image admiten el parecido de hasta cuatro personajes y la precisión de objetos de hasta diez objetos en un flujo, lo que solo ayuda si tu indicación enumera cada uno de forma explícita."
+  },
+  "For a product edit, the same logic applies. The": {
+    "ar": "لتعديل منتج، ينطبق المنطق نفسه. إن",
+    "es": "Para una edición de producto se aplica la misma lógica. La"
+  },
+  "Nano Banana product shadows recipe": {
+    "ar": "وصفة ظلال المنتج في Nano Banana",
+    "es": "receta de sombras de producto de Nano Banana"
+  },
+  "asks for \"preserve geometry\" alongside a white seamless background and a soft natural shadow, and lists an open-model starting point of": {
+    "ar": "تطلب «حافظ على الهندسة» إلى جانب خلفية بيضاء متصلة وظل طبيعي ناعم، وتذكر نقطة بداية لنموذج مفتوح قدرها",
+    "es": "pide «conservar la geometría» junto a un fondo blanco continuo y una sombra natural suave, y lista un punto de partida de modelo abierto de"
+  },
+  "A four-step workflow you can reuse": {
+    "ar": "مسار من أربع خطوات يمكنك إعادة استخدامه",
+    "es": "Un flujo de cuatro pasos que puedes reutilizar"
+  },
+  "State the subject.": {
+    "ar": "اذكر العنصر.",
+    "es": "Enuncia el sujeto."
+  },
+  "One noun phrase, optionally with a reference image slot.": {
+    "ar": "عبارة اسمية واحدة، مع خانة صورة مرجعية اختيارياً.",
+    "es": "Una frase nominal, opcionalmente con un hueco de imagen de referencia."
+  },
+  "State the change.": {
+    "ar": "اذكر التغيير.",
+    "es": "Enuncia el cambio."
+  },
+  "One verb phrase scoped to a region or attribute.": {
+    "ar": "عبارة فعلية واحدة محصورة في منطقة أو صفة.",
+    "es": "Una frase verbal limitada a una región o un atributo."
+  },
+  "List preservation clauses.": {
+    "ar": "اسرد عبارات الحفاظ.",
+    "es": "Enumera las cláusulas de conservación."
+  },
+  "Comma-separated, ordered from most fragile (identity) to most forgiving (background tone).": {
+    "ar": "مفصولة بفواصل، مرتبة من الأكثر هشاشة (الهوية) إلى الأكثر تسامحاً (درجة لون الخلفية).",
+    "es": "Separadas por comas, ordenadas de lo más frágil (la identidad) a lo más tolerante (el tono del fondo)."
+  },
+  "Add the style guard.": {
+    "ar": "أضف حارس الأسلوب.",
+    "es": "Añade la guarda de estilo."
+  },
+  "Lighting, shadow, texture, text rules, and any \"do not\" constraints.": {
+    "ar": "الإضاءة والظل والملمس وقواعد النص وأي قيود «لا تفعل».",
+    "es": "Iluminación, sombra, textura, reglas de texto y cualquier restricción de «no hagas»."
+  },
+  "For chained edits, send a focused follow-up through": {
+    "ar": "للتعديلات المتسلسلة، أرسل متابعة مركّزة عبر",
+    "es": "Para ediciones encadenadas, envía un seguimiento centrado mediante"
+  },
+  "rather than rewriting the whole prompt.": {
+    "ar": "بدل إعادة كتابة الأمر كله.",
+    "es": "en lugar de reescribir toda la indicación."
+  },
+  "illustrates this with an infographic translation: the second interaction is just": {
+    "ar": "توضّح ذلك بترجمة إنفوجرافيك: التفاعل الثاني هو فقط",
+    "es": "lo ilustra con una traducción de infografía: la segunda interacción es solo"
+  },
+  "\"Update this infographic to be in Spanish. Do not change any other elements of the image.\"": {
+    "ar": "«حدّث هذه الإنفوجرافيك لتكون بالإسبانية. لا تغيّر أي عنصر آخر في الصورة.»",
+    "es": "«Actualiza esta infografía para que esté en español. No cambies ningún otro elemento de la imagen.»"
+  },
+  "The preservation clause carries the load, so the model does not redraw the layout it just produced.": {
+    "ar": "عبارة الحفاظ تحمل العبء، فلا يعيد النموذج رسم التخطيط الذي أنتجه للتو.",
+    "es": "La cláusula de conservación sostiene el peso, así que el modelo no vuelve a dibujar el diseño que acaba de producir."
+  },
+  "For multi-image edits, label each input image's role in the prompt (\"Image 1: subject; Image 2: style reference\") and note the per-model guidance in": {
+    "ar": "لتعديلات عدة صور، سمِّ دور كل صورة إدخال في الأمر («الصورة 1: العنصر؛ الصورة 2: مرجع الأسلوب») ولاحظ إرشاد كل نموذج في",
+    "es": "Para ediciones de varias imágenes, etiqueta el papel de cada imagen de entrada en la indicación («Imagen 1: sujeto; Imagen 2: referencia de estilo») y ten en cuenta la orientación por modelo en"
+  },
+  "the Gemini documentation": {
+    "ar": "وثائق Gemini",
+    "es": "la documentación de Gemini"
+  },
+  "works best with three images, while": {
+    "ar": "يعمل بأفضل حال مع ثلاث صور، بينما",
+    "es": "funciona mejor con tres imágenes, mientras que"
+  },
+  "supports five images with high precision and up to 14 images overall. These are performance recommendations, not necessarily hard maximum input limits. When text or logos need to appear inside the image, the same source notes that Gemini is better to generate text first and then request an image with that text.": {
+    "ar": "يدعم خمس صور بدقة عالية وما يصل إلى 14 صورة إجمالاً. هذه توصيات أداء، وليست بالضرورة حدوداً قصوى صارمة للإدخال. عندما يلزم أن يظهر نص أو شعارات داخل الصورة، تلاحظ المصدر نفسه أن Gemini أفضل في توليد النص أولاً ثم طلب صورة بذلك النص.",
+    "es": "admite cinco imágenes con alta precisión y hasta 14 imágenes en total. Son recomendaciones de rendimiento, no necesariamente límites máximos estrictos de entrada. Cuando el texto o los logotipos deben aparecer dentro de la imagen, la misma fuente señala que Gemini rinde mejor si generas el texto primero y luego pides una imagen con ese texto."
+  },
+  "When you need a working starting point rather than a blank page, anchor your prompt library in the": {
+    "ar": "عندما تحتاج نقطة بداية تعمل بدل صفحة فارغة، ثبّت مكتبة أوامرك في",
+    "es": "Cuando necesites un punto de partida que funcione en lugar de una página en blanco, ancla tu biblioteca de indicaciones en las"
+  },
+  "Nano Banana prompt recipes": {
+    "ar": "وصفات أوامر Nano Banana",
+    "es": "recetas de indicaciones de Nano Banana"
+  },
+  "and reuse the patterns from": {
+    "ar": "وأعد استخدام الأنماط من",
+    "es": "y reutiliza los patrones de"
+  },
+  "the top prompt recipes guide": {
+    "ar": "دليل أفضل وصفات الأوامر",
+    "es": "la guía de las mejores recetas de indicaciones"
+  },
+  ". For background replacement, identity preservation, and product geometry, the four-clause structure above gives you a consistent way to adapt those recipes into reusable prompts. See the": {
+    "ar": ". لاستبدال الخلفية والحفاظ على الهوية وهندسة المنتج، تعطيك بنية العبارات الأربع أعلاه طريقة متسقة لتكييف تلك الوصفات إلى أوامر قابلة لإعادة الاستخدام. انظر",
+    "es": ". Para la sustitución de fondo, la conservación de la identidad y la geometría de producto, la estructura de cuatro cláusulas de arriba te da una forma coherente de adaptar esas recetas a indicaciones reutilizables. Consulta las"
+  },
+  "Nano Banana FAQ": {
+    "ar": "أسئلة Nano Banana",
+    "es": "preguntas frecuentes de Nano Banana"
+  },
+  "for setup details.": {
+    "ar": "لتفاصيل الإعداد.",
+    "es": "para los detalles de configuración."
+  },
+  "https://ai.google.dev/gemini-api/docs/image-generation": {
+    "ar": "https://ai.google.dev/gemini-api/docs/image-generation",
+    "es": "https://ai.google.dev/gemini-api/docs/image-generation"
+  },
+  "https://www.nano-banana.live/prompts/": {
+    "ar": "https://www.nano-banana.live/prompts/",
+    "es": "https://www.nano-banana.live/prompts/"
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

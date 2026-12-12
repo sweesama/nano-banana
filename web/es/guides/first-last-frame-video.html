@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758496128431673"
+    crossorigin="anonymous"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0f14">
+  <meta name="color-scheme" content="dark">
+  <title>Vídeo del primer y último fotograma: extraer fotogramas en el navegador</title>
+  <meta name="description" content="Extrae el primer y el último fotograma de un vídeo en tu navegador. Una guía de la generación de vídeo de primer y último fotograma, sin subida y sin un botón falso de generar.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/guides/first-last-frame-video.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/guides/first-last-frame-video.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/guides/first-last-frame-video.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/guides/first-last-frame-video.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/guides/first-last-frame-video.html">
+  <link rel="icon" href="../../favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+  <style>
+    .frame-tool { background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: 16px; padding: 20px; margin: 8px 0 32px; }
+    .frame-tool label { display: block; font-weight: 600; color: #fff; margin-bottom: 8px; }
+    .frame-tool input[type="file"] { color: var(--text-muted); max-width: 100%; }
+    .frame-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .frame-grid figure { margin: 0; }
+    .frame-grid figcaption { color: #fff; font-weight: 600; margin-bottom: 8px; }
+    .frame-grid canvas { width: 100%; height: auto; background: #000; border-radius: 12px; border: 1px solid var(--glass-border); display: block; }
+    .frame-tool video { width: 100%; border-radius: 12px; margin: 16px 0; background: #000; }
+    .frame-tool button.btn { cursor: pointer; font: inherit; margin-top: 10px; }
+    .frame-tool button.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    #frame-status { min-height: 1.5em; }
+    @media (max-width: 700px) { .frame-grid { grid-template-columns: 1fr; } }
+  </style>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="Vídeo del primer y último fotograma: extraer fotogramas en el navegador">
+<meta property="og:description" content="Extrae el primer y el último fotograma de un vídeo en tu navegador. Una guía de la generación de vídeo de primer y último fotograma, sin subida y sin un botón falso de generar.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/guides/first-last-frame-video.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vídeo del primer y último fotograma: extraer fotogramas en el navegador">
+<meta name="twitter:description" content="Extrae el primer y el último fotograma de un vídeo en tu navegador. Una guía de la generación de vídeo de primer y último fotograma, sin subida y sin un botón falso de generar.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"First and Last Frame Video","headline":"Vídeo del primer y último fotograma","description":"Extrae el primer y el último fotograma de un vídeo en tu navegador. Una guía de la generación de vídeo de primer y último fotograma, sin subida y sin un botón falso de generar.","url":"https://www.nano-banana.live/guides/first-last-frame-video.html","dateModified":"2026-10-22","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/guides/first-last-frame-video.html"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does this page generate a first-and-last-frame video?","acceptedAnswer":{"@type":"Answer","text":"No. The tool on this page only reads a video file in your browser and saves the opening frame and the closing frame as PNG images. It does not call a video model, and it does not upload the file to nano-banana.live."}},{"@type":"Question","name":"Are videos uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"No. The file is opened with a local object URL, drawn to a canvas in this browser tab, and downloaded from that canvas. Closing the tab or choosing another file drops that local copy. This page has no generate request and no video upload endpoint."}},{"@type":"Question","name":"What is first-and-last-frame video generation?","acceptedAnswer":{"@type":"Answer","text":"A generator is given the image a clip should start on, the image it should end on, or both, and it produces the frames in between. MiniMax's H3-Base FL2VA model card describes that input pattern: no image is text-to-video, one image is a first-frame or last-frame condition, and two images are first-and-last-frame generation. Checked October 22, 2026."}},{"@type":"Question","name":"Can nano-banana.live run that generation for me?","acceptedAnswer":{"@type":"Answer","text":"No. This site does not host MiniMax H3 and does not proxy the MiniMax API. The local-run guide links the documented H3-Base paths. MiniMax's own platform is the hosted service. A script on your computer that only calls their API is still cloud inference."}},{"@type":"Question","name":"Why can the saved last frame be slightly before the final timestamp?","acceptedAnswer":{"@type":"Answer","text":"Browsers often cannot seek to the exact duration. This tool seeks a short step before the reported duration and draws the frame the browser decodes there. On a one-frame or very short file, the first and last images can match."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Inicio rápido","item":"https://www.nano-banana.live/es/guides/quickstart.html"},{"@type":"ListItem","position":3,"name":"Vídeo del primer y último fotograma","item":"https://www.nano-banana.live/es/guides/first-last-frame-video.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="quickstart.html">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../about.html">Acerca de</a>
+        <a href="../blog.html">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../guides/first-last-frame-video.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/guides/first-last-frame-video.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="first-last-frame-video.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="quickstart.html">Inicio rápido</a></li><li><span aria-current="page">Vídeo del primer y último fotograma</span></li></ol></nav>
+    <article class="article-container">
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Herramienta de navegador • Revisada el 22 de octubre de 2026</div>
+        <h1>Vídeo del primer y último fotograma</h1>
+        <p class="lead" style="margin:20px auto;">Un vídeo de primer y último fotograma empieza en una imagen y termina en otra. Esta página extrae esos dos fotogramas de un archivo que ya tienes. No genera el clip que hay entre ellos.</p>
+      </header>
+      <div class="article-content">
+        <p>nano-banana.live no tiene una API de generación de vídeo ni un punto de subida para esta herramienta. El extractor de abajo usa un <code>video</code> como elemento y un <code>canvas</code> en tu navegador. El archivo no se envía a este sitio. Convertir las dos imágenes en una transición sigue exigiendo un modelo o un servicio alojado que acepte un primer fotograma, un último fotograma o ambos.</p>
+
+        <h2 id="extract">Extrae el primer y el último fotograma</h2>
+        <div class="frame-tool">
+          <form id="frame-form">
+            <label for="video-file">Elige un vídeo en este dispositivo</label>
+            <input id="video-file" name="video" type="file" accept="video/*">
+          </form>
+          <p id="frame-status" role="status">Elige un archivo de vídeo. No se sube nada.</p>
+          <video id="frame-video" controls playsinline muted hidden></video>
+          <div class="frame-grid">
+            <figure>
+              <figcaption>Primer fotograma</figcaption>
+              <canvas id="first-canvas" width="16" height="9" aria-label="Vista previa del primer fotograma"></canvas>
+              <button type="button" class="btn btn-glass" id="first-download" disabled>Descargar el primer fotograma</button>
+            </figure>
+            <figure>
+              <figcaption>Último fotograma</figcaption>
+              <canvas id="last-canvas" width="16" height="9" aria-label="Vista previa del último fotograma"></canvas>
+              <button type="button" class="btn btn-glass" id="last-download" disabled>Descargar el último fotograma</button>
+            </figure>
+          </div>
+        </div>
+
+        <h2 id="what-it-means">Para qué sirven los dos fotogramas</h2>
+        <p>La generación de primer y último fotograma es un patrón de condicionamiento. Aportas la imagen de apertura, la de cierre, o solo una de ellas, y un modelo de vídeo rellena los fotogramas entre esas restricciones. Las imágenes son entradas. No son el vídeo terminado, y guardarlas no inicia un render.</p>
+        <p>Una implementación publicada es MiniMax H3-Base FL2VA. Su <a href="https://huggingface.co/MiniMaxAI/MiniMax-H3" target="_blank" rel="noopener">ficha del modelo</a>, releída el 22 de octubre de 2026, dice que ese checkpoint acepta cero imágenes, una o dos: ninguna es texto a vídeo, una es una condición de primer o último fotograma, y dos son generación de primer y último fotograma. La <a href="https://platform.minimax.io/docs/guides/local-deploy-h3" target="_blank" rel="noopener">guía de despliegue local</a>de MiniMax, revisada por última vez el 26 de agosto de 2026, asigna eso a la plantilla I2V de ComfyUI y a la tarea de SGLang <code>fl2va</code>. La <a href="https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/minimax_h3.md" target="_blank" rel="noopener">documentación de Diffusers de Hugging Face</a> nombra, para el mismo checkpoint, las entradas <code>image</code> y <code>last_image</code>. Esas páginas son los flujos de trabajo. Este sitio no los llama.</p>
+
+        <h2 id="tutorial">Usa los fotogramas en un flujo real</h2>
+        <ol>
+          <li>Elige un vídeo que tengas derecho a usar. La línea de estado debería seguir diciendo que el archivo permanece en esta pestaña.</li>
+          <li>Espera a que la línea de estado indique un tiempo del primer fotograma y un tiempo del último, y luego descarga los dos PNG. El tamaño en píxeles es el que decodificó el navegador, no un lienzo exigido por un modelo.</li>
+          <li>Trata los PNG como condiciones. Un generador aún tiene que producir los fotogramas intermedios, la tasa de fotogramas y, en H3-Base, el audio estéreo.</li>
+          <li>Para una ruta local documentada, sigue <a href="minimax-h3-locally.html">Cómo ejecutar MiniMax H3 en local</a>. Esa guía separa los pesos de H3-Base de la API alojada de MiniMax. H3-Context-IR y H3-Regenerate-2K no están en los pesos abiertos.</li>
+          <li>Si quieres que MiniMax ejecute el trabajo en sus servidores, usa la plataforma enlazada desde la ficha del modelo. Un script en tu ordenador que solo llama a esa API sigue siendo inferencia en la nube. Las rutas locales de solo imagen en este sitio, como la <a href="local-ai-image-generator.html">guía del generador local de imágenes con IA</a>, no realizan esta tarea de vídeo.</li>
+        </ol>
+
+        <h2 id="faq">Preguntas</h2>
+        <h3>¿Esta página genera un vídeo de primer y último fotograma?</h3>
+        <p>No. La herramienta de esta página solo lee un archivo de vídeo en tu navegador y guarda el fotograma de apertura y el de cierre como imágenes PNG. No llama a un modelo de vídeo y no sube el archivo a nano-banana.live.</p>
+        <h3>¿Se suben los vídeos a un servidor?</h3>
+        <p>No. El archivo se abre con una URL de objeto local, se dibuja en un lienzo de esta pestaña del navegador y se descarga desde ese lienzo. Cerrar la pestaña o elegir otro archivo descarta esa copia local. Esta página no tiene una petición de generación ni un punto de subida de vídeo.</p>
+        <h3>¿Qué es la generación de vídeo de primer y último fotograma?</h3>
+        <p>A un generador se le da la imagen en la que debe empezar un clip, la imagen en la que debe terminar, o ambas, y produce los fotogramas intermedios. La ficha del modelo H3-Base FL2VA de MiniMax describe ese patrón de entrada: ninguna imagen es texto a vídeo, una imagen es una condición de primer o último fotograma, y dos imágenes son generación de primer y último fotograma. Revisado el 22 de octubre de 2026.</p>
+        <h3>¿Puede nano-banana.live ejecutar esa generación por mí?</h3>
+        <p>No. Este sitio no aloja MiniMax H3 ni hace de proxy de la API de MiniMax. La guía de ejecución local enlaza las rutas documentadas de H3-Base. La plataforma propia de MiniMax es el servicio alojado. Un script en tu ordenador que solo llama a su API sigue siendo inferencia en la nube.</p>
+        <h3>¿Por qué el último fotograma guardado puede quedar un poco antes de la marca de tiempo final?</h3>
+        <p>Los navegadores a menudo no pueden buscar hasta la duración exacta. Esta herramienta busca un paso corto antes de la duración indicada y dibuja el fotograma que el navegador decodifica ahí. En un archivo de un solo fotograma o muy corto, la primera imagen y la última pueden coincidir.</p>
+
+        <h2>Fuentes</h2>
+        <ul>
+          <li><a href="https://huggingface.co/MiniMaxAI/MiniMax-H3" target="_blank" rel="noopener">https://huggingface.co/MiniMaxAI/MiniMax-H3</a></li>
+          <li><a href="https://platform.minimax.io/docs/guides/local-deploy-h3" target="_blank" rel="noopener">https://platform.minimax.io/docs/guides/local-deploy-h3</a></li>
+          <li><a href="https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/minimax_h3.md" target="_blank" rel="noopener">https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/minimax_h3.md</a></li>
+          <li><a href="minimax-h3-locally.html">Cómo ejecutar MiniMax H3 en local</a></li>
+        </ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+  <script>
+    (function () {
+      var form = document.getElementById("frame-form");
+      var input = document.getElementById("video-file");
+      var video = document.getElementById("frame-video");
+      var status = document.getElementById("frame-status");
+      var firstCanvas = document.getElementById("first-canvas");
+      var lastCanvas = document.getElementById("last-canvas");
+      var firstButton = document.getElementById("first-download");
+      var lastButton = document.getElementById("last-download");
+      var objectUrl = "";
+      var runId = 0;
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+      });
+
+      function setReady(button, ready) {
+        button.disabled = !ready;
+      }
+
+      function clearCanvas(canvas) {
+        var context = canvas.getContext("2d");
+        canvas.width = 16;
+        canvas.height = 9;
+        context.fillStyle = "#000";
+        context.fillRect(0, 0, canvas.width, canvas.height);
+      }
+
+      function resetOutputs() {
+        setReady(firstButton, false);
+        setReady(lastButton, false);
+        clearCanvas(firstCanvas);
+        clearCanvas(lastCanvas);
+      }
+
+      function waitFor(target, eventName, timeoutMs) {
+        return new Promise(function (resolve, reject) {
+          var timer = setTimeout(function () {
+            cleanup();
+            reject(new Error("This file took too long to decode. Try a shorter clip or another browser."));
+          }, timeoutMs);
+          function onReady() { cleanup(); resolve(); }
+          function onError() { cleanup(); reject(new Error("The browser could not decode this file.")); }
+          function cleanup() {
+            clearTimeout(timer);
+            target.removeEventListener(eventName, onReady);
+            target.removeEventListener("error", onError);
+          }
+          target.addEventListener(eventName, onReady);
+          target.addEventListener("error", onError);
+        });
+      }
+
+      function seekTo(time) {
+        return new Promise(function (resolve, reject) {
+          var settled = false;
+          var finalSeek = false;
+          var timer = setTimeout(function () {
+            fail(new Error("The browser could not seek to the closing frame."));
+          }, 10000);
+          function afterBump() {
+            video.removeEventListener("seeked", afterBump);
+            finalSeek = true;
+            try { video.currentTime = time; } catch (error) { fail(error); }
+          }
+          function cleanup() {
+            clearTimeout(timer);
+            video.removeEventListener("seeked", onSeeked);
+            video.removeEventListener("seeked", afterBump);
+            video.removeEventListener("error", onError);
+          }
+          function succeed() {
+            if (settled) return;
+            settled = true;
+            cleanup();
+            resolve(video.currentTime);
+          }
+          function fail(error) {
+            if (settled) return;
+            settled = true;
+            cleanup();
+            reject(error);
+          }
+          function onError() { fail(new Error("The browser could not decode this file.")); }
+          function onSeeked() {
+            if (finalSeek && Math.abs(video.currentTime - time) <= 0.05) succeed();
+          }
+          video.addEventListener("seeked", onSeeked);
+          video.addEventListener("error", onError);
+          try {
+            if (Math.abs(video.currentTime - time) < 0.001) {
+              var bump = time <= 0 ? Math.min(0.05, (video.duration || 0.05) / 2) : Math.max(0, time - 0.05);
+              if (Math.abs(bump - time) < 0.001) {
+                succeed();
+                return;
+              }
+              video.addEventListener("seeked", afterBump);
+              video.currentTime = bump;
+              return;
+            }
+            finalSeek = true;
+            video.currentTime = time;
+          } catch (error) {
+            fail(error);
+          }
+        });
+      }
+
+      function drawCurrentFrame(canvas) {
+        if (!video.videoWidth || !video.videoHeight) {
+          throw new Error("This file did not produce a video frame. Try another browser or another encode.");
+        }
+        canvas.width = video.videoWidth;
+        canvas.height = video.videoHeight;
+        canvas.style.aspectRatio = video.videoWidth + " / " + video.videoHeight;
+        var ctx = canvas.getContext("2d");
+        ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+        var x = Math.min(canvas.width - 1, Math.floor(canvas.width / 2));
+        var y = Math.min(canvas.height - 1, Math.floor(canvas.height / 2));
+        return ctx.getImageData(x, y, 1, 1).data[3] > 0;
+      }
+
+      function paintFrame(canvas) {
+        return new Promise(function (resolve, reject) {
+          var attempts = 0;
+          function tryDraw() {
+            var painted;
+            attempts += 1;
+            try {
+              painted = drawCurrentFrame(canvas);
+            } catch (error) {
+              reject(error);
+              return;
+            }
+            if (painted) {
+              resolve();
+              return;
+            }
+            if (attempts >= 8) {
+              reject(new Error("This file did not produce a video frame. Try another browser or another encode."));
+              return;
+            }
+            requestAnimationFrame(tryDraw);
+          }
+          tryDraw();
+        });
+      }
+
+      function formatSeconds(time) {
+        return (Math.round(time * 1000) / 1000).toFixed(3) + "s";
+      }
+
+      function downloadCanvas(canvas, filename) {
+        canvas.toBlob(function (blob) {
+          if (!blob) {
+            status.textContent = "The browser could not encode the PNG.";
+            return;
+          }
+          var url = URL.createObjectURL(blob);
+          var link = document.createElement("a");
+          link.href = url;
+          link.download = filename;
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+        }, "image/png");
+      }
+
+      firstButton.addEventListener("click", function () {
+        if (!firstButton.disabled) downloadCanvas(firstCanvas, "first-frame.png");
+      });
+      lastButton.addEventListener("click", function () {
+        if (!lastButton.disabled) downloadCanvas(lastCanvas, "last-frame.png");
+      });
+
+      input.addEventListener("change", function () {
+        var file = input.files && input.files[0];
+        var currentRun = ++runId;
+        resetOutputs();
+        video.pause();
+        video.removeAttribute("src");
+        video.hidden = true;
+        if (objectUrl) {
+          URL.revokeObjectURL(objectUrl);
+          objectUrl = "";
+        }
+        if (!file) {
+          status.textContent = "Choose a video file. Nothing is uploaded.";
+          return;
+        }
+        status.textContent = "Reading the file locally. Nothing is uploaded.";
+        objectUrl = URL.createObjectURL(file);
+        var decoded = waitFor(video, "loadeddata", 15000);
+        video.hidden = false;
+        video.src = objectUrl;
+
+        decoded.then(function () {
+          if (currentRun !== runId) return;
+          if (!Number.isFinite(video.duration) || video.duration < 0) {
+            throw new Error("Could not read a duration for this file.");
+          }
+          return video.play().catch(function () {
+            return undefined;
+          }).then(function () {
+            video.pause();
+            if (currentRun !== runId) return;
+            return seekTo(0);
+          });
+        }).then(function () {
+          if (currentRun !== runId) return;
+          return paintFrame(firstCanvas);
+        }).then(function () {
+          if (currentRun !== runId) return;
+          var step = Math.min(0.05, video.duration / 2);
+          var target = Math.max(0, video.duration - step);
+          return seekTo(target).then(function (actualTime) {
+            if (currentRun !== runId) return;
+            if (target > 0.2 && actualTime < 0.05) {
+              throw new Error("The browser could not seek to the closing frame.");
+            }
+            return paintFrame(lastCanvas).then(function () {
+              if (currentRun !== runId) return;
+              setReady(firstButton, true);
+              setReady(lastButton, true);
+              var note = actualTime < 0.001 ? " The first and last images match." : "";
+              status.textContent = "Decoded the first frame at 0.000s and the last frame at " + formatSeconds(actualTime) + ". Size " + firstCanvas.width + "x" + firstCanvas.height + "." + note;
+            });
+          });
+        }).catch(function (error) {
+          if (currentRun !== runId) return;
+          resetOutputs();
+          status.textContent = error && error.message ? error.message : "Could not read frames from this file.";
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>سير تحرير الصور بالذكاء الاصطناعي: إصلاح أخطاء 403 و429 في API صور Gemini | Nano Banana</title>
+  <meta name="description" content="عالج أخطاء مصادقة 403 في API صور Gemini واستجابات 429 RESOURCE_EXHAUSTED ضمن سير تحرير الصور بالذكاء الاصطناعي.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/gemini-image-api-403-quota-model-errors.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/gemini-image-api-403-quota-model-errors.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/gemini-image-api-403-quota-model-errors.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/gemini-image-api-403-quota-model-errors.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/gemini-image-api-403-quota-model-errors.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="سير تحرير الصور بالذكاء الاصطناعي: إصلاح أخطاء 403 و429 في API صور Gemini | Nano Banana">
+<meta property="og:description" content="عالج أخطاء مصادقة 403 في API صور Gemini واستجابات 429 RESOURCE_EXHAUSTED ضمن سير تحرير الصور بالذكاء الاصطناعي.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/gemini-image-api-403-quota-model-errors.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="سير تحرير الصور بالذكاء الاصطناعي: إصلاح أخطاء 403 و429 في API صور Gemini | Nano Banana">
+<meta name="twitter:description" content="عالج أخطاء مصادقة 403 في API صور Gemini واستجابات 429 RESOURCE_EXHAUSTED ضمن سير تحرير الصور بالذكاء الاصطناعي.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"سير تحرير الصور بالذكاء الاصطناعي: إصلاح أخطاء 403 و429 في API صور Gemini","description":"عالج أخطاء مصادقة 403 في API صور Gemini واستجابات 429 RESOURCE_EXHAUSTED ضمن سير تحرير الصور بالذكاء الاصطناعي.","datePublished":"2026-09-07","dateModified":"2026-09-07","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/gemini-image-api-403-quota-model-errors.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"سير تحرير الصور بالذكاء الاصطناعي: إصلاح أخطاء 403 و429 في API صور Gemini","item":"https://www.nano-banana.live/ar/blog/gemini-image-api-403-quota-model-errors.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/gemini-image-api-403-quota-model-errors.html" hreflang="en" lang="en">English</a>
+      <a href="gemini-image-api-403-quota-model-errors.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/gemini-image-api-403-quota-model-errors.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">سير تحرير الصور بالذكاء الاصطناعي: إصلاح أخطاء 403 و429 في API صور Gemini</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">معالجة الأعطال • 7 سبتمبر 2026</div>
+        <h1>سير تحرير الصور بالذكاء الاصطناعي: إصلاح أخطاء 403 و429 في API صور Gemini</h1>
+        <p class="lead" style="margin:20px auto;">عالج أخطاء مصادقة 403 في API صور Gemini واستجابات 429 RESOURCE_EXHAUSTED ضمن سير تحرير الصور بالذكاء الاصطناعي.</p>
+      </header>
+      <div class="article-content">
+        <p>عندما يصطدم سير تحرير الصور بالذكاء الاصطناعي بخطأ <strong>403</strong> أو <strong>429 RESOURCE_EXHAUSTED</strong> من API صور Gemini، فالسبب في الغالب المصادقة. يرشدك هذا الدليل إلى الإصلاحات الدقيقة، ثم يساعدك على تقرير البقاء مع API السحابية أو الانتقال إلى نموذج محلي مفتوح الأوزان لتحرير الصور بالذكاء الاصطناعي على دفعات.</p>
+
+<h2>لماذا تظهر أخطاء 403</h2>
+<p>تُرجع Gemini API رموز حالة HTTP تقابل مشكلات محددة. والرمز <strong>403</strong> يعني عادةً أن العميل لا يستطيع المصادقة لدى الخلفية. وبحسب <a href="https://ai.google.dev/gemini-api/docs/troubleshooting" target="_blank" rel="noopener">دليل معالجة أعطال Gemini API الرسمي</a>، ينبغي أن تتحقق أولاً من إعداد مفتاح API. ويشير الدليل أيضاً إلى أن <strong>429 RESOURCE_EXHAUSTED</strong> يشير إلى أنه ينبغي إعادة محاولة الطلب، ويوصي باستراتيجية تراجع أسي. وتتضمّن حزمة Python SDK الرسمية منطق إعادة محاولة تلقائية مع تراجع أسي، لذا قد يساعد استخدام SDK.</p>
+
+<h3>تحقق من مفتاح API والفوترة</h3>
+<p>إذا رأيت 403، فأول ما يُفحص هو ما إذا كنت قد أنشأت فعلاً مفتاح API في Google AI Studio. ويذكر <a href="https://www.nano-banana.live/ar/blog/troubleshooting-install.html" target="_blank" rel="noopener">دليل Nano Banana لمعالجة أعطال التثبيت المحلي</a> هذا سبباً شائعاً. ويذكّرك أيضاً بتفعيل الفوترة إذا كان مسار صور Gemini الحالي يتطلبها، وينبّه إلى أن التوفر والحدود قد تتغيّر مع الوقت. لا تحاول الالتفاف على قيود الخدمة.</p>
+
+<h2>خطوات عملية لإصلاح الأخطاء</h2>
+<p>اتبع قائمة التحقق هذه لحل أخطاء 403 في سير تحرير الصور بالذكاء الاصطناعي:</p>
+<ol>
+<li><strong>تحقق من مفتاح API</strong> – انتقل إلى Google AI Studio وتأكد من أن لديك مفتاحاً صالحاً. انسخه مرة أخرى لتجنّب المحارف المخفية.</li>
+<li><strong>تحقق من الفوترة</strong> – إذا كان مشروعك يتطلب الفوترة، فعّلها.</li>
+<li><strong>اضبط وكيلاً إذا لزم الأمر</strong> – إذا حدثت مهلات اتصال، فاضبط متغيرات بيئة الوكيل قبل استيراد SDK. ويعرض دليل Nano Banana هذا المثال:</li>
+</ol>
+<pre><code>import os
+# Set this BEFORE importing google.genai
+os.environ["http_proxy"] = "http://127.0.0.1:7890"
+os.environ["https_proxy"] = "http://127.0.0.1:7890"
+from google import genai
+</code></pre>
+
+<h3>أعد المحاولة بتراجع أسي</h3>
+<p>إذا تلقيت خطأ 429 أو 503، يوصي الدليل الرسمي بتطبيق استراتيجية تراجع أسي. وتقوم حزمة Python SDK بذلك تلقائياً، لذا استخدام SDK هو أبسط مسار. وإذا كنت تجري استدعاءات HTTP خام، فستحتاج إلى تنفيذ التراجع بنفسك.</p>
+
+<h2>مولّد الصور السحابي مقابل المحلي: أيهما يناسب سير عملك؟</h2>
+<p>بعد إصلاح الأخطاء المباشرة، قد تتساءل ما إذا كانت API سحابية أو نموذج محلي أفضل لسير تحرير الصور بالذكاء الاصطناعي. تعتمد الإجابة على حاجتك إلى التحرير على دفعات وإلى التحكم.</p>
+
+<h3>مزايا API السحابية</h3>
+<p>API صور Gemini خدمة مستضافة. لست بحاجة إلى GPU قوية. لكنك تخضع لمتطلبات المصادقة وقد تحتاج إلى معالجة إعادات المحاولة للأخطاء العابرة.</p>
+
+<h3>مزايا النموذج المحلي</h3>
+<p>تمنحك النماذج المحلية مفتوحة الأوزان مثل HunyuanImage 3.0 وQwen-Image وZ-Image وSDXL أو FLUX تحكماً كاملاً. لكنها تتطلب عتاداً كبيراً. ويحذّر دليل Nano Banana من أنك إذا رأيت <code>RuntimeError: CUDA out of memory</code>، فالأرجح أنك تحاول تشغيل نموذج دون اتصال على GPU الخاصة بك. ولهذه النماذج متطلبات خاصة بالنموذج وبالتنفيذ. فعلى سبيل المثال، HunyuanImage 3.0 موثّق بوصفه نشراً من فئة عدة GPU، لا إعداداً عاماً ببطاقة A100 واحدة. وإذا كان عتادك محدوداً، فاستخدم العميل السحابي أو اتبع دليل التخطيط السحابي القائم على الأدلة.</p>
+
+<h3>اعتبارات التحرير على دفعات</h3>
+<p>لتحرير الصور بالذكاء الاصطناعي على دفعات، ستكتب حلقة تعالج عدة صور. ومع API السحابية يجب أن تعالج إعادات المحاولة. ومع نموذج محلي يجب أن تدير ذاكرة GPU وحجم الدفعة بعناية لتجنّب أخطاء نفاد الذاكرة.</p>
+
+<h2>خطأ وكيل API الصور في Python</h2>
+<p>إذا كنت تواجه مهلات اتصال، فقد تصادف <strong>خطأ وكيل API الصور في Python</strong>. والإصلاح هو ضبط <code>http_proxy</code> و <code>https_proxy</code> بوصفهما متغيري بيئة قبل استيراد SDK، كما هو موضّح أعلاه.</p>
+
+<h2>الخطوات التالية لسير عملك</h2>
+<p>بعد حل الأخطاء، يمكنك تبسيط سير تحرير الصور بالذكاء الاصطناعي. ولأفكار الأوامر، انظر <a href="https://www.nano-banana.live/ar/prompts/" target="_blank" rel="noopener">وصفات أوامر Nano Banana</a>. وإذا كنت جديداً على API، فإن <a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> توصلك إلى التشغيل.</p>
+
+<p>تذكّر: Gemini API خدمة سحابية لا نموذجاً محلياً. إذا كنت تحتاج إلى العمل دون اتصال، ففكّر في نموذج محلي مفتوح الأوزان، لكن كن مستعداً لمتطلبات العتاد. وتحقق دائماً من الوثائق الرسمية لأحدث رموز الأخطاء.</p>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://ai.google.dev/gemini-api/docs/troubleshooting" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/troubleshooting</a></li><li><a href="https://www.nano-banana.live/ar/blog/troubleshooting-install.html" target="_blank" rel="noopener">https://www.nano-banana.live/ar/blog/troubleshooting-install.html</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

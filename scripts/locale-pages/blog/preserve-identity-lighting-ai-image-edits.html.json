@@ -1,0 +1,254 @@
+{
+  "AI image editing prompts: Preserve identity and lighting | Nano Banana": {
+    "ar": "أوامر تحرير الصور: الحفاظ على الهوية والإضاءة | Nano Banana",
+    "es": "Indicaciones para editar imágenes: conservar la identidad y la iluminación | Nano Banana"
+  },
+  "AI image editing prompts: Preserve identity and lighting": {
+    "ar": "أوامر تحرير الصور: الحفاظ على الهوية والإضاءة",
+    "es": "Indicaciones para editar imágenes: conservar la identidad y la iluminación"
+  },
+  "Prompting • Oct 21, 2026": {
+    "ar": "صياغة الأوامر • 21 أكتوبر 2026",
+    "es": "Indicaciones • 21 de octubre de 2026"
+  },
+  "Build AI image editing prompts that preserve identity, geometry, composition, and lighting while changing backgrounds, products, outfits, text, or logos.": {
+    "ar": "ابنِ أوامر تحرير صور تحافظ على الهوية والهندسة والتكوين والإضاءة أثناء تغيير الخلفيات أو المنتجات أو الملابس أو النص أو الشعارات.",
+    "es": "Construye indicaciones de edición de imágenes que conserven la identidad, la geometría, la composición y la iluminación al cambiar fondos, productos, ropa, texto o logotipos."
+  },
+  "Preserve identity and lighting by giving the model an explicit contract: name the one allowed change, list facial and scene features to protect, choose whether original illumination stays or changes, and specify necessary shadows or reflections. Send the source image with that instruction, compare the result, then correct one issue per follow-up. This is the core pattern behind useful AI image editing prompts for portraits, products, and backgrounds; vague requests leave too much to infer.": {
+    "ar": "حافظ على الهوية والإضاءة بإعطاء النموذج عقداً صريحاً: سمِّ التغيير الوحيد المسموح، واسرد ملامح الوجه والمشهد التي تُحمى، واختر هل تبقى الإضاءة الأصلية أم تتغير، وحدّد الظلال أو الانعكاسات اللازمة. أرسل صورة المصدر مع تلك التعليمات، وقارن النتيجة، ثم صحّح مسألة واحدة في كل متابعة. هذا هو النمط الأساسي وراء أوامر تحرير الصور المفيدة للصور الشخصية والمنتجات والخلفيات؛ والطلبات المبهمة تترك كثيراً للاستنتاج.",
+    "es": "Conserva la identidad y la iluminación dando al modelo un contrato explícito: nombra el único cambio permitido, enumera los rasgos faciales y de la escena que hay que proteger, elige si la iluminación original se queda o cambia, y especifica las sombras o los reflejos necesarios. Envía la imagen de origen con esa instrucción, compara el resultado y corrige un solo problema en cada seguimiento. Este es el patrón central de las indicaciones útiles de edición de imágenes para retratos, productos y fondos; las peticiones vagas dejan demasiado a la inferencia."
+  },
+  "Build a five-part edit contract": {
+    "ar": "ابنِ عقد تحرير من خمسة أجزاء",
+    "es": "Construye un contrato de edición en cinco partes"
+  },
+  "The": {
+    "ar": "إن",
+    "es": "Las"
+  },
+  "AI image prompt recipes": {
+    "ar": "وصفات أوامر الصور",
+    "es": "recetas de indicaciones para imágenes"
+  },
+  "make this distinction visible: one background recipe preserves subject lighting and pose, while an identity recipe protects character identity and facial features. Convert that distinction into five explicit controls:": {
+    "ar": "تجعل هذا التمييز ظاهراً: وصفة خلفية تحافظ على إضاءة العنصر ووضعه، بينما وصفة هوية تحمي هوية الشخصية وملامح الوجه. حوّل ذلك التمييز إلى خمسة ضوابط صريحة:",
+    "es": "hacen visible esta distinción: una receta de fondo conserva la iluminación y la pose del sujeto, mientras que una receta de identidad protege la identidad del personaje y los rasgos faciales. Convierte esa distinción en cinco controles explícitos:"
+  },
+  "Allowed edit:": {
+    "ar": "التعديل المسموح:",
+    "es": "Edición permitida:"
+  },
+  "Name the only element the model may change.": {
+    "ar": "سمِّ العنصر الوحيد الذي يجوز للنموذج تغييره.",
+    "es": "Nombra el único elemento que el modelo puede cambiar."
+  },
+  "Identity lock:": {
+    "ar": "قفل الهوية:",
+    "es": "Bloqueo de identidad:"
+  },
+  "Protect facial geometry, expression, hairstyle, skin tone, and distinguishing marks.": {
+    "ar": "احمِ هندسة الوجه والتعبير وتسريحة الشعر ولون البشرة والعلامات المميزة.",
+    "es": "Protege la geometría facial, la expresión, el peinado, el tono de piel y las marcas distintivas."
+  },
+  "Scene lock:": {
+    "ar": "قفل المشهد:",
+    "es": "Bloqueo de la escena:"
+  },
+  "Preserve pose, camera angle, crop, clothing, and object geometry unless instructed otherwise.": {
+    "ar": "حافظ على الوضع وزاوية الكاميرا والاقتصاص والملابس وهندسة الأجسام ما لم يُطلب غير ذلك.",
+    "es": "Conserva la pose, el ángulo de cámara, el recorte, la ropa y la geometría de los objetos salvo que se indique lo contrario."
+  },
+  "Lighting rule:": {
+    "ar": "قاعدة الإضاءة:",
+    "es": "Regla de iluminación:"
+  },
+  "State whether to retain the original illumination or relight the subject for the destination.": {
+    "ar": "اذكر هل تُبقى الإضاءة الأصلية أم يُعاد إضاءة العنصر للوجهة.",
+    "es": "Indica si se conserva la iluminación original o se vuelve a iluminar el sujeto para el destino."
+  },
+  "Integration rule:": {
+    "ar": "قاعدة الدمج:",
+    "es": "Regla de integración:"
+  },
+  "Define consistent contact shadows, cast shadows, reflections, and color spill only where visible.": {
+    "ar": "حدّد ظلال التلامس والظلال الساقطة والانعكاسات وتسرب اللون بشكل متسق حيث تكون مرئية فقط.",
+    "es": "Define sombras de contacto, sombras proyectadas, reflejos y derrame de color coherentes solo donde se vean."
+  },
+  "Use this prompt skeleton:": {
+    "ar": "استخدم هيكل الأمر هذا:",
+    "es": "Usa este esqueleto de indicación:"
+  },
+  "Fill every placeholder before submission. The": {
+    "ar": "املأ كل عنصر نائب قبل الإرسال. إن",
+    "es": "Rellena cada marcador de posición antes de enviar. Los"
+  },
+  "instruction-based recipe examples": {
+    "ar": "أمثلة الوصفات القائمة على التعليمات",
+    "es": "ejemplos de recetas basados en instrucciones"
+  },
+  "reinforce the same approach: describe concretely what changes and what must remain intact.": {
+    "ar": "تعزّز النهج نفسه: صف بملموسية ما يتغير وما يجب أن يبقى سليماً.",
+    "es": "refuerzan el mismo enfoque: describe de forma concreta qué cambia y qué debe permanecer intacto."
+  },
+  "Decide whether lighting is preserved or relit": {
+    "ar": "قرّر هل تُحفظ الإضاءة أم تُعاد",
+    "es": "Decide si la iluminación se conserva o se vuelve a crear"
+  },
+  "Preserving identity and preserving lighting overlap, but they are not identical. Facial structure can remain fixed while illumination changes. The recipe collection lists entries for both preserving subject lighting and matching new lighting, and the blog's Lighting Match recipe calls for blue and pink light on the face. Choose one objective before writing the prompt.": {
+    "ar": "يتداخل الحفاظ على الهوية والحفاظ على الإضاءة، لكنهما ليسا متطابقين. يمكن أن تبقى بنية الوجه ثابتة بينما تتغير الإضاءة. تسرد مجموعة الوصفات مدخلات للحفاظ على إضاءة العنصر ولمطابقة إضاءة جديدة، ووصفة مطابقة الإضاءة في المدونة تطلب ضوءاً أزرق ووردياً على الوجه. اختر هدفاً واحداً قبل كتابة الأمر.",
+    "es": "Conservar la identidad y conservar la iluminación se solapan, pero no son lo mismo. La estructura facial puede quedar fija mientras cambia la iluminación. La colección de recetas incluye entradas para conservar la iluminación del sujeto y para igualar una iluminación nueva, y la receta de coincidencia de iluminación del blog pide luz azul y rosa en el rostro. Elige un objetivo antes de escribir la indicación."
+  },
+  "Preserve the original lighting": {
+    "ar": "حافظ على الإضاءة الأصلية",
+    "es": "Conserva la iluminación original"
+  },
+  "Use this version when the subject's existing light must remain visually unchanged:": {
+    "ar": "استخدم هذه النسخة عندما يجب أن يبقى ضوء العنصر الحالي بلا تغيير بصري:",
+    "es": "Usa esta versión cuando la luz actual del sujeto deba permanecer visualmente igual:"
+  },
+  "Relight for a new environment": {
+    "ar": "أعد الإضاءة لبيئة جديدة",
+    "es": "Vuelve a iluminar para un entorno nuevo"
+  },
+  "Use this version when the subject should look naturally placed in the destination scene:": {
+    "ar": "استخدم هذه النسخة عندما ينبغي أن يبدو العنصر موضوعاً بشكل طبيعي في مشهد الوجهة:",
+    "es": "Usa esta versión cuando el sujeto deba verse colocado con naturalidad en la escena de destino:"
+  },
+  "If the original illumination must remain, use the first version and explicitly forbid face relighting. If environmental integration is the goal, use the second version. In both cases, the identity lock protects facial structure while the lighting rule controls how illumination affects it.": {
+    "ar": "إذا كان يجب أن تبقى الإضاءة الأصلية، فاستخدم النسخة الأولى وامنع صراحة إعادة إضاءة الوجه. إذا كان الهدف هو الاندماج مع البيئة، فاستخدم النسخة الثانية. في الحالتين، قفل الهوية يحمي بنية الوجه بينما قاعدة الإضاءة تتحكم في كيفية تأثير الإضاءة فيه.",
+    "es": "Si la iluminación original debe permanecer, usa la primera versión y prohíbe de forma explícita volver a iluminar el rostro. Si el objetivo es la integración con el entorno, usa la segunda versión. En ambos casos, el bloqueo de identidad protege la estructura facial y la regla de iluminación controla cómo la afecta la luz."
+  },
+  "Adapt the contract for common edits": {
+    "ar": "كيّف العقد للتعديلات الشائعة",
+    "es": "Adapta el contrato a ediciones habituales"
+  },
+  "A background replacement prompt, product image editing prompt, and portrait edit can share this structure even though their protected features differ.": {
+    "ar": "يمكن لأمر استبدال الخلفية وأمر تحرير صورة منتج وتحرير صورة شخصية أن تشترك في هذه البنية حتى لو اختلفت الملامح المحمية.",
+    "es": "Una indicación de sustitución de fondo, una indicación de edición de imagen de producto y una edición de retrato pueden compartir esta estructura aunque difieran los rasgos protegidos."
+  },
+  "Background and product replacement": {
+    "ar": "استبدال الخلفية والمنتج",
+    "es": "Sustitución de fondo y de producto"
+  },
+  "For a product image editing prompt, define geometry and product markings as protected:": {
+    "ar": "لأمر تحرير صورة منتج، عرّف الهندسة وعلامات المنتج كعناصر محمية:",
+    "es": "Para una indicación de edición de imagen de producto, define la geometría y las marcas del producto como protegidas:"
+  },
+  "Keep a face unchanged during an outfit edit": {
+    "ar": "أبقِ الوجه بلا تغيير أثناء تعديل الملابس",
+    "es": "Mantén un rostro sin cambios durante una edición de ropa"
+  },
+  "For a keep face unchanged AI edit, or a preserve identity AI image edit, localize the allowed material change:": {
+    "ar": "لتحرير يُبقي الوجه بلا تغيير، أو لتحرير صورة يحافظ على الهوية، احصر تغيير المادة المسموح:",
+    "es": "Para una edición que mantenga el rostro sin cambios, o una edición de imagen que conserve la identidad, localiza el cambio de material permitido:"
+  },
+  "Text and logo placement": {
+    "ar": "وضع النص والشعار",
+    "es": "Colocación de texto y logotipo"
+  },
+  "The recipe collection lists both complex text rendering and multi-image fusion capabilities. For an AI image prompt for text and logos, specify the exact wording, visual style, placement, scale, perspective, and role of each reference image:": {
+    "ar": "تسرد مجموعة الوصفات قدرتي رسم النص المعقد ودمج عدة صور. لأمر صورة للنص والشعارات، حدّد الصياغة الدقيقة والأسلوب البصري والموضع والمقياس والمنظور ودور كل صورة مرجعية:",
+    "es": "La colección de recetas incluye tanto el dibujo de texto complejo como la fusión de varias imágenes. Para una indicación de imagen sobre texto y logotipos, especifica la redacción exacta, el estilo visual, la posición, la escala, la perspectiva y el papel de cada imagen de referencia:"
+  },
+  "Check every character after generation rather than assuming that a detailed typography instruction produced the intended result.": {
+    "ar": "افحص كل حرف بعد التوليد بدل افتراض أن تعليمات طباعة مفصلة أنتجت النتيجة المقصودة.",
+    "es": "Revisa cada carácter después de generar, en lugar de suponer que una instrucción tipográfica detallada produjo el resultado previsto."
+  },
+  "Use the pattern across cloud and local workflows": {
+    "ar": "استخدم النمط في المسارات السحابية والمحلية",
+    "es": "Usa el patrón en flujos en la nube y locales"
+  },
+  "The official": {
+    "ar": "وثائق",
+    "es": "La documentación oficial de"
+  },
+  "Gemini image-generation documentation": {
+    "ar": "Gemini الرسمية لتوليد الصور",
+    "es": "generación de imágenes de Gemini"
+  },
+  "shows a text instruction and a base64 image supplied through the": {
+    "ar": "تعرض تعليماً نصياً وصورة base64 تُمرَّر عبر",
+    "es": "muestra una instrucción de texto y una imagen en base64 enviadas mediante el"
+  },
+  "parameter. It also describes multi-turn conversation as the recommended way to iterate on images and shows": {
+    "ar": "المعامل. وتصف أيضاً الحوار متعدد الأدوار كالطريقة الموصى بها لتكرار الصور، وتعرض",
+    "es": "parámetro. También describe la conversación de varios turnos como la forma recomendada de iterar imágenes y muestra"
+  },
+  "for follow-up edits. Begin with the full contract, then use a narrow correction such as: Keep the current background; correct only the contact shadow.": {
+    "ar": "لتعديلات المتابعة. ابدأ بالعقد الكامل، ثم استخدم تصحيحاً ضيقاً مثل: أبقِ الخلفية الحالية؛ وصحّح ظل التلامس فقط.",
+    "es": "para las ediciones de seguimiento. Empieza con el contrato completo y luego usa una corrección estrecha, como: Conserva el fondo actual; corrige solo la sombra de contacto."
+  },
+  "The prompt library gives values such as": {
+    "ar": "تعطي مكتبة الأوامر قيماً مثل",
+    "es": "La biblioteca de indicaciones da valores como"
+  },
+  ", and": {
+    "ar": "، و",
+    "es": ", y"
+  },
+  "as starting points for compatible open-model pipelines and explicitly says they are not Gemini API parameters. A local API client does not make Nano Banana a local model: the cited January 2026 recipe describes Nano Banana 2 as closed and cloud-hosted. For offline editing, run those open-model starting points in a supported offline alternative rather than passing them to the Gemini API as undocumented fields.": {
+    "ar": "كنقاط بداية لخطوط pipeline متوافقة لنماذج مفتوحة، وتقول صراحة إنها ليست معاملات Gemini API. عميل API محلي لا يجعل Nano Banana نموذجاً محلياً: الوصفة المذكورة من يناير 2026 تصف Nano Banana 2 بأنه مغلق ومستضاف في السحابة. للتحرير دون اتصال، شغّل نقاط البداية تلك في بديل دون اتصال مدعوم بدل تمريرها إلى Gemini API كحقول غير موثّقة.",
+    "es": "como puntos de partida para pipelines de modelos abiertos compatibles y dice explícitamente que no son parámetros de la API de Gemini. Un cliente local de API no convierte a Nano Banana en un modelo local: la receta citada de enero de 2026 describe Nano Banana 2 como cerrado y alojado en la nube. Para editar sin conexión, ejecuta esos puntos de partida en una alternativa sin conexión admitida, en lugar de pasarlos a la API de Gemini como campos no documentados."
+  },
+  "Review one variable at a time": {
+    "ar": "راجع متغيراً واحداً في كل مرة",
+    "es": "Revisa una variable cada vez"
+  },
+  "Identity:": {
+    "ar": "الهوية:",
+    "es": "Identidad:"
+  },
+  "Compare facial geometry, expression, hairstyle, skin tone, and distinguishing marks.": {
+    "ar": "قارن هندسة الوجه والتعبير وتسريحة الشعر ولون البشرة والعلامات المميزة.",
+    "es": "Compara la geometría facial, la expresión, el peinado, el tono de piel y las marcas distintivas."
+  },
+  "Composition:": {
+    "ar": "التكوين:",
+    "es": "Composición:"
+  },
+  "Check pose, crop, camera angle, object boundaries, and unrequested additions.": {
+    "ar": "افحص الوضع والاقتصاص وزاوية الكاميرا وحدود الأجسام والإضافات غير المطلوبة.",
+    "es": "Revisa la pose, el recorte, el ángulo de cámara, los límites de los objetos y las adiciones no pedidas."
+  },
+  "Lighting:": {
+    "ar": "الإضاءة:",
+    "es": "Iluminación:"
+  },
+  "Compare direction, softness, contrast, color, shadows, and reflections.": {
+    "ar": "قارن الاتجاه والنعومة والتباين واللون والظلال والانعكاسات.",
+    "es": "Compara la dirección, la suavidad, el contraste, el color, las sombras y los reflejos."
+  },
+  "Text:": {
+    "ar": "النص:",
+    "es": "Texto:"
+  },
+  "Verify wording, capitalization, font style, placement, and logo proportions character by character.": {
+    "ar": "تحقق من الصياغة وحالة الأحرف وأسلوب الخط والموضع ونسب الشعار حرفاً حرفاً.",
+    "es": "Verifica la redacción, las mayúsculas, el estilo de letra, la posición y las proporciones del logotipo carácter por carácter."
+  },
+  "If one check fails, do not merely repeat preserve identity. Name the violated feature, identify the single permitted correction, and send that as a focused follow-up. Prompt constraints guide the edit, but checking the rendered result remains part of the workflow. For related workflow questions, see the": {
+    "ar": "إذا فشل فحص واحد، فلا تكتفِ بتكرار «حافظ على الهوية». سمِّ الملمح الذي انتُهك، وحدّد التصحيح الوحيد المسموح، وأرسل ذلك كمتابعة مركّزة. قيود الأمر توجّه التحرير، لكن فحص النتيجة المعروضة يبقى جزءاً من المسار. لأسئلة المسار ذات الصلة، انظر",
+    "es": "Si falla una comprobación, no te limites a repetir «conserva la identidad». Nombra el rasgo incumplido, identifica la única corrección permitida y envíala como seguimiento centrado. Las restricciones de la indicación guían la edición, pero revisar el resultado renderizado sigue formando parte del flujo. Para preguntas relacionadas con el flujo, consulta las"
+  },
+  "Nano Banana FAQ": {
+    "ar": "أسئلة Nano Banana",
+    "es": "preguntas frecuentes de Nano Banana"
+  },
+  "https://ai.google.dev/gemini-api/docs/image-generation": {
+    "ar": "https://ai.google.dev/gemini-api/docs/image-generation",
+    "es": "https://ai.google.dev/gemini-api/docs/image-generation"
+  },
+  "https://www.nano-banana.live/prompts/": {
+    "ar": "https://www.nano-banana.live/prompts/",
+    "es": "https://www.nano-banana.live/prompts/"
+  },
+  "https://www.nano-banana.live/blog/top-prompt-recipes.html": {
+    "ar": "https://www.nano-banana.live/blog/top-prompt-recipes.html",
+    "es": "https://www.nano-banana.live/blog/top-prompt-recipes.html"
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}
