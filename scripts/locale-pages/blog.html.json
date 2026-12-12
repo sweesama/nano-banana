@@ -1,0 +1,462 @@
+{
+  "Blog | Nano Banana | Mzu": {
+    "ar": "المدونة | Nano Banana | Mzu",
+    "es": "El blog | Nano Banana | Mzu"
+  },
+  "Blog & Insights": {
+    "ar": "المدونة والتحليلات",
+    "es": "Blog y análisis"
+  },
+  "Deep dives into AI image editing technology, tutorials for Nano Banana, and industry analysis.": {
+    "ar": "شروحات معمّقة لتقنية تحرير الصور بالذكاء الاصطناعي، ودروس عن Nano Banana، وتحليل للمجال.",
+    "es": "Análisis en profundidad de la tecnología de edición de imágenes con IA, tutoriales de Nano Banana y análisis del sector."
+  },
+  "Integration • Jan 20, 2026": {
+    "ar": "تكامل • 20 يناير 2026",
+    "es": "Integración • 20 ene 2026"
+  },
+  "Nano Banana 2 Local Model: API Client Install Guide": {
+    "ar": "النموذج المحلي Nano Banana 2: دليل تثبيت عميل API",
+    "es": "Modelo local de Nano Banana 2: guía para instalar el cliente de la API"
+  },
+  "Nano Banana 2 is a hosted Google model, not downloadable weights. Learn how a local Python client calls the cloud API, and when an open local alternative is the better route.": {
+    "ar": "Nano Banana 2 نموذج مستضاف من Google، وليس أوزاناً قابلة للتنزيل. تعرّف كيف يستدعي عميل Python محلي واجهة API السحابية، ومتى يكون البديل المحلي المفتوح مساراً أنسب.",
+    "es": "Nano Banana 2 es un modelo alojado de Google, no pesos descargables. Aprende cómo un cliente local de Python llama a la API en la nube, y cuándo una alternativa local abierta es la ruta más adecuada."
+  },
+  "Read Guide →": {
+    "ar": "اقرأ الدليل ←",
+    "es": "Leer la guía →"
+  },
+  "Benchmarks • Nov 11, 2026": {
+    "ar": "المقارنات • 11 نوفمبر 2026",
+    "es": "Comparativas • 11 nov 2026"
+  },
+  "AI Image Model Benchmark: Cloud Price per 1000 Images": {
+    "ar": "مقارنة نماذج الصور بالذكاء الاصطناعي: السعر السحابي لكل 1000 صورة",
+    "es": "Comparativa de modelos de imagen con IA: precio en la nube por 1000 imágenes"
+  },
+  "Compare cloud image models with Elo quality, 95% confidence intervals, generation time, and USD price per 1,000 images while keeping hosted APIs separate from local.": {
+    "ar": "قارن نماذج الصور السحابية بجودة Elo ومجالات ثقة 95% وزمن التوليد والسعر بالدولار الأمريكي لكل 1,000 صورة، مع إبقاء API المستضافة منفصلة عن المحلي.",
+    "es": "Compara modelos de imagen en la nube con la calidad Elo, intervalos de confianza del 95%, el tiempo de generación y el precio en USD por 1,000 imágenes, manteniendo las API alojadas separadas de lo local."
+  },
+  "Benchmarks • Nov 9, 2026": {
+    "ar": "المقارنات • 9 نوفمبر 2026",
+    "es": "Comparativas • 9 nov 2026"
+  },
+  "How to Read AI Image Model Benchmark Confidence Intervals": {
+    "ar": "كيف تقرأ مجالات الثقة في مقارنات نماذج الصور بالذكاء الاصطناعي",
+    "es": "Cómo leer los intervalos de confianza en las comparativas de modelos de imagen con IA"
+  },
+  "Learn how to interpret Elo estimates, 95% intervals, rank ranges, and sample evidence on the Artificial Analysis image leaderboard before comparing models.": {
+    "ar": "تعلّم كيف تفسّر تقديرات Elo ومجالات 95% ونطاقات الترتيب ودليل العينات في لوحة صور Artificial Analysis قبل مقارنة النماذج.",
+    "es": "Aprende a interpretar las estimaciones Elo, los intervalos del 95%, los rangos de posición y la evidencia de las muestras en la clasificación de imágenes de Artificial Analysis antes de comparar modelos."
+  },
+  "Benchmarks • Nov 6, 2026": {
+    "ar": "المقارنات • 6 نوفمبر 2026",
+    "es": "Comparativas • 6 nov 2026"
+  },
+  "AI Image Model Benchmark: Elo vs Image Quality Scores": {
+    "ar": "مقارنة نماذج الصور بالذكاء الاصطناعي: Elo مقابل درجات جودة الصورة",
+    "es": "Comparativa de modelos de imagen con IA: Elo frente a las puntuaciones de calidad de imagen"
+  },
+  "Compare an image model Elo score with confidence intervals, pricing, and deployment requirements using reliable benchmark evidence.": {
+    "ar": "قارن درجة Elo لنموذج صور مع مجالات الثقة والتسعير ومتطلبات النشر، باستخدام دليل مقارنة موثوق.",
+    "es": "Compara la puntuación Elo de un modelo de imagen con los intervalos de confianza, el precio y los requisitos de despliegue, usando evidencia fiable de la comparativa."
+  },
+  "Benchmarks • Nov 4, 2026": {
+    "ar": "المقارنات • 4 نوفمبر 2026",
+    "es": "Comparativas • 4 nov 2026"
+  },
+  "How an AI image model benchmark works: Elo and confidence": {
+    "ar": "كيف تعمل مقارنة نماذج الصور بالذكاء الاصطناعي: Elo والثقة",
+    "es": "Cómo funciona una comparativa de modelos de imagen con IA: Elo y la confianza"
+  },
+  "Learn how Artificial Analysis image rankings use blind pairwise votes, Elo scores, 95% intervals, and API data to compare text-to-image models.": {
+    "ar": "تعلّم كيف تستخدم ترتيبات صور Artificial Analysis الأصوات العمياء المزدوجة ودرجات Elo ومجالات 95% وبيانات API لمقارنة نماذج النص إلى صورة.",
+    "es": "Aprende cómo las clasificaciones de imágenes de Artificial Analysis usan votos ciegos por pares, puntuaciones Elo, intervalos del 95% y datos de la API para comparar modelos de texto a imagen."
+  },
+  "Workflows • Nov 2, 2026": {
+    "ar": "مسارات العمل • 2 نوفمبر 2026",
+    "es": "Flujos de trabajo • 2 nov 2026"
+  },
+  "Batch AI Image Editing Workflow: A Practical Python Guide": {
+    "ar": "مسار تحرير الصور بالذكاء الاصطناعي على دفعات: دليل Python عملي",
+    "es": "Flujo de edición de imágenes con IA por lotes: una guía práctica de Python"
+  },
+  "Build a reliable batch AI image editing workflow in Python, compare cloud and local processing, control image outputs, and fix common API failures.": {
+    "ar": "ابنِ مسار عمل موثوقاً لتحرير الصور بالذكاء الاصطناعي على دفعات في Python، وقارن المعالجة السحابية والمحلية، وتحكم في مخرجات الصور، وأصلح أعطال API الشائعة.",
+    "es": "Construye un flujo fiable de edición de imágenes con IA por lotes en Python, compara el procesamiento en la nube y en local, controla las imágenes de salida y corrige fallos habituales de la API."
+  },
+  "Prompting • Oct 28, 2026": {
+    "ar": "صياغة الأوامر • 28 أكتوبر 2026",
+    "es": "Indicaciones • 28 oct 2026"
+  },
+  "AI image editing prompts: Fix misspelled text and logos": {
+    "ar": "أوامر تحرير الصور بالذكاء الاصطناعي: تصحيح النص ذي الأخطاء الإملائية والشعارات",
+    "es": "Indicaciones de edición de imágenes con IA: corregir texto mal escrito y logotipos"
+  },
+  "Practical AI image editing prompts for correcting misspelled text with exact copy, typography constraints, targeted edits, and character-by-character verification.": {
+    "ar": "أوامر عملية لتحرير الصور بالذكاء الاصطناعي لتصحيح النص ذي الأخطاء الإملائية، مع نص مطابق وقيود على الخط وتعديلات موضعية وتحقق حرفاً حرفاً.",
+    "es": "Indicaciones prácticas de edición de imágenes con IA para corregir texto mal escrito, con la copia exacta, restricciones tipográficas, ediciones localizadas y una verificación carácter por carácter."
+  },
+  "Prompting • Oct 26, 2026": {
+    "ar": "صياغة الأوامر • 26 أكتوبر 2026",
+    "es": "Indicaciones • 26 oct 2026"
+  },
+  "AI Image Editing Prompts for Text and Logo Changes": {
+    "ar": "أوامر تحرير الصور بالذكاء الاصطناعي لتغيير النص والشعارات",
+    "es": "Indicaciones de edición de imágenes con IA para cambiar texto y logotipos"
+  },
+  "Practical AI image editing prompts for changing signs, packaging, and logos while preserving product geometry, lighting, and subject identity.": {
+    "ar": "أوامر عملية لتحرير الصور بالذكاء الاصطناعي لتغيير اللافتات والتغليف والشعارات مع الحفاظ على هندسة المنتج والإضاءة وهوية الموضوع.",
+    "es": "Indicaciones prácticas de edición de imágenes con IA para cambiar letreros, envases y logotipos conservando la geometría del producto, la iluminación y la identidad del sujeto."
+  },
+  "Prompting • Oct 23, 2026": {
+    "ar": "صياغة الأوامر • 23 أكتوبر 2026",
+    "es": "Indicaciones • 23 oct 2026"
+  },
+  "AI image editing prompts for background replacement": {
+    "ar": "أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية",
+    "es": "Indicaciones de edición de imágenes con IA para sustituir el fondo"
+  },
+  "AI image editing prompts for background replacement, organized as target, preservation, integration, and constraints, with documented Gemini API steps.": {
+    "ar": "أوامر لتحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية، مرتبة كهدف وحفظ ودمج وقيود، مع خطوات Gemini API الموثّقة.",
+    "es": "Indicaciones de edición de imágenes con IA para sustituir el fondo, organizadas como objetivo, conservación, integración y restricciones, con pasos documentados de la API de Gemini."
+  },
+  "Prompting • Oct 21, 2026": {
+    "ar": "صياغة الأوامر • 21 أكتوبر 2026",
+    "es": "Indicaciones • 21 oct 2026"
+  },
+  "AI image editing prompts: Preserve identity and lighting": {
+    "ar": "أوامر تحرير الصور بالذكاء الاصطناعي: الحفاظ على الهوية والإضاءة",
+    "es": "Indicaciones de edición de imágenes con IA: conservar la identidad y la iluminación"
+  },
+  "Build AI image editing prompts that preserve identity, geometry, composition, and lighting while changing backgrounds, products, outfits, text, or logos.": {
+    "ar": "ابنِ أوامر لتحرير الصور بالذكاء الاصطناعي تحافظ على الهوية والهندسة والتكوين والإضاءة أثناء تغيير الخلفيات أو المنتجات أو الملابس أو النص أو الشعارات.",
+    "es": "Elabora indicaciones de edición de imágenes con IA que conserven la identidad, la geometría, la composición y la iluminación al cambiar fondos, productos, ropa, texto o logotipos."
+  },
+  "Prompting • Oct 19, 2026": {
+    "ar": "صياغة الأوامر • 19 أكتوبر 2026",
+    "es": "Indicaciones • 19 oct 2026"
+  },
+  "AI image editing prompts: a four-clause structure": {
+    "ar": "أوامر تحرير الصور بالذكاء الاصطناعي: بنية من أربعة بنود",
+    "es": "Indicaciones de edición de imágenes con IA: una estructura de cuatro cláusulas"
+  },
+  "A reusable four-clause structure for AI image editing prompts, covering background replacement, identity preservation, product edits, and multi-image inputs.": {
+    "ar": "بنية قابلة لإعادة الاستخدام من أربعة بنود لأوامر تحرير الصور بالذكاء الاصطناعي، تغطي استبدال الخلفية والحفاظ على الهوية وتعديلات المنتج ومدخلات عدة صور.",
+    "es": "Una estructura reutilizable de cuatro cláusulas para indicaciones de edición de imágenes con IA, que cubre la sustitución del fondo, la conservación de la identidad, las ediciones de producto y las entradas de varias imágenes."
+  },
+  "Cloud GPU • Oct 16, 2026": {
+    "ar": "GPU سحابية • 16 أكتوبر 2026",
+    "es": "GPU en la nube • 16 oct 2026"
+  },
+  "How to Stop a cloud GPU for AI image generation and Avoid Charges": {
+    "ar": "كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي وتتجنب الرسوم",
+    "es": "Cómo detener una GPU en la nube para generar imágenes con IA y evitar cargos"
+  },
+  "Learn how to stop a cloud GPU for AI image generation on RunPod, what still bills after stopping, and how to terminate safely to avoid surprise charges.": {
+    "ar": "تعلّم كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي على RunPod، وما الذي يظل يُحتسب بعد الإيقاف، وكيف تنهيها بأمان لتجنب رسوم مفاجئة.",
+    "es": "Aprende a detener una GPU en la nube para generar imágenes con IA en RunPod, qué sigue facturando después de detenerla y cómo terminarla de forma segura para evitar cargos imprevistos."
+  },
+  "Cloud GPU • Oct 14, 2026": {
+    "ar": "GPU سحابية • 14 أكتوبر 2026",
+    "es": "GPU en la nube • 14 oct 2026"
+  },
+  "Cloud GPU for AI Image Generation: Local vs API Cost": {
+    "ar": "GPU سحابية لتوليد الصور بالذكاء الاصطناعي: كلفة المحلي مقابل API",
+    "es": "GPU en la nube para generar imágenes con IA: coste local frente a la API"
+  },
+  "Compare local GPU versus API cost for image editing. Learn how to rent a cloud GPU, understand RunPod vs Vast.ai, and stop cloud GPU charges.": {
+    "ar": "قارن كلفة GPU المحلية بكلفة API لتحرير الصور. تعلّم كيف تستأجر GPU سحابية، وافهم RunPod مقابل Vast.ai، وأوقف رسوم GPU السحابية.",
+    "es": "Compara el coste de una GPU local con el coste de la API para editar imágenes. Aprende a alquilar una GPU en la nube, entiende RunPod frente a Vast.ai y detén los cargos de la GPU en la nube."
+  },
+  "Cloud GPU • Oct 12, 2026": {
+    "ar": "GPU سحابية • 12 أكتوبر 2026",
+    "es": "GPU en la nube • 12 oct 2026"
+  },
+  "Cloud GPU for AI Image Generation: Security Checklist": {
+    "ar": "GPU سحابية لتوليد الصور بالذكاء الاصطناعي: قائمة أمان",
+    "es": "GPU en la nube para generar imágenes con IA: lista de seguridad"
+  },
+  "A practical security checklist for cloud GPU for AI image generation: account controls, model fit, image handling, and pre-flight steps.": {
+    "ar": "قائمة أمان عملية لـ GPU السحابية المستخدمة في توليد الصور بالذكاء الاصطناعي: ضوابط الحساب وملاءمة النموذج والتعامل مع الصور وخطوات ما قبل التشغيل.",
+    "es": "Una lista práctica de seguridad para una GPU en la nube destinada a generar imágenes con IA: controles de la cuenta, adecuación del modelo, manejo de las imágenes y pasos previos al arranque."
+  },
+  "Cloud GPU • Oct 9, 2026": {
+    "ar": "GPU سحابية • 9 أكتوبر 2026",
+    "es": "GPU en la nube • 9 oct 2026"
+  },
+  "Rent a Cloud GPU for AI Image Generation: Setup and Reliability": {
+    "ar": "استئجار GPU سحابية لتوليد الصور بالذكاء الاصطناعي: الإعداد والموثوقية",
+    "es": "Alquilar una GPU en la nube para generar imágenes con IA: configuración y fiabilidad"
+  },
+  "Plan a cloud GPU for AI image generation for one project. A practical RunPod vs Vast.ai walkthrough covering setup, storage billing, and reliability checks.": {
+    "ar": "خطّط لـ GPU سحابية لتوليد الصور بالذكاء الاصطناعي لمشروع واحد. شرح عملي لـ RunPod مقابل Vast.ai يغطي الإعداد وفوترة التخزين وفحوصات الموثوقية.",
+    "es": "Planifica una GPU en la nube para generar imágenes con IA en un solo proyecto. Un recorrido práctico de RunPod frente a Vast.ai que cubre la configuración, la facturación del almacenamiento y las comprobaciones de fiabilidad."
+  },
+  "Cloud GPU • Oct 8, 2026": {
+    "ar": "GPU سحابية • 8 أكتوبر 2026",
+    "es": "GPU en la nube • 8 oct 2026"
+  },
+  "RunPod vs Vast.ai: Choosing a cloud GPU for AI image generation": {
+    "ar": "RunPod مقابل Vast.ai: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي",
+    "es": "RunPod frente a Vast.ai: elegir una GPU en la nube para generar imágenes con IA"
+  },
+  "Compare RunPod and Vast.ai for AI image generation: pricing models, setup, reliability, and how to stop cloud GPU charges when you are done.": {
+    "ar": "قارن RunPod وVast.ai لتوليد الصور بالذكاء الاصطناعي: نماذج التسعير والإعداد والموثوقية، وكيف توقف رسوم GPU السحابية عند الانتهاء.",
+    "es": "Compara RunPod y Vast.ai para generar imágenes con IA: modelos de precio, configuración, fiabilidad y cómo detener los cargos de la GPU en la nube cuando termines."
+  },
+  "Cloud GPU • Sep 28, 2026 • Updated Oct 9, 2026": {
+    "ar": "GPU سحابية • 28 سبتمبر 2026 • حُدّث في 9 أكتوبر 2026",
+    "es": "GPU en la nube • 28 sep 2026 • Actualizado el 9 oct 2026"
+  },
+  "RunPod GPU pricing: choosing a cloud GPU for AI image generation": {
+    "ar": "تسعير GPU على RunPod: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي",
+    "es": "Precio de GPU en RunPod: elegir una GPU en la nube para generar imágenes con IA"
+  },
+  "A practical guide to picking a RunPod GPU for open-weight image models, comparing per-hour pricing, setup steps, and reliability against Vast.ai.": {
+    "ar": "دليل عملي لاختيار GPU على RunPod لنماذج الصور ذات الأوزان المفتوحة، مع مقارنة التسعير بالساعة وخطوات الإعداد والموثوقية مقابل Vast.ai.",
+    "es": "Una guía práctica para elegir una GPU de RunPod para modelos de imagen de pesos abiertos, comparando el precio por hora, los pasos de configuración y la fiabilidad frente a Vast.ai."
+  },
+  "Local Models • Sep 25, 2026": {
+    "ar": "نماذج محلية • 25 سبتمبر 2026",
+    "es": "Modelos locales • 25 sep 2026"
+  },
+  "Open Weights vs Open Source: Choosing a local AI image model": {
+    "ar": "الأوزان المفتوحة مقابل المصدر المفتوح: اختيار نموذج صور محلي بالذكاء الاصطناعي",
+    "es": "Pesos abiertos frente a código abierto: elegir un modelo local de imágenes con IA"
+  },
+  "Open weights and open source are not the same thing. Learn how the OSI definition applies to image models, then compare HunyuanImage and Qwen Image as local options.": {
+    "ar": "الأوزان المفتوحة والمصدر المفتوح ليسا الشيء نفسه. تعلّم كيف ينطبق تعريف OSI على نماذج الصور، ثم قارن HunyuanImage وQwen Image كخيارين محليين.",
+    "es": "Los pesos abiertos y el código abierto no son lo mismo. Aprende cómo se aplica la definición de la OSI a los modelos de imagen y luego compara HunyuanImage y Qwen Image como opciones locales."
+  },
+  "Local Models • Sep 23, 2026": {
+    "ar": "نماذج محلية • 23 سبتمبر 2026",
+    "es": "Modelos locales • 23 sep 2026"
+  },
+  "How to Install a Local AI Image Model with Diffusers": {
+    "ar": "كيف تثبّت نموذج صور محلياً بالذكاء الاصطناعي باستخدام Diffusers",
+    "es": "Cómo instalar un modelo local de imágenes con IA con Diffusers"
+  },
+  "A practical guide to installing a local AI image model with Diffusers, covering open local routes such as HunyuanImage 3.0, Qwen-Image-Edit-2511, HiDream-O1-Image.": {
+    "ar": "دليل عملي لتثبيت نموذج صور محلي بالذكاء الاصطناعي باستخدام Diffusers، ويغطي مسارات محلية مفتوحة مثل HunyuanImage 3.0 وQwen-Image-Edit-2511 وHiDream-O1-Image.",
+    "es": "Una guía práctica para instalar un modelo local de imágenes con IA con Diffusers, que cubre rutas locales abiertas como HunyuanImage 3.0, Qwen-Image-Edit-2511 y HiDream-O1-Image."
+  },
+  "Local Models • Sep 21, 2026 • Updated Oct 20, 2026": {
+    "ar": "نماذج محلية • 21 سبتمبر 2026 • حُدّث في 20 أكتوبر 2026",
+    "es": "Modelos locales • 21 sep 2026 • Actualizado el 20 oct 2026"
+  },
+  "Local AI Image Model Comparison: VRAM, Speed, and License": {
+    "ar": "مقارنة نماذج الصور المحلية بالذكاء الاصطناعي: VRAM والسرعة والترخيص",
+    "es": "Comparación de modelos locales de imágenes con IA: VRAM, velocidad y licencia"
+  },
+  "Compare FLUX.1-dev, HunyuanImage 3.0, and Qwen-Image-Edit-2511 using published VRAM guidance, documented speed notes, and license terms. Missing numbers are omitted.": {
+    "ar": "قارن FLUX.1-dev وHunyuanImage 3.0 وQwen-Image-Edit-2511 باستخدام إرشادات VRAM المنشورة وملاحظات السرعة الموثّقة وشروط الترخيص. الأرقام الناقصة تُحذف.",
+    "es": "Compara FLUX.1-dev, HunyuanImage 3.0 y Qwen-Image-Edit-2511 usando la orientación de VRAM publicada, las notas de velocidad documentadas y las condiciones de la licencia. Los números que faltan se omiten."
+  },
+  "Local Models • Sep 16, 2026": {
+    "ar": "نماذج محلية • 16 سبتمبر 2026",
+    "es": "Modelos locales • 16 sep 2026"
+  },
+  "How Much VRAM Does a local AI image model Need? HunyuanImage, Qwen": {
+    "ar": "كم تحتاج VRAM لنموذج صور محلي بالذكاء الاصطناعي؟ HunyuanImage وQwen",
+    "es": "¿Cuánta VRAM necesita un modelo local de imágenes con IA? HunyuanImage, Qwen"
+  },
+  "A practical VRAM guide for local AI image models: what HunyuanImage 3.0, Qwen-Image-Edit-2511, and FLUX-class open weights actually demand, why the numbers vary.": {
+    "ar": "دليل VRAM عملي لنماذج الصور المحلية بالذكاء الاصطناعي: ماذا تطلب فعلاً الأوزان المفتوحة HunyuanImage 3.0 وQwen-Image-Edit-2511 وفئة FLUX، ولماذا تختلف الأرقام.",
+    "es": "Una guía práctica de VRAM para modelos locales de imágenes con IA: qué exigen de verdad los pesos abiertos de HunyuanImage 3.0, Qwen-Image-Edit-2511 y la clase FLUX, y por qué varían las cifras."
+  },
+  "Local Models • Sep 14, 2026 • Updated Oct 9, 2026": {
+    "ar": "نماذج محلية • 14 سبتمبر 2026 • حُدّث في 9 أكتوبر 2026",
+    "es": "Modelos locales • 14 sep 2026 • Actualizado el 9 oct 2026"
+  },
+  "HunyuanImage vs Qwen Image: choosing a local AI image model": {
+    "ar": "HunyuanImage مقابل Qwen Image: اختيار نموذج صور محلي بالذكاء الاصطناعي",
+    "es": "HunyuanImage frente a Qwen Image: elegir un modelo local de imágenes con IA"
+  },
+  "Compare HunyuanImage 3.0 and Qwen-Image-Edit-2511 for local editing. Learn VRAM needs, installation steps, and which open-weights model fits your GPU.": {
+    "ar": "قارن HunyuanImage 3.0 وQwen-Image-Edit-2511 للتحرير المحلي. تعرّف إلى احتياجات VRAM وخطوات التثبيت وأي نموذج ذي أوزان مفتوحة يناسب GPU لديك.",
+    "es": "Compara HunyuanImage 3.0 y Qwen-Image-Edit-2511 para la edición local. Conoce las necesidades de VRAM, los pasos de instalación y qué modelo de pesos abiertos encaja con tu GPU."
+  },
+  "API Guide • Sep 9, 2026": {
+    "ar": "دليل API • 9 سبتمبر 2026",
+    "es": "Guía de la API • 9 sep 2026"
+  },
+  "Gemini image API Privacy and Cloud Processing Explained": {
+    "ar": "شرح خصوصية API صور Gemini والمعالجة السحابية",
+    "es": "Privacidad y procesamiento en la nube de la API de imágenes de Gemini"
+  },
+  "Understand how Google handles your data when using the Gemini image API, including differences between Paid Services and Unpaid Services under the Gemini API terms.": {
+    "ar": "افهم كيف تتعامل Google مع بياناتك عند استخدام API صور Gemini، بما في ذلك الفروق بين الخدمات المدفوعة والخدمات غير المدفوعة بموجب شروط Gemini API.",
+    "es": "Entiende cómo trata Google tus datos al usar la API de imágenes de Gemini, incluidas las diferencias entre los Servicios de pago y los Servicios no pagados según las condiciones de la API de Gemini."
+  },
+  "Troubleshooting • Sep 7, 2026": {
+    "ar": "استكشاف الأخطاء • 7 سبتمبر 2026",
+    "es": "Resolución de problemas • 7 sep 2026"
+  },
+  "AI image editing workflow: fixing Gemini image API 403 and 429 errors": {
+    "ar": "مسار تحرير الصور بالذكاء الاصطناعي: إصلاح أخطاء 403 و429 في API صور Gemini",
+    "es": "Flujo de edición de imágenes con IA: corregir los errores 403 y 429 de la API de imágenes de Gemini"
+  },
+  "Resolve Gemini image API 403 authentication errors and 429 RESOURCE_EXHAUSTED responses in your AI image editing workflow.": {
+    "ar": "عالج أخطاء مصادقة 403 في API صور Gemini واستجابات 429 RESOURCE_EXHAUSTED ضمن مسار تحرير الصور بالذكاء الاصطناعي.",
+    "es": "Resuelve los errores de autenticación 403 de la API de imágenes de Gemini y las respuestas 429 RESOURCE_EXHAUSTED en tu flujo de edición de imágenes con IA."
+  },
+  "API Tutorial • Sep 4, 2026 • Updated Oct 20, 2026": {
+    "ar": "شرح API • 4 سبتمبر 2026 • حُدّث في 20 أكتوبر 2026",
+    "es": "Tutorial de la API • 4 sep 2026 • Actualizado el 20 oct 2026"
+  },
+  "Gemini image API: Aspect Ratio and 4K Resolution": {
+    "ar": "API صور Gemini: نسبة الأبعاد ودقة 4K",
+    "es": "API de imágenes de Gemini: relación de aspecto y resolución 4K"
+  },
+  "How Gemini image_size tokens map to pixels. Nano Banana 2.1 documents 1K, 2K, and 4K, and 4K is not one fixed pixel size.": {
+    "ar": "كيف تقابل رموز image_size في Gemini عدداً من البكسلات. يوثّق Nano Banana 2.1 درجات 1K و2K و4K، و4K ليس مقاساً واحداً ثابتاً بالبكسل.",
+    "es": "Cómo se corresponden los tokens image_size de Gemini con los píxeles. Nano Banana 2.1 documenta 1K, 2K y 4K, y 4K no es un único tamaño fijo en píxeles."
+  },
+  "API Tutorial • Sep 2, 2026": {
+    "ar": "شرح API • 2 سبتمبر 2026",
+    "es": "Tutorial de la API • 2 sep 2026"
+  },
+  "Gemini image API: Setting Environment Variables on Windows": {
+    "ar": "API صور Gemini: ضبط متغيرات البيئة على Windows",
+    "es": "API de imágenes de Gemini: configurar variables de entorno en Windows"
+  },
+  "Learn how to set Gemini image API environment variables on Windows, from session-only exports to persistent user-level setup with setx and PowerShell.": {
+    "ar": "تعلّم كيف تضبط متغيرات بيئة API صور Gemini على Windows، من التصدير الخاص بالجلسة فقط إلى الإعداد الدائم على مستوى المستخدم باستخدام setx وPowerShell.",
+    "es": "Aprende a configurar las variables de entorno de la API de imágenes de Gemini en Windows, desde exportaciones solo de la sesión hasta una configuración persistente a nivel de usuario con setx y PowerShell."
+  },
+  "API Tutorial • Aug 31, 2026": {
+    "ar": "شرح API • 31 أغسطس 2026",
+    "es": "Tutorial de la API • 31 ago 2026"
+  },
+  "Gemini image API: Input Image Workflow for Image Editing": {
+    "ar": "API صور Gemini: مسار صورة المدخل لتحرير الصور",
+    "es": "API de imágenes de Gemini: flujo de imagen de entrada para editar imágenes"
+  },
+  "A practical Python guide to the Gemini image API input image workflow, covering base64 uploads, multi-turn editing, aspect ratios, image sizes, and output handling.": {
+    "ar": "دليل Python عملي لمسار صورة المدخل في API صور Gemini، ويغطي رفع base64 والتحرير عبر عدة جولات ونسب الأبعاد ومقاسات الصور والتعامل مع المخرج.",
+    "es": "Una guía práctica de Python para el flujo de imagen de entrada de la API de imágenes de Gemini, que cubre cargas en base64, la edición en varios turnos, las relaciones de aspecto, los tamaños de imagen y el manejo de la salida."
+  },
+  "Benchmarks • Aug 21, 2026": {
+    "ar": "المقارنات • 21 أغسطس 2026",
+    "es": "Comparativas • 21 ago 2026"
+  },
+  "AI image model benchmark Elo explained": {
+    "ar": "شرح Elo في مقارنة نماذج الصور بالذكاء الاصطناعي",
+    "es": "El Elo en las comparativas de modelos de imagen con IA, explicado"
+  },
+  "Learn how Elo scores work on the Artificial Analysis image leaderboard, what confidence intervals mean, and how to use Nano Banana benchmarks to compare models.": {
+    "ar": "تعلّم كيف تعمل درجات Elo في لوحة صور Artificial Analysis، وماذا تعني مجالات الثقة، وكيف تستخدم مقارنات Nano Banana لمقارنة النماذج.",
+    "es": "Aprende cómo funcionan las puntuaciones Elo en la clasificación de imágenes de Artificial Analysis, qué significan los intervalos de confianza y cómo usar las comparativas de Nano Banana para comparar modelos."
+  },
+  "Comparisons • Updated Aug 18, 2026": {
+    "ar": "مقارنات • حُدّث في 18 أغسطس 2026",
+    "es": "Comparaciones • Actualizado el 18 ago 2026"
+  },
+  "Cloud API Versus Local AI Image Models": {
+    "ar": "API السحابية مقابل نماذج الصور المحلية بالذكاء الاصطناعي",
+    "es": "API en la nube frente a los modelos locales de imágenes con IA"
+  },
+  "Choose the right deployment boundary using privacy, hardware, cost, and maintenance—not a misleading “local client” label.": {
+    "ar": "اختر حد النشر المناسب باستخدام الخصوصية والعتاد والكلفة والصيانة، لا باستخدام تسمية «عميل محلي» المضللة.",
+    "es": "Elige el límite de despliegue adecuado según la privacidad, el hardware, el coste y el mantenimiento, no según una etiqueta engañosa de «cliente local»."
+  },
+  "Local Models • Updated Aug 13, 2026": {
+    "ar": "نماذج محلية • حُدّث في 13 أغسطس 2026",
+    "es": "Modelos locales • Actualizado el 13 ago 2026"
+  },
+  "Run Qwen-Image-Edit-2511 Locally with Diffusers": {
+    "ar": "تشغيل Qwen-Image-Edit-2511 محلياً باستخدام Diffusers",
+    "es": "Ejecutar Qwen-Image-Edit-2511 en local con Diffusers"
+  },
+  "Use the official 20B BF16 model, Apache-2.0 license, and Diffusers pipeline without inventing a universal VRAM minimum.": {
+    "ar": "استخدم نموذج 20B BF16 الرسمي وترخيص Apache-2.0 ومسار Diffusers من دون اختراع حد أدنى عام لذاكرة VRAM.",
+    "es": "Usa el modelo oficial 20B BF16, la licencia Apache-2.0 y la canalización de Diffusers sin inventar un mínimo universal de VRAM."
+  },
+  "HunyuanImage 3.0 Hardware Requirements": {
+    "ar": "متطلبات عتاد HunyuanImage 3.0",
+    "es": "Requisitos de hardware de HunyuanImage 3.0"
+  },
+  "Tencent's official VRAM table, environment requirements, and a realistic multi-GPU deployment checklist.": {
+    "ar": "جدول VRAM الرسمي من Tencent، ومتطلبات البيئة، وقائمة تحقق واقعية للنشر على عدة GPU.",
+    "es": "La tabla oficial de VRAM de Tencent, los requisitos del entorno y una lista realista para el despliegue en varias GPU."
+  },
+  "API Tutorial • Updated Aug 13, 2026": {
+    "ar": "شرح API • حُدّث في 13 أغسطس 2026",
+    "es": "Tutorial de la API • Actualizado el 13 ago 2026"
+  },
+  "Edit Images with Nano Banana 2 in Python": {
+    "ar": "تحرير الصور باستخدام Nano Banana 2 في Python",
+    "es": "Editar imágenes con Nano Banana 2 en Python"
+  },
+  "A working Gemini 3.1 Flash Image example that clearly explains which code is local and which inference is cloud-hosted.": {
+    "ar": "مثال يعمل لـ Gemini 3.1 Flash Image يوضح بوضوح أي كود محلي وأي استدلال مستضاف في السحابة.",
+    "es": "Un ejemplo funcional de Gemini 3.1 Flash Image que explica con claridad qué código es local y qué inferencia está alojada en la nube."
+  },
+  "Cloud & Budget • Updated Aug 13, 2026": {
+    "ar": "السحابة والميزانية • حُدّث في 13 أغسطس 2026",
+    "es": "Nube y presupuesto • Actualizado el 13 ago 2026"
+  },
+  "Run AI Image Models Without Owning a GPU": {
+    "ar": "تشغيل نماذج الصور بالذكاء الاصطناعي من دون امتلاك GPU",
+    "es": "Ejecutar modelos de imágenes con IA sin tener una GPU"
+  },
+  "Compare hosted APIs, correctly sized rentals, and smaller local models without relying on stale prices.": {
+    "ar": "قارن API المستضافة والاستئجار بالمقاس المناسب والنماذج المحلية الأصغر من دون الاعتماد على أسعار قديمة.",
+    "es": "Compara las API alojadas, los alquileres del tamaño adecuado y los modelos locales más pequeños sin apoyarte en precios desactualizados."
+  },
+  "Hardware • Jan 18": {
+    "ar": "العتاد • 18 يناير",
+    "es": "Hardware • 18 ene"
+  },
+  "Can My PC Run It? Hardware Truths": {
+    "ar": "هل يستطيع حاسوبي تشغيله؟ حقائق العتاد",
+    "es": "¿Mi PC puede ejecutarlo? Verdades del hardware"
+  },
+  "Why a cloud API needs no local GPU, while open-weight hardware ranges from consumer cards to multi-GPU servers.": {
+    "ar": "لماذا لا تحتاج API السحابية إلى GPU محلية، بينما يتراوح عتاد الأوزان المفتوحة من بطاقات المستهلك إلى خوادم بعدة GPU.",
+    "es": "Por qué una API en la nube no necesita una GPU local, mientras que el hardware de pesos abiertos va desde tarjetas de consumo hasta servidores con varias GPU."
+  },
+  "Support • Jan 12": {
+    "ar": "الدعم • 12 يناير",
+    "es": "Soporte • 12 ene"
+  },
+  "Troubleshooting Your Install": {
+    "ar": "استكشاف أخطاء التثبيت",
+    "es": "Resolución de problemas de la instalación"
+  },
+  "Fixing 403 Errors, ModuleNotFound, and Proxy issues when setting up the client SDK.": {
+    "ar": "إصلاح أخطاء 403 وModuleNotFound ومشكلات الوكيل عند إعداد SDK العميل.",
+    "es": "Corregir errores 403, ModuleNotFound y problemas de proxy al configurar el SDK del cliente."
+  },
+  "Recipes • Jan 08": {
+    "ar": "وصفات • 08 يناير",
+    "es": "Recetas • 08 ene"
+  },
+  "Top 5 Nano Banana Recipes": {
+    "ar": "أفضل 5 وصفات لـ Nano Banana",
+    "es": "Las 5 mejores recetas de Nano Banana"
+  },
+  "Forget standard prompting. Learn \"Instruction Mode\" to fix hands, swap backgrounds, and more.": {
+    "ar": "تجاوز الصياغة المعتادة. تعلّم «وضع التعليمات» لإصلاح الأيدي وتبديل الخلفيات وغير ذلك.",
+    "es": "Deja a un lado la formulación habitual. Aprende el «modo de instrucciones» para corregir manos, cambiar fondos y más."
+  },
+  "Nano Banana — English‑first, static‑first.": {
+    "ar": "Nano Banana — الإنجليزية أولاً، والصفحات الثابتة أولاً.",
+    "es": "Nano Banana — primero en inglés, primero estático."
+  },
+  "nano-banana.live": {
+    "ar": "nano-banana.live",
+    "es": "nano-banana.live"
+  },
+  "Latest news, tutorials, and insights about AI image editing, Nano Banana updates, and industry developments.": {
+    "ar": "آخر الأخبار والدروس والتحليلات عن تحرير الصور بالذكاء الاصطناعي وتحديثات Nano Banana وتطورات المجال.",
+    "es": "Las últimas noticias, tutoriales y análisis sobre la edición de imágenes con IA, las actualizaciones de Nano Banana y la evolución del sector."
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

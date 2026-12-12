@@ -1,0 +1,218 @@
+{
+  "Privacy Policy | Nano Banana | Mzu": {
+    "ar": "سياسة الخصوصية | Nano Banana | Mzu",
+    "es": "Política de privacidad | Nano Banana | Mzu"
+  },
+  "Last updated: January 2025": {
+    "ar": "آخر تحديث: يناير 2025",
+    "es": "Última actualización: enero de 2025"
+  },
+  "This privacy policy describes how Nano Banana (\"we\", \"our\", or \"us\") collects, uses, and protects your information when you visit our website.": {
+    "ar": "تصف سياسة الخصوصية هذه كيف يجمع Nano Banana («نحن» أو «خاصتنا» أو «نا») معلوماتك ويستخدمها ويحميها عند زيارة موقعنا.",
+    "es": "Esta política de privacidad describe cómo Nano Banana («nosotros», «nuestro» o «nos») recopila, usa y protege tu información cuando visitas nuestro sitio web."
+  },
+  "Information We Collect": {
+    "ar": "المعلومات التي نجمعها",
+    "es": "Información que recopilamos"
+  },
+  "Analytics Data": {
+    "ar": "بيانات التحليلات",
+    "es": "Datos de analítica"
+  },
+  "We use Google Analytics to understand how visitors use our site. This includes:": {
+    "ar": "نستخدم Google Analytics لفهم كيف يستخدم الزوار موقعنا. ويشمل ذلك:",
+    "es": "Usamos Google Analytics para entender cómo usan los visitantes nuestro sitio. Esto incluye:"
+  },
+  "Page views and session duration": {
+    "ar": "مشاهدات الصفحات ومدة الجلسة",
+    "es": "Páginas vistas y duración de la sesión"
+  },
+  "Browser type and operating system": {
+    "ar": "نوع المتصفح ونظام التشغيل",
+    "es": "Tipo de navegador y sistema operativo"
+  },
+  "Geographic location (country/city level)": {
+    "ar": "الموقع الجغرافي (على مستوى البلد/المدينة)",
+    "es": "Ubicación geográfica (a nivel de país o ciudad)"
+  },
+  "Referral sources": {
+    "ar": "مصادر الإحالة",
+    "es": "Fuentes de referencia"
+  },
+  "Technical Data": {
+    "ar": "البيانات التقنية",
+    "es": "Datos técnicos"
+  },
+  "Our web server automatically collects:": {
+    "ar": "يجمع خادم الويب لدينا تلقائياً:",
+    "es": "Nuestro servidor web recopila automáticamente:"
+  },
+  "IP addresses": {
+    "ar": "عناوين IP",
+    "es": "Direcciones IP"
+  },
+  "Browser user agents": {
+    "ar": "سلاسل وكيل المستخدم في المتصفح",
+    "es": "Agentes de usuario del navegador"
+  },
+  "Access timestamps": {
+    "ar": "طوابع وقت الوصول",
+    "es": "Marcas de tiempo del acceso"
+  },
+  "Requested URLs": {
+    "ar": "عناوين URL المطلوبة",
+    "es": "URL solicitadas"
+  },
+  "How We Use Information": {
+    "ar": "كيف نستخدم المعلومات",
+    "es": "Cómo usamos la información"
+  },
+  "We use collected information to:": {
+    "ar": "نستخدم المعلومات المجموعة من أجل:",
+    "es": "Usamos la información recopilada para:"
+  },
+  "Improve website performance and user experience": {
+    "ar": "تحسين أداء الموقع وتجربة الاستخدام",
+    "es": "Mejorar el rendimiento del sitio y la experiencia de uso"
+  },
+  "Understand content preferences and usage patterns": {
+    "ar": "فهم تفضيلات المحتوى وأنماط الاستخدام",
+    "es": "Entender las preferencias de contenido y los patrones de uso"
+  },
+  "Monitor for security issues and abuse": {
+    "ar": "مراقبة مشكلات الأمان وإساءة الاستخدام",
+    "es": "Vigilar problemas de seguridad y abusos"
+  },
+  "Generate aggregate statistics for internal analysis": {
+    "ar": "إنتاج إحصاءات مجمّعة للتحليل الداخلي",
+    "es": "Generar estadísticas agregadas para el análisis interno"
+  },
+  "Information Sharing": {
+    "ar": "مشاركة المعلومات",
+    "es": "Intercambio de información"
+  },
+  "We do not sell, trade, or rent your personal information to third parties. We may share aggregated, non-personally identifiable information for research or marketing purposes.": {
+    "ar": "نحن لا نبيع معلوماتك الشخصية ولا نتاجر بها ولا نؤجرها لأطراف أخرى. قد نشارك معلومات مجمّعة لا تحدد هوية شخص لأغراض البحث أو التسويق.",
+    "es": "No vendemos, intercambiamos ni alquilamos tu información personal a terceros. Podemos compartir información agregada que no identifica a una persona, con fines de investigación o de marketing."
+  },
+  "Third-Party Services": {
+    "ar": "خدمات أطراف أخرى",
+    "es": "Servicios de terceros"
+  },
+  "Our website uses:": {
+    "ar": "يستخدم موقعنا:",
+    "es": "Nuestro sitio web usa:"
+  },
+  "Google Analytics": {
+    "ar": "Google Analytics",
+    "es": "Google Analytics"
+  },
+  "- Web analytics (subject to Google's privacy policy)": {
+    "ar": "- تحليلات الويب (تخضع لسياسة خصوصية Google)",
+    "es": "- analítica web (sujeta a la política de privacidad de Google)"
+  },
+  "Vercel": {
+    "ar": "Vercel",
+    "es": "Vercel"
+  },
+  "- Website hosting (subject to Vercel's privacy policy)": {
+    "ar": "- استضافة الموقع (تخضع لسياسة خصوصية Vercel)",
+    "es": "- alojamiento del sitio web (sujeto a la política de privacidad de Vercel)"
+  },
+  "Cookies and Tracking": {
+    "ar": "ملفات تعريف الارتباط والتتبع",
+    "es": "Cookies y seguimiento"
+  },
+  "We use cookies and similar technologies for:": {
+    "ar": "نستخدم ملفات تعريف الارتباط وتقنيات مشابهة من أجل:",
+    "es": "Usamos cookies y tecnologías similares para:"
+  },
+  "Analytics and performance measurement": {
+    "ar": "التحليلات وقياس الأداء",
+    "es": "Analítica y medición del rendimiento"
+  },
+  "Remembering your preferences": {
+    "ar": "تذكّر تفضيلاتك",
+    "es": "Recordar tus preferencias"
+  },
+  "Security and fraud prevention": {
+    "ar": "الأمان ومنع الاحتيال",
+    "es": "Seguridad y prevención del fraude"
+  },
+  "You can control cookies through your browser settings. Disabling cookies may affect site functionality.": {
+    "ar": "يمكنك التحكم في ملفات تعريف الارتباط من إعدادات المتصفح. قد يؤثر إيقافها في عمل الموقع.",
+    "es": "Puedes controlar las cookies desde los ajustes del navegador. Desactivarlas puede afectar al funcionamiento del sitio."
+  },
+  "Data Security": {
+    "ar": "أمن البيانات",
+    "es": "Seguridad de los datos"
+  },
+  "We implement appropriate security measures to protect your information against unauthorized access, alteration, disclosure, or destruction. However, no internet transmission is 100% secure.": {
+    "ar": "نطبّق تدابير أمنية مناسبة لحماية معلوماتك من الوصول غير المصرح به أو التغيير أو الإفصاح أو الإتلاف. ومع ذلك، لا يوجد نقل عبر الإنترنت آمناً بنسبة 100%.",
+    "es": "Aplicamos medidas de seguridad adecuadas para proteger tu información frente al acceso, la alteración, la divulgación o la destrucción no autorizados. Aun así, ninguna transmisión por internet es segura al 100%."
+  },
+  "Your Rights": {
+    "ar": "حقوقك",
+    "es": "Tus derechos"
+  },
+  "You have the right to:": {
+    "ar": "يحق لك:",
+    "es": "Tienes derecho a:"
+  },
+  "Access information we hold about you": {
+    "ar": "الوصول إلى المعلومات التي نحتفظ بها عنك",
+    "es": "Acceder a la información que conservamos sobre ti"
+  },
+  "Request correction of inaccurate data": {
+    "ar": "طلب تصحيح البيانات غير الدقيقة",
+    "es": "Pedir la corrección de los datos inexactos"
+  },
+  "Request deletion of your data": {
+    "ar": "طلب حذف بياناتك",
+    "es": "Pedir la eliminación de tus datos"
+  },
+  "Opt-out of analytics tracking": {
+    "ar": "رفض تتبع التحليلات",
+    "es": "Rechazar el seguimiento de analítica"
+  },
+  "Children's Privacy": {
+    "ar": "خصوصية الأطفال",
+    "es": "Privacidad de los menores"
+  },
+  "Our website is not intended for children under 13. We do not knowingly collect personal information from children under 13.": {
+    "ar": "موقعنا غير موجه إلى الأطفال دون 13 عاماً. نحن لا نجمع عن علم معلومات شخصية من أطفال دون 13 عاماً.",
+    "es": "Nuestro sitio web no está dirigido a menores de 13 años. No recopilamos a sabiendas información personal de menores de 13 años."
+  },
+  "Changes to This Policy": {
+    "ar": "التغييرات على هذه السياسة",
+    "es": "Cambios en esta política"
+  },
+  "We may update this privacy policy periodically. Changes will be posted on this page with an updated \"Last updated\" date.": {
+    "ar": "قد نحدّث سياسة الخصوصية هذه من وقت إلى آخر. تُنشر التغييرات في هذه الصفحة مع تاريخ «آخر تحديث» جديد.",
+    "es": "Podemos actualizar esta política de privacidad de vez en cuando. Los cambios se publicarán en esta página con una nueva fecha de «Última actualización»."
+  },
+  "Contact Us": {
+    "ar": "اتصل بنا",
+    "es": "Contáctanos"
+  },
+  "If you have questions about this privacy policy, please contact us through our website or the information provided in our About page.": {
+    "ar": "إذا كانت لديك أسئلة عن سياسة الخصوصية هذه، فيُرجى الاتصال بنا عبر موقعنا أو عبر المعلومات الواردة في صفحة عن الموقع.",
+    "es": "Si tienes preguntas sobre esta política de privacidad, contáctanos a través de nuestro sitio web o de la información que figura en nuestra página Acerca de."
+  },
+  "Nano Banana — English‑first, static‑first.": {
+    "ar": "Nano Banana — الإنجليزية أولاً، والصفحات الثابتة أولاً.",
+    "es": "Nano Banana — primero en inglés, primero estático."
+  },
+  "nano-banana.live": {
+    "ar": "nano-banana.live",
+    "es": "nano-banana.live"
+  },
+  "Privacy policy for Nano Banana website: how we collect, use, and protect your information.": {
+    "ar": "سياسة خصوصية موقع Nano Banana: كيف نجمع معلوماتك ونستخدمها ونحميها.",
+    "es": "Política de privacidad del sitio de Nano Banana: cómo recopilamos, usamos y protegemos tu información."
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

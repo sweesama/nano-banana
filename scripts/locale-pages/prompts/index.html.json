@@ -1,0 +1,186 @@
+{
+  "Prompt Recipes | Nano Banana": {
+    "ar": "وصفات الأوامر | Nano Banana",
+    "es": "Recetas de indicaciones | Nano Banana"
+  },
+  "Nano Banana Prompt Recipes": {
+    "ar": "وصفات أوامر Nano Banana",
+    "es": "Recetas de indicaciones de Nano Banana"
+  },
+  "Intro": {
+    "ar": "مقدمة",
+    "es": "Introducción"
+  },
+  "Recipes": {
+    "ar": "وصفات",
+    "es": "Recetas"
+  },
+  "More": {
+    "ar": "المزيد",
+    "es": "Más"
+  },
+  "Keywords": {
+    "ar": "كلمات مفتاحية",
+    "es": "Palabras clave"
+  },
+  "Free AI image editing prompts.": {
+    "ar": "أوامر مجانية لتحرير الصور بالذكاء الاصطناعي.",
+    "es": "Indicaciones gratuitas para editar imágenes con IA."
+  },
+  "Compatible with our": {
+    "ar": "تتوافق مع",
+    "es": "Compatibles con nuestros"
+  },
+  "Quickstart workflows": {
+    "ar": "مسارات البداية السريعة",
+    "es": "flujos de inicio rápido"
+  },
+  ". Copy, tweak, and use with either the cloud client or supported offline alternatives.": {
+    "ar": ". انسخها وعدّلها واستخدمها إما مع عميل السحابة أو مع البدائل المدعومة دون اتصال.",
+    "es": ". Cópialas, ajústalas y úsalas con el cliente en la nube o con las alternativas sin conexión admitidas."
+  },
+  "The seed, steps, guidance, and strength examples below are starting points for compatible open-model pipelines. They are not Gemini API parameters.": {
+    "ar": "أمثلة البذرة والخطوات والتوجيه والقوة أدناه نقاط بداية لمسارات النماذج المفتوحة المتوافقة. وهي ليست معاملات Gemini API.",
+    "es": "Los ejemplos de semilla, pasos, orientación y fuerza que aparecen abajo son puntos de partida para canalizaciones de modelos abiertos compatibles. No son parámetros de la API de Gemini."
+  },
+  "Background replacement": {
+    "ar": "استبدال الخلفية",
+    "es": "Sustitución del fondo"
+  },
+  "Open-model starting point:": {
+    "ar": "نقطة بداية للنموذج المفتوح:",
+    "es": "Punto de partida del modelo abierto:"
+  },
+  "Copy prompt": {
+    "ar": "انسخ الأمر",
+    "es": "Copiar indicación"
+  },
+  "Copy params": {
+    "ar": "انسخ المعاملات",
+    "es": "Copiar parámetros"
+  },
+  "Character tweak": {
+    "ar": "تعديل الشخصية",
+    "es": "Ajuste del personaje"
+  },
+  "Local accessory": {
+    "ar": "إضافة موضعية",
+    "es": "Accesorio localizado"
+  },
+  "More recipes": {
+    "ar": "مزيد من الوصفات",
+    "es": "Más recetas"
+  },
+  "Identity consistency": {
+    "ar": "اتساق الهوية",
+    "es": "Consistencia de la identidad"
+  },
+  "Mask‑guided hands": {
+    "ar": "أيدٍ موجهة بالقناع",
+    "es": "Manos guiadas por máscara"
+  },
+  "Scene preservation": {
+    "ar": "الحفاظ على المشهد",
+    "es": "Conservación de la escena"
+  },
+  "Subtle style": {
+    "ar": "أسلوب خفيف",
+    "es": "Estilo sutil"
+  },
+  "Product shadows": {
+    "ar": "ظلال المنتج",
+    "es": "Sombras del producto"
+  },
+  "Advanced Prompts": {
+    "ar": "أوامر متقدمة",
+    "es": "Indicaciones avanzadas"
+  },
+  "These prompts target documented model capabilities.": {
+    "ar": "تستهدف هذه الأوامر قدرات النموذج الموثّقة.",
+    "es": "Estas indicaciones apuntan a capacidades documentadas del modelo."
+  },
+  "HunyuanImage 3.0 Instruct": {
+    "ar": "HunyuanImage 3.0 Instruct",
+    "es": "HunyuanImage 3.0 Instruct"
+  },
+  "supports multi-image fusion and reasoning-assisted editing;": {
+    "ar": "يدعم دمج عدة صور والتحرير بمساعدة الاستدلال؛",
+    "es": "admite la fusión de varias imágenes y la edición asistida por razonamiento;"
+  },
+  "Qwen-Image-Edit-2511": {
+    "ar": "Qwen-Image-Edit-2511",
+    "es": "Qwen-Image-Edit-2511"
+  },
+  "focuses on consistent image editing.": {
+    "ar": "يركّز على تحرير الصور باتساق.",
+    "es": "se centra en la edición coherente de imágenes."
+  },
+  "🔄 Multi-Image Fusion": {
+    "ar": "🔄 دمج عدة صور",
+    "es": "🔄 Fusión de varias imágenes"
+  },
+  "HUNYUANIMAGE 3.0 INSTRUCT": {
+    "ar": "HUNYUANIMAGE 3.0 INSTRUCT",
+    "es": "HUNYUANIMAGE 3.0 INSTRUCT"
+  },
+  "Uses 2 input images · CoT reasoning enabled": {
+    "ar": "يستخدم 2 صور مدخلة · استدلال CoT مفعّل",
+    "es": "Usa 2 imágenes de entrada · razonamiento CoT activado"
+  },
+  "🧠 Reasoning-Based Editing": {
+    "ar": "🧠 تحرير قائم على الاستدلال",
+    "es": "🧠 Edición basada en el razonamiento"
+  },
+  "Model analyzes first, then executes · No mask needed": {
+    "ar": "يحلّل النموذج أولاً ثم ينفّذ · لا حاجة إلى قناع",
+    "es": "El modelo analiza primero y luego ejecuta · No hace falta máscara"
+  },
+  "🔤 Complex Text Rendering": {
+    "ar": "🔤 عرض نص معقد",
+    "es": "🔤 Renderizado de texto complejo"
+  },
+  "QWEN-IMAGE-EDIT-2511": {
+    "ar": "QWEN-IMAGE-EDIT-2511",
+    "es": "QWEN-IMAGE-EDIT-2511"
+  },
+  "Strong text generation capability · Precise typography": {
+    "ar": "قدرة قوية على توليد النص · طباعة دقيقة",
+    "es": "Gran capacidad de generar texto · Tipografía precisa"
+  },
+  "📐 Knowledge-Heavy Layout": {
+    "ar": "📐 تخطيط كثيف المعرفة",
+    "es": "📐 Composición densa en información"
+  },
+  "QWEN-IMAGE-EDIT-2511 / GLM-IMAGE": {
+    "ar": "QWEN-IMAGE-EDIT-2511 / GLM-IMAGE",
+    "es": "QWEN-IMAGE-EDIT-2511 / GLM-IMAGE"
+  },
+  "Structured output · Document understanding": {
+    "ar": "مخرجات منظمة · فهم المستندات",
+    "es": "Salida estructurada · Comprensión de documentos"
+  },
+  "Keywords covered": {
+    "ar": "الكلمات المفتاحية المشمولة",
+    "es": "Palabras clave cubiertas"
+  },
+  "text‑guided background replacement · local edits · identity/character consistency · mask‑guided inpainting · scene preservation · subtle style change · product photo shadows · multi-image fusion · CoT reasoning · complex text rendering": {
+    "ar": "استبدال الخلفية بتوجيه نصي · تعديلات موضعية · اتساق الهوية/الشخصية · ترميم موجه بالقناع · الحفاظ على المشهد · تغيير أسلوب خفيف · ظلال صور المنتجات · دمج عدة صور · استدلال CoT · عرض نص معقد",
+    "es": "sustitución de fondo guiada por texto · ediciones locales · consistencia de identidad/personaje · relleno guiado por máscara · conservación de la escena · cambio de estilo sutil · sombras en fotos de producto · fusión de varias imágenes · razonamiento CoT · renderizado de texto complejo"
+  },
+  "2026 Nano Banana — English‑first, static‑first.": {
+    "ar": "2026 Nano Banana — الإنجليزية أولاً، والصفحات الثابتة أولاً.",
+    "es": "2026 Nano Banana — primero en inglés, primero estático."
+  },
+  "nano-banana.live": {
+    "ar": "nano-banana.live",
+    "es": "nano-banana.live"
+  },
+  "Copy-ready AI image editing prompts for Nano Banana 2, Qwen-Image-Edit-2511, and HunyuanImage 3.0, with model-specific parameter notes.": {
+    "ar": "أوامر جاهزة للنسخ لتحرير الصور بالذكاء الاصطناعي، لـ Nano Banana 2 وQwen-Image-Edit-2511 وHunyuanImage 3.0، مع ملاحظات معاملات خاصة بكل نموذج.",
+    "es": "Indicaciones listas para copiar de edición de imágenes con IA, para Nano Banana 2, Qwen-Image-Edit-2511 y HunyuanImage 3.0, con notas de parámetros propias de cada modelo."
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}
