@@ -1,0 +1,430 @@
+{
+  "How Much VRAM Does a local AI image model Need? HunyuanImage, Qwen | Nano Banana": {
+    "ar": "كم VRAM يحتاج نموذج صور محلي؟ HunyuanImage وQwen | Nano Banana",
+    "es": "¿Cuánta VRAM necesita un modelo local de imágenes? HunyuanImage, Qwen | Nano Banana"
+  },
+  "How Much VRAM Does a local AI image model Need? HunyuanImage, Qwen": {
+    "ar": "كم VRAM يحتاج نموذج صور محلي؟ HunyuanImage وQwen",
+    "es": "¿Cuánta VRAM necesita un modelo local de imágenes? HunyuanImage, Qwen"
+  },
+  "Local Models • Sep 16, 2026": {
+    "ar": "نماذج محلية • 16 سبتمبر 2026",
+    "es": "Modelos locales • 16 de septiembre de 2026"
+  },
+  "A practical VRAM guide for local AI image models: what HunyuanImage 3.0, Qwen-Image-Edit-2511, and FLUX-class open weights actually demand, why the numbers vary.": {
+    "ar": "دليل عملي لـ VRAM في نماذج الصور المحلية: ما الذي تطلبه فعلاً أوزان HunyuanImage 3.0 وQwen-Image-Edit-2511 المفتوحة وأوزان فئة FLUX، ولماذا تتفاوت الأرقام.",
+    "es": "Guía práctica de VRAM para modelos locales de imágenes: qué exigen de verdad los pesos abiertos de HunyuanImage 3.0, Qwen-Image-Edit-2511 y la clase FLUX, y por qué varían las cifras."
+  },
+  "There is no single VRAM number for a local AI image model. The honest answer is that AI image model VRAM requirements are set by the model's parameter count, its numeric precision, the attention and MoE kernels you enable, and whether you offload weights to system RAM. A small SDXL-class checkpoint can fit on an 8GB card, while Tencent's own repository recommends at least 3 × 80GB of VRAM for HunyuanImage 3.0 base and at least 8 × 80GB for the Instruct and Distil checkpoints. Those two facts describe the same category of software, which is why you should plan from the model card rather than from a product name.": {
+    "ar": "لا يوجد رقم VRAM واحد لنموذج صور محلي. الجواب الصادق أن متطلبات VRAM لنموذج الصور تتحدد بعدد المعاملات، والدقة العددية، ونوى الانتباه وMoE التي تفعّلها، وما إذا كنت تفرّغ الأوزان إلى ذاكرة النظام. يمكن أن يتسع checkpoint صغير من فئة SDXL على بطاقة 8GB، بينما يوصي مستودع Tencent نفسه بما لا يقل عن 3 × 80GB من VRAM لأساس HunyuanImage 3.0 وبما لا يقل عن 8 × 80GB لملفات Instruct وDistil. هاتان الحقيقتان تصفان الفئة نفسها من البرمجيات، ولذلك ينبغي أن تخطط من بطاقة النموذج لا من اسم منتج.",
+    "es": "No hay una sola cifra de VRAM para un modelo local de imágenes. La respuesta honesta es que los requisitos de VRAM los fijan el número de parámetros, la precisión numérica, los núcleos de atención y de MoE que actives, y si descargas los pesos a la RAM del sistema. Un checkpoint pequeño de clase SDXL puede caber en una tarjeta de 8GB, mientras que el propio repositorio de Tencent recomienda al menos 3 × 80GB de VRAM para la base de HunyuanImage 3.0 y al menos 8 × 80GB para los checkpoints Instruct y Distil. Esos dos hechos describen la misma categoría de software, por eso conviene planificar desde la ficha del modelo y no desde un nombre de producto."
+  },
+  "This article walks through the concrete numbers that are actually published, explains why they differ so much, and then gives you install paths for the two models most people ask about:": {
+    "ar": "يستعرض هذا المقال الأرقام الملموسة المنشورة فعلاً، ويشرح لماذا تتباعد إلى هذا الحد، ثم يعطيك مسارات تثبيت للنموذجين اللذين يسأل عنهما أكثر الناس:",
+    "es": "Este artículo recorre las cifras concretas que sí están publicadas, explica por qué difieren tanto y luego da rutas de instalación para los dos modelos por los que más gente pregunta:"
+  },
+  "HunyuanImage local": {
+    "ar": "HunyuanImage المحلي",
+    "es": "HunyuanImage en local"
+  },
+  "deployment and": {
+    "ar": "للنشر و",
+    "es": "para el despliegue y"
+  },
+  "Qwen Image local": {
+    "ar": "Qwen Image المحلي",
+    "es": "Qwen Image en local"
+  },
+  "editing. If you want the short version first, the": {
+    "ar": "للتحرير. إذا أردت النسخة المختصرة أولاً، فإن",
+    "es": "para la edición. Si quieres primero la versión breve, el"
+  },
+  "hardware requirements breakdown": {
+    "ar": "تفصيل متطلبات العتاد",
+    "es": "desglose de requisitos de hardware"
+  },
+  "covers the same ground in table form.": {
+    "ar": "يعرض المحتوى نفسه في شكل جدول.",
+    "es": "cubre lo mismo en forma de tabla."
+  },
+  "Start With the Published Numbers, Not With Guesswork": {
+    "ar": "ابدأ من الأرقام المنشورة، لا من التخمين",
+    "es": "Empieza por las cifras publicadas, no por suposiciones"
+  },
+  "The most common mistake is assuming every open-weight image model fits on a gaming GPU. The": {
+    "ar": "الخطأ الأكثر شيوعاً هو افتراض أن كل نموذج صور بأوزان مفتوحة يتسع على بطاقة رسوم للألعاب. إن",
+    "es": "El error más habitual es suponer que todo modelo de imagen con pesos abiertos cabe en una GPU de juegos. La"
+  },
+  "Nano Banana hardware guide": {
+    "ar": "دليل عتاد Nano Banana",
+    "es": "guía de hardware de Nano Banana"
+  },
+  "separates three scenarios that are frequently confused:": {
+    "ar": "يفصل ثلاثة سيناريوهات كثيراً ما تُخلط:",
+    "es": "separa tres situaciones que a menudo se confunden:"
+  },
+  "Cloud clients": {
+    "ar": "العملاء السحابيون",
+    "es": "Clientes en la nube"
+  },
+  "such as Nano Banana 2 send text and images to a remote API. No GPU is required; a modern CPU and roughly 4GB of RAM are enough, and storage is around 100MB for Python libraries.": {
+    "ar": "مثل Nano Banana 2 يرسلون النص والصور إلى API بعيدة. لا تلزم بطاقة رسوم؛ يكفي معالج حديث ونحو 4GB من الذاكرة، والتخزين نحو 100MB لمكتبات Python.",
+    "es": "como Nano Banana 2 envían texto e imágenes a una API remota. No hace falta una GPU; bastan una CPU moderna y unos 4GB de RAM, y el almacenamiento ronda los 100MB para las bibliotecas de Python."
+  },
+  "Closed cloud-only models": {
+    "ar": "النماذج المغلقة السحابية فقط",
+    "es": "Modelos cerrados solo en la nube"
+  },
+  "such as GPT Image 2 have no public weights, so local inference is not an option at all.": {
+    "ar": "مثل GPT Image 2 ليست لها أوزان عامة، فالاستدلال المحلي ليس خياراً أصلاً.",
+    "es": "como GPT Image 2 no tienen pesos públicos, así que la inferencia local no es una opción."
+  },
+  "Open-weight models": {
+    "ar": "النماذج ذات الأوزان المفتوحة",
+    "es": "Modelos de pesos abiertos"
+  },
+  "ship weights you download and run yourself, and their hardware requirements differ by orders of magnitude from one project to the next.": {
+    "ar": "تأتي بأوزان تنزّلها وتشغّلها بنفسك، ومتطلبات عتادها تتفاوت بمقادير كبيرة من مشروع إلى آخر.",
+    "es": "incluyen pesos que descargas y ejecutas tú, y sus requisitos de hardware difieren en órdenes de magnitud de un proyecto a otro."
+  },
+  "That third category is where VRAM planning actually matters. A cloud API client does not make a hosted model local or offline, and an open-weight download does not become cheap just because a similar-looking product runs in a browser.": {
+    "ar": "الفئة الثالثة هي حيث يهم تخطيط VRAM فعلاً. عميل API سحابي لا يجعل نموذجاً مستضافاً محلياً أو دون اتصال، وتنزيل أوزان مفتوحة لا يصبح رخيصاً لمجرد أن منتجاً شبيهاً يعمل في المتصفح.",
+    "es": "Esa tercera categoría es donde de verdad importa planificar la VRAM. Un cliente de API en la nube no vuelve local ni sin conexión a un modelo alojado, y una descarga de pesos abiertos no se vuelve barata solo porque un producto de aspecto parecido funcione en el navegador."
+  },
+  "Minimum specs for a basic local setup": {
+    "ar": "الحد الأدنى لإعداد محلي أساسي",
+    "es": "Requisitos mínimos para un montaje local básico"
+  },
+  "For SDXL-class generation and basic inpainting, the published minimum in the same guide is an NVIDIA RTX 3060 with 8GB of VRAM and 16GB of system RAM. Treat that as the floor for entry-level local generation, not as a target for large multimodal models.": {
+    "ar": "لتوليد فئة SDXL والترميم الأساسي، الحد الأدنى المنشور في الدليل نفسه هو NVIDIA RTX 3060 بذاكرة VRAM قدرها 8GB وذاكرة نظام 16GB. عامل ذلك كأرضية للتوليد المحلي المبتدئ، لا كهدف للنماذج الكبيرة متعددة الوسائط.",
+    "es": "Para la generación de clase SDXL y el inpainting básico, el mínimo publicado en la misma guía es una NVIDIA RTX 3060 con 8GB de VRAM y 16GB de RAM del sistema. Tómalo como el suelo de la generación local de entrada, no como objetivo para modelos multimodales grandes."
+  },
+  "Large-model examples and their official recommendations": {
+    "ar": "أمثلة النماذج الكبيرة وتوصياتها الرسمية",
+    "es": "Ejemplos de modelos grandes y sus recomendaciones oficiales"
+  },
+  "Two current open-weight models illustrate how wide the range is:": {
+    "ar": "نموذجان حاليان بأوزان مفتوحة يوضّحان مدى اتساع النطاق:",
+    "es": "Dos modelos actuales de pesos abiertos muestran lo amplio que es el rango:"
+  },
+  "Qwen-Image-Edit-2511": {
+    "ar": "Qwen-Image-Edit-2511",
+    "es": "Qwen-Image-Edit-2511"
+  },
+  "is listed on its model card as a 20B parameter model in BF16. The card does not publish one universal minimum VRAM figure, so the correct approach is to use the official Diffusers example and measure your own configuration with the optimization you choose.": {
+    "ar": "مدرج في بطاقة نموذجه كنموذج بمعاملات 20B بصيغة BF16. لا تنشر البطاقة رقماً واحداً عاماً للحد الأدنى من VRAM، فالطريقة الصحيحة هي استخدام مثال Diffusers الرسمي وقياس إعدادك مع التحسين الذي تختاره.",
+    "es": "figura en su ficha como un modelo de 20B parámetros en BF16. La ficha no publica una cifra mínima universal de VRAM, así que lo correcto es usar el ejemplo oficial de Diffusers y medir tu propia configuración con la optimización que elijas."
+  },
+  "HunyuanImage 3.0": {
+    "ar": "HunyuanImage 3.0",
+    "es": "HunyuanImage 3.0"
+  },
+  "is a large MoE model. The official repository recommends at least 3 × 80GB VRAM for the base text-to-image checkpoint and at least 8 × 80GB for the Instruct and Distil checkpoints.": {
+    "ar": "نموذج MoE كبير. يوصي المستودع الرسمي بما لا يقل عن 3 × 80GB من VRAM لـ checkpoint النص-إلى-صورة الأساسي، وبما لا يقل عن 8 × 80GB لملفات Instruct وDistil.",
+    "es": "es un modelo MoE grande. El repositorio oficial recomienda al menos 3 × 80GB de VRAM para el checkpoint base de texto a imagen y al menos 8 × 80GB para los checkpoints Instruct y Distil."
+  },
+  "One detail worth repeating because it surprises people: distillation reduces sampling steps, not the published VRAM recommendation. The Distil checkpoint is recommended for 8-step sampling, but Tencent's model table still lists the same 8 × 80GB guidance. Community quantizations may change the practical requirement, but they must be evaluated as separate artifacts rather than presented as official specifications.": {
+    "ar": "تفصيل يستحق التكرار لأنه يفاجئ الناس: التقطير يقلل خطوات أخذ العينات، لا توصية VRAM المنشورة. يُوصى بـ checkpoint المسمى Distil لأخذ عينات من 8 خطوات، لكن جدول نماذج Tencent ما زال يذكر التوجيه نفسه 8 × 80GB. قد تغيّر تكميمات المجتمع المتطلب العملي، لكن يجب تقييمها كملفات منفصلة لا تقديمها كمواصفات رسمية.",
+    "es": "Un detalle que conviene repetir porque sorprende: la destilación reduce los pasos de muestreo, no la recomendación de VRAM publicada. El checkpoint Distil se recomienda para un muestreo de 8 pasos, pero la tabla de modelos de Tencent sigue indicando la misma orientación de 8 × 80GB. Las cuantizaciones de la comunidad pueden cambiar el requisito práctico, pero hay que evaluarlas como artefactos aparte y no presentarlas como especificaciones oficiales."
+  },
+  "Why the Same Category Has Such Different Requirements": {
+    "ar": "لماذا للفئة نفسها متطلبات بهذا الاختلاف",
+    "es": "Por qué la misma categoría tiene requisitos tan distintos"
+  },
+  "Three factors explain almost all of the variance.": {
+    "ar": "ثلاثة عوامل تفسّر كل التفاوت تقريباً.",
+    "es": "Tres factores explican casi toda la variación."
+  },
+  "1. Parameter count and precision": {
+    "ar": "1. عدد المعاملات والدقة",
+    "es": "1. Número de parámetros y precisión"
+  },
+  "Weights dominate memory. A 20B BF16 model stores roughly 40GB of parameters before you add activations, attention buffers, and the text encoder. That is why the Qwen model card points you at the Diffusers pipeline and tells you to measure, rather than quoting a single number. HunyuanImage 3.0 is larger still, and its repository describes a model with 13 billion activated parameters per token in a much bigger MoE total, which is consistent with the multi-GPU recommendation.": {
+    "ar": "الأوزان تسيطر على الذاكرة. نموذج 20B بصيغة BF16 يخزّن نحو 40GB من المعاملات قبل أن تضيف التنشيطات ومخازن الانتباه ومرمّز النص. لذلك توجّهك بطاقة نموذج Qwen إلى pipeline في Diffusers وتطلب منك القياس، بدل اقتباس رقم واحد. HunyuanImage 3.0 أكبر من ذلك، ويصف مستودعه نموذجاً فيه 13 مليار معامل مُفعَّل لكل رمز ضمن إجمالي MoE أكبر بكثير، وهذا ينسجم مع توصية عدة بطاقات رسوم.",
+    "es": "Los pesos dominan la memoria. Un modelo de 20B en BF16 almacena unos 40GB de parámetros antes de sumar activaciones, búferes de atención y el codificador de texto. Por eso la ficha de Qwen te señala el pipeline de Diffusers y te pide medir, en lugar de citar una sola cifra. HunyuanImage 3.0 es aún mayor, y su repositorio describe un modelo con 13 mil millones de parámetros activados por token dentro de un total MoE mucho más grande, lo que encaja con la recomendación de varias GPU."
+  },
+  "2. Attention and MoE kernels": {
+    "ar": "2. نوى الانتباه وMoE",
+    "es": "2. Núcleos de atención y de MoE"
+  },
+  "HunyuanImage 3.0 exposes": {
+    "ar": "يكشف HunyuanImage 3.0",
+    "es": "HunyuanImage 3.0 expone"
+  },
+  "and": {
+    "ar": "و",
+    "es": "y"
+  },
+  "flags. The documented attention implementation is": {
+    "ar": "أعلاماً. تنفيذ الانتباه الموثّق هو",
+    "es": "como indicadores. La implementación de atención documentada es"
+  },
+  ", and the MoE implementation is either": {
+    "ar": "، وتنفيذ MoE هو إما",
+    "es": ", y la implementación de MoE es o bien"
+  },
+  "or": {
+    "ar": "أو",
+    "es": "o"
+  },
+  ". Installing FlashInfer is described as enabling up to 3x faster inference, with a one-time kernel compilation cost of roughly 10 minutes on first run. Speed and memory behavior both depend on which kernels you enable, so two machines with identical GPUs can report different peak usage.": {
+    "ar": ". يُوصَف تثبيت FlashInfer بأنه يتيح استدلالاً أسرع بما يصل إلى 3 أضعاف، مع كلفة تجميع للنواة مرة واحدة بنحو 10 دقائق في التشغيل الأول. السرعة وسلوك الذاكرة يعتمدان على النوى التي تفعّلها، لذلك قد تسجّل آلتان ببطاقات رسوم متطابقة ذروة استخدام مختلفة.",
+    "es": ". Instalar FlashInfer se describe como habilitar una inferencia hasta 3 veces más rápida, con un coste único de compilación de núcleos de unos 10 minutos en la primera ejecución. La velocidad y el comportamiento de la memoria dependen de qué núcleos actives, así que dos máquinas con GPU idénticas pueden informar de un pico de uso distinto."
+  },
+  "3. Offloading and quantization": {
+    "ar": "3. التفريغ والتكميم",
+    "es": "3. Descarga y cuantización"
+  },
+  "Offloading moves weights to system RAM and streams them to the GPU as needed. The quickstart guide notes an official offload reference for GLM-Image Knowledge 9B of about 23GB GPU memory with CPU offload, at slower speed. That is a useful illustration of the trade: you can lower VRAM below the naive weight size, but you pay in latency and you need enough system RAM to hold the rest.": {
+    "ar": "ينقل التفريغ الأوزان إلى ذاكرة النظام ويبثّها إلى بطاقة الرسوم عند الحاجة. تذكر البداية السريعة مرجعاً رسمياً للتفريغ لنموذج GLM-Image Knowledge 9B بنحو 23GB من ذاكرة بطاقة الرسوم مع تفريغ إلى CPU، وبسرعة أبطأ. هذا توضيح مفيد للمقايضة: يمكنك خفض VRAM دون الحجم الساذج للأوزان، لكنك تدفع تأخيراً وتحتاج ذاكرة نظام كافية لحمل الباقي.",
+    "es": "La descarga mueve los pesos a la RAM del sistema y los envía a la GPU cuando hace falta. La guía de inicio rápido señala una referencia oficial de descarga para GLM-Image Knowledge 9B de unos 23GB de memoria de GPU con descarga a la CPU, a menor velocidad. Es una ilustración útil del intercambio: puedes bajar la VRAM por debajo del tamaño ingenuo de los pesos, pero pagas en latencia y necesitas RAM de sistema suficiente para el resto."
+  },
+  "Practical rule: find the model card, read the official recommendation, then decide whether you are buying hardware, renting a multi-GPU instance, or choosing a smaller model.": {
+    "ar": "قاعدة عملية: اعثر على بطاقة النموذج، واقرأ التوصية الرسمية، ثم قرر هل تشتري العتاد، أم تستأجر مثيلاً بعدة بطاقات رسوم، أم تختار نموذجاً أصغر.",
+    "es": "Regla práctica: encuentra la ficha del modelo, lee la recomendación oficial y luego decide si compras hardware, alquilas una instancia de varias GPU o eliges un modelo más pequeño."
+  },
+  "Installing HunyuanImage 3.0 Locally": {
+    "ar": "تثبيت HunyuanImage 3.0 محلياً",
+    "es": "Instalar HunyuanImage 3.0 en local"
+  },
+  "The": {
+    "ar": "ال",
+    "es": "El"
+  },
+  "HunyuanImage 3.0 repository": {
+    "ar": "مستودع HunyuanImage 3.0",
+    "es": "repositorio de HunyuanImage 3.0"
+  },
+  "documents Python 3.12+ and CUDA 12.8 as the tested environment. The setup sequence is explicit:": {
+    "ar": "يوثّق Python 3.12+ وCUDA 12.8 كبيئة مختبَرة. تسلسل الإعداد صريح:",
+    "es": "documenta Python 3.12+ y CUDA 12.8 como entorno probado. La secuencia de preparación es explícita:"
+  },
+  "The repository warns that the CUDA version used by PyTorch must match the system CUDA version, because FlashInfer compiles kernels at runtime against it. GCC 9 or newer is recommended for compiling FlashAttention and FlashInfer.": {
+    "ar": "يحذّر المستودع من أن إصدار CUDA الذي يستخدمه PyTorch يجب أن يطابق إصدار CUDA في النظام، لأن FlashInfer يجمّع النوى وقت التشغيل مقابله. يُوصى بـ GCC 9 أو أحدث لتجميع FlashAttention وFlashInfer.",
+    "es": "El repositorio advierte que la versión de CUDA que usa PyTorch debe coincidir con la versión de CUDA del sistema, porque FlashInfer compila núcleos en tiempo de ejecución contra ella. Se recomienda GCC 9 o más reciente para compilar FlashAttention y FlashInfer."
+  },
+  "Then clone and download weights:": {
+    "ar": "ثم استنسخ المستودع ونزّل الأوزان:",
+    "es": "Después clona y descarga los pesos:"
+  },
+  "The Transformers path shown in the repository and in the": {
+    "ar": "مسار Transformers الظاهر في المستودع وفي",
+    "es": "La ruta de Transformers que muestran el repositorio y la"
+  },
+  "local install quickstart": {
+    "ar": "البداية السريعة للتثبيت المحلي",
+    "es": "guía rápida de instalación local"
+  },
+  "looks like this:": {
+    "ar": "يبدو كالتالي:",
+    "es": "se ve así:"
+  },
+  "Documented command-line arguments include": {
+    "ar": "تشمل وسائط سطر الأوامر الموثّقة",
+    "es": "Los argumentos de línea de comandos documentados incluyen"
+  },
+  "(50 recommended),": {
+    "ar": "(يُوصى بـ 50)،",
+    "es": "(se recomiendan 50),"
+  },
+  "(accepts": {
+    "ar": "(تقبل",
+    "es": "(acepta"
+  },
+  "or values such as": {
+    "ar": "أو قيماً مثل",
+    "es": "o valores como"
+  },
+  "(options include": {
+    "ar": "(تشمل الخيارات",
+    "es": "(las opciones incluyen"
+  },
+  ", and": {
+    "ar": "، و",
+    "es": ", y"
+  },
+  "), and": {
+    "ar": ")، و",
+    "es": "), y"
+  },
+  ", or": {
+    "ar": "، أو",
+    "es": ", o"
+  },
+  "). The Distil checkpoint is recommended at 8 sampling steps.": {
+    "ar": "). يُوصى بـ checkpoint المسمى Distil عند 8 خطوات أخذ عينات.",
+    "es": "). El checkpoint Distil se recomienda con 8 pasos de muestreo."
+  },
+  "Licensing matters here: HunyuanImage 3.0 uses the Tencent Hunyuan Community License, and the repository asks you to review current terms and restrictions before commercial deployment.": {
+    "ar": "الترخيص مهم هنا: يستخدم HunyuanImage 3.0 ترخيص Tencent Hunyuan Community License، ويطلب منك المستودع مراجعة الشروط والقيود الحالية قبل النشر التجاري.",
+    "es": "La licencia importa aquí: HunyuanImage 3.0 usa la Tencent Hunyuan Community License, y el repositorio pide revisar los términos y las restricciones vigentes antes de un despliegue comercial."
+  },
+  "Installing Qwen-Image-Edit-2511 Locally": {
+    "ar": "تثبيت Qwen-Image-Edit-2511 محلياً",
+    "es": "Instalar Qwen-Image-Edit-2511 en local"
+  },
+  "Qwen-Image-Edit-2511 model card": {
+    "ar": "بطاقة نموذج Qwen-Image-Edit-2511",
+    "es": "Ficha del modelo Qwen-Image-Edit-2511"
+  },
+  "lists the model at 20B parameters in BF16 under Apache 2.0, and provides an official Diffusers pipeline. The card instructs you to install the latest Diffusers from source:": {
+    "ar": "تذكر النموذج عند معاملات 20B بصيغة BF16 تحت Apache 2.0، وتقدّم pipeline رسمي في Diffusers. توجّهك البطاقة إلى تثبيت أحدث Diffusers من المصدر:",
+    "es": "indica el modelo con 20B parámetros en BF16 bajo Apache 2.0, y ofrece un pipeline oficial de Diffusers. La ficha indica instalar la versión más reciente de Diffusers desde el código fuente:"
+  },
+  "The documented usage pattern uses": {
+    "ar": "يستخدم نمط الاستخدام الموثّق",
+    "es": "El patrón de uso documentado emplea"
+  },
+  "Note what the card does": {
+    "ar": "لاحظ ما",
+    "es": "Observa lo que la ficha"
+  },
+  "not": {
+    "ar": "لا",
+    "es": "no"
+  },
+  "say. There is no published single minimum VRAM figure for this model. The card also shows a simpler": {
+    "ar": "تقوله البطاقة. لا يوجد رقم واحد منشور للحد الأدنى من VRAM لهذا النموذج. تعرض البطاقة أيضاً شكلاً أبسط،",
+    "es": "dice. No hay una cifra mínima única de VRAM publicada para este modelo. La ficha también muestra uno más simple,"
+  },
+  "example with": {
+    "ar": "كمثال مع",
+    "es": "ejemplo con"
+  },
+  ", and mentions switching to": {
+    "ar": "، وتذكر التبديل إلى",
+    "es": ", y menciona cambiar a"
+  },
+  "for Apple devices. Beyond that, the correct method is to run the official example and measure your own peak memory with the optimization you select. Any specific number you see elsewhere should be treated as an unverified community report unless it comes from the model card or repository.": {
+    "ar": "لأجهزة Apple. بعد ذلك، الطريقة الصحيحة هي تشغيل المثال الرسمي وقياس ذروة ذاكرتك مع التحسين الذي تختاره. أي رقم محدد تراه في مكان آخر ينبغي أن يُعامل كتقرير من المجتمع غير متحقَّق منه، إلا إذا جاء من بطاقة النموذج أو المستودع.",
+    "es": "para dispositivos Apple. A partir de ahí, lo correcto es ejecutar el ejemplo oficial y medir tu propio pico de memoria con la optimización que elijas. Cualquier cifra concreta que veas en otro sitio debe tratarse como un informe de la comunidad no verificado, salvo que proceda de la ficha del modelo o del repositorio."
+  },
+  "Choosing Between Them": {
+    "ar": "الاختيار بينهما",
+    "es": "Elegir entre ellos"
+  },
+  "Use this decision list before you download anything:": {
+    "ar": "استخدم قائمة القرار هذه قبل أن تنزّل أي شيء:",
+    "es": "Usa esta lista de decisión antes de descargar nada:"
+  },
+  "Do you have a single consumer GPU?": {
+    "ar": "هل لديك بطاقة رسوم استهلاكية واحدة؟",
+    "es": "¿Tienes una sola GPU de consumo?"
+  },
+  "Start with SDXL-class models at the 8GB floor, or a smaller open model. Do not start with HunyuanImage 3.0 base.": {
+    "ar": "ابدأ بنماذج فئة SDXL عند أرضية 8GB، أو بنموذج مفتوح أصغر. لا تبدأ بأساس HunyuanImage 3.0.",
+    "es": "Empieza con modelos de clase SDXL en el suelo de 8GB, o con un modelo abierto más pequeño. No empieces por la base de HunyuanImage 3.0."
+  },
+  "Do you need image editing with reference images?": {
+    "ar": "هل تحتاج تحرير الصور مع صور مرجعية؟",
+    "es": "¿Necesitas editar imágenes con imágenes de referencia?"
+  },
+  "Qwen-Image-Edit-2511 has an official Diffusers pipeline and Apache 2.0 licensing, and its card documents multi-image input and character consistency improvements.": {
+    "ar": "لدى Qwen-Image-Edit-2511 pipeline رسمي في Diffusers وترخيص Apache 2.0، وتوثّق بطاقته إدخال عدة صور وتحسينات في ثبات الشخصية.",
+    "es": "Qwen-Image-Edit-2511 tiene un pipeline oficial de Diffusers y licencia Apache 2.0, y su ficha documenta entrada de varias imágenes y mejoras de consistencia del personaje."
+  },
+  "Do you need reasoning-driven prompt enhancement and multi-image fusion?": {
+    "ar": "هل تحتاج تحسين الأمر بالاستدلال ودمج عدة صور؟",
+    "es": "¿Necesitas mejora de la indicación guiada por razonamiento y fusión de varias imágenes?"
+  },
+  "HunyuanImage 3.0-Instruct supports up to three reference images and a think-then-recaption workflow, but the official VRAM recommendation is multi-GPU.": {
+    "ar": "يدعم HunyuanImage 3.0-Instruct ما يصل إلى ثلاث صور مرجعية ومسار think-then-recaption، لكن توصية VRAM الرسمية هي عدة بطاقات رسوم.",
+    "es": "HunyuanImage 3.0-Instruct admite hasta tres imágenes de referencia y un flujo think-then-recaption, pero la recomendación oficial de VRAM es de varias GPU."
+  },
+  "Do you have no GPU at all?": {
+    "ar": "هل ليست لديك بطاقة رسوم أصلاً؟",
+    "es": "¿No tienes ninguna GPU?"
+  },
+  "A cloud API client is the only realistic route. The": {
+    "ar": "عميل API سحابي هو المسار الواقعي الوحيد. إن",
+    "es": "Un cliente de API en la nube es la única ruta realista. La"
+  },
+  "hardware guide": {
+    "ar": "دليل العتاد",
+    "es": "guía de hardware"
+  },
+  "documents that a client needs no GPU, and rented cloud instances are the alternative when a model requires a multi-GPU configuration.": {
+    "ar": "يوثّق أن العميل لا يحتاج بطاقة رسوم، وأن المثيلات السحابية المستأجرة هي البديل عندما يتطلب النموذج إعداداً بعدة بطاقات رسوم.",
+    "es": "documenta que un cliente no necesita GPU, y que las instancias alquiladas en la nube son la alternativa cuando un modelo exige una configuración de varias GPU."
+  },
+  "Are you comparing speed?": {
+    "ar": "هل تقارن السرعة؟",
+    "es": "¿Estás comparando la velocidad?"
+  },
+  "Check the": {
+    "ar": "راجع",
+    "es": "Consulta las"
+  },
+  "benchmark pages": {
+    "ar": "صفحات المقارنات",
+    "es": "páginas de comparativas"
+  },
+  "rather than assuming that a smaller checkpoint is always faster; kernel choice and step count change the result.": {
+    "ar": "بدل افتراض أن checkpoint الأصغر أسرع دائماً؛ فاختيار النواة وعدد الخطوات يغيّران النتيجة.",
+    "es": "en lugar de suponer que un checkpoint más pequeño es siempre más rápido; la elección del núcleo y el número de pasos cambian el resultado."
+  },
+  "Frequently Asked Questions": {
+    "ar": "أسئلة شائعة",
+    "es": "Preguntas frecuentes"
+  },
+  "How much VRAM does a local AI image model need in one sentence?": {
+    "ar": "كم VRAM يحتاج نموذج صور محلي في جملة واحدة؟",
+    "es": "¿Cuánta VRAM necesita un modelo local de imágenes, en una frase?"
+  },
+  "It depends on the model: 8GB is the published floor for SDXL-class work, Qwen-Image-Edit-2511 publishes no single minimum and must be measured, and HunyuanImage 3.0 officially recommends at least 3 × 80GB for the base checkpoint and at least 8 × 80GB for Instruct and Distil.": {
+    "ar": "يعتمد على النموذج: 8GB هي الأرضية المنشورة لعمل فئة SDXL، وQwen-Image-Edit-2511 لا ينشر حداً أدنى واحداً ويجب قياسه، وHunyuanImage 3.0 يوصي رسمياً بما لا يقل عن 3 × 80GB لـ checkpoint الأساسي وبما لا يقل عن 8 × 80GB لـ Instruct وDistil.",
+    "es": "Depende del modelo: 8GB es el suelo publicado para el trabajo de clase SDXL, Qwen-Image-Edit-2511 no publica un mínimo único y hay que medirlo, y HunyuanImage 3.0 recomienda oficialmente al menos 3 × 80GB para el checkpoint base y al menos 8 × 80GB para Instruct y Distil."
+  },
+  "Does distillation lower the VRAM requirement?": {
+    "ar": "هل يخفّض التقطير متطلب VRAM؟",
+    "es": "¿La destilación reduce el requisito de VRAM?"
+  },
+  "No. Distillation reduces sampling steps. Tencent's published VRAM recommendation for the Distil checkpoint remains 8 × 80GB.": {
+    "ar": "لا. التقطير يقلل خطوات أخذ العينات. تبقى توصية VRAM المنشورة من Tencent لـ checkpoint المسمى Distil عند 8 × 80GB.",
+    "es": "No. La destilación reduce los pasos de muestreo. La recomendación de VRAM publicada por Tencent para el checkpoint Distil sigue siendo 8 × 80GB."
+  },
+  "Can I run these models on a Mac?": {
+    "ar": "هل يمكنني تشغيل هذه النماذج على Mac؟",
+    "es": "¿Puedo ejecutar estos modelos en un Mac?"
+  },
+  "The Qwen model card mentions switching the device to": {
+    "ar": "تذكر بطاقة نموذج Qwen تبديل الجهاز إلى",
+    "es": "La ficha del modelo Qwen menciona cambiar el dispositivo a"
+  },
+  "for Apple devices. The HunyuanImage repository documents CUDA 12.8 and does not describe a macOS path, so treat Mac support for that model as unknown.": {
+    "ar": "لأجهزة Apple. يوثّق مستودع HunyuanImage الإصدار CUDA 12.8 ولا يصف مساراً لـ macOS، لذلك عامل دعم Mac لذلك النموذج على أنه غير معروف.",
+    "es": "para dispositivos Apple. El repositorio de HunyuanImage documenta CUDA 12.8 y no describe una ruta de macOS, así que trata el soporte de Mac para ese modelo como desconocido."
+  },
+  "Will a quantized community build fit on my card?": {
+    "ar": "هل يتسع بناء مُكمَّم من المجتمع على بطاقتي؟",
+    "es": "¿Cabrá en mi tarjeta una compilación cuantizada de la comunidad?"
+  },
+  "Possibly, but a quantization is a separate artifact with its own behavior. It is not an official specification, and the published recommendations above still describe the original checkpoints.": {
+    "ar": "ربما، لكن التكميم ملف منفصل بسلوكه الخاص. ليس مواصفة رسمية، والتوصيات المنشورة أعلاه ما زالت تصف ملفات checkpoint الأصلية.",
+    "es": "Puede, pero una cuantización es un artefacto aparte con su propio comportamiento. No es una especificación oficial, y las recomendaciones publicadas arriba siguen describiendo los checkpoints originales."
+  },
+  "Plan from the model card, measure your own peak memory, and pick the smallest model that solves your actual task. That approach will save you more time than any single VRAM figure.": {
+    "ar": "خطّط من بطاقة النموذج، وقس ذروة ذاكرتك، واختر أصغر نموذج يحل مهمتك الفعلية. هذا النهج يوفّر عليك وقتاً أكثر من أي رقم VRAM واحد.",
+    "es": "Planifica desde la ficha del modelo, mide tu propio pico de memoria y elige el modelo más pequeño que resuelva tu tarea real. Ese enfoque te ahorrará más tiempo que cualquier cifra única de VRAM."
+  },
+  "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0": {
+    "ar": "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0",
+    "es": "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0"
+  },
+  "https://huggingface.co/Qwen/Qwen-Image-Edit-2511": {
+    "ar": "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+    "es": "https://huggingface.co/Qwen/Qwen-Image-Edit-2511"
+  },
+  "https://www.nano-banana.live/blog/hardware-requirements.html": {
+    "ar": "https://www.nano-banana.live/blog/hardware-requirements.html",
+    "es": "https://www.nano-banana.live/blog/hardware-requirements.html"
+  },
+  "https://www.nano-banana.live/guides/quickstart.html": {
+    "ar": "https://www.nano-banana.live/guides/quickstart.html",
+    "es": "https://www.nano-banana.live/guides/quickstart.html"
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

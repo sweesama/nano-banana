@@ -1,0 +1,378 @@
+{
+  "Cloud GPU for AI Image Generation: Local vs API Cost | Nano Banana": {
+    "ar": "بطاقة رسوم سحابية لتوليد الصور: كلفة المحلي مقابل API | Nano Banana",
+    "es": "GPU en la nube para generar imágenes: coste local frente a la API | Nano Banana"
+  },
+  "Cloud GPU for AI Image Generation: Local vs API Cost": {
+    "ar": "بطاقة رسوم سحابية لتوليد الصور: كلفة المحلي مقابل API",
+    "es": "GPU en la nube para generar imágenes: coste local frente a la API"
+  },
+  "Cloud GPU • Oct 14, 2026": {
+    "ar": "بطاقة رسوم سحابية • 14 أكتوبر 2026",
+    "es": "GPU en la nube • 14 de octubre de 2026"
+  },
+  "Compare local GPU versus API cost for image editing. Learn how to rent a cloud GPU, understand RunPod vs Vast.ai, and stop cloud GPU charges.": {
+    "ar": "قارن كلفة بطاقة الرسوم المحلية مقابل API لتحرير الصور. تعرّف إلى استئجار بطاقة رسوم سحابية، وافهم RunPod مقابل Vast.ai، وأوقف رسوم بطاقة الرسوم السحابية.",
+    "es": "Compara el coste de una GPU local frente a la API para editar imágenes. Aprende a alquilar una GPU en la nube, entiende RunPod frente a Vast.ai y detén los cargos de la GPU en la nube."
+  },
+  "If you are deciding between running image editing models on your own hardware or paying per call through an API, the honest answer is that the cheaper option depends on how many images you generate and how much setup time you are willing to spend. API providers bill per image or per inference time, while a rented cloud GPU bills for the hours the machine is running. The": {
+    "ar": "إذا كنت تختار بين تشغيل نماذج تحرير الصور على عتادك أو الدفع لكل استدعاء عبر API، فالجواب الصادق أن الخيار الأرخص يعتمد على عدد الصور التي تولّدها وعلى وقت الإعداد الذي تقبل إنفاقه. يفوتر مزودو API لكل صورة أو لزمن الاستدلال، بينما تُفوتر بطاقة الرسوم السحابية المستأجرة عن ساعات عمل الآلة. إن",
+    "es": "Si decides entre ejecutar modelos de edición de imágenes en tu propio hardware o pagar por llamada a través de una API, la respuesta honesta es que la opción más barata depende de cuántas imágenes generes y de cuánto tiempo de preparación estés dispuesto a dedicar. Los proveedores de API cobran por imagen o por tiempo de inferencia, mientras que una GPU alquilada en la nube cobra las horas en que la máquina está en marcha. La"
+  },
+  "Artificial Analysis API provider comparison": {
+    "ar": "مقارنة مزودي API لدى Artificial Analysis",
+    "es": "comparación de proveedores de API de Artificial Analysis"
+  },
+  "tracks generation time and price per 1,000 images for hosted models, and the": {
+    "ar": "تتتبع زمن التوليد والسعر لكل 1,000 صورة للنماذج المستضافة، و",
+    "es": "sigue el tiempo de generación y el precio por 1,000 imágenes en los modelos alojados, y la"
+  },
+  "Nano Banana benchmarks page": {
+    "ar": "صفحة مقارنات Nano Banana",
+    "es": "página de comparativas de Nano Banana"
+  },
+  "tracks Elo rankings for text-to-image and image editing, including open-weight models. Neither source gives you a single break-even number, because the inputs change with your workload. This article shows you how to reason about the trade-off, how to rent a cloud GPU for AI image generation, and how to avoid paying for idle time.": {
+    "ar": "تتتبع ترتيب Elo للنص-إلى-صورة ولتحرير الصور، بما في ذلك النماذج ذات الأوزان المفتوحة. لا يعطيك أي المصدرين رقم تعادل واحداً، لأن المدخلات تتغير مع عبء عملك. يبيّن هذا المقال كيف تفكر في المقايضة، وكيف تستأجر بطاقة رسوم سحابية لتوليد الصور، وكيف تتجنب الدفع عن وقت الخمول.",
+    "es": "sigue clasificaciones Elo de texto a imagen y de edición de imágenes, incluidos los modelos de pesos abiertos. Ninguna de las dos fuentes te da un único punto de equilibrio, porque las entradas cambian con tu carga de trabajo. Este artículo muestra cómo razonar el intercambio, cómo alquilar una GPU en la nube para generar imágenes y cómo evitar pagar por el tiempo en reposo."
+  },
+  "What each option actually charges for": {
+    "ar": "على ماذا يُحسب كل خيار فعلاً",
+    "es": "Por qué cobra realmente cada opción"
+  },
+  "Cloud APIs and rented GPUs use different billing units, so comparing them directly is misleading unless you convert both to a common measure.": {
+    "ar": "تستخدم API السحابية وبطاقات الرسوم المستأجرة وحدات فوترة مختلفة، فالمقارنة المباشرة مضللة ما لم تحوّل الاثنتين إلى مقياس مشترك.",
+    "es": "Las API en la nube y las GPU alquiladas usan unidades de cobro distintas, así que compararlas directamente confunde salvo que conviertas ambas a una medida común."
+  },
+  "API billing:": {
+    "ar": "فوترة API:",
+    "es": "Cobro de la API:"
+  },
+  "Artificial Analysis reports API price as USD per 1,000 image generations, and generation time as seconds to generate one image. Some providers price by inference time or steps rather than a flat per-image rate, and the site says its methodology page explains how those are converted. If you generate 1,000 images, your cost is the listed price for that model and provider.": {
+    "ar": "تعرض Artificial Analysis سعر API بالدولار الأمريكي لكل 1,000 عملية توليد صورة، وزمن التوليد بالثواني لتوليد صورة واحدة. بعض المزودين يسعّرون بزمن الاستدلال أو بالخطوات لا بسعر ثابت لكل صورة، ويقول الموقع إن صفحة المنهجية تشرح كيف تُحوَّل تلك الأسعار. إذا ولّدت 1,000 صورة، فكلفتك هي السعر المدرج لذلك النموذج وذلك المزود.",
+    "es": "Artificial Analysis informa el precio de la API en USD por 1,000 generaciones de imagen, y el tiempo de generación en segundos para generar una imagen. Algunos proveedores cobran por tiempo de inferencia o por pasos, no por una tarifa fija por imagen, y el sitio dice que su página de metodología explica cómo se convierten. Si generas 1,000 imágenes, tu coste es el precio indicado para ese modelo y ese proveedor."
+  },
+  "Rented GPU billing:": {
+    "ar": "فوترة بطاقة الرسوم المستأجرة:",
+    "es": "Cobro de la GPU alquilada:"
+  },
+  "You pay for the time the instance is allocated, not for the number of images. A GPU that sits idle still costs money. This is why the practical question is not \"which is cheaper per image\" but \"how many images can I produce per hour, and how many hours will I actually use?\"": {
+    "ar": "تدفع عن وقت تخصيص المثيل، لا عن عدد الصور. بطاقة رسوم خاملة ما زالت تكلف مالاً. لذلك السؤال العملي ليس «أيها أرخص لكل صورة» بل «كم صورة أستطيع إنتاجها في الساعة، وكم ساعة سأستخدم فعلاً؟»",
+    "es": "Pagas el tiempo en que la instancia está asignada, no el número de imágenes. Una GPU inactiva sigue costando dinero. Por eso la pregunta práctica no es «cuál sale más barata por imagen», sino «cuántas imágenes puedo producir por hora y cuántas horas voy a usar de verdad»."
+  },
+  "Owned GPU:": {
+    "ar": "بطاقة الرسوم المملوكة:",
+    "es": "GPU propia:"
+  },
+  "The hardware cost is fixed, but you are limited by VRAM, thermals, and the model's requirements. The": {
+    "ar": "كلفة العتاد ثابتة، لكنك محدود بـ VRAM والحرارة ومتطلبات النموذج. إن",
+    "es": "El coste del hardware es fijo, pero te limitan la VRAM, la temperatura y los requisitos del modelo. La"
+  },
+  "benchmarks page": {
+    "ar": "صفحة المقارنات",
+    "es": "página de comparativas"
+  },
+  "links to local deployment guides for open-weight models, which is the right place to check whether a model fits your card.": {
+    "ar": "تربط بأدلة النشر المحلي للنماذج ذات الأوزان المفتوحة، وهو المكان المناسب للتحقق مما إذا كان النموذج يتسع على بطاقتك.",
+    "es": "enlaza a guías de despliegue local para modelos de pesos abiertos, que es el lugar adecuado para comprobar si un modelo cabe en tu tarjeta."
+  },
+  "Because the supplied sources do not publish a universal break-even point, treat any specific crossover number as an example you calculate yourself, not a documented fact.": {
+    "ar": "لأن المصادر المقدَّمة لا تنشر نقطة تعادل عامة، عامل أي رقم تقاطع محدد كمثال تحسبه بنفسك، لا كحقيقة موثّقة.",
+    "es": "Como las fuentes aportadas no publican un punto de equilibrio universal, trata cualquier cifra de cruce concreta como un ejemplo que calculas tú, no como un hecho documentado."
+  },
+  "How to estimate your own break-even": {
+    "ar": "كيف تقدّر نقطة التعادل بنفسك",
+    "es": "Cómo estimar tu propio punto de equilibrio"
+  },
+  "You can build a rough model with three inputs: your monthly image volume, the API price per 1,000 images for the model you would use, and the hourly rate of the GPU you would rent. The first two come from the": {
+    "ar": "يمكنك بناء نموذج تقريبي بثلاثة مدخلات: حجم صورك الشهري، وسعر API لكل 1,000 صورة للنموذج الذي ستستخدمه، وسعر الساعة لبطاقة الرسوم التي ستستأجرها. يأتي الأولان من",
+    "es": "Puedes armar un modelo aproximado con tres entradas: tu volumen mensual de imágenes, el precio de la API por 1,000 imágenes del modelo que usarías y la tarifa por hora de la GPU que alquilarías. Las dos primeras salen de la"
+  },
+  "Artificial Analysis provider comparison": {
+    "ar": "مقارنة المزودين في Artificial Analysis",
+    "es": "comparación de proveedores de Artificial Analysis"
+  },
+  ". The third comes from whichever GPU marketplace you choose.": {
+    "ar": ". ويأتي الثالث من سوق بطاقات الرسوم الذي تختاره.",
+    "es": ". La tercera sale del mercado de GPU que elijas."
+  },
+  "Pick the model you would actually use for editing. Check its API price per 1,000 images on Artificial Analysis.": {
+    "ar": "اختر النموذج الذي ستستخدمه فعلاً للتحرير. تحقق من سعر API لكل 1,000 صورة على Artificial Analysis.",
+    "es": "Elige el modelo que usarías de verdad para editar. Comprueba su precio de API por 1,000 imágenes en Artificial Analysis."
+  },
+  "Estimate your monthly volume. If you generate 500 images, the API cost is half the listed per-1,000 price.": {
+    "ar": "قدّر حجمك الشهري. إذا ولّدت 500 صورة، فكلفة API نصف السعر المدرج لكل 1,000.",
+    "es": "Estima tu volumen mensual. Si generas 500 imágenes, el coste de la API es la mitad del precio indicado por cada 1,000."
+  },
+  "Estimate how many images per hour a rented GPU could produce for that model. This depends on the model, the GPU, and the batch size, and the supplied sources do not provide a single throughput figure.": {
+    "ar": "قدّر كم صورة في الساعة يمكن أن تنتجها بطاقة رسوم مستأجرة لذلك النموذج. يعتمد ذلك على النموذج وبطاقة الرسوم وحجم الدفعة، والمصادر المقدَّمة لا تعطي رقم إنتاجية واحداً.",
+    "es": "Estima cuántas imágenes por hora podría producir una GPU alquilada para ese modelo. Depende del modelo, de la GPU y del tamaño del lote, y las fuentes aportadas no dan una sola cifra de rendimiento."
+  },
+  "Multiply the hours you would need by the hourly GPU rate. Add setup time, because installing dependencies and downloading weights is billed time.": {
+    "ar": "اضرب الساعات التي ستحتاجها في سعر الساعة لبطاقة الرسوم. أضف وقت الإعداد، لأن تثبيت الاعتماديات وتنزيل الأوزان وقت مُفوتر.",
+    "es": "Multiplica las horas que necesitarías por la tarifa horaria de la GPU. Suma el tiempo de preparación, porque instalar dependencias y descargar pesos es tiempo facturado."
+  },
+  "Compare. If the GPU total is lower and you are comfortable managing the machine, renting may win. If your volume is low or bursty, the API usually wins because you pay only for what you use.": {
+    "ar": "قارن. إذا كان إجمالي بطاقة الرسوم أقل وكنت مرتاحاً لإدارة الآلة، فقد يفوز الاستئجار. إذا كان حجمك منخفضاً أو متقطعاً، فغالباً تفوز API لأنك تدفع فقط عما تستخدم.",
+    "es": "Compara. Si el total de la GPU es menor y te resulta cómodo administrar la máquina, alquilar puede ganar. Si tu volumen es bajo o irregular, suele ganar la API porque pagas solo lo que usas."
+  },
+  "For a worked example, suppose an API lists a price of $40 per 1,000 images and you generate 2,000 images per month. That is $80. If a rented GPU costs $0.50 per hour and you need 100 hours including setup, that is $50. These numbers are hypothetical examples, not quotes from any provider, and you should replace them with current figures from the linked sources.": {
+    "ar": "كمثال محسوب، افترض أن API تدرج سعراً قدره $40 لكل 1,000 صورة وأنك تولّد 2,000 صورة في الشهر. ذلك $80. إذا كانت بطاقة الرسوم المستأجرة تكلف $0.50 في الساعة وتحتاج 100 ساعة بما في ذلك الإعداد، فذلك $50. هذه الأرقام أمثلة افتراضية، وليست عروض أسعار من أي مزود، وينبغي أن تستبدلها بأرقام حالية من المصادر المرتبطة.",
+    "es": "Como ejemplo desarrollado, supón que una API indica un precio de $40 por 1,000 imágenes y generas 2,000 imágenes al mes. Eso son $80. Si una GPU alquilada cuesta $0.50 por hora y necesitas 100 horas incluido el preparativo, eso son $50. Estas cifras son ejemplos hipotéticos, no tarifas de ningún proveedor, y debes sustituirlas por las cifras actuales de las fuentes enlazadas."
+  },
+  "Renting a cloud GPU: RunPod vs Vast.ai": {
+    "ar": "استئجار بطاقة رسوم سحابية: RunPod مقابل Vast.ai",
+    "es": "Alquilar una GPU en la nube: RunPod frente a Vast.ai"
+  },
+  "When people search for a cloud GPU for AI image generation, they usually mean one of the GPU rental marketplaces. RunPod and Vast.ai are two common choices, and the comparison usually comes down to how much control you want versus how much convenience you want.": {
+    "ar": "عندما يبحث الناس عن بطاقة رسوم سحابية لتوليد الصور، فهم عادة يقصدون أحد أسواق استئجار بطاقات الرسوم. RunPod وVast.ai خياران شائعان، والمقارنة عادة تنتهي إلى مقدار التحكم الذي تريده مقابل مقدار الراحة الذي تريده.",
+    "es": "Cuando la gente busca una GPU en la nube para generar imágenes, suele referirse a uno de los mercados de alquiler de GPU. RunPod y Vast.ai son dos opciones habituales, y la comparación suele reducirse a cuánto control quieres frente a cuánta comodidad quieres."
+  },
+  "RunPod": {
+    "ar": "RunPod",
+    "es": "RunPod"
+  },
+  "RunPod is typically described as a managed platform with templates and persistent storage options. For image generation, that means you can start from a prebuilt environment instead of installing CUDA, PyTorch, and Diffusers from scratch. The trade-off is that you are paying for convenience, and the exact per-hour rate depends on the GPU model and availability at the time you rent. The supplied sources do not include a current RunPod price list, so check the provider's own pricing page before committing.": {
+    "ar": "يُوصف RunPod عادة كمنصة مُدارة بقوالب وخيارات تخزين دائم. لتوليد الصور، يعني ذلك أنك تستطيع البدء من بيئة جاهزة بدل تثبيت CUDA وPyTorch وDiffusers من الصفر. المقايضة أنك تدفع مقابل الراحة، والسعر الدقيق للساعة يعتمد على طراز بطاقة الرسوم وتوفرها وقت الاستئجار. المصادر المقدَّمة لا تتضمن قائمة أسعار حالية لـ RunPod، فتحقق من صفحة التسعير لدى المزود نفسه قبل الالتزام.",
+    "es": "RunPod se describe habitualmente como una plataforma gestionada con plantillas y opciones de almacenamiento persistente. Para generar imágenes, eso significa que puedes partir de un entorno ya preparado en lugar de instalar CUDA, PyTorch y Diffusers desde cero. El intercambio es que pagas por la comodidad, y la tarifa exacta por hora depende del modelo de GPU y de la disponibilidad en el momento del alquiler. Las fuentes aportadas no incluyen una lista de precios actual de RunPod, así que revisa la página de precios del propio proveedor antes de comprometerte."
+  },
+  "Vast.ai": {
+    "ar": "Vast.ai",
+    "es": "Vast.ai"
+  },
+  "Vast.ai is typically described as a marketplace where independent hosts list GPUs at varying prices. That can mean lower hourly rates, but also more variability in hardware, network, and reliability. You may need to do more setup yourself. Again, the supplied sources do not include a current Vast.ai price list, so treat any specific rate as something you verify on the provider's site.": {
+    "ar": "يُوصف Vast.ai عادة كسوق يعرض فيه مضيفون مستقلون بطاقات رسوم بأسعار متفاوتة. قد يعني ذلك أسعاراً أقل للساعة، وأيضاً تفاوتاً أكبر في العتاد والشبكة والاعتمادية. قد تحتاج إلى إعداد أكثر بنفسك. مرة أخرى، المصادر المقدَّمة لا تتضمن قائمة أسعار حالية لـ Vast.ai، فعامل أي سعر محدد كشيء تتحقق منه على موقع المزود.",
+    "es": "Vast.ai se describe habitualmente como un mercado donde anfitriones independientes publican GPU a precios variables. Eso puede significar tarifas por hora más bajas, pero también más variación en hardware, red y fiabilidad. Puede que tengas que hacer más preparación tú mismo. De nuevo, las fuentes aportadas no incluyen una lista de precios actual de Vast.ai, así que trata cualquier tarifa concreta como algo que verificas en el sitio del proveedor."
+  },
+  "What to compare": {
+    "ar": "ماذا تقارن",
+    "es": "Qué comparar"
+  },
+  "Hourly rate:": {
+    "ar": "سعر الساعة:",
+    "es": "Tarifa por hora:"
+  },
+  "Check both providers for the same GPU model. Rates change, so date your comparison.": {
+    "ar": "تحقق لدى المزودين من طراز بطاقة الرسوم نفسه. الأسعار تتغير، فأرّخ مقارنتك.",
+    "es": "Comprueba ambos proveedores para el mismo modelo de GPU. Las tarifas cambian, así que fecha tu comparación."
+  },
+  "Setup time:": {
+    "ar": "وقت الإعداد:",
+    "es": "Tiempo de preparación:"
+  },
+  "A template that already has your model dependencies can save an hour or more of billed time.": {
+    "ar": "قالب يتضمن اعتماديات نموذجك مسبقاً يمكن أن يوفّر ساعة أو أكثر من الوقت المُفوتر.",
+    "es": "Una plantilla que ya tenga las dependencias de tu modelo puede ahorrar una hora o más de tiempo facturado."
+  },
+  "Storage:": {
+    "ar": "التخزين:",
+    "es": "Almacenamiento:"
+  },
+  "Persistent volumes cost money even when the GPU is stopped. This is a common source of surprise charges.": {
+    "ar": "وحدات التخزين الدائمة تكلف مالاً حتى عندما تتوقف بطاقة الرسوم. هذا مصدر شائع للرسوم المفاجئة.",
+    "es": "Los volúmenes persistentes cuestan dinero incluso cuando la GPU está detenida. Es una fuente habitual de cargos sorpresa."
+  },
+  "Reliability:": {
+    "ar": "الاعتمادية:",
+    "es": "Fiabilidad:"
+  },
+  "Marketplace hosts vary. If a job fails halfway, you still pay for the time.": {
+    "ar": "مضيفو السوق يتفاوتون. إذا فشلت مهمة في منتصفها، فما زلت تدفع عن الوقت.",
+    "es": "Los anfitriones del mercado varían. Si un trabajo falla a medias, sigues pagando el tiempo."
+  },
+  "Security:": {
+    "ar": "الأمان:",
+    "es": "Seguridad:"
+  },
+  "You are running code on someone else's machine. Treat API keys and model weights as sensitive.": {
+    "ar": "أنت تشغّل شفرة على آلة شخص آخر. عامل مفاتيح API وأوزان النموذج كبيانات حساسة.",
+    "es": "Estás ejecutando código en la máquina de otra persona. Trata las claves de API y los pesos del modelo como datos sensibles."
+  },
+  "For a step-by-step deployment walkthrough, see the": {
+    "ar": "لشرح النشر خطوة بخطوة، انظر",
+    "es": "Para un recorrido de despliegue paso a paso, consulta la"
+  },
+  "cloud deployment guide": {
+    "ar": "دليل النشر السحابي",
+    "es": "guía de despliegue en la nube"
+  },
+  "Setup steps for a rented GPU": {
+    "ar": "خطوات إعداد بطاقة رسوم مستأجرة",
+    "es": "Pasos de preparación de una GPU alquilada"
+  },
+  "The exact commands depend on the provider and the image you choose, so the supplied sources do not contain a single runnable script. The general sequence is:": {
+    "ar": "الأوامر الدقيقة تعتمد على المزود والصورة التي تختارها، لذلك لا تحتوي المصادر المقدَّمة على سكربت واحد جاهز للتشغيل. التسلسل العام هو:",
+    "es": "Los comandos exactos dependen del proveedor y de la imagen que elijas, así que las fuentes aportadas no contienen un único script ejecutable. La secuencia general es:"
+  },
+  "Create an account and add a payment method.": {
+    "ar": "أنشئ حساباً وأضف وسيلة دفع.",
+    "es": "Crea una cuenta y añade un método de pago."
+  },
+  "Select a GPU with enough VRAM for your model. The": {
+    "ar": "اختر بطاقة رسوم بـ VRAM كافية لنموذجك. إن",
+    "es": "Elige una GPU con VRAM suficiente para tu modelo. La"
+  },
+  "links to local deployment guides that discuss hardware requirements.": {
+    "ar": "تربط بأدلة النشر المحلي التي تناقش متطلبات العتاد.",
+    "es": "enlaza a guías de despliegue local que tratan los requisitos de hardware."
+  },
+  "Choose a template or base image that includes your framework, or start from a plain CUDA image and install dependencies yourself.": {
+    "ar": "اختر قالباً أو صورة أساس تتضمن إطارك، أو ابدأ من صورة CUDA بسيطة وثبّت الاعتماديات بنفسك.",
+    "es": "Elige una plantilla o una imagen base que incluya tu framework, o parte de una imagen CUDA sencilla e instala las dependencias tú mismo."
+  },
+  "Attach persistent storage if you want to keep model weights between sessions.": {
+    "ar": "أرفق تخزيناً دائماً إذا أردت الإبقاء على أوزان النموذج بين الجلسات.",
+    "es": "Adjunta almacenamiento persistente si quieres conservar los pesos del modelo entre sesiones."
+  },
+  "Start the instance and connect over SSH or a web terminal.": {
+    "ar": "ابدأ المثيل واتصل عبر SSH أو طرفية ويب.",
+    "es": "Arranca la instancia y conéctate por SSH o por una terminal web."
+  },
+  "Download the model weights and run your first generation.": {
+    "ar": "نزّل أوزان النموذج وشغّل أول توليد.",
+    "es": "Descarga los pesos del modelo y ejecuta tu primera generación."
+  },
+  "Stop the instance when you are done. Stopping is not the same as terminating; check whether storage is still billed.": {
+    "ar": "أوقف المثيل عندما تنتهي. الإيقاف ليس كالإنهاء؛ تحقق مما إذا كان التخزين ما زال يُفوتر.",
+    "es": "Detén la instancia cuando termines. Detener no es lo mismo que terminar; comprueba si el almacenamiento sigue facturándose."
+  },
+  "If you would rather not manage a GPU at all, the": {
+    "ar": "إذا كنت تفضّل ألا تدير بطاقة رسوم أصلاً، فإن",
+    "es": "Si prefieres no administrar una GPU en absoluto, la"
+  },
+  "guide to running without a GPU": {
+    "ar": "دليل التشغيل دون بطاقة رسوم",
+    "es": "guía para ejecutar sin una GPU"
+  },
+  "covers alternatives. And if you are new to the models themselves, the": {
+    "ar": "يغطي البدائل. وإذا كنت جديداً على النماذج نفسها، فإن",
+    "es": "cubre alternativas. Y si eres nuevo en los modelos en sí, la"
+  },
+  "quickstart guide": {
+    "ar": "دليل البداية السريعة",
+    "es": "guía de inicio rápido"
+  },
+  "is the place to begin.": {
+    "ar": "هو مكان البدء.",
+    "es": "es el lugar para empezar."
+  },
+  "Reliability and security on rented hardware": {
+    "ar": "الاعتمادية والأمان على العتاد المستأجر",
+    "es": "Fiabilidad y seguridad en hardware alquilado"
+  },
+  "Rented GPUs are shared infrastructure. That has two practical consequences.": {
+    "ar": "بطاقات الرسوم المستأجرة بنية مشتركة. لذلك نتيجتان عمليتان.",
+    "es": "Las GPU alquiladas son infraestructura compartida. Eso tiene dos consecuencias prácticas."
+  },
+  "First, reliability is not guaranteed. A marketplace host can go offline, a spot instance can be reclaimed, and a long job can fail after you have already paid for the hours. Build checkpoints into long runs so you do not lose everything.": {
+    "ar": "أولاً، الاعتمادية غير مضمونة. يمكن أن ينقطع مضيف السوق، ويمكن استرداد مثيل spot، ويمكن أن تفشل مهمة طويلة بعد أن تكون قد دفعت عن الساعات. ابنِ نقاط حفظ في التشغيلات الطويلة حتى لا تخسر كل شيء.",
+    "es": "Primero, la fiabilidad no está garantizada. Un anfitrión del mercado puede desconectarse, una instancia spot puede recuperarse y un trabajo largo puede fallar después de que ya hayas pagado las horas. Incorpora checkpoints en las ejecuciones largas para no perderlo todo."
+  },
+  "Second, security is your responsibility. Do not paste production API keys into a notebook on a machine you do not control. Prefer scoped keys, rotate them after a session, and avoid storing sensitive data on the instance's local disk. The": {
+    "ar": "ثانياً، الأمان مسؤوليتك. لا تلصق مفاتيح API الخاصة بالإنتاج في دفتر على آلة لا تتحكم بها. فضّل المفاتيح محدودة النطاق، وبدّلها بعد الجلسة، وتجنب تخزين البيانات الحساسة على القرص المحلي للمثيل. إن",
+    "es": "Segundo, la seguridad es tu responsabilidad. No pegues claves de API de producción en un notebook de una máquina que no controlas. Prefiere claves con alcance limitado, rótalas después de una sesión y evita guardar datos sensibles en el disco local de la instancia. La"
+  },
+  "covers the deployment side in more detail.": {
+    "ar": "يغطي جانب النشر بمزيد من التفصيل.",
+    "es": "cubre el lado del despliegue con más detalle."
+  },
+  "How to stop cloud GPU charges": {
+    "ar": "كيف توقف رسوم بطاقة الرسوم السحابية",
+    "es": "Cómo detener los cargos de una GPU en la nube"
+  },
+  "The most common complaint about rented GPUs is not the hourly rate; it is the bill that arrives after you forgot to shut something down. The fix is procedural, not technical.": {
+    "ar": "الشكوى الأكثر شيوعاً عن بطاقات الرسوم المستأجرة ليست سعر الساعة؛ بل الفاتورة التي تصل بعد أن تنسى إغلاق شيء. الإصلاح إجرائي لا تقني.",
+    "es": "La queja más habitual sobre las GPU alquiladas no es la tarifa por hora; es la factura que llega después de olvidar apagar algo. La solución es de procedimiento, no técnica."
+  },
+  "Terminate, do not just stop.": {
+    "ar": "أنهٍ، لا تكتفِ بالإيقاف.",
+    "es": "Termina, no te limites a detener."
+  },
+  "A stopped instance may still incur storage charges. Check the provider's documentation for what \"stopped\" means.": {
+    "ar": "المثيل المتوقف قد يبقى عليه رسوم تخزين. تحقق من وثائق المزود لمعنى «متوقف».",
+    "es": "Una instancia detenida puede seguir generando cargos de almacenamiento. Consulta la documentación del proveedor sobre qué significa «detenida»."
+  },
+  "Set a budget alert.": {
+    "ar": "ضع تنبيه ميزانية.",
+    "es": "Configura una alerta de presupuesto."
+  },
+  "Most providers let you configure a spending limit or notification. Use it.": {
+    "ar": "معظم المزودين يتيحون لك ضبط حد إنفاق أو إشعاراً. استخدمه.",
+    "es": "La mayoría de los proveedores te dejan configurar un límite de gasto o un aviso. Úsalo."
+  },
+  "Use a timer.": {
+    "ar": "استخدم مؤقتاً.",
+    "es": "Usa un temporizador."
+  },
+  "If you are experimenting, set a reminder to check the instance after an hour.": {
+    "ar": "إذا كنت تجرّب، ضع تذكيراً للتحقق من المثيل بعد ساعة.",
+    "es": "Si estás experimentando, pon un recordatorio para revisar la instancia al cabo de una hora."
+  },
+  "Prefer serverless or per-second billing": {
+    "ar": "فضّل الفوترة بلا خادم أو بالثانية",
+    "es": "Prefiere el cobro sin servidor o por segundo"
+  },
+  "if the provider offers it and your workload is short. This reduces the cost of idle time.": {
+    "ar": "إذا كان المزود يتيحها وكان عبء عملك قصيراً. هذا يخفّض كلفة وقت الخمول.",
+    "es": "si el proveedor lo ofrece y tu carga es corta. Esto reduce el coste del tiempo en reposo."
+  },
+  "Keep a checklist.": {
+    "ar": "أبقِ قائمة تحقق.",
+    "es": "Mantén una lista de comprobación."
+  },
+  "Before you close your laptop, confirm the instance is terminated and storage is deleted if you no longer need it.": {
+    "ar": "قبل أن تغلق حاسوبك المحمول، تأكد أن المثيل مُنهى وأن التخزين محذوف إذا لم تعد تحتاجه.",
+    "es": "Antes de cerrar el portátil, confirma que la instancia está terminada y que el almacenamiento está borrado si ya no lo necesitas."
+  },
+  "None of these steps are specific to image generation, but they matter more here because a single editing session can run for a long time while you iterate on prompts.": {
+    "ar": "لا شيء من هذه الخطوات خاص بتوليد الصور، لكنها أهم هنا لأن جلسة تحرير واحدة قد تستمر وقتاً طويلاً بينما تكرر الأوامر.",
+    "es": "Ninguno de estos pasos es específico de la generación de imágenes, pero importan más aquí porque una sola sesión de edición puede durar mucho mientras iteras las indicaciones."
+  },
+  "When the API is the better choice": {
+    "ar": "عندما تكون API الخيار الأفضل",
+    "es": "Cuando la API es la mejor opción"
+  },
+  "For most people editing a handful of images per week, the API is simpler and often cheaper. You do not manage drivers, you do not pay for idle hours, and you get the provider's latest model without downloading weights. The": {
+    "ar": "لمعظم الناس الذين يحررون عدداً قليلاً من الصور في الأسبوع، تكون API أبسط وغالباً أرخص. لا تدير تعريفات، ولا تدفع عن ساعات الخمول، وتحصل على أحدث نموذج لدى المزود من دون تنزيل أوزان. إن",
+    "es": "Para la mayoría de quienes editan unas pocas imágenes por semana, la API es más simple y a menudo más barata. No gestionas controladores, no pagas horas en reposo y obtienes el modelo más reciente del proveedor sin descargar pesos. La"
+  },
+  "lets you check generation time and price per 1,000 images before you commit.": {
+    "ar": "تتيح لك التحقق من زمن التوليد والسعر لكل 1,000 صورة قبل أن تلتزم.",
+    "es": "te permite comprobar el tiempo de generación y el precio por 1,000 imágenes antes de comprometerte."
+  },
+  "The API also avoids the security question of running code on a stranger's machine, though it introduces a different one: your images leave your device. That trade-off is covered in the": {
+    "ar": "تتجنب API أيضاً مسألة أمان تشغيل الشفرة على آلة غريب، لكنها تطرح مسألة أخرى: صورك تغادر جهازك. تلك المقايضة مغطاة في",
+    "es": "La API también evita la cuestión de seguridad de ejecutar código en la máquina de un desconocido, aunque introduce otra: tus imágenes salen de tu dispositivo. Ese intercambio se trata en la"
+  },
+  "run-without-GPU guide": {
+    "ar": "دليل التشغيل دون بطاقة رسوم",
+    "es": "guía para ejecutar sin GPU"
+  },
+  "When a rented GPU makes sense": {
+    "ar": "متى يكون لبطاقة الرسوم المستأجرة معنى",
+    "es": "Cuándo tiene sentido una GPU alquilada"
+  },
+  "A rented GPU is worth considering when you have a high, sustained volume, when you need a specific open-weight model that no API offers, or when you want to fine-tune or modify the pipeline. The": {
+    "ar": "تستحق بطاقة الرسوم المستأجرة النظر عندما يكون لديك حجم مرتفع ومستمر، أو عندما تحتاج نموذجاً محدداً بأوزان مفتوحة لا تقدمه أي API، أو عندما تريد ضبط النموذج أو تعديل الـ pipeline. إن",
+    "es": "Una GPU alquilada merece considerarse cuando tienes un volumen alto y sostenido, cuando necesitas un modelo concreto de pesos abiertos que ninguna API ofrece, o cuando quieres ajustar o modificar el pipeline. La"
+  },
+  "tracks open-weight models alongside hosted ones, which helps you see whether the model you want is available as open weights at all.": {
+    "ar": "تتتبع النماذج ذات الأوزان المفتوحة إلى جانب المستضافة، وهذا يساعدك على رؤية ما إذا كان النموذج الذي تريده متاحاً كأوزان مفتوحة أصلاً.",
+    "es": "sigue los modelos de pesos abiertos junto a los alojados, lo que ayuda a ver si el modelo que quieres está disponible como pesos abiertos."
+  },
+  "If you are still deciding, start with the API, measure your actual monthly volume, and only move to a rented GPU when the math clearly favors it. That order avoids the most common mistake: renting a GPU for a workload that would have cost less through an API.": {
+    "ar": "إذا كنت ما زلت تقرر، ابدأ بـ API، وقس حجمك الشهري الفعلي، وانتقل إلى بطاقة رسوم مستأجرة فقط عندما تميل الأرقام إليها بوضوح. هذا الترتيب يتجنب الخطأ الأكثر شيوعاً: استئجار بطاقة رسوم لعبء كان سيكلف أقل عبر API.",
+    "es": "Si aún estás decidiendo, empieza por la API, mide tu volumen mensual real y pasa a una GPU alquilada solo cuando las cuentas la favorezcan con claridad. Ese orden evita el error más habitual: alquilar una GPU para una carga que habría costado menos a través de una API."
+  },
+  "https://artificialanalysis.ai/image/providers": {
+    "ar": "https://artificialanalysis.ai/image/providers",
+    "es": "https://artificialanalysis.ai/image/providers"
+  },
+  "https://www.nano-banana.live/benchmarks/": {
+    "ar": "https://www.nano-banana.live/benchmarks/",
+    "es": "https://www.nano-banana.live/benchmarks/"
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}
