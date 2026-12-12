@@ -1,0 +1,274 @@
+{
+  "How to Stop a cloud GPU for AI image generation and Avoid Charges | Nano Banana": {
+    "ar": "كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي وتتجنّب الرسوم | Nano Banana",
+    "es": "Cómo detener una GPU en la nube para la generación de imágenes con IA y evitar cargos | Nano Banana"
+  },
+  "How to Stop a cloud GPU for AI image generation and Avoid Charges": {
+    "ar": "كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي وتتجنّب الرسوم",
+    "es": "Cómo detener una GPU en la nube para la generación de imágenes con IA y evitar cargos"
+  },
+  "Cloud GPU • Oct 16, 2026": {
+    "ar": "GPU سحابية • 16 أكتوبر 2026",
+    "es": "GPU en la nube • 16 oct 2026"
+  },
+  "Learn how to stop a cloud GPU for AI image generation on RunPod, what still bills after stopping, and how to terminate safely to avoid surprise charges.": {
+    "ar": "تعرّف كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي على RunPod، وما الذي يظل يُفوتر بعد الإيقاف، وكيف تُنهي بأمان لتتجنّب رسوماً مفاجئة.",
+    "es": "Aprende a detener una GPU en la nube para la generación de imágenes con IA en RunPod, qué sigue facturando después de detenerla y cómo terminar de forma segura para evitar cargos sorpresa."
+  },
+  "Stopping a cloud GPU for AI image generation means releasing the GPU so compute billing ends, while keeping your": {
+    "ar": "إيقاف GPU سحابية لتوليد الصور بالذكاء الاصطناعي يعني تحرير GPU حتى تنتهي فوترة الحوسبة، مع الإبقاء على بيانات",
+    "es": "Detener una GPU en la nube para la generación de imágenes con IA significa liberar la GPU para que termine la facturación de cómputo, conservando los datos de tu"
+  },
+  "data on the volume disk. On RunPod, the Stop action does exactly that — but it is not a full shutdown. According to the": {
+    "ar": "على قرص الحجم. وفي RunPod، يفعل إجراء Stop ذلك بالضبط، لكنه ليس إغلاقاً كاملاً. وبحسب",
+    "es": "en el disco de volumen. En RunPod, la acción Stop hace exactamente eso, pero no es un apagado completo. Según la"
+  },
+  "RunPod Pod management documentation": {
+    "ar": "وثائق إدارة Pod من RunPod",
+    "es": "documentación de gestión de Pods de RunPod"
+  },
+  ", stopping a Pod releases the GPU and preserves data in": {
+    "ar": "، فإن إيقاف Pod يحرر GPU ويحفظ البيانات في",
+    "es": ", detener un Pod libera la GPU y conserva los datos en"
+  },
+  ", container disk data is cleared, and": {
+    "ar": "، وتُمسح بيانات قرص الحاوية، و",
+    "es": ", se borran los datos del disco del contenedor, y"
+  },
+  "you are still charged for volume disk storage while the Pod is stopped": {
+    "ar": "تبقى رسوم تخزين قرص الحجم مفروضة ما دام Pod متوقفاً",
+    "es": "se te sigue cobrando el almacenamiento del disco de volumen mientras el Pod está detenido"
+  },
+  ". If you do not need to keep the environment, terminate the Pod instead.": {
+    "ar": ". إذا لم تكن بحاجة إلى الإبقاء على البيئة، فأنهِ Pod بدلاً من ذلك.",
+    "es": ". Si no necesitas conservar el entorno, termina el Pod en su lugar."
+  },
+  "Stop vs. terminate: what each action does": {
+    "ar": "الإيقاف مقابل الإنهاء: ماذا يفعل كل إجراء",
+    "es": "Detener frente a terminar: qué hace cada acción"
+  },
+  "The two actions are not interchangeable, and choosing the wrong one is the most common source of unexpected charges.": {
+    "ar": "الإجراءان ليسا قابلين للتبادل، واختيار الخطأ منهما هو أكثر مصادر الرسوم غير المتوقعة شيوعاً.",
+    "es": "Las dos acciones no son intercambiables, y elegir la equivocada es la fuente más habitual de cargos inesperados."
+  },
+  "Stop": {
+    "ar": "إيقاف",
+    "es": "Detener"
+  },
+  "— releases the GPU, preserves": {
+    "ar": "— يحرر GPU، ويبقي",
+    "es": "— libera la GPU y conserva"
+  },
+  "on the volume disk, clears container disk data. Volume disk storage continues to bill.": {
+    "ar": "على قرص الحجم، ويمسح بيانات قرص الحاوية. ويستمر تخزين قرص الحجم في الفوترة.",
+    "es": "en el disco de volumen, borra los datos del disco del contenedor. El almacenamiento del disco de volumen sigue facturando."
+  },
+  "Terminate": {
+    "ar": "إنهاء",
+    "es": "Terminar"
+  },
+  "— permanently deletes all data not stored on a network volume. Export important data first.": {
+    "ar": "— يحذف نهائياً كل البيانات غير المخزَّنة على حجم شبكي. صدّر البيانات المهمة أولاً.",
+    "es": "— borra de forma permanente todos los datos que no están guardados en un volumen de red. Exporta primero los datos importantes."
+  },
+  "Network volume": {
+    "ar": "حجم شبكي",
+    "es": "Volumen de red"
+  },
+  "— if you attached one, your": {
+    "ar": "— إذا أرفقت واحداً، فإن بيانات",
+    "es": "— si conectaste uno, los datos de tu"
+  },
+  "data is preserved whether you stop or terminate the Pod.": {
+    "ar": "تُحفظ سواء أوقفت Pod أم أنهايته.",
+    "es": "se conservan tanto si detienes el Pod como si lo terminas."
+  },
+  "That last point matters for image generation workflows: model weights are large, and re-downloading them after every session wastes time. A network volume lets you terminate the GPU without losing the checkpoint, so you pay only for storage between jobs.": {
+    "ar": "تلك النقطة الأخيرة مهمة لمسارات توليد الصور: أوزان النماذج كبيرة، وإعادة تنزيلها بعد كل جلسة تُضيع الوقت. يتيح لك الحجم الشبكي إنهاء GPU من دون فقدان نقطة الحفظ، فتدفع مقابل التخزين فقط بين المهام.",
+    "es": "Ese último punto importa en los flujos de generación de imágenes: los pesos del modelo son grandes, y volver a descargarlos después de cada sesión hace perder tiempo. Un volumen de red te permite terminar la GPU sin perder el checkpoint, así que solo pagas por el almacenamiento entre trabajos."
+  },
+  "How to stop a RunPod Pod": {
+    "ar": "كيف توقف Pod على RunPod",
+    "es": "Cómo detener un Pod de RunPod"
+  },
+  "The": {
+    "ar": "إنّ",
+    "es": "La"
+  },
+  "official Pod management page": {
+    "ar": "صفحة إدارة Pod الرسمية",
+    "es": "página oficial de gestión de Pods"
+  },
+  "documents three equivalent routes. Pick whichever fits your workflow.": {
+    "ar": "توثّق ثلاثة مسارات متكافئة. اختر ما يناسب سير عملك.",
+    "es": "documenta tres rutas equivalentes. Elige la que encaje con tu flujo de trabajo."
+  },
+  "Web UI": {
+    "ar": "واجهة الويب",
+    "es": "Interfaz web"
+  },
+  "Open the Pods page.": {
+    "ar": "افتح صفحة Pods.",
+    "es": "Abre la página de Pods."
+  },
+  "Expand your Pod.": {
+    "ar": "وسّع Pod الخاص بك.",
+    "es": "Expande tu Pod."
+  },
+  "Click the Stop button (square icon) and confirm.": {
+    "ar": "انقر زر Stop (أيقونة المربع) وأكّد.",
+    "es": "Haz clic en el botón Stop (icono cuadrado) y confirma."
+  },
+  "CLI": {
+    "ar": "CLI",
+    "es": "CLI"
+  },
+  "Install and configure the RunPod CLI first, then stop by Pod ID:": {
+    "ar": "ثبّت واجهة RunPod CLI واضبطها أولاً، ثم أوقف بواسطة معرّف Pod:",
+    "es": "Instala y configura primero la CLI de RunPod, y luego detén por el ID del Pod:"
+  },
+  "You can also schedule a stop, which is useful when you know a batch job will finish soon:": {
+    "ar": "يمكنك أيضاً جدولة إيقاف، وهذا مفيد عندما تعرف أن مهمة دفعة ستنتهي قريباً:",
+    "es": "También puedes programar una detención, lo que resulta útil cuando sabes que un trabajo por lotes terminará pronto:"
+  },
+  "REST API": {
+    "ar": "REST API",
+    "es": "REST API"
+  },
+  "To permanently remove the Pod and its non-network-volume data, use": {
+    "ar": "لإزالة Pod وبياناته غير الموجودة على حجم شبكي بشكل دائم، استخدم",
+    "es": "Para eliminar de forma permanente el Pod y sus datos que no están en un volumen de red, usa"
+  },
+  "or the corresponding DELETE request shown in the same documentation.": {
+    "ar": "أو طلب DELETE المقابل المبيَّن في الوثائق نفسها.",
+    "es": "o la solicitud DELETE correspondiente que muestra la misma documentación."
+  },
+  "What still bills after you stop": {
+    "ar": "ما الذي يظل يُفوتر بعد الإيقاف",
+    "es": "Qué sigue facturando después de detener"
+  },
+  "Stopping ends GPU compute billing, but the documentation is explicit that volume disk storage continues to bill while the Pod is stopped. Container disk data is cleared on stop, so anything you wrote outside": {
+    "ar": "يُنهي الإيقاف فوترة حوسبة GPU، لكن الوثائق صريحة بأن تخزين قرص الحجم يستمر في الفوترة ما دام Pod متوقفاً. وتُمسح بيانات قرص الحاوية عند الإيقاف، فأي شيء كتبته خارج",
+    "es": "Detener pone fin a la facturación de cómputo de la GPU, pero la documentación es explícita en que el almacenamiento del disco de volumen sigue facturando mientras el Pod está detenido. Los datos del disco del contenedor se borran al detener, así que todo lo que escribiste fuera de"
+  },
+  "is gone. Before you walk away, confirm two things: that your outputs and checkpoints live in": {
+    "ar": "يزول. قبل أن تغادر، تأكد من أمرين: أن مخرجاتك ونقاط الحفظ موجودة في",
+    "es": "desaparece. Antes de irte, confirma dos cosas: que tus salidas y puntos de control estén en"
+  },
+  "or a network volume, and that the storage you are keeping is storage you actually need.": {
+    "ar": "أو في حجم شبكي، وأن التخزين الذي تبقيه هو تخزين تحتاجه فعلاً.",
+    "es": "o en un volumen de red, y que el almacenamiento que conservas es almacenamiento que de verdad necesitas."
+  },
+  "If you do not need to retain the environment, terminate the Pod rather than leaving it stopped.": {
+    "ar": "إذا لم تكن بحاجة إلى الإبقاء على البيئة، فأنهِ Pod بدل تركه متوقفاً.",
+    "es": "Si no necesitas conservar el entorno, termina el Pod en lugar de dejarlo detenido."
+  },
+  "This is the same billing-state check recommended in the": {
+    "ar": "هذا فحص حالة الفوترة نفسه الموصى به في",
+    "es": "Esta es la misma comprobación del estado de facturación recomendada en la"
+  },
+  "cloud deployment planning guide": {
+    "ar": "دليل التخطيط للنشر السحابي",
+    "es": "guía de planificación del despliegue en la nube"
+  },
+  ": confirm what continues billing while an instance is stopped, and treat the checkout screen as the source of truth for current rates. That guide does not claim a fixed hourly price for any provider, and neither should you assume one — inventory and rates change.": {
+    "ar": ": تأكد مما يستمر في الفوترة بينما النسخة متوقفة، وعامل شاشة الدفع كمصدر الحقيقة للأسعار الحالية. ولا يدّعي ذلك الدليل سعراً ثابتاً للساعة لأي مزود، ولا ينبغي أن تفترض أنت سعراً — المخزون والأسعار تتغير.",
+    "es": ": confirma qué sigue facturando mientras una instancia está detenida, y trata la pantalla de pago como la fuente de verdad de las tarifas actuales. Esa guía no afirma un precio fijo por hora para ningún proveedor, y tú tampoco deberías suponer uno: el inventario y las tarifas cambian."
+  },
+  "Restarting later: one caveat": {
+    "ar": "إعادة التشغيل لاحقاً: تحفّظ واحد",
+    "es": "Reiniciar más tarde: una salvedad"
+  },
+  "Starting a stopped Pod resumes it, but the documentation notes that": {
+    "ar": "تشغيل Pod متوقف يستأنفه، لكن الوثائق تشير إلى أن",
+    "es": "Iniciar un Pod detenido lo reanuda, pero la documentación señala que"
+  },
+  "you may be allocated zero GPUs if capacity has changed": {
+    "ar": "قد تُخصَّص لك صفر GPU إذا تغيّرت السعة",
+    "es": "puede que se te asignen cero GPU si la capacidad ha cambiado"
+  },
+  ". In practice, a stopped Pod is not a reservation. If your image generation pipeline depends on a specific GPU type, plan for the possibility that it is unavailable when you return. If you only need occasional inference and do not want to manage capacity at all, the": {
+    "ar": ". عملياً، Pod المتوقف ليس حجزاً. إذا كان مسار توليد الصور لديك يعتمد على نوع GPU بعينه، فخطّط لاحتمال ألا يكون متاحاً عند عودتك. وإذا كنت تحتاج استدلالاً عارضاً فقط ولا تريد إدارة السعة أصلاً، فإن",
+    "es": ". En la práctica, un Pod detenido no es una reserva. Si tu canal de generación de imágenes depende de un tipo de GPU concreto, prevé la posibilidad de que no esté disponible cuando vuelvas. Si solo necesitas inferencia ocasional y no quieres gestionar la capacidad en absoluto, el"
+  },
+  "no-GPU workflow": {
+    "ar": "مسار العمل دون GPU",
+    "es": "flujo de trabajo sin GPU"
+  },
+  "is worth reading before you rent anything.": {
+    "ar": "يستحق القراءة قبل أن تستأجر أي شيء.",
+    "es": "merece una lectura antes de que alquiles nada."
+  },
+  "A practical shutdown checklist": {
+    "ar": "قائمة إيقاف عملية",
+    "es": "Una lista práctica de apagado"
+  },
+  "Save outputs and checkpoints to": {
+    "ar": "احفظ المخرجات ونقاط الحفظ في",
+    "es": "Guarda las salidas y los puntos de control en"
+  },
+  "or a network volume.": {
+    "ar": "أو في حجم شبكي.",
+    "es": "o en un volumen de red."
+  },
+  "Remove secrets from notebooks and environment variables.": {
+    "ar": "أزل الأسرار من الدفاتر ومتغيرات البيئة.",
+    "es": "Quita los secretos de los cuadernos y de las variables de entorno."
+  },
+  "Decide: stop (keep volume disk, keep paying storage) or terminate (delete non-network-volume data).": {
+    "ar": "قرّر: أوقف (أبقِ قرص الحجم، واستمر في دفع التخزين) أو أنهِ (احذف البيانات غير الموجودة على حجم شبكي).",
+    "es": "Decide: detener (conservar el disco de volumen y seguir pagando el almacenamiento) o terminar (borrar los datos que no están en un volumen de red)."
+  },
+  "Run the stop or delete command, or use the Web UI.": {
+    "ar": "نفّذ أمر الإيقاف أو الحذف، أو استخدم واجهة الويب.",
+    "es": "Ejecuta el comando de detener o de borrar, o usa la interfaz web."
+  },
+  "Verify the Pod state on the Pods page.": {
+    "ar": "تحقق من حالة Pod في صفحة Pods.",
+    "es": "Verifica el estado del Pod en la página de Pods."
+  },
+  "If you are still choosing a machine, start from the model's official requirements rather than a provider or a price — the": {
+    "ar": "إذا كنت ما زلت تختار آلة، فابدأ من المتطلبات الرسمية للنموذج لا من مزود أو سعر —",
+    "es": "Si todavía estás eligiendo una máquina, empieza por los requisitos oficiales del modelo y no por un proveedor o un precio — el"
+  },
+  "quickstart": {
+    "ar": "البداية السريعة",
+    "es": "inicio rápido"
+  },
+  "links the exact repositories and model cards. Note that hosted models such as Nano Banana 2 are Google cloud APIs and do not require a rented GPU at all; open-weight models like HunyuanImage 3.0 have multi-GPU-class requirements listed in Tencent's official table. The distinction matters because only the open-weight route involves a Pod you have to stop.": {
+    "ar": "تربط المستودعات وبطاقات النماذج بدقة. لاحظ أن النماذج المستضافة مثل Nano Banana 2 هي API سحابية من Google ولا تتطلب GPU مستأجرة إطلاقاً؛ ونماذج الأوزان المفتوحة مثل HunyuanImage 3.0 لها متطلبات من فئة عدة GPU مذكورة في جدول Tencent الرسمي. والفرق مهم لأن مسار الأوزان المفتوحة وحده يتضمن Pod عليك إيقافه.",
+    "es": "enlaza los repositorios y las fichas de modelo exactos. Ten en cuenta que los modelos alojados, como Nano Banana 2, son API en la nube de Google y no requieren en absoluto una GPU alquilada; los modelos de pesos abiertos, como HunyuanImage 3.0, tienen requisitos de clase multi-GPU indicados en la tabla oficial de Tencent. La distinción importa porque solo la ruta de pesos abiertos implica un Pod que tienes que detener."
+  },
+  "RunPod vs Vast.ai on this specific question": {
+    "ar": "RunPod مقابل Vast.ai في هذا السؤال تحديداً",
+    "es": "RunPod frente a Vast.ai en esta pregunta concreta"
+  },
+  "For cost, setup, and reliability comparisons, the site's": {
+    "ar": "لمقارنات الكلفة والإعداد والموثوقية،",
+    "es": "Para las comparaciones de coste, configuración y fiabilidad, la"
+  },
+  "cloud deployment guide": {
+    "ar": "دليل النشر السحابي",
+    "es": "guía de despliegue en la nube"
+  },
+  "covers what to compare on a marketplace: total GPUs and VRAM, interconnect and topology, software image compatibility, storage, billing state, and current price. On the narrow question of stopping charges, the RunPod documentation is unambiguous about the stop/terminate distinction and the storage billing that continues after a stop. Equivalent behavior on other marketplaces is not established by the supplied sources, so verify each provider's own documentation before assuming a stopped instance is free.": {
+    "ar": "الخاص بالموقع يغطي ما يُقارَن في السوق: إجمالي GPU وVRAM، والربط والطوبولوجيا، وتوافق صورة البرمجيات، والتخزين، وحالة الفوترة، والسعر الحالي. وفي السؤال الضيق عن إيقاف الرسوم، وثائق RunPod واضحة بشأن الفرق بين الإيقاف والإنهاء وفوترة التخزين التي تستمر بعد الإيقاف. والسلوك المكافئ في الأسواق الأخرى غير مثبت في المصادر المقدَّمة، فتحقق من وثائق كل مزود قبل افتراض أن النسخة المتوقفة مجانية.",
+    "es": "del sitio cubre qué comparar en un mercado: el total de GPU y de VRAM, la interconexión y la topología, la compatibilidad de la imagen de software, el almacenamiento, el estado de facturación y el precio actual. En la pregunta concreta de detener los cargos, la documentación de RunPod es inequívoca sobre la distinción entre detener y terminar y sobre la facturación de almacenamiento que continúa después de una detención. El comportamiento equivalente en otros mercados no queda establecido por las fuentes aportadas, así que verifica la documentación de cada proveedor antes de suponer que una instancia detenida es gratuita."
+  },
+  "The short version: stop to pause compute and keep your workspace, terminate to end everything except network-volume data, and never assume a stopped instance costs nothing.": {
+    "ar": "النسخة القصيرة: أوقف لتُوقف الحوسبة مؤقتاً وتُبقي مساحة العمل، وأنهِ لتنهي كل شيء إلا بيانات الحجم الشبكي، ولا تفترض أبداً أن النسخة المتوقفة لا تكلف شيئاً.",
+    "es": "La versión breve: detén para pausar el cómputo y conservar tu espacio de trabajo, termina para acabar con todo salvo los datos del volumen de red, y no supongas nunca que una instancia detenida no cuesta nada."
+  },
+  "https://docs.runpod.io/pods/manage-pods": {
+    "ar": "https://docs.runpod.io/pods/manage-pods",
+    "es": "https://docs.runpod.io/pods/manage-pods"
+  },
+  "https://www.nano-banana.live/guides/cloud-deployment.html": {
+    "ar": "https://www.nano-banana.live/guides/cloud-deployment.html",
+    "es": "https://www.nano-banana.live/guides/cloud-deployment.html"
+  },
+  "Breadcrumb": {
+    "ar": "مسار التنقل",
+    "es": "Ruta de navegación"
+  }
+}

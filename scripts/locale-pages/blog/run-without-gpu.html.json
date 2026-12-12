@@ -1,0 +1,250 @@
+{
+  "Run AI Image Models Without a GPU | Honest Routes": {
+    "ar": "تشغيل نماذج الصور بالذكاء الاصطناعي دون GPU | مسارات صادقة",
+    "es": "Ejecutar modelos de imagen con IA sin una GPU | Rutas honestas"
+  },
+  "Run AI Image Models Without Owning a GPU": {
+    "ar": "تشغيل نماذج الصور بالذكاء الاصطناعي من دون امتلاك GPU",
+    "es": "Ejecutar modelos de imagen con IA sin poseer una GPU"
+  },
+  "Cloud & Budget • Updated Aug 13, 2026": {
+    "ar": "السحابة والميزانية • محدَّث 13 أغسطس 2026",
+    "es": "Nube y presupuesto • Actualizado el 13 ago 2026"
+  },
+  "Three routes, chosen by privacy, infrastructure, and the exact model—not by an old hourly-price screenshot.": {
+    "ar": "ثلاثة مسارات، تُختار حسب الخصوصية والبنية والنموذج بعينه، لا حسب لقطة قديمة لسعر الساعة.",
+    "es": "Tres rutas, elegidas por privacidad, infraestructura y el modelo exacto, no por una captura antigua del precio por hora."
+  },
+  "First decide what “without a GPU” means": {
+    "ar": "قرّر أولاً ماذا يعني «دون GPU»",
+    "es": "Decide primero qué significa «sin una GPU»"
+  },
+  "Use a hosted image API:": {
+    "ar": "استخدم API صور مستضافة:",
+    "es": "Usa una API de imágenes alojada:"
+  },
+  "no local GPU and no GPU administration. Nano Banana 2 belongs here.": {
+    "ar": "لا GPU محلية ولا إدارة لـ GPU. وينتمي Nano Banana 2 إلى هنا.",
+    "es": "sin GPU local y sin administración de GPU. Nano Banana 2 pertenece aquí."
+  },
+  "Rent remote GPUs:": {
+    "ar": "استأجر GPU بعيدة:",
+    "es": "Alquila GPU remotas:"
+  },
+  "you control the environment but pay for compute and storage.": {
+    "ar": "تتحكم في البيئة لكنك تدفع مقابل الحوسبة والتخزين.",
+    "es": "controlas el entorno, pero pagas por el cómputo y el almacenamiento."
+  },
+  "Choose a smaller local model:": {
+    "ar": "اختر نموذجاً محلياً أصغر:",
+    "es": "Elige un modelo local más pequeño:"
+  },
+  "you still need some compatible hardware, but not necessarily a large workstation.": {
+    "ar": "ما زلت تحتاج بعض العتاد المتوافق، لكن ليس بالضرورة محطة عمل كبيرة.",
+    "es": "sigues necesitando algo de hardware compatible, pero no necesariamente una estación de trabajo grande."
+  },
+  "Route 1: Nano Banana 2 API": {
+    "ar": "المسار 1: API Nano Banana 2",
+    "es": "Ruta 1: API de Nano Banana 2"
+  },
+  "Nano Banana 2 is Google's hosted": {
+    "ar": "Nano Banana 2 هو النموذج المستضاف من Google",
+    "es": "Nano Banana 2 es el modelo alojado de Google"
+  },
+  ". A Python client can run on an ordinary laptop because Google performs inference. This is the simplest route when an internet connection and cloud processing are acceptable.": {
+    "ar": ". يمكن لعميل Python أن يعمل على حاسوب محمول عادي لأن Google ينفّذ الاستدلال. هذا أبسط مسار عندما يكون الاتصال بالإنترنت والمعالجة السحابية مقبولين.",
+    "es": ". Un cliente de Python puede ejecutarse en un portátil corriente porque Google realiza la inferencia. Esta es la ruta más simple cuando una conexión a internet y el procesamiento en la nube son aceptables."
+  },
+  "Use the source-backed Python tutorial →": {
+    "ar": "استخدم درس Python المستند إلى المصدر →",
+    "es": "Usa el tutorial de Python respaldado por la fuente →"
+  },
+  "Route 2: Rent the right GPU configuration": {
+    "ar": "المسار 2: استأجر تهيئة GPU المناسبة",
+    "es": "Ruta 2: alquila la configuración de GPU adecuada"
+  },
+  "Rental is useful when you need open weights but do not own the required hardware. The hard part is matching the instance to the model:": {
+    "ar": "يفيد الاستئجار عندما تحتاج أوزاناً مفتوحة ولا تملك العتاد المطلوب. الصعب هو مطابقة النسخة مع النموذج:",
+    "es": "El alquiler es útil cuando necesitas pesos abiertos pero no tienes el hardware requerido. Lo difícil es ajustar la instancia al modelo:"
+  },
+  "Model": {
+    "ar": "النموذج",
+    "es": "Modelo"
+  },
+  "Published hardware fact": {
+    "ar": "الحقيقة المنشورة عن العتاد",
+    "es": "Dato de hardware publicado"
+  },
+  "Safe next step": {
+    "ar": "الخطوة التالية الآمنة",
+    "es": "Siguiente paso seguro"
+  },
+  "Qwen-Image-Edit-2511": {
+    "ar": "Qwen-Image-Edit-2511",
+    "es": "Qwen-Image-Edit-2511"
+  },
+  "20B BF16; no universal minimum VRAM on the official card": {
+    "ar": "20B BF16؛ لا حد أدنى عام لذاكرة VRAM في البطاقة الرسمية",
+    "es": "20B BF16; no hay un mínimo universal de VRAM en la ficha oficial"
+  },
+  "Test a high-memory CUDA instance and measure": {
+    "ar": "اختبر نسخة CUDA ذات ذاكرة عالية وقِس",
+    "es": "Prueba una instancia CUDA de mucha memoria y mide"
+  },
+  "HunyuanImage-3.0 base": {
+    "ar": "HunyuanImage-3.0 base",
+    "es": "HunyuanImage-3.0 base"
+  },
+  "Official recommendation ≥3 × 80GB": {
+    "ar": "التوصية الرسمية ≥3 × 80GB",
+    "es": "Recomendación oficial ≥3 × 80GB"
+  },
+  "Price a compatible multi-GPU setup": {
+    "ar": "سعّر إعداداً متعدد GPU متوافقاً",
+    "es": "Calcula el precio de una configuración multi-GPU compatible"
+  },
+  "HunyuanImage-3.0 Instruct": {
+    "ar": "HunyuanImage-3.0 Instruct",
+    "es": "HunyuanImage-3.0 Instruct"
+  },
+  "Official recommendation ≥8 × 80GB": {
+    "ar": "التوصية الرسمية ≥8 × 80GB",
+    "es": "Recomendación oficial ≥8 × 80GB"
+  },
+  "Do not assume one A100 is sufficient": {
+    "ar": "لا تفترض أن A100 واحدة تكفي",
+    "es": "No des por hecho que una sola A100 basta"
+  },
+  "For a provider-neutral checklist plus a RunPod walkthrough, use the": {
+    "ar": "لقائمة محايدة بين المزودين مع شرح RunPod، استخدم",
+    "es": "Para una lista neutra entre proveedores y un recorrido por RunPod, usa la"
+  },
+  "cloud GPU planning guide": {
+    "ar": "دليل التخطيط لـ GPU السحابية",
+    "es": "guía de planificación de GPU en la nube"
+  },
+  "Route 3: Choose a smaller open model": {
+    "ar": "المسار 3: اختر نموذجاً مفتوحاً أصغر",
+    "es": "Ruta 3: elige un modelo abierto más pequeño"
+  },
+  "If your requirement is “offline on hardware I already own,” start from the hardware, not from the most famous model. The": {
+    "ar": "إذا كان مطلبك «بلا اتصال على عتاد أمتلكه أصلاً»، فابدأ من العتاد لا من أشهر نموذج.",
+    "es": "Si tu requisito es «sin conexión en hardware que ya tengo», empieza por el hardware, no por el modelo más famoso. El"
+  },
+  "quickstart": {
+    "ar": "البداية السريعة",
+    "es": "inicio rápido"
+  },
+  "links to official repositories for HiDream-O1-Image, Z-Image, GLM-Image, Qwen, and Hunyuan. Verify the precise checkpoint and implementation because community quantizations can change memory use and output quality.": {
+    "ar": "تربط المستودعات الرسمية لـ HiDream-O1-Image وZ-Image وGLM-Image وQwen وHunyuan. تحقق من نقطة الحفظ الدقيقة والتنفيذ، لأن تكميمات المجتمع قد تغيّر استخدام الذاكرة وجودة المخرج.",
+    "es": "enlaza con los repositorios oficiales de HiDream-O1-Image, Z-Image, GLM-Image, Qwen y Hunyuan. Verifica el checkpoint preciso y la implementación, porque las cuantizaciones de la comunidad pueden cambiar el uso de memoria y la calidad de salida."
+  },
+  "RunPod vs Vast.ai: the practical distinction": {
+    "ar": "RunPod مقابل Vast.ai: الفرق العملي",
+    "es": "RunPod frente a Vast.ai: la distinción práctica"
+  },
+  "Provider style": {
+    "ar": "أسلوب المزود",
+    "es": "Estilo del proveedor"
+  },
+  "Useful when": {
+    "ar": "مفيد عندما",
+    "es": "Útil cuando"
+  },
+  "Check before paying": {
+    "ar": "تحقق قبل الدفع",
+    "es": "Comprueba antes de pagar"
+  },
+  "RunPod": {
+    "ar": "RunPod",
+    "es": "RunPod"
+  },
+  "You want templates and a relatively guided pod workflow": {
+    "ar": "تريد قوالب وسير عمل pod موجَّهاً نسبياً",
+    "es": "Quieres plantillas y un flujo de pod relativamente guiado"
+  },
+  "Current GPU count, storage billing, image compatibility, and total price": {
+    "ar": "عدد GPU الحالي، وفوترة التخزين، وتوافق الصورة، والسعر الإجمالي",
+    "es": "El número actual de GPU, la facturación del almacenamiento, la compatibilidad de la imagen y el precio total"
+  },
+  "Vast.ai marketplace": {
+    "ar": "سوق Vast.ai",
+    "es": "mercado de Vast.ai"
+  },
+  "You are comfortable comparing independent hosts and configuring the environment": {
+    "ar": "ترتاح لمقارنة مضيفين مستقلين وتهيئة البيئة",
+    "es": "Te sientes cómodo comparando anfitriones independientes y configurando el entorno"
+  },
+  "Host reliability, verification, network, storage, interruptibility, and current price": {
+    "ar": "موثوقية المضيف، والتحقق، والشبكة، والتخزين، وقابلية المقاطعة، والسعر الحالي",
+    "es": "La fiabilidad del anfitrión, la verificación, la red, el almacenamiento, la posibilidad de interrupción y el precio actual"
+  },
+  "No provider is always cheapest. Rates and inventory change, so this page intentionally does not freeze an hourly number into the recommendation.": {
+    "ar": "لا يوجد مزود هو الأرخص دائماً. تتغير الأسعار والمخزون، لذا هذه الصفحة لا تثبّت عمداً رقماً للساعة داخل التوصية.",
+    "es": "Ningún proveedor es siempre el más barato. Las tarifas y el inventario cambian, así que esta página no congela a propósito un número por hora dentro de la recomendación."
+  },
+  "A low-risk first test": {
+    "ar": "اختبار أول منخفض المخاطر",
+    "es": "Una primera prueba de bajo riesgo"
+  },
+  "Choose one exact model and variant.": {
+    "ar": "اختر نموذجاً ومتغيراً بعينهما.",
+    "es": "Elige un modelo y una variante exactos."
+  },
+  "Read its official environment and VRAM documentation.": {
+    "ar": "اقرأ وثائق البيئة وVRAM الرسمية.",
+    "es": "Lee su documentación oficial de entorno y de VRAM."
+  },
+  "Set a spending limit and rent the smallest configuration supported by evidence.": {
+    "ar": "ضع حد إنفاق واستأجر أصغر تهيئة تدعمها الأدلة.",
+    "es": "Fija un límite de gasto y alquila la configuración más pequeña respaldada por la evidencia."
+  },
+  "Generate one baseline image using the official example.": {
+    "ar": "ولّد صورة أساس واحدة باستخدام المثال الرسمي.",
+    "es": "Genera una imagen de referencia con el ejemplo oficial."
+  },
+  "Record peak memory, elapsed time, output settings, and total bill.": {
+    "ar": "سجّل ذروة الذاكرة والوقت المنقضي وإعدادات المخرج والفاتورة الإجمالية.",
+    "es": "Anota la memoria máxima, el tiempo transcurrido, los ajustes de salida y la factura total."
+  },
+  "Stop or terminate the instance and verify remaining storage charges.": {
+    "ar": "أوقف النسخة أو أنهاها وتحقق من رسوم التخزين المتبقية.",
+    "es": "Detén o termina la instancia y verifica los cargos de almacenamiento que queden."
+  },
+  "Check current RunPod inventory →": {
+    "ar": "تحقق من مخزون RunPod الحالي →",
+    "es": "Consulta el inventario actual de RunPod →"
+  },
+  "Disclosure:": {
+    "ar": "إفصاح:",
+    "es": "Aviso:"
+  },
+  "this is a referral link, so qualifying usage may support the site at no extra cost to you. The recommendation is conditional on model fit; current pricing and terms should be verified before purchase.": {
+    "ar": "هذا رابط إحالة، لذا قد يدعم الاستخدام المؤهل الموقع من دون تكلفة إضافية عليك. التوصية مشروطة بملاءمة النموذج؛ وينبغي التحقق من السعر والشروط الحالية قبل الشراء.",
+    "es": "este es un enlace de referido, así que un uso que cumpla las condiciones puede apoyar el sitio sin coste adicional para ti. La recomendación depende del ajuste al modelo; conviene verificar el precio y las condiciones actuales antes de comprar."
+  },
+  "Primary sources": {
+    "ar": "المصادر الأساسية",
+    "es": "Fuentes principales"
+  },
+  "Google Gemini image API documentation": {
+    "ar": "وثائق API صور Google Gemini",
+    "es": "documentación de la API de imágenes de Google Gemini"
+  },
+  "Qwen-Image-Edit-2511 model card": {
+    "ar": "بطاقة نموذج Qwen-Image-Edit-2511",
+    "es": "ficha del modelo Qwen-Image-Edit-2511"
+  },
+  "HunyuanImage-3.0 official repository": {
+    "ar": "المستودع الرسمي لـ HunyuanImage-3.0",
+    "es": "repositorio oficial de HunyuanImage-3.0"
+  },
+  "Choose between the Nano Banana 2 cloud API, rented GPUs, and smaller open-weight models without relying on stale prices or false VRAM claims.": {
+    "ar": "اختر بين API السحابية لـ Nano Banana 2 وGPU المستأجرة ونماذج الأوزان المفتوحة الأصغر، من دون الاعتماد على أسعار قديمة أو ادعاءات VRAM غير صحيحة.",
+    "es": "Elige entre la API en la nube de Nano Banana 2, las GPU alquiladas y modelos más pequeños de pesos abiertos, sin apoyarte en precios desactualizados ni en afirmaciones de VRAM falsas."
+  },
+  "Breadcrumb": {
+    "ar": "مسار التنقل",
+    "es": "Ruta de navegación"
+  }
+}

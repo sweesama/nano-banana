@@ -1,0 +1,126 @@
+{
+  "Troubleshooting Local Install | Nano Banana Support": {
+    "ar": "استكشاف أخطاء التثبيت المحلي | دعم Nano Banana",
+    "es": "Resolución de problemas de la instalación local | Soporte de Nano Banana"
+  },
+  "Troubleshooting Your Local Install": {
+    "ar": "استكشاف أخطاء تثبيتك المحلي",
+    "es": "Resolución de problemas de tu instalación local"
+  },
+  "Support • Jan 12, 2026": {
+    "ar": "الدعم • 12 يناير 2026",
+    "es": "Soporte • 12 ene 2026"
+  },
+  "Stuck on \"pip install\"? Here are the solutions.": {
+    "ar": "علقت عند «pip install»؟ هذه الحلول.",
+    "es": "¿Atascado en «pip install»? Aquí están las soluciones."
+  },
+  "Error: 403": {
+    "ar": "خطأ: 403",
+    "es": "Error: 403"
+  },
+  "1. \"ModuleNotFoundError: No module named 'google'\"": {
+    "ar": "1. «ModuleNotFoundError: لا توجد وحدة باسم 'google'»",
+    "es": "1. «ModuleNotFoundError: no hay ningún módulo llamado 'google'»"
+  },
+  "The Cause:": {
+    "ar": "السبب:",
+    "es": "La causa:"
+  },
+  "You likely skipped the environment setup or installed packages globally but ran inside a venv (or vice versa).": {
+    "ar": "الأرجح أنك تخطيت إعداد البيئة، أو ثبّت الحزم بشكل عام ثم شغّلت داخل venv (أو العكس).",
+    "es": "Es probable que omitieras la configuración del entorno, o que instalaras los paquetes de forma global y ejecutaras dentro de un venv (o al revés)."
+  },
+  "The Fix:": {
+    "ar": "الإصلاح:",
+    "es": "La solución:"
+  },
+  "Force install the package again in your current terminal:": {
+    "ar": "أعد تثبيت الحزمة فرضاً في طرفيتك الحالية:",
+    "es": "Fuerza de nuevo la instalación del paquete en tu terminal actual:"
+  },
+  "2. API Key Errors (403 / 401)": {
+    "ar": "2. أخطاء مفتاح API (403 / 401)",
+    "es": "2. Errores de clave de API (403 / 401)"
+  },
+  "The client cannot authenticate with the closed-source backend.": {
+    "ar": "لا يستطيع العميل المصادقة مع الواجهة الخلفية مغلقة المصدر.",
+    "es": "El cliente no puede autenticarse con el backend de código cerrado."
+  },
+  "Checklist:": {
+    "ar": "قائمة التحقق:",
+    "es": "Lista de comprobación:"
+  },
+  "Did you actually create a key in Google AI Studio?": {
+    "ar": "هل أنشأت مفتاحاً فعلاً في Google AI Studio؟",
+    "es": "¿Creaste de verdad una clave en Google AI Studio?"
+  },
+  "Did you enable billing if your current Gemini image route requires it? Free-tier availability and limits can change over time.": {
+    "ar": "هل فعّلت الفوترة إذا كان مسار صور Gemini الحالي يتطلبها؟ قد يتغير توفر الفئة المجانية وحدودها مع الوقت.",
+    "es": "¿Activaste la facturación si tu ruta actual de imágenes de Gemini la exige? La disponibilidad y los límites del nivel gratuito pueden cambiar con el tiempo."
+  },
+  "Availability:": {
+    "ar": "التوفر:",
+    "es": "Disponibilidad:"
+  },
+  "Check Google's current regional and account availability. Do not attempt to bypass service restrictions.": {
+    "ar": "تحقق من توفر Google الحالي حسب المنطقة والحساب. لا تحاول الالتفاف على قيود الخدمة.",
+    "es": "Comprueba la disponibilidad regional y de cuenta actual de Google. No intentes eludir las restricciones del servicio."
+  },
+  "Setting a Proxy in Python": {
+    "ar": "ضبط وكيل في Python",
+    "es": "Configurar un proxy en Python"
+  },
+  "If you are getting connection timeouts:": {
+    "ar": "إذا كنت تواجه انتهاء مهلة الاتصال:",
+    "es": "Si te aparecen tiempos de espera de conexión:"
+  },
+  "3. \"RuntimeError: CUDA out of memory\"": {
+    "ar": "3. «RuntimeError: نفاد ذاكرة CUDA»",
+    "es": "3. «RuntimeError: CUDA sin memoria»"
+  },
+  "Wait, why are you seeing this? Nano Banana 2 Client DOES NOT use CUDA!": {
+    "ar": "مهلاً، لماذا ترى هذا؟ عميل Nano Banana 2 لا يستخدم CUDA إطلاقاً!",
+    "es": "Un momento, ¿por qué ves esto? ¡El cliente de Nano Banana 2 NO usa CUDA!"
+  },
+  "💡 Short on 24GB VRAM for Offline Models?": {
+    "ar": "💡 هل تنقصك VRAM بسعة 24GB للنماذج بلا اتصال؟",
+    "es": "💡 ¿Te falta VRAM de 24GB para modelos sin conexión?"
+  },
+  "If you're running an open-weight model, match the rental to that model's official GPU count and VRAM. HunyuanImage 3.0, for example, is documented as a multi-GPU-class deployment—not a universal one-A100 setup.": {
+    "ar": "إذا كنت تشغّل نموذجاً بأوزان مفتوحة، طابق الاستئجار مع عدد GPU وVRAM الرسميين لذلك النموذج. HunyuanImage 3.0، على سبيل المثال، موثَّق كنشر من فئة عدة GPU، لا كإعداد عام قائم على A100 واحدة.",
+    "es": "Si ejecutas un modelo de pesos abiertos, ajusta el alquiler al número oficial de GPU y a la VRAM de ese modelo. HunyuanImage 3.0, por ejemplo, está documentado como un despliegue de clase multi-GPU, no como una configuración universal de una sola A100."
+  },
+  "Read the Cloud Deployment Sandbox Guide &rarr;": {
+    "ar": "اقرأ دليل بيئة النشر السحابي &rarr;",
+    "es": "Lee la guía del entorno de despliegue en la nube &rarr;"
+  },
+  "If you see this, you are likely trying to run an": {
+    "ar": "إذا رأيت هذا، فالأرجح أنك تحاول تشغيل",
+    "es": "Si ves esto, es probable que intentes ejecutar un"
+  },
+  "offline model": {
+    "ar": "نموذج بلا اتصال",
+    "es": "modelo sin conexión"
+  },
+  "such as Hunyuan 3.0, Qwen-Image, Z-Image, SDXL, or FLUX on your own GPU. As mentioned in our hardware guide, these local routes have model- and implementation-specific requirements. If your hardware is limited, use the": {
+    "ar": "مثل Hunyuan 3.0 أو Qwen-Image أو Z-Image أو SDXL أو FLUX على GPU الخاصة بك. كما ذُكر في دليل العتاد، لهذه المسارات المحلية متطلبات خاصة بالنموذج والتنفيذ. إذا كان عتادك محدوداً، فاستخدم",
+    "es": "como Hunyuan 3.0, Qwen-Image, Z-Image, SDXL o FLUX en tu propia GPU. Como se menciona en nuestra guía de hardware, estas rutas locales tienen requisitos específicos del modelo y de la implementación. Si tu hardware es limitado, usa"
+  },
+  "cloud client or follow the evidence-first cloud planning guide above.": {
+    "ar": "كعميل سحابي، أو اتبع دليل التخطيط السحابي المبني على الأدلة أعلاه.",
+    "es": "como cliente en la nube, o sigue la guía de planificación en la nube basada en la evidencia que aparece arriba."
+  },
+  "Fix common errors when running the Nano Banana client. Solutions for ModuleNotFoundError, API Key errors, and 403 Forbidden issues.": {
+    "ar": "أصلح الأخطاء الشائعة عند تشغيل عميل Nano Banana. حلول لـ ModuleNotFoundError وأخطاء مفتاح API ومشكلات 403 Forbidden.",
+    "es": "Corrige errores habituales al ejecutar el cliente de Nano Banana. Soluciones para ModuleNotFoundError, errores de clave de API y problemas de 403 Forbidden."
+  },
+  "Nano": {
+    "ar": "Nano",
+    "es": "Nano"
+  },
+  "Breadcrumb": {
+    "ar": "مسار التنقل",
+    "es": "Ruta de navegación"
+  }
+}

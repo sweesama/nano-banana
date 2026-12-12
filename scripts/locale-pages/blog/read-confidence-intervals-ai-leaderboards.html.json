@@ -1,0 +1,302 @@
+{
+  "How to Read AI Image Model Benchmark Confidence Intervals | Nano Banana": {
+    "ar": "كيف تقرأ فترات الثقة في مقارنات نماذج الصور بالذكاء الاصطناعي | Nano Banana",
+    "es": "Cómo leer los intervalos de confianza en las comparativas de modelos de imagen con IA | Nano Banana"
+  },
+  "How to Read AI Image Model Benchmark Confidence Intervals": {
+    "ar": "كيف تقرأ فترات الثقة في مقارنات نماذج الصور بالذكاء الاصطناعي",
+    "es": "Cómo leer los intervalos de confianza en las comparativas de modelos de imagen con IA"
+  },
+  "Benchmarks • Nov 9, 2026": {
+    "ar": "المقارنات • 9 نوفمبر 2026",
+    "es": "Comparativas • 9 nov 2026"
+  },
+  "Learn how to interpret Elo estimates, 95% intervals, rank ranges, and sample evidence on the Artificial Analysis image leaderboard before comparing models.": {
+    "ar": "تعرّف كيف تفسّر تقديرات Elo وفترات 95% ونطاقات الترتيب وأدلة العيّنات في لوحة ترتيب الصور من Artificial Analysis قبل مقارنة النماذج.",
+    "es": "Aprende a interpretar las estimaciones Elo, los intervalos del 95%, los rangos de puesto y la evidencia de muestras en la tabla de clasificación de imágenes de Artificial Analysis antes de comparar modelos."
+  },
+  "To read an AI image leaderboard confidence interval, treat the Elo number as the center of an estimate and the interval as stated uncertainty—not as a guarantee that one model wins every prompt. The": {
+    "ar": "لقراءة فترة الثقة في لوحة ترتيب نماذج الصور بالذكاء الاصطناعي، عامل رقم Elo كمركز لتقدير، والفترة كعدم يقين معلن، لا كضمان بأن نموذجاً واحداً يفوز في كل أمر. إن",
+    "es": "Para leer un intervalo de confianza en una tabla de clasificación de modelos de imagen con IA, trata el número Elo como el centro de una estimación y el intervalo como la incertidumbre declarada, no como una garantía de que un modelo gane en cada indicación. La"
+  },
+  "Artificial Analysis image leaderboard": {
+    "ar": "لوحة ترتيب الصور من Artificial Analysis",
+    "es": "tabla de clasificación de imágenes de Artificial Analysis"
+  },
+  "says it ranks text-to-image systems with an Elo score derived from pairwise human-preference votes, and displays a ± margin and a 95% interval. For close models, read the interval, sample count, and displayed rank range together before declaring a winner.": {
+    "ar": "تقول إنها ترتّب أنظمة النص إلى صورة بدرجة Elo مستمدة من أصوات التفضيل البشري بين أزواج من الصور، وتعرض هامش ± وفترة 95%. وللنماذج المتقاربة، اقرأ الفترة وعدد العيّنات ونطاق الترتيب المعروض معاً قبل إعلان فائز.",
+    "es": "dice que clasifica sistemas de texto a imagen con una puntuación Elo derivada de votos de preferencia humana por pares, y muestra un margen ± y un intervalo del 95%. En modelos cercanos, lee juntos el intervalo, el número de muestras y el rango de puesto mostrado antes de declarar un ganador."
+  },
+  "Elo score and image quality: what is being measured?": {
+    "ar": "درجة Elo وجودة الصورة: ما الذي يُقاس؟",
+    "es": "Puntuación Elo y calidad de imagen: ¿qué se está midiendo?"
+  },
+  "An image model Elo score on this board is a relative preference measure: it orders systems from human choices between generated images. It is not a percentage, a resolution value, or a forecast for a particular prompt. The source snapshot fetched for this article labels the benchmark": {
+    "ar": "درجة Elo لنموذج صور في هذه اللوحة مقياس تفضيل نسبي: ترتّب الأنظمة وفق اختيارات البشر بين الصور المولَّدة. ليست نسبة مئوية، ولا قيمة دقة، ولا توقعاً لأمر بعينه. ولقطة المصدر التي جُلبت لهذا المقال تسمّي المقارنة",
+    "es": "Una puntuación Elo de un modelo de imagen en esta tabla es una medida de preferencia relativa: ordena los sistemas según elecciones humanas entre imágenes generadas. No es un porcentaje, ni un valor de resolución, ni un pronóstico para una indicación concreta. La instantánea de la fuente consultada para este artículo denomina la comparativa"
+  },
+  "AA-Image-T2I v2.1": {
+    "ar": "AA-Image-T2I v2.1",
+    "es": "AA-Image-T2I v2.1"
+  },
+  ". Compare values within that benchmark unless a source supplies a valid mapping to another version.": {
+    "ar": ". قارن القيم داخل هذه المقارنة ما لم يقدّم مصدر مطابقة صالحة مع إصدار آخر.",
+    "es": ". Compara los valores dentro de esa comparativa, salvo que una fuente aporte una correspondencia válida con otra versión."
+  },
+  "For a row displayed as": {
+    "ar": "إذا عُرض الصف بالشكل",
+    "es": "Para una fila mostrada como"
+  },
+  ", the lower and upper bounds are the estimate minus or plus that margin. The leaderboard labels those bounds as a 95% interval. A 95% confidence interval describes uncertainty in an estimated population quantity under the calculation procedure; it is not a 95% chance that the next generated image will fall inside it. The supplied excerpt does not disclose the interval calculation, prompt mix, vote weighting, or unit represented by “Samples,” so those methodological details remain unknown.": {
+    "ar": "، فالحد الأدنى والحد الأعلى هما التقدير مطروحاً منه ذلك الهامش أو مضافاً إليه. وتسمّي اللوحة هذين الحدين فترة 95%. تصف فترة الثقة بنسبة 95% عدم اليقين في كمية مقدَّرة لمجتمع إحصائي وفق إجراء الحساب؛ وليست احتمالاً بنسبة 95% بأن تقع الصورة المولَّدة التالية داخلها. ولا يفصح المقتطف المقدَّم عن حساب الفترة، ولا مزيج الأوامر، ولا ترجيح الأصوات، ولا الوحدة التي تمثّلها «العيّنات»، فتبقى هذه التفاصيل المنهجية مجهولة.",
+    "es": ", los límites inferior y superior son la estimación menos o más ese margen. La tabla etiqueta esos límites como un intervalo del 95%. Un intervalo de confianza del 95% describe la incertidumbre de una cantidad poblacional estimada según el procedimiento de cálculo; no es una probabilidad del 95% de que la siguiente imagen generada caiga dentro de él. El extracto proporcionado no revela el cálculo del intervalo, la mezcla de indicaciones, la ponderación de los votos ni la unidad representada por «Muestras», así que esos detalles metodológicos siguen siendo desconocidos."
+  },
+  "Point estimate:": {
+    "ar": "التقدير النقطي:",
+    "es": "Estimación puntual:"
+  },
+  "the central Elo value used for ordering.": {
+    "ar": "قيمة Elo المركزية المستخدمة في الترتيب.",
+    "es": "el valor Elo central que se usa para ordenar."
+  },
+  "± margin:": {
+    "ar": "± الهامش:",
+    "es": "± margen:"
+  },
+  "the amount added and subtracted to obtain the displayed bounds.": {
+    "ar": "المقدار الذي يُضاف ويُطرح للحصول على الحدين المعروضين.",
+    "es": "la cantidad que se suma y se resta para obtener los límites mostrados."
+  },
+  "95% interval:": {
+    "ar": "فترة 95%:",
+    "es": "intervalo del 95%:"
+  },
+  "the leaderboard’s uncertainty range around the estimate.": {
+    "ar": "نطاق عدم اليقين الذي تضعه اللوحة حول التقدير.",
+    "es": "el rango de incertidumbre de la tabla alrededor de la estimación."
+  },
+  "Samples:": {
+    "ar": "العيّنات:",
+    "es": "Muestras:"
+  },
+  "the board’s visible evidence count; the supplied text does not define its unit.": {
+    "ar": "عدد الأدلة الظاهر في اللوحة؛ والنص المقدَّم لا يعرّف وحدته.",
+    "es": "el recuento de evidencia visible en la tabla; el texto proporcionado no define su unidad."
+  },
+  "Range:": {
+    "ar": "النطاق:",
+    "es": "Rango:"
+  },
+  "the board’s own placement, which may cover more than one position for closely ranked entries.": {
+    "ar": "موضع اللوحة نفسه، وقد يغطي أكثر من مركز واحد للمدخلات المتقاربة في الترتيب.",
+    "es": "la ubicación propia de la tabla, que puede abarcar más de un puesto en las entradas de ranking cercano."
+  },
+  "Practical rule:": {
+    "ar": "قاعدة عملية:",
+    "es": "Regla práctica:"
+  },
+  "A higher Elo is a higher point estimate, not automatically a decisive win. When intervals overlap, do not present the ordering as settled; when they do not overlap, treat the separation as evidence worth checking rather than a guarantee for every workload.": {
+    "ar": "درجة Elo الأعلى تقدير نقطي أعلى، وليست تلقائياً فوزاً حاسماً. عندما تتداخل الفترات، لا تعرض الترتيب كأنه محسوم؛ وعندما لا تتداخل، عامل الفصل كدليل يستحق المراجعة لا كضمان لكل عبء عمل.",
+    "es": "Un Elo más alto es una estimación puntual más alta, no automáticamente una victoria decisiva. Cuando los intervalos se solapan, no presentes el orden como algo cerrado; cuando no se solapan, trata la separación como evidencia que conviene comprobar, no como una garantía para cada carga de trabajo."
+  },
+  "How AI image rankings work: a comparison workflow": {
+    "ar": "كيف تعمل ترتيبات الصور بالذكاء الاصطناعي: مسار مقارنة",
+    "es": "Cómo funcionan los rankings de imágenes con IA: un flujo de comparación"
+  },
+  "Confirm the benchmark and version.": {
+    "ar": "تأكد من المقارنة والإصدار.",
+    "es": "Confirma la comparativa y la versión."
+  },
+  "Start on the same leaderboard. The supplied snapshot is AA-Image-T2I v2.1; do not splice Elo values from an unrelated image benchmark or silently compare different versions.": {
+    "ar": "ابدأ من اللوحة نفسها. اللقطة المقدَّمة هي AA-Image-T2I v2.1؛ لا تدمج قيم Elo من مقارنة صور غير مرتبطة، ولا تقارن إصدارات مختلفة بصمت.",
+    "es": "Empieza en la misma tabla de clasificación. La instantánea proporcionada es AA-Image-T2I v2.1; no juntes valores Elo de una comparativa de imágenes no relacionada ni compares en silencio versiones distintas."
+  },
+  "Measure the point-score gap.": {
+    "ar": "قِس فجوة الدرجة النقطية.",
+    "es": "Mide la brecha de la puntuación puntual."
+  },
+  "A very small difference and a much larger difference are not equally meaningful, even if both occupy neighboring rows. The source does not define a minimum practically important difference, so state the raw gap rather than inventing a threshold.": {
+    "ar": "الفرق الصغير جداً والفرق الأكبر بكثير ليسا متساويين في الدلالة، حتى لو شغلا صفين متجاورين. ولا يعرّف المصدر حداً أدنى لفرق مهم عملياً، فاذكر الفجوة الخام بدل اختراع عتبة.",
+    "es": "Una diferencia muy pequeña y una diferencia mucho mayor no son igual de significativas, aunque ambas ocupen filas vecinas. La fuente no define una diferencia mínima de importancia práctica, así que indica la brecha en bruto en lugar de inventar un umbral."
+  },
+  "Inspect both intervals.": {
+    "ar": "افحص الفترتين معاً.",
+    "es": "Inspecciona ambos intervalos."
+  },
+  "Hypothetical example—not a current ranking:": {
+    "ar": "مثال افتراضي، وليس ترتيباً حالياً:",
+    "es": "Ejemplo hipotético, no un ranking actual:"
+  },
+  "Model A is at 1200 ±10 and Model B is at 1198 ±15. Their displayed 95% ranges are 1190–1210 and 1183–1213. The two-point central gap is small and the ranges overlap. The defensible conclusion is “too close to call from this display,” not “Model A is statistically proven better” or “the models are identical.”": {
+    "ar": "النموذج A عند 1200 ±10 والنموذج B عند 1198 ±15. ونطاقات 95% المعروضة هي 1190–1210 و1183–1213. الفجوة المركزية بنقطتين صغيرة والنطاقات متداخلة. الاستنتاج الذي يمكن الدفاع عنه هو «أضيق من أن يُحسم من هذا العرض»، لا «ثَبت إحصائياً أن النموذج A أفضل» ولا «النموذجان متطابقان».",
+    "es": "El modelo A está en 1200 ±10 y el modelo B en 1198 ±15. Sus rangos del 95% mostrados son 1190–1210 y 1183–1213. La brecha central de dos puntos es pequeña y los rangos se solapan. La conclusión defendible es «demasiado cerca para decidirlo desde esta vista», no «el modelo A está demostrado estadísticamente como mejor» ni «los modelos son idénticos»."
+  },
+  "Check the Samples column.": {
+    "ar": "راجع عمود العيّنات.",
+    "es": "Revisa la columna Muestras."
+  },
+  "Keep the evidence count beside the uncertainty range. The supplied source does not say whether “Samples” means individual votes, prompts, matches, or another unit, and it does not publish the formula connecting sample count to interval width; avoid making either claim.": {
+    "ar": "أبقِ عدد الأدلة إلى جانب نطاق عدم اليقين. ولا يقول المصدر المقدَّم ما إذا كانت «العيّنات» تعني أصواتاً فردية أو أوامر أو مباريات أو وحدة أخرى، ولا ينشر المعادلة التي تربط عدد العيّنات بعرض الفترة؛ فتجنّب أيّاً من الادعاءين.",
+    "es": "Mantén el recuento de evidencia junto al rango de incertidumbre. La fuente proporcionada no dice si «Muestras» significa votos individuales, indicaciones, enfrentamientos u otra unidad, y no publica la fórmula que relaciona el número de muestras con la anchura del intervalo; evita hacer cualquiera de esas afirmaciones."
+  },
+  "Use the displayed Range.": {
+    "ar": "استخدم النطاق المعروض.",
+    "es": "Usa el rango mostrado."
+  },
+  "The leaderboard shows rank ranges such as grouped positions rather than only a single integer. Use the board’s placement as supplied, but note that the excerpt does not define how those ranges are calculated.": {
+    "ar": "تعرض اللوحة نطاقات ترتيب مثل مواضع مجمّعة لا رقماً صحيحاً واحداً فقط. استخدم موضع اللوحة كما هو مقدَّم، ولاحظ أن المقتطف لا يعرّف كيف تُحسب تلك النطاقات.",
+    "es": "La tabla muestra rangos de puesto, como posiciones agrupadas, y no solo un entero único. Usa la ubicación de la tabla tal como se aporta, pero ten en cuenta que el extracto no define cómo se calculan esos rangos."
+  },
+  "One subtle point: interval overlap is a warning against overstating a small ordering, not a formal equality test. Conversely, non-overlapping intervals do not prove that one model will win on your prompts, production constraints, or safety checks. The Elo result is evidence about relative human preference under this benchmark, not a complete purchasing decision.": {
+    "ar": "نقطة دقيقة: تداخل الفترات تحذير من المبالغة في ترتيب صغير، وليس اختبار مساواة رسمياً. وفي المقابل، الفترات غير المتداخلة لا تثبت أن نموذجاً سيفوز في أوامرك أو قيود الإنتاج أو فحوصات السلامة. نتيجة Elo دليل على التفضيل البشري النسبي ضمن هذه المقارنة، وليست قرار شراء مكتملاً.",
+    "es": "Un matiz: el solapamiento de intervalos advierte contra exagerar un orden pequeño; no es una prueba formal de igualdad. A la inversa, unos intervalos que no se solapan no demuestran que un modelo vaya a ganar en tus indicaciones, restricciones de producción o comprobaciones de seguridad. El resultado Elo es evidencia sobre la preferencia humana relativa en esta comparativa, no una decisión de compra completa."
+  },
+  "Separate quality, price per 1000 images, and deployment": {
+    "ar": "افصل الجودة وسعر كل 1000 صورة والنشر",
+    "es": "Separa la calidad, el precio por 1000 imágenes y el despliegue"
+  },
+  "The leaderboard snapshot fetched for this article presents Elo, Samples, release information, and pricing in separate columns. It therefore supports using price as a separate decision variable rather than folding it into image quality. When you quote an": {
+    "ar": "لقطة اللوحة التي جُلبت لهذا المقال تعرض Elo والعيّنات ومعلومات الإصدار والتسعير في أعمدة منفصلة. وهي بذلك تدعم استخدام السعر كمتغير قرار منفصل بدل دمجه في جودة الصورة. عندما تقتبس",
+    "es": "La instantánea de la tabla consultada para este artículo presenta Elo, Muestras, la información de publicación y los precios en columnas separadas. Por eso conviene usar el precio como una variable de decisión aparte, en lugar de incorporarlo a la calidad de imagen. Cuando cites un"
+  },
+  "image model price per 1000 images": {
+    "ar": "سعر نموذج الصور لكل 1000 صورة",
+    "es": "precio de modelo de imagen por 1000 imágenes"
+  },
+  ", record your retrieval date and link to the": {
+    "ar": "، فسجّل تاريخ الجلب وضع رابطاً إلى",
+    "es": ", anota la fecha de recuperación y enlaza a la"
+  },
+  "; this article does not reproduce volatile prices or a live ranking table.": {
+    "ar": "؛ وهذا المقال لا يعيد أسعاراً متقلبة ولا جدول ترتيب مباشراً.",
+    "es": "; este artículo no reproduce precios volátiles ni una tabla de ranking en vivo."
+  },
+  "The board also exposes an “Open weights” filter. That label describes model distribution, not where execution happens. A cloud API remains remotely hosted even when the named model has open weights, while a local open-weight workflow runs on infrastructure you control. Do not imply that a leaderboard score or an API client turns a hosted model into an offline model. For a broader side-by-side view, use the": {
+    "ar": "تعرض اللوحة أيضاً مرشح «الأوزان المفتوحة». يصف هذا الوسم طريقة توزيع النموذج، لا مكان التنفيذ. وتبقى API السحابية مستضافة عن بُعد حتى عندما يكون للنموذج المذكور أوزان مفتوحة، بينما يعمل مسار الأوزان المفتوحة المحلي على بنية تديرها أنت. لا تُوحِ بأن درجة لوحة الترتيب أو عميل API يحوّل نموذجاً مستضافاً إلى نموذج بلا اتصال. ولنظرة أوسع جنباً إلى جنب، استخدم",
+    "es": "La tabla también muestra un filtro de «pesos abiertos». Esa etiqueta describe la distribución del modelo, no dónde se ejecuta. Una API en la nube sigue alojada en remoto aunque el modelo nombrado tenga pesos abiertos, mientras que un flujo local de pesos abiertos se ejecuta en infraestructura que tú controlas. No des a entender que una puntuación de la tabla o un cliente de API convierte un modelo alojado en un modelo sin conexión. Para una vista más amplia en paralelo, usa la"
+  },
+  "Nano Banana benchmark comparison guide": {
+    "ar": "دليل Nano Banana لمقارنة المعايير",
+    "es": "guía de Nano Banana para comparar comparativas"
+  },
+  "; for beginning an API workflow, see the": {
+    "ar": "؛ وللبدء بسير عمل API، انظر",
+    "es": "; para empezar un flujo de trabajo con la API, consulta la"
+  },
+  "Nano Banana quickstart guide": {
+    "ar": "دليل البداية السريعة من Nano Banana",
+    "es": "guía de inicio rápido de Nano Banana"
+  },
+  "Read the same evidence through the Data API": {
+    "ar": "اقرأ الأدلة نفسها عبر Data API",
+    "es": "Lee la misma evidencia a través de la Data API"
+  },
+  "The": {
+    "ar": "إنّ",
+    "es": "La"
+  },
+  "Artificial Analysis Data API documentation": {
+    "ar": "وثائق Data API من Artificial Analysis",
+    "es": "documentación de la Data API de Artificial Analysis"
+  },
+  "lists a text-to-image models endpoint and shows that authenticated calls use the": {
+    "ar": "تسرد نقطة نهاية لنماذج النص إلى صورة، وتبيّن أن الاستدعاءات المصادق عليها تستخدم",
+    "es": "enumera un punto de conexión de modelos de texto a imagen y muestra que las llamadas autenticadas usan"
+  },
+  "header. The documented request is:": {
+    "ar": "بوصفها ترويسة. والطلب الموثّق هو:",
+    "es": "como encabezado. La solicitud documentada es:"
+  },
+  "The API documentation says list responses share an envelope containing": {
+    "ar": "تقول وثائق API إن استجابات القوائم تشترك في غلاف يحتوي",
+    "es": "La documentación de la API dice que las respuestas de lista comparten un sobre que contiene"
+  },
+  ", and pagination, while the API key should remain server-side. The supplied documentation does not show the exact media-record field names for Elo, its interval, Samples, or Range. Do not guess those keys in production code; inspect the linked endpoint reference and OpenAPI specification for the current schema. The documentation also says that": {
+    "ar": "، والترقيم، بينما ينبغي أن يبقى مفتاح API على الخادم. ولا تُظهر الوثائق المقدَّمة أسماء حقول سجل الوسائط الدقيقة لـ Elo أو فترته أو العيّنات أو النطاق. لا تخمّن تلك المفاتيح في كود الإنتاج؛ راجع مرجع نقطة النهاية المرتبط ومواصفة OpenAPI للمخطط الحالي. وتقول الوثائق أيضاً إن",
+    "es": ", y la paginación, mientras que la clave de la API debe permanecer en el servidor. La documentación proporcionada no muestra los nombres exactos de los campos del registro de medios para Elo, su intervalo, Muestras o Rango. No adivines esas claves en el código de producción; inspecciona la referencia del punto de conexión enlazado y la especificación OpenAPI del esquema actual. La documentación también dice que"
+  },
+  "means “not measured” or “not applicable,” never zero, so preserve that distinction when normalizing records.": {
+    "ar": "يعني «غير مقاس» أو «غير منطبق»، وليس صفراً أبداً، فحافظ على هذا التمييز عند توحيد السجلات.",
+    "es": "significa «no medido» o «no aplicable», nunca cero, así que conserva esa distinción al normalizar los registros."
+  },
+  "API use requires attribution across tiers. If you display or share retrieved data, provide a visible byline or footer link crediting": {
+    "ar": "استخدام API يقتضي نسب المصدر عبر الفئات. إذا عرضت البيانات المجلوبة أو شاركتها، فضع توقيعاً ظاهراً أو رابط تذييل ينسب الفضل إلى",
+    "es": "El uso de la API exige atribución en todos los niveles. Si muestras o compartes datos recuperados, incluye una firma visible o un enlace en el pie que acredite a"
+  },
+  "Artificial Analysis": {
+    "ar": "Artificial Analysis",
+    "es": "Artificial Analysis"
+  },
+  "as the source.": {
+    "ar": "بوصفه المصدر.",
+    "es": "como la fuente."
+  },
+  "A practical AI leaderboard confidence interval checklist": {
+    "ar": "قائمة عملية لفحص فترة الثقة في لوحة ترتيب الذكاء الاصطناعي",
+    "es": "Una lista práctica para el intervalo de confianza de una tabla de clasificación de IA"
+  },
+  "Pin the source:": {
+    "ar": "ثبّت المصدر:",
+    "es": "Fija la fuente:"
+  },
+  "record the leaderboard, benchmark version, and retrieval date.": {
+    "ar": "سجّل اللوحة وإصدار المقارنة وتاريخ الجلب.",
+    "es": "anota la tabla de clasificación, la versión de la comparativa y la fecha de recuperación."
+  },
+  "Write the estimate:": {
+    "ar": "اكتب التقدير:",
+    "es": "Escribe la estimación:"
+  },
+  "report the central Elo and its ± margin together.": {
+    "ar": "اذكر Elo المركزي وهامشه ± معاً.",
+    "es": "informa el Elo central y su margen ± juntos."
+  },
+  "Show the range:": {
+    "ar": "أظهر النطاق:",
+    "es": "Muestra el rango:"
+  },
+  "include the stated 95% interval rather than only a rank.": {
+    "ar": "أدرج فترة 95% المعلنة لا الترتيب وحده.",
+    "es": "incluye el intervalo del 95% declarado, no solo un puesto."
+  },
+  "Keep evidence visible:": {
+    "ar": "أبقِ الأدلة ظاهرة:",
+    "es": "Mantén la evidencia visible:"
+  },
+  "include Samples, but label its unit unknown unless the methodology defines it.": {
+    "ar": "أدرج العيّنات، وسمِّ وحدتها مجهولة ما لم تعرّفها المنهجية.",
+    "es": "incluye Muestras, pero etiqueta su unidad como desconocida salvo que la metodología la defina."
+  },
+  "Use cautious language:": {
+    "ar": "استخدم لغة حذرة:",
+    "es": "Usa un lenguaje cauteloso:"
+  },
+  "say “close” or “provisional” when the displayed evidence does not support a decisive ordering.": {
+    "ar": "قل «متقارب» أو «مؤقت» عندما لا تدعم الأدلة المعروضة ترتيباً حاسماً.",
+    "es": "di «cercano» o «provisional» cuando la evidencia mostrada no respalde un orden decisivo."
+  },
+  "Separate dimensions:": {
+    "ar": "افصل الأبعاد:",
+    "es": "Separa las dimensiones:"
+  },
+  "assess Elo, prompt fit, price per 1000 images, deployment model, and operational needs independently.": {
+    "ar": "قيّم Elo وملاءمة الأمر وسعر كل 1000 صورة ونموذج النشر والاحتياجات التشغيلية كلّاً على حدة.",
+    "es": "valora por separado Elo, el ajuste a la indicación, el precio por 1000 imágenes, el modelo de despliegue y las necesidades operativas."
+  },
+  "The bottom line is straightforward: an AI image model benchmark becomes useful when the score is treated as an estimate, not as a fact detached from uncertainty. Start with the Elo point estimate, read the 95% interval, inspect Samples and the displayed rank range, and state what the source does not establish. That method keeps close AI image rankings honest and makes comparisons easier to audit.": {
+    "ar": "الخلاصة مباشرة: تصبح مقارنة نماذج الصور بالذكاء الاصطناعي مفيدة عندما تُعامل الدرجة كتقدير، لا كحقيقة منفصلة عن عدم اليقين. ابدأ من التقدير النقطي لـ Elo، واقرأ فترة 95%، وافحص العيّنات ونطاق الترتيب المعروض، واذكر ما لا يثبته المصدر. هذا الأسلوب يُبقي ترتيبات الصور المتقاربة صادقة ويجعل المقارنات أسهل في المراجعة.",
+    "es": "La conclusión es directa: una comparativa de modelos de imagen con IA resulta útil cuando la puntuación se trata como una estimación, no como un hecho separado de la incertidumbre. Empieza por la estimación puntual de Elo, lee el intervalo del 95%, inspecciona Muestras y el rango de puesto mostrado, y declara lo que la fuente no establece. Ese método mantiene honestos los rankings cercanos de imágenes con IA y hace las comparaciones más fáciles de auditar."
+  },
+  "https://artificialanalysis.ai/image/leaderboard/text-to-image": {
+    "ar": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "es": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+  },
+  "https://artificialanalysis.ai/data-api/docs": {
+    "ar": "https://artificialanalysis.ai/data-api/docs",
+    "es": "https://artificialanalysis.ai/data-api/docs"
+  },
+  "Breadcrumb": {
+    "ar": "مسار التنقل",
+    "es": "Ruta de navegación"
+  }
+}
