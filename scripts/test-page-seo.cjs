@@ -5,6 +5,7 @@ const path = require('node:path');
 const { SITE_URL } = require('./content-metadata.cjs');
 const { IMAGE_URL, HUBS, applyPageSeo, buildPageMetadata, breadcrumbsFor, renderBreadcrumbs, updateTopicHub } = require('./page-seo.cjs');
 const { syncPageSeo } = require('./sync-page-seo.cjs');
+const { LOCALE_FILES, renderLocaleHomepage } = require('./home-locale.cjs');
 const web = path.resolve(__dirname, '..', 'web');
 const articles = JSON.parse(fs.readFileSync(path.join(web, 'blog', 'articles.json'), 'utf8'));
 const graphFor = html => JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
@@ -41,6 +42,44 @@ for (const hub of HUBS) {
   const added = [...articles, { slug: 'newly-published', title: 'A new Gemini image API guide', publishDate: '2026-10-10', category: 'API Tutorial' }];
   if (hub.groups.includes('api')) assert.match(updateTopicHub(source, added, hub), /newly-published\.html/);
 }
+assert.ok(!HUBS.some(hub => hub.file === 'ar/index.html' || hub.file === 'es/index.html'));
+const englishHome = fs.readFileSync(path.join(web, 'index.html'), 'utf8').replace(/\r\n/g, '\n');
+const homeHub = HUBS.find(hub => hub.file === 'index.html');
+function guideHrefs(html) {
+  const block = html.match(/<!-- TOPIC-LINKS:START -->[\s\S]*?<!-- TOPIC-LINKS:END -->/)[0];
+  return [...block.matchAll(/href="([^"]+)"/g)].map(match => match[1].replace(/^\.\.\//, ''));
+}
+for (const locale of ['ar', 'es']) {
+  const rendered = renderLocaleHomepage(englishHome, locale, articles);
+  assert.equal(renderLocaleHomepage(englishHome, locale, articles), rendered, locale + ' homepage render is idempotent');
+  assert.equal(rendered, fs.readFileSync(path.join(web, LOCALE_FILES[locale]), 'utf8').replace(/\r\n/g, '\n'), locale);
+  assert.equal(applyPageSeo(rendered, LOCALE_FILES[locale], articles), rendered);
+  assert.match(rendered, new RegExp('property="og:locale" content="' + (locale === 'ar' ? 'ar_AR' : 'es_ES') + '"'));
+  assert.match(rendered, /<nav class="breadcrumbs"/);
+  assert.doesNotMatch(rendered, /"name":"Home"/);
+  assert.doesNotMatch(rendered, />Guides by task</);
+  assert.doesNotMatch(rendered, />Cloud API and troubleshooting</);
+  assert.equal((rendered.match(/<section\b/g) || []).length, (englishHome.match(/<section\b/g) || []).length);
+  assert.equal((rendered.match(/class="tag"/g) || []).length, (englishHome.match(/class="tag"/g) || []).length);
+  assert.equal((rendered.match(/class="card"/g) || []).length, (englishHome.match(/class="card"/g) || []).length);
+  assert.match(rendered, /class="art"/);
+  assert.match(rendered, /class="route-table"/);
+  assert.deepEqual(guideHrefs(rendered), guideHrefs(englishHome));
+  if (locale === 'ar') assert.match(rendered, /<html lang="ar" dir="rtl">/);
+}
+const extraArticle = { slug: 'newly-published-locale', title: 'A new Gemini image API guide', publishDate: '2099-01-01', category: 'API Tutorial' };
+const englishWithExtra = updateTopicHub(englishHome, [...articles, extraArticle], homeHub);
+assert.match(englishWithExtra, /newly-published-locale\.html/);
+assert.throws(() => renderLocaleHomepage(englishWithExtra, 'ar', [...articles, extraArticle]), /newly-published-locale/);
+assert.throws(() => renderLocaleHomepage(englishWithExtra, 'es', [...articles, extraArticle]), /newly-published-locale/);
+const translatedHome = renderLocaleHomepage(englishWithExtra, 'ar', [...articles, extraArticle], {
+  articles: { 'newly-published-locale': { ar: 'دليل جديد لواجهة صور Gemini', es: 'Una guía nueva de la API de imágenes de Gemini' } },
+});
+assert.match(translatedHome, /دليل جديد لواجهة صور Gemini/);
+assert.match(translatedHome, /newly-published-locale\.html/);
+assert.doesNotMatch(translatedHome, /A new Gemini image API guide/);
+assert.doesNotMatch(translatedHome, />Guides by task</);
+assert.deepEqual(syncPageSeo({ webDir: web, write() { throw new Error('unexpected homepage write'); } }), []);
 function walk(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).filter(entry => !['node_modules', '.diagnostics'].includes(entry.name))
     .flatMap(entry => entry.isDirectory() ? walk(path.join(dir, entry.name)) : [path.join(dir, entry.name)]);

@@ -1,6 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { HUBS, applyPageSeo, updateTopicHub } = require('./page-seo.cjs');
+const { LOCALE_FILES, renderLocaleHomepage } = require('./home-locale.cjs');
 const { updateArticleSummary, updateSitemapDates } = require('./content-metadata.cjs');
 
 function walk(dir) {
@@ -12,19 +13,38 @@ function syncPageSeo({ webDir = path.resolve(__dirname, '..', 'web'), date, modi
   const articles = JSON.parse(fs.readFileSync(path.join(webDir, 'blog', 'articles.json'), 'utf8'));
   const updates = new Map();
   const dates = {};
+  const localeFiles = new Set(Object.values(LOCALE_FILES));
+  let englishHomepage = null;
   for (const file of walk(webDir).filter(file => file.endsWith('.html'))) {
     const original = fs.readFileSync(file, 'utf8');
     if (/name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(original)) continue;
     const relative = path.relative(webDir, file).replaceAll('\\', '/');
+    if (localeFiles.has(relative)) continue;
     const normalized = original.replace(/\r\n/g, '\n');
     const hub = HUBS.find(item => item.file === relative);
     const linked = hub ? updateTopicHub(normalized, articles, hub) : normalized;
     const modified = date && (modifiedFiles.includes(relative) || linked !== normalized) ? date : undefined;
     const updated = applyPageSeo(linked, relative, articles, { modifiedDate: modified });
+    if (relative === 'index.html') englishHomepage = updated;
     if (updated !== normalized) updates.set(file, updated);
     if (modified) {
       const canonical = updated.match(/<link\s+rel=["']canonical["'][^>]+href=["']([^"']+)["']/i)?.[1];
       dates[canonical] = date;
+    }
+  }
+  if (englishHomepage) {
+    for (const [locale, relative] of Object.entries(LOCALE_FILES)) {
+      const file = path.join(webDir, relative);
+      if (!fs.existsSync(file)) continue;
+      const rendered = renderLocaleHomepage(englishHomepage, locale, articles);
+      const original = fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
+      if (rendered !== original) {
+        updates.set(file, rendered);
+        if (date) {
+          const canonical = rendered.match(/<link\s+rel=["']canonical["'][^>]+href=["']([^"']+)["']/i)?.[1];
+          if (canonical) dates[canonical] = date;
+        }
+      }
     }
   }
   for (const name of ['llms.txt', 'llms-full.txt']) {

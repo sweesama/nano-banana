@@ -6,9 +6,11 @@ import { randomUUID } from 'node:crypto';
 import contentMetadata from '../../../scripts/content-metadata.cjs';
 import pageSeo from '../../../scripts/page-seo.cjs';
 import hostGuard from '../../../scripts/host-guard.cjs';
+import homeLocale from '../../../scripts/home-locale.cjs';
 
 const { SITE_URL, updateSitemapDates, updateArticleSummary } = contentMetadata;
 const { HUBS, applyPageSeo, buildPageMetadata, breadcrumbsFor, renderBreadcrumbs, updateTopicHub } = pageSeo;
+const { renderLocaleHomepage } = homeLocale;
 const { HOST_GUARD_SCRIPT } = hostGuard;
 
 const __filename = fileURLToPath(import.meta.url);
@@ -965,6 +967,7 @@ async function main() {
     sitemap: fs.readFileSync(SITEMAP_PATH, 'utf8'),
     summaries: SUMMARY_PATHS.map(file => [file, fs.readFileSync(file, 'utf8')]),
     hubs: HUBS.map(hub => [path.join(WEB_DIR, hub.file), fs.readFileSync(path.join(WEB_DIR, hub.file), 'utf8')]),
+    localeHomes: ['ar/index.html', 'es/index.html'].map(rel => [path.join(WEB_DIR, rel), fs.readFileSync(path.join(WEB_DIR, rel), 'utf8')]),
   };
   try {
     fs.writeFileSync(htmlPath, buildArticleHtml(article, item, date), 'utf8');
@@ -987,6 +990,14 @@ async function main() {
       fs.writeFileSync(file, applyPageSeo(linked, relative, articles, { modifiedDate: date }), 'utf8');
       changedHubUrls.push(linked.match(/<link\s+rel=["']canonical["'][^>]+href=["']([^"']+)["']/i)[1]);
     }
+    const englishHtml = fs.readFileSync(path.join(WEB_DIR, 'index.html'), 'utf8');
+    for (const locale of ['ar', 'es']) {
+      const file = path.join(WEB_DIR, locale, 'index.html');
+      const rendered = renderLocaleHomepage(englishHtml, locale, articles);
+      if (rendered === fs.readFileSync(file, 'utf8')) continue;
+      fs.writeFileSync(file, rendered);
+      changedHubUrls.push(`${SITE_URL}/${locale}/`);
+    }
     fs.writeFileSync(SITEMAP_PATH, updateSitemap(item.slug, date, changedHubUrls), 'utf8');
     for (const [file, source] of backups.summaries) {
       fs.writeFileSync(file, updateArticleSummary(source, articles), 'utf8');
@@ -999,6 +1010,7 @@ async function main() {
     fs.writeFileSync(SITEMAP_PATH, backups.sitemap, 'utf8');
     for (const [file, source] of backups.summaries) fs.writeFileSync(file, source, 'utf8');
     for (const [file, source] of backups.hubs) fs.writeFileSync(file, source, 'utf8');
+    for (const [file, source] of backups.localeHomes) fs.writeFileSync(file, source, 'utf8');
     if (fs.existsSync(htmlPath)) fs.unlinkSync(htmlPath);
     throw error;
   }
