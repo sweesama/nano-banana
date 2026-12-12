@@ -58,7 +58,7 @@ function renderBreadcrumbs(items, canonical) {
     '</ol></nav>\n<!-- BREADCRUMBS:END -->';
 }
 
-function buildPageMetadata({ title, description, canonical, schemas = [], breadcrumbs = [] }) {
+function buildPageMetadata({ title, description, canonical, schemas = [], breadcrumbs = [], locale = '', breadcrumbList }) {
   const organization = {
     '@type': 'Organization', '@id': ORGANIZATION_ID, name: 'Nano Banana', url: SITE_URL + '/about.html',
     description: 'Independent API and local-model reference, not an official Google website.',
@@ -81,7 +81,8 @@ function buildPageMetadata({ title, description, canonical, schemas = [], breadc
     }
     return copy;
   });
-  if (breadcrumbs.length) nodes.push({
+  if (breadcrumbList) nodes.push(breadcrumbList);
+  else if (breadcrumbs.length) nodes.push({
     '@type': 'BreadcrumbList',
     itemListElement: breadcrumbs.map((item, index) => ({ '@type': 'ListItem', position: index + 1, name: item.name, item: item.url })),
   });
@@ -89,14 +90,25 @@ function buildPageMetadata({ title, description, canonical, schemas = [], breadc
   const article = nodes.some(node => ['Article', 'TechArticle'].includes(node['@type']));
   const tags = {
     'og:title': title, 'og:description': description, 'og:type': article ? 'article' : 'website',
-    'og:url': canonical, 'og:image': IMAGE_URL, 'og:image:width': '1200', 'og:image:height': '630',
+    'og:url': canonical, 'og:locale': locale, 'og:image': IMAGE_URL, 'og:image:width': '1200', 'og:image:height': '630',
     'og:image:alt': 'Nano Banana: image editing, benchmarks and quickstart', 'og:site_name': 'Nano Banana',
   };
+  if (!locale) delete tags['og:locale'];
   return '<!-- PAGE-METADATA:START -->\n' +
     Object.entries(tags).map(([name, value]) => '<meta property="' + name + '" content="' + escapeHtml(value) + '">').join('\n') +
     '\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="' + escapeHtml(title) + '">\n' +
     '<meta name="twitter:description" content="' + escapeHtml(description) + '">\n<meta name="twitter:image" content="' + IMAGE_URL + '">\n' +
     '<script type="application/ld+json">' + graph + '</script>\n<!-- PAGE-METADATA:END -->';
+}
+
+function pageLocale(source) {
+  const tag = source.match(/<meta\b[^>]*\bproperty=["']og:locale["'][^>]*>/i);
+  return decodeHtml(tag?.[0].match(/\bcontent=["']([^"']*)["']/i)?.[1] || '');
+}
+
+function hasHandAuthoredBreadcrumbs(source) {
+  return !/<!-- BREADCRUMBS:START -->/.test(source)
+    && /<nav\b[^>]*\bclass=["'][^"']*\bbreadcrumbs\b[^"']*["'][^>]*>/i.test(source);
 }
 
 function applyPageSeo(source, file, articles, { modifiedDate } = {}) {
@@ -106,10 +118,17 @@ function applyPageSeo(source, file, articles, { modifiedDate } = {}) {
   const h1 = decodeHtml(source.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() || '');
   if (!title || !description || !canonical || !h1) throw new Error('Missing page metadata: ' + file);
   const article = articles.find(item => file === 'blog/' + item.slug + '.html');
-  let schemas = [...source.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)].flatMap(match => {
+  const parsedSchemas = [...source.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)].flatMap(match => {
     const node = JSON.parse(match[1]);
     return node['@graph'] || [node];
-  }).filter(node => node['@type'] !== 'BreadcrumbList' && node['@id'] !== ORGANIZATION_ID);
+  });
+  // Localized pages keep an og:locale tag and a breadcrumb nav whose labels are not
+  // produced by the English path template. Rewriting either one fails the idempotence check.
+  const locale = pageLocale(source);
+  const handBreadcrumbs = hasHandAuthoredBreadcrumbs(source);
+  const preservedCrumb = handBreadcrumbs ? parsedSchemas.find(node => node['@type'] === 'BreadcrumbList') : undefined;
+  if (preservedCrumb) delete preservedCrumb['@context'];
+  let schemas = parsedSchemas.filter(node => node['@type'] !== 'BreadcrumbList' && node['@id'] !== ORGANIZATION_ID);
   if (!schemas.length) {
     const type = article ? 'Article' : file === 'index.html' ? 'WebSite' : file.startsWith('guides/') ? 'TechArticle' : file === 'benchmarks/index.html' ? 'CollectionPage' : 'WebPage';
     schemas = [{ '@type': type, name: h1, description, url: canonical }];
@@ -125,8 +144,8 @@ function applyPageSeo(source, file, articles, { modifiedDate } = {}) {
     return updated;
   });
   const label = file === 'guides/quickstart.html' ? 'Quickstart' : file === 'blog.html' ? 'Blog' : file === 'benchmarks/index.html' ? 'Benchmarks' : h1;
-  const breadcrumbs = breadcrumbsFor(canonical, label);
-  const metadata = buildPageMetadata({ title, description, canonical, schemas, breadcrumbs });
+  const breadcrumbs = preservedCrumb ? [] : breadcrumbsFor(canonical, label);
+  const metadata = buildPageMetadata({ title, description, canonical, schemas, breadcrumbs, locale, breadcrumbList: preservedCrumb });
   const placeholder = '<!-- PAGE-METADATA:INSERT -->';
   const hasManagedMetadata = /<!-- PAGE-METADATA:START -->/.test(source);
   let result = source.replace(/<!-- PAGE-METADATA:START -->[\s\S]*?<!-- PAGE-METADATA:END -->/g, placeholder)
@@ -136,7 +155,7 @@ function applyPageSeo(source, file, articles, { modifiedDate } = {}) {
   const visible = renderBreadcrumbs(breadcrumbs, canonical);
   if (/<!-- BREADCRUMBS:START -->/.test(result)) {
     result = result.replace(/<!-- BREADCRUMBS:START -->[\s\S]*?<!-- BREADCRUMBS:END -->/, visible);
-  } else if (visible) {
+  } else if (visible && !handBreadcrumbs) {
     result = result.replace('</nav>', '</nav>\n' + visible);
   }
   return result;
