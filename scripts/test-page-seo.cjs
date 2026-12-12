@@ -133,6 +133,13 @@ function englishAnchorsWithLocaleCopy(locale) {
   }
   return count;
 }
+const zoomImages = ['motorbike-original.jpg', 'motorbike-gemini.jpg', 'motorbike-nanobanana.jpg'];
+for (const locale of ['ar', 'es']) {
+  const portrait = fs.readFileSync(path.join(web, locale, 'benchmarks/portrait-editing.html'), 'utf8');
+  const full = [...portrait.matchAll(/data-fullsrc="([^"]+)"/g)].map(match => match[1]);
+  assert.deepEqual(full, zoomImages.map(name => '../../assets/ab/' + name));
+  for (const name of zoomImages) assert.ok(fs.existsSync(path.join(web, 'assets/ab', name)), name);
+}
 assert.equal(englishAnchorsWithLocaleCopy('ar'), 0);
 assert.equal(englishAnchorsWithLocaleCopy('es'), 0);
 const futureHtml = fs.readFileSync(path.join(web, 'blog/how-to-run-locally.html'), 'utf8');

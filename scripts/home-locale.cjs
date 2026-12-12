@@ -293,14 +293,55 @@ function adjustAssetUrl(url, englishRelative) {
   return rel + hash;
 }
 
+function rewriteAttributeUrls(html, englishRelative) {
+  const rewrite = (url) => adjustAssetUrl(url, englishRelative);
+  const rewriteValue = (attr, value) => {
+    if (attr.toLowerCase() === 'srcset') {
+      return value.split(',').map(part => {
+        const bits = part.trim().split(/\s+/);
+        if (bits[0]) bits[0] = rewrite(bits[0]);
+        return bits.join(' ');
+      }).join(', ');
+    }
+    return rewrite(value);
+  };
+  let i = 0;
+  let out = '';
+  const skip = [];
+  while (i < html.length) {
+    if (html.startsWith('<!--', i)) {
+      const end = html.indexOf('-->', i);
+      const j = end < 0 ? html.length : end + 3;
+      out += html.slice(i, j);
+      i = j;
+      continue;
+    }
+    if (html[i] === '<') {
+      const end = html.indexOf('>', i);
+      if (end < 0) break;
+      let tag = html.slice(i, end + 1);
+      const name = /^<\/?\s*([a-zA-Z0-9]+)/.exec(tag);
+      if (!skip.length && tag[1] !== '/') {
+        tag = tag.replace(/\b([\w:-]+)="([^"]*)"/g, (full, attr, value) => attr + '="' + rewriteValue(attr, value) + '"');
+      }
+      if (name && /^(script|style|pre|code)$/i.test(name[1])) {
+        if (tag[1] === '/') skip.pop();
+        else if (!/\/\s*>$/.test(tag)) skip.push(name[1].toLowerCase());
+      }
+      out += tag;
+      i = end + 1;
+      continue;
+    }
+    const next = html.indexOf('<', i);
+    const j = next < 0 ? html.length : next;
+    out += html.slice(i, j);
+    i = j;
+  }
+  return out;
+}
+
 function rewriteRelativeUrls(html) {
-  const rewrite = (url) => adjustAssetUrl(url, 'index.html');
-  html = html.replace(/\b(href|src)="([^"]*)"/gi, (full, attr, url) => attr + '="' + rewrite(url) + '"');
-  return html.replace(/\bsrcset="([^"]*)"/gi, (_, value) => 'srcset="' + value.split(',').map(part => {
-    const bits = part.trim().split(/\s+/);
-    if (bits[0]) bits[0] = rewrite(bits[0]);
-    return bits.join(' ');
-  }).join(', ') + '"');
+  return rewriteAttributeUrls(html, 'index.html');
 }
 
 function languageSwitch(locale) {
@@ -442,6 +483,7 @@ module.exports = {
   LOCALE_FILES,
   adjustAssetUrl,
   englishRelativeFromAbsolute,
+  rewriteAttributeUrls,
   retargetAbsoluteInternalLinks,
   homepageMessageKeys,
   renderLocaleHomepage,

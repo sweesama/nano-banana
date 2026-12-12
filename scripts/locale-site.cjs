@@ -2,7 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { SITE_URL, updateSitemapDates } = require('./content-metadata.cjs');
 const { applyPageSeo } = require('./page-seo.cjs');
-const { adjustAssetUrl, englishRelativeFromAbsolute, retargetAbsoluteInternalLinks } = require('./home-locale.cjs');
+const { englishRelativeFromAbsolute, retargetAbsoluteInternalLinks, rewriteAttributeUrls } = require('./home-locale.cjs');
 const homeStrings = require('./home-locale-strings.cjs');
 const chrome = require('./locale-chrome.cjs');
 
@@ -241,13 +241,7 @@ function localizeJsonLd(html, locale) {
 }
 
 function rewriteAssets(html, englishRelative) {
-  const rewrite = (url) => adjustAssetUrl(url, englishRelative);
-  html = html.replace(/\b(href|src)="([^"]*)"/gi, (full, attr, url) => `${attr}="${rewrite(url)}"`);
-  return html.replace(/\bsrcset="([^"]*)"/gi, (_, value) => 'srcset="' + value.split(',').map(part => {
-    const bits = part.trim().split(/\s+/);
-    if (bits[0]) bits[0] = rewrite(bits[0]);
-    return bits.join(' ');
-  }).join(', ') + '"');
+  return rewriteAttributeUrls(html, englishRelative);
 }
 
 function resolveEnglishPage(englishRelative, url) {
