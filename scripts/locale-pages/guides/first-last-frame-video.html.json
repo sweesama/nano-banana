@@ -1,0 +1,214 @@
+{
+  "First and Last Frame Video: Extract Frames in the Browser": {
+    "ar": "فيديو الإطار الأول والأخير: استخراج الإطارات في المتصفح",
+    "es": "Vídeo del primer y último fotograma: extraer fotogramas en el navegador"
+  },
+  "First and Last Frame Video": {
+    "ar": "فيديو الإطار الأول والأخير",
+    "es": "Vídeo del primer y último fotograma"
+  },
+  "Browser tool • Checked October 22, 2026": {
+    "ar": "أداة في المتصفح • رُوجعت في 22 أكتوبر 2026",
+    "es": "Herramienta de navegador • Revisada el 22 de octubre de 2026"
+  },
+  "A first-and-last-frame video starts on one image and ends on another. This page extracts those two frames from a file you already have. It does not generate the clip between them.": {
+    "ar": "فيديو الإطار الأول والأخير يبدأ بصورة وينتهي بأخرى. تستخرج هذه الصفحة هذين الإطارين من ملف لديك أصلاً. وهي لا تولّد المقطع الذي بينهما.",
+    "es": "Un vídeo de primer y último fotograma empieza en una imagen y termina en otra. Esta página extrae esos dos fotogramas de un archivo que ya tienes. No genera el clip que hay entre ellos."
+  },
+  "nano-banana.live has no video-generation API and no upload endpoint for this tool. The extractor below uses a": {
+    "ar": "ليس لدى nano-banana.live واجهة API لتوليد الفيديو ولا نقطة رفع لهذه الأداة. يستخدم المستخرج أدناه",
+    "es": "nano-banana.live no tiene una API de generación de vídeo ni un punto de subida para esta herramienta. El extractor de abajo usa un"
+  },
+  "element and a": {
+    "ar": "كعنصر و",
+    "es": "como elemento y un"
+  },
+  "in your browser. The file is not sent to this site. Turning the two images into a transition still requires a model or a hosted service that accepts a first frame, a last frame, or both.": {
+    "ar": "في متصفحك. لا يُرسل الملف إلى هذا الموقع. تحويل الصورتين إلى انتقال ما زال يحتاج نموذجاً أو خدمة مستضافة تقبل إطاراً أولاً أو إطاراً أخيراً أو كليهما.",
+    "es": "en tu navegador. El archivo no se envía a este sitio. Convertir las dos imágenes en una transición sigue exigiendo un modelo o un servicio alojado que acepte un primer fotograma, un último fotograma o ambos."
+  },
+  "Extract the first and last frame": {
+    "ar": "استخرج الإطار الأول والأخير",
+    "es": "Extrae el primer y el último fotograma"
+  },
+  "Choose a video on this device": {
+    "ar": "اختر فيديو على هذا الجهاز",
+    "es": "Elige un vídeo en este dispositivo"
+  },
+  "Choose a video file. Nothing is uploaded.": {
+    "ar": "اختر ملف فيديو. لا يُرفع شيء.",
+    "es": "Elige un archivo de vídeo. No se sube nada."
+  },
+  "First frame": {
+    "ar": "الإطار الأول",
+    "es": "Primer fotograma"
+  },
+  "Download first frame": {
+    "ar": "تنزيل الإطار الأول",
+    "es": "Descargar el primer fotograma"
+  },
+  "Last frame": {
+    "ar": "الإطار الأخير",
+    "es": "Último fotograma"
+  },
+  "Download last frame": {
+    "ar": "تنزيل الإطار الأخير",
+    "es": "Descargar el último fotograma"
+  },
+  "What the two frames are for": {
+    "ar": "فيم يُستخدم الإطاران",
+    "es": "Para qué sirven los dos fotogramas"
+  },
+  "First-and-last-frame generation is a conditioning pattern. You supply the opening image, the closing image, or just one of them, and a video model fills the frames between those constraints. The images are inputs. They are not the finished video, and saving them does not start a render.": {
+    "ar": "توليد الإطار الأول والأخير نمط تكييف. تقدّم صورة البداية أو صورة النهاية أو إحداهما فقط، ويملأ نموذج الفيديو الإطارات بين هذين القيدين. الصور مدخلات. ليست الفيديو النهائي، وحفظها لا يبدأ التصيير.",
+    "es": "La generación de primer y último fotograma es un patrón de condicionamiento. Aportas la imagen de apertura, la de cierre, o solo una de ellas, y un modelo de vídeo rellena los fotogramas entre esas restricciones. Las imágenes son entradas. No son el vídeo terminado, y guardarlas no inicia un render."
+  },
+  "One published implementation is MiniMax H3-Base FL2VA. Its": {
+    "ar": "أحد التطبيقات المنشورة هو MiniMax H3-Base FL2VA. إن",
+    "es": "Una implementación publicada es MiniMax H3-Base FL2VA. Su"
+  },
+  "model card": {
+    "ar": "بطاقة نموذجه",
+    "es": "ficha del modelo"
+  },
+  ", re-read October 22, 2026, says that checkpoint accepts zero, one, or two images: none is text-to-video, one is a first-frame or last-frame condition, and two are first-and-last-frame generation. MiniMax's": {
+    "ar": "، التي أُعيدت قراءتها في 22 أكتوبر 2026، تقول إن نقطة الحفظ تقبل صفراً من الصور أو صورة واحدة أو صورتين: لا شيء يعني من نص إلى فيديو، وواحدة تعني شرط الإطار الأول أو الأخير، واثنتان تعنيان توليد الإطار الأول والأخير. لدى MiniMax،",
+    "es": ", releída el 22 de octubre de 2026, dice que ese checkpoint acepta cero imágenes, una o dos: ninguna es texto a vídeo, una es una condición de primer o último fotograma, y dos son generación de primer y último fotograma. La"
+  },
+  "local-deploy guide": {
+    "ar": "دليل النشر المحلي",
+    "es": "guía de despliegue local"
+  },
+  ", last reviewed August 26, 2026, maps that to the ComfyUI I2V template and to SGLang task": {
+    "ar": "، الذي رُوجع آخر مرة في 26 أغسطس 2026، يقابل ذلك بقالب I2V في ComfyUI وبمهمة SGLang",
+    "es": "de MiniMax, revisada por última vez el 26 de agosto de 2026, asigna eso a la plantilla I2V de ComfyUI y a la tarea de SGLang"
+  },
+  ". Hugging Face's": {
+    "ar": ". وثائق",
+    "es": ". La"
+  },
+  "Diffusers documentation": {
+    "ar": "Diffusers من Hugging Face",
+    "es": "documentación de Diffusers de Hugging Face"
+  },
+  "for the same checkpoint names the inputs": {
+    "ar": "تسمّي مدخلات نقطة الحفظ نفسها",
+    "es": "nombra, para el mismo checkpoint, las entradas"
+  },
+  "and": {
+    "ar": "و",
+    "es": "y"
+  },
+  ". Those pages are the workflows. This website does not call them.": {
+    "ar": ". تلك الصفحات هي مسارات العمل. هذا الموقع لا يستدعيها.",
+    "es": ". Esas páginas son los flujos de trabajo. Este sitio no los llama."
+  },
+  "Use the frames in a real workflow": {
+    "ar": "استخدم الإطارين في مسار عمل حقيقي",
+    "es": "Usa los fotogramas en un flujo real"
+  },
+  "Pick a video you have the rights to use. The status line should keep saying the file stays in this tab.": {
+    "ar": "اختر فيديو لديك حق استخدامه. ينبغي أن يظل سطر الحالة يقول إن الملف يبقى في هذا التبويب.",
+    "es": "Elige un vídeo que tengas derecho a usar. La línea de estado debería seguir diciendo que el archivo permanece en esta pestaña."
+  },
+  "Wait until the status line reports both a first-frame time and a last-frame time, then download the two PNGs. The pixel size is whatever the browser decoded, not a model's required canvas.": {
+    "ar": "انتظر حتى يذكر سطر الحالة زمن الإطار الأول وزمن الإطار الأخير، ثم نزّل ملفي PNG. حجم البكسل هو ما فكّه المتصفح، وليس لوحة يشترطها نموذج.",
+    "es": "Espera a que la línea de estado indique un tiempo del primer fotograma y un tiempo del último, y luego descarga los dos PNG. El tamaño en píxeles es el que decodificó el navegador, no un lienzo exigido por un modelo."
+  },
+  "Treat the PNGs as conditions. A generator still has to produce the in-between frames, the frame rate, and, for H3-Base, the stereo audio.": {
+    "ar": "عامل ملفي PNG كشروط. ما زال على المولّد أن ينتج الإطارات البينية ومعدل الإطارات، ولـ H3-Base الصوت المجسم.",
+    "es": "Trata los PNG como condiciones. Un generador aún tiene que producir los fotogramas intermedios, la tasa de fotogramas y, en H3-Base, el audio estéreo."
+  },
+  "For a documented local path, follow": {
+    "ar": "لمسار محلي موثّق، اتبع",
+    "es": "Para una ruta local documentada, sigue"
+  },
+  "How to Run MiniMax H3 Locally": {
+    "ar": "كيف تشغّل MiniMax H3 محلياً",
+    "es": "Cómo ejecutar MiniMax H3 en local"
+  },
+  ". That guide separates H3-Base weights from MiniMax's hosted API. H3-Context-IR and H3-Regenerate-2K are not in the open weights.": {
+    "ar": ". يفصل ذلك الدليل أوزان H3-Base عن API المستضافة لدى MiniMax. H3-Context-IR وH3-Regenerate-2K ليستا ضمن الأوزان المفتوحة.",
+    "es": ". Esa guía separa los pesos de H3-Base de la API alojada de MiniMax. H3-Context-IR y H3-Regenerate-2K no están en los pesos abiertos."
+  },
+  "If you want MiniMax to run the job on their servers, use the platform linked from the model card. A script on your computer that only calls that API is still cloud inference. Image-only local routes on this site, such as the": {
+    "ar": "إذا أردت أن تنفّذ MiniMax المهمة على خوادمها، استخدم المنصة المربوطة من بطاقة النموذج. سكربت على حاسوبك لا يفعل سوى استدعاء تلك API يظل استدلالاً سحابياً. المسارات المحلية للصور فقط في هذا الموقع، مثل",
+    "es": "Si quieres que MiniMax ejecute el trabajo en sus servidores, usa la plataforma enlazada desde la ficha del modelo. Un script en tu ordenador que solo llama a esa API sigue siendo inferencia en la nube. Las rutas locales de solo imagen en este sitio, como la"
+  },
+  "local AI image generator guide": {
+    "ar": "دليل مولّد الصور بالذكاء الاصطناعي المحلي",
+    "es": "guía del generador local de imágenes con IA"
+  },
+  ", do not perform this video task.": {
+    "ar": "، لا تؤدّي مهمة الفيديو هذه.",
+    "es": ", no realizan esta tarea de vídeo."
+  },
+  "Does this page generate a first-and-last-frame video?": {
+    "ar": "هل تولّد هذه الصفحة فيديو إطار أول وإطار أخير؟",
+    "es": "¿Esta página genera un vídeo de primer y último fotograma?"
+  },
+  "No. The tool on this page only reads a video file in your browser and saves the opening frame and the closing frame as PNG images. It does not call a video model, and it does not upload the file to nano-banana.live.": {
+    "ar": "لا. الأداة في هذه الصفحة تقرأ ملف فيديو في متصفحك فقط، وتحفظ إطار البداية وإطار النهاية كصور PNG. وهي لا تستدعي نموذج فيديو، ولا ترفع الملف إلى nano-banana.live.",
+    "es": "No. La herramienta de esta página solo lee un archivo de vídeo en tu navegador y guarda el fotograma de apertura y el de cierre como imágenes PNG. No llama a un modelo de vídeo y no sube el archivo a nano-banana.live."
+  },
+  "Are videos uploaded to a server?": {
+    "ar": "هل تُرفع الفيديوهات إلى خادم؟",
+    "es": "¿Se suben los vídeos a un servidor?"
+  },
+  "No. The file is opened with a local object URL, drawn to a canvas in this browser tab, and downloaded from that canvas. Closing the tab or choosing another file drops that local copy. This page has no generate request and no video upload endpoint.": {
+    "ar": "لا. يُفتح الملف برابط كائن محلي، ويُرسم على لوحة في تبويب المتصفح هذا، ويُنزَّل من تلك اللوحة. إغلاق التبويب أو اختيار ملف آخر يُسقط تلك النسخة المحلية. ليس في هذه الصفحة طلب توليد ولا نقطة لرفع الفيديو.",
+    "es": "No. El archivo se abre con una URL de objeto local, se dibuja en un lienzo de esta pestaña del navegador y se descarga desde ese lienzo. Cerrar la pestaña o elegir otro archivo descarta esa copia local. Esta página no tiene una petición de generación ni un punto de subida de vídeo."
+  },
+  "What is first-and-last-frame video generation?": {
+    "ar": "ما توليد فيديو الإطار الأول والأخير؟",
+    "es": "¿Qué es la generación de vídeo de primer y último fotograma?"
+  },
+  "A generator is given the image a clip should start on, the image it should end on, or both, and it produces the frames in between. MiniMax's H3-Base FL2VA model card describes that input pattern: no image is text-to-video, one image is a first-frame or last-frame condition, and two images are first-and-last-frame generation. Checked October 22, 2026.": {
+    "ar": "يُعطى المولّد الصورة التي ينبغي أن يبدأ عليها المقطع، أو الصورة التي ينبغي أن ينتهي عليها، أو كلتيهما، فينتج الإطارات بينهما. تصف بطاقة نموذج H3-Base FL2VA لدى MiniMax نمط الإدخال هذا: لا صورة يعني من نص إلى فيديو، وصورة واحدة تعني شرط الإطار الأول أو الأخير، وصورتان تعنيان توليد الإطار الأول والأخير. رُوجع في 22 أكتوبر 2026.",
+    "es": "A un generador se le da la imagen en la que debe empezar un clip, la imagen en la que debe terminar, o ambas, y produce los fotogramas intermedios. La ficha del modelo H3-Base FL2VA de MiniMax describe ese patrón de entrada: ninguna imagen es texto a vídeo, una imagen es una condición de primer o último fotograma, y dos imágenes son generación de primer y último fotograma. Revisado el 22 de octubre de 2026."
+  },
+  "Can nano-banana.live run that generation for me?": {
+    "ar": "هل يستطيع nano-banana.live تشغيل ذلك التوليد نيابة عني؟",
+    "es": "¿Puede nano-banana.live ejecutar esa generación por mí?"
+  },
+  "No. This site does not host MiniMax H3 and does not proxy the MiniMax API. The local-run guide links the documented H3-Base paths. MiniMax's own platform is the hosted service. A script on your computer that only calls their API is still cloud inference.": {
+    "ar": "لا. هذا الموقع لا يستضيف MiniMax H3 ولا يمرّر API لدى MiniMax عبر وكيل. دليل التشغيل المحلي يربط مسارات H3-Base الموثقة. منصة MiniMax نفسها هي الخدمة المستضافة. سكربت على حاسوبك لا يفعل سوى استدعاء API لديهم يظل استدلالاً سحابياً.",
+    "es": "No. Este sitio no aloja MiniMax H3 ni hace de proxy de la API de MiniMax. La guía de ejecución local enlaza las rutas documentadas de H3-Base. La plataforma propia de MiniMax es el servicio alojado. Un script en tu ordenador que solo llama a su API sigue siendo inferencia en la nube."
+  },
+  "Why can the saved last frame be slightly before the final timestamp?": {
+    "ar": "لماذا قد يقع الإطار الأخير المحفوظ قبل الطابع الزمني النهائي بقليل؟",
+    "es": "¿Por qué el último fotograma guardado puede quedar un poco antes de la marca de tiempo final?"
+  },
+  "Browsers often cannot seek to the exact duration. This tool seeks a short step before the reported duration and draws the frame the browser decodes there. On a one-frame or very short file, the first and last images can match.": {
+    "ar": "غالباً لا تستطيع المتصفحات القفز إلى المدة الدقيقة. تطلب هذه الأداة موضعاً قبل المدة المعلنة بخطوة قصيرة، وترسم الإطار الذي يفكّه المتصفح هناك. في ملف من إطار واحد أو ملف قصير جداً، قد تتطابق الصورتان الأولى والأخيرة.",
+    "es": "Los navegadores a menudo no pueden buscar hasta la duración exacta. Esta herramienta busca un paso corto antes de la duración indicada y dibuja el fotograma que el navegador decodifica ahí. En un archivo de un solo fotograma o muy corto, la primera imagen y la última pueden coincidir."
+  },
+  "https://huggingface.co/MiniMaxAI/MiniMax-H3": {
+    "ar": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+    "es": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
+  },
+  "https://platform.minimax.io/docs/guides/local-deploy-h3": {
+    "ar": "https://platform.minimax.io/docs/guides/local-deploy-h3",
+    "es": "https://platform.minimax.io/docs/guides/local-deploy-h3"
+  },
+  "https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/minimax_h3.md": {
+    "ar": "https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/minimax_h3.md",
+    "es": "https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/minimax_h3.md"
+  },
+  "Extract the first and last frame of a video in your browser. A guide to first-and-last-frame video generation, with no upload and no fake generate button.": {
+    "ar": "استخرج الإطار الأول والأخير من فيديو في متصفحك. دليل لتوليد فيديو الإطار الأول والأخير، من دون رفع ومن دون زر توليد زائف.",
+    "es": "Extrae el primer y el último fotograma de un vídeo en tu navegador. Una guía de la generación de vídeo de primer y último fotograma, sin subida y sin un botón falso de generar."
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  },
+  "First frame preview": {
+    "ar": "معاينة الإطار الأول",
+    "es": "Vista previa del primer fotograma"
+  },
+  "Last frame preview": {
+    "ar": "معاينة الإطار الأخير",
+    "es": "Vista previa del último fotograma"
+  }
+}

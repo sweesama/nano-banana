@@ -1,0 +1,306 @@
+{
+  "Cloud GPU Planning for Open Image Models | RunPod Guide": {
+    "ar": "تخطيط GPU سحابية لنماذج الصور المفتوحة | دليل RunPod",
+    "es": "Planificar una GPU en la nube para modelos de imagen abiertos | Guía de RunPod"
+  },
+  "Choose a Cloud GPU Without Renting the Wrong Machine": {
+    "ar": "اختر GPU سحابية من دون استئجار الجهاز الخطأ",
+    "es": "Elige una GPU en la nube sin alquilar la máquina equivocada"
+  },
+  "Start with the model's official requirement, then compare current instance inventory and total cost.": {
+    "ar": "ابدأ من المتطلب الرسمي للنموذج، ثم قارن مخزون الأجهزة الحالي والكلفة الإجمالية.",
+    "es": "Empieza por el requisito oficial del modelo y luego compara el inventario actual de instancias y el coste total."
+  },
+  "Do not begin with a provider or a price.": {
+    "ar": "لا تبدأ بمزوّد أو بسعر.",
+    "es": "No empieces por un proveedor ni por un precio."
+  },
+  "Nano Banana 2 needs no rented GPU because it is a Google cloud API. Open-weight models have different requirements, and HunyuanImage 3.0 is a multi-GPU-class deployment in Tencent's official table.": {
+    "ar": "Nano Banana 2 لا يحتاج GPU مستأجرة لأنه API سحابية من Google. لنماذج الأوزان المفتوحة متطلبات مختلفة، وHunyuanImage 3.0 نشر من فئة عدة GPU في الجدول الرسمي لدى Tencent.",
+    "es": "Nano Banana 2 no necesita una GPU alquilada porque es una API en la nube de Google. Los modelos de pesos abiertos tienen requisitos distintos, y HunyuanImage 3.0 es un despliegue de clase multi-GPU en la tabla oficial de Tencent."
+  },
+  "Model-first planning": {
+    "ar": "التخطيط بدءاً من النموذج",
+    "es": "Planificación desde el modelo"
+  },
+  "Route": {
+    "ar": "المسار",
+    "es": "Ruta"
+  },
+  "What the official source establishes": {
+    "ar": "ما يثبته المصدر الرسمي",
+    "es": "Qué establece la fuente oficial"
+  },
+  "Planning action": {
+    "ar": "إجراء التخطيط",
+    "es": "Acción de planificación"
+  },
+  "Nano Banana 2": {
+    "ar": "Nano Banana 2",
+    "es": "Nano Banana 2"
+  },
+  "Google-hosted": {
+    "ar": "مستضاف لدى Google",
+    "es": "Alojado en Google"
+  },
+  "Use the API; do not rent a GPU for the model": {
+    "ar": "استخدم API؛ لا تستأجر GPU من أجل النموذج",
+    "es": "Usa la API; no alquiles una GPU para el modelo"
+  },
+  "Qwen-Image-Edit-2511": {
+    "ar": "Qwen-Image-Edit-2511",
+    "es": "Qwen-Image-Edit-2511"
+  },
+  "20B BF16; official card gives no universal minimum VRAM": {
+    "ar": "20B BF16؛ البطاقة الرسمية لا تعطي حد VRAM أدنى عاماً",
+    "es": "20B BF16; la ficha oficial no da un mínimo universal de VRAM"
+  },
+  "Choose a high-memory CUDA candidate and measure the exact pipeline": {
+    "ar": "اختر مرشحاً بـ CUDA وذاكرة عالية وقس خط المعالجة بعينه",
+    "es": "Elige un candidato CUDA de mucha memoria y mide el pipeline exacto"
+  },
+  "HunyuanImage-3.0 base": {
+    "ar": "HunyuanImage-3.0 base",
+    "es": "HunyuanImage-3.0 base"
+  },
+  "Official recommendation ≥3 × 80GB": {
+    "ar": "التوصية الرسمية ≥3 × 80GB",
+    "es": "Recomendación oficial ≥3 × 80GB"
+  },
+  "Look for a compatible multi-GPU configuration": {
+    "ar": "ابحث عن إعداد متعدد GPU متوافق",
+    "es": "Busca una configuración multi-GPU compatible"
+  },
+  "HunyuanImage-3.0 Instruct": {
+    "ar": "HunyuanImage-3.0 Instruct",
+    "es": "HunyuanImage-3.0 Instruct"
+  },
+  "Official recommendation ≥8 × 80GB": {
+    "ar": "التوصية الرسمية ≥8 × 80GB",
+    "es": "Recomendación oficial ≥8 × 80GB"
+  },
+  "Price the entire configuration, not one A100": {
+    "ar": "سعّر الإعداد كاملاً، لا بطاقة A100 واحدة",
+    "es": "Pon precio a toda la configuración, no a una sola A100"
+  },
+  "For other models, open the exact repository or model card from the": {
+    "ar": "للنماذج الأخرى، افتح المستودع أو بطاقة النموذج عينها من",
+    "es": "Para otros modelos, abre el repositorio exacto o la ficha del modelo desde el"
+  },
+  "quickstart": {
+    "ar": "البداية السريعة",
+    "es": "inicio rápido"
+  },
+  ". Community quantizations can reduce memory, but they are separate artifacts and should be tested before you publish a requirement.": {
+    "ar": ". التكميمات المجتمعية قد تقلل الذاكرة، لكنها قطع منفصلة وينبغي اختبارها قبل أن تنشر متطلباً.",
+    "es": ". Las cuantizaciones de la comunidad pueden reducir la memoria, pero son artefactos distintos y conviene probarlas antes de publicar un requisito."
+  },
+  "What to compare on a cloud marketplace": {
+    "ar": "ماذا تقارن في سوق سحابي",
+    "es": "Qué comparar en un mercado en la nube"
+  },
+  "Total GPUs and VRAM:": {
+    "ar": "مجموع بطاقات GPU وVRAM:",
+    "es": "GPUs totales y VRAM:"
+  },
+  "count every required GPU, not only the memory of one card.": {
+    "ar": "عُدّ كل GPU مطلوبة، لا ذاكرة بطاقة واحدة فقط.",
+    "es": "Cuenta cada GPU exigida, no solo la memoria de una tarjeta."
+  },
+  "Interconnect and topology:": {
+    "ar": "الربط البيني والطوبولوجيا:",
+    "es": "Interconexión y topología:"
+  },
+  "multi-GPU workloads may depend on how the cards communicate.": {
+    "ar": "أحمال العمل متعددة GPU قد تعتمد على طريقة تواصل البطاقات.",
+    "es": "Las cargas multi-GPU pueden depender de cómo se comunican las tarjetas."
+  },
+  "Software image:": {
+    "ar": "صورة البرمجيات:",
+    "es": "Imagen de software:"
+  },
+  "match the repository's Python, CUDA, PyTorch, and driver requirements.": {
+    "ar": "طابق متطلبات المستودع من Python وCUDA وPyTorch والتعريفات.",
+    "es": "Haz coincidir los requisitos del repositorio para Python, CUDA, PyTorch y los controladores."
+  },
+  "Storage:": {
+    "ar": "التخزين:",
+    "es": "Almacenamiento:"
+  },
+  "include model weights, caches, containers, and outputs.": {
+    "ar": "أدرج أوزان النموذج وذاكرات التخزين المؤقت والحاويات والمخرجات.",
+    "es": "Incluye los pesos del modelo, las cachés, los contenedores y las salidas."
+  },
+  "Billing state:": {
+    "ar": "حالة الفوترة:",
+    "es": "Estado de facturación:"
+  },
+  "confirm what continues billing while an instance is stopped.": {
+    "ar": "تأكد مما يواصل الفوترة بينما الجهاز متوقف.",
+    "es": "Confirma qué sigue facturando mientras una instancia está detenida."
+  },
+  "Current price:": {
+    "ar": "السعر الحالي:",
+    "es": "Precio actual:"
+  },
+  "inventory and rates change; use the checkout screen as the source of truth.": {
+    "ar": "المخزون والأسعار تتغيّر؛ اعتبر شاشة الدفع مصدر الحقيقة.",
+    "es": "El inventario y las tarifas cambian; usa la pantalla de pago como fuente de verdad."
+  },
+  "RunPod setup checklist": {
+    "ar": "قائمة إعداد RunPod",
+    "es": "Lista de preparación en RunPod"
+  },
+  "Open current inventory": {
+    "ar": "افتح المخزون الحالي",
+    "es": "Abrir el inventario actual"
+  },
+  "Open RunPod through this site's referral link": {
+    "ar": "افتح RunPod عبر رابط الإحالة في هذا الموقع",
+    "es": "Abre RunPod mediante el enlace de referido de este sitio"
+  },
+  ", then compare available GPU configurations and current prices. Qualifying usage may support this site at no extra cost to you.": {
+    "ar": "، ثم قارن إعدادات GPU المتاحة والأسعار الحالية. الاستخدام المؤهل قد يدعم هذا الموقع من دون كلفة إضافية عليك.",
+    "es": ", y luego compara las configuraciones de GPU disponibles y los precios actuales. El uso que cumpla las condiciones puede apoyar este sitio sin coste adicional para ti."
+  },
+  "Match the exact model": {
+    "ar": "طابق النموذج بعينه",
+    "es": "Coincide con el modelo exacto"
+  },
+  "Write down the checkpoint, variant, precision, number of inputs, and target resolution. For Hunyuan, check the": {
+    "ar": "دوّن نقطة الحفظ والمتغير والدقة وعدد المدخلات ودقة الهدف. لـ Hunyuan، راجع",
+    "es": "Anota el checkpoint, la variante, la precisión, el número de entradas y la resolución objetivo. Para Hunyuan, consulta la"
+  },
+  "official Tencent table": {
+    "ar": "جدول Tencent الرسمي",
+    "es": "tabla oficial de Tencent"
+  },
+  ". For Qwen, begin with the": {
+    "ar": ". لـ Qwen، ابدأ من",
+    "es": ". Para Qwen, empieza por la"
+  },
+  "official model card": {
+    "ar": "بطاقة النموذج الرسمية",
+    "es": "ficha oficial del modelo"
+  },
+  "Launch a clean environment": {
+    "ar": "شغّل بيئة نظيفة",
+    "es": "Arrancar un entorno limpio"
+  },
+  "Select a documented PyTorch image with compatible drivers. Install the official project first and generate one baseline output before adding ComfyUI nodes, quantization, or custom kernels.": {
+    "ar": "اختر صورة PyTorch موثّقة بتعريفات متوافقة. ثبّت المشروع الرسمي أولاً وولّد مخرجاً أساسياً واحداً قبل إضافة عُقد ComfyUI أو التكميم أو نوى مخصصة.",
+    "es": "Elige una imagen de PyTorch documentada con controladores compatibles. Instala primero el proyecto oficial y genera una salida de referencia antes de añadir nodos de ComfyUI, cuantización o kernels propios."
+  },
+  "Measure before scaling": {
+    "ar": "قس قبل التوسيع",
+    "es": "Medir antes de escalar"
+  },
+  "Record peak VRAM, load time, generation time, output settings, and total bill for one job. That evidence tells you whether to keep the instance, change precision, or choose another model.": {
+    "ar": "سجّل ذروة VRAM وزمن التحميل وزمن التوليد وإعدادات الإخراج والفاتورة الإجمالية لمهمة واحدة. ذلك الدليل يخبرك هل تبقي الجهاز أو تغيّر الدقة أو تختار نموذجاً آخر.",
+    "es": "Registra el pico de VRAM, el tiempo de carga, el tiempo de generación, los ajustes de salida y la factura total de un trabajo. Esa evidencia te dice si mantener la instancia, cambiar la precisión o elegir otro modelo."
+  },
+  "Stop billing deliberately": {
+    "ar": "أوقف الفوترة عن قصد",
+    "es": "Detener la facturación a propósito"
+  },
+  "Save outputs, remove secrets from notebooks, and stop or terminate the resources you no longer need. Check whether storage and public IPs continue billing after compute stops.": {
+    "ar": "احفظ المخرجات، وأزل الأسرار من دفاتر الملاحظات، وأوقف أو أنهِ الموارد التي لم تعد تحتاجها. تحقق هل يواصل التخزين وعناوين IP العامة الفوترة بعد توقف الحوسبة.",
+    "es": "Guarda las salidas, quita los secretos de los notebooks y detén o termina los recursos que ya no necesitas. Comprueba si el almacenamiento y las IP públicas siguen facturando después de que pare el cómputo."
+  },
+  "Primary sources": {
+    "ar": "المصادر الأولية",
+    "es": "Fuentes primarias"
+  },
+  "How to Stop a cloud GPU for AI image generation and Avoid Charges": {
+    "ar": "كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي وتتجنب الرسوم",
+    "es": "Cómo detener una GPU en la nube para generar imágenes con IA y evitar cargos"
+  },
+  "Cloud GPU for AI Image Generation: Local vs API Cost": {
+    "ar": "GPU سحابية لتوليد الصور بالذكاء الاصطناعي: كلفة المحلي مقابل API",
+    "es": "GPU en la nube para generar imágenes con IA: coste local frente a la API"
+  },
+  "Cloud GPU for AI Image Generation: Security Checklist": {
+    "ar": "GPU سحابية لتوليد الصور بالذكاء الاصطناعي: قائمة أمان",
+    "es": "GPU en la nube para generar imágenes con IA: lista de seguridad"
+  },
+  "Rent a Cloud GPU for AI Image Generation: Setup and Reliability": {
+    "ar": "استئجار GPU سحابية لتوليد الصور بالذكاء الاصطناعي: الإعداد والاعتمادية",
+    "es": "Alquilar una GPU en la nube para generar imágenes con IA: preparación y fiabilidad"
+  },
+  "RunPod vs Vast.ai: Choosing a cloud GPU for AI image generation": {
+    "ar": "RunPod مقابل Vast.ai: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي",
+    "es": "RunPod frente a Vast.ai: elegir una GPU en la nube para generar imágenes con IA"
+  },
+  "Open Weights vs Open Source: Choosing a local AI image model": {
+    "ar": "الأوزان المفتوحة مقابل المصدر المفتوح: اختيار نموذج صور محلي بالذكاء الاصطناعي",
+    "es": "Pesos abiertos frente a código abierto: elegir un modelo local de imágenes con IA"
+  },
+  "How to Install a Local AI Image Model with Diffusers": {
+    "ar": "كيف تثبّت نموذج صور محلياً بالذكاء الاصطناعي باستخدام Diffusers",
+    "es": "Cómo instalar un modelo local de imágenes con IA con Diffusers"
+  },
+  "Local AI Image Model Comparison: VRAM, Speed, and License": {
+    "ar": "مقارنة نماذج الصور المحلية بالذكاء الاصطناعي: VRAM والسرعة والترخيص",
+    "es": "Comparación de modelos locales de imagen con IA: VRAM, velocidad y licencia"
+  },
+  "How Much VRAM Does a local AI image model Need? HunyuanImage, Qwen": {
+    "ar": "كم VRAM يحتاج نموذج صور محلي بالذكاء الاصطناعي؟ HunyuanImage وQwen",
+    "es": "¿Cuánta VRAM necesita un modelo local de imágenes con IA? HunyuanImage, Qwen"
+  },
+  "HunyuanImage vs Qwen Image: choosing a local AI image model": {
+    "ar": "HunyuanImage مقابل Qwen Image: اختيار نموذج صور محلي بالذكاء الاصطناعي",
+    "es": "HunyuanImage frente a Qwen Image: elegir un modelo local de imágenes con IA"
+  },
+  "Local AI image generator guide": {
+    "ar": "دليل مولّد الصور بالذكاء الاصطناعي المحلي",
+    "es": "Guía del generador local de imágenes con IA"
+  },
+  "HiDream-O1-Image installation guide": {
+    "ar": "دليل تثبيت HiDream-O1-Image",
+    "es": "Guía de instalación de HiDream-O1-Image"
+  },
+  "Z-Image model guide": {
+    "ar": "دليل نموذج Z-Image",
+    "es": "Guía del modelo Z-Image"
+  },
+  "Run MiniMax H3 locally": {
+    "ar": "تشغيل MiniMax H3 محلياً",
+    "es": "Ejecutar MiniMax H3 en local"
+  },
+  "First and last frame video": {
+    "ar": "فيديو الإطار الأول والأخير",
+    "es": "Vídeo del primer y último fotograma"
+  },
+  "Provider and model documentation": {
+    "ar": "وثائق المزود والنموذج",
+    "es": "Documentación del proveedor y del modelo"
+  },
+  "Google Gemini image API documentation": {
+    "ar": "وثائق API صور Gemini من Google",
+    "es": "Documentación de la API de imágenes de Gemini de Google"
+  },
+  "Tencent HunyuanImage-3.0 repository": {
+    "ar": "مستودع HunyuanImage-3.0 لدى Tencent",
+    "es": "Repositorio HunyuanImage-3.0 de Tencent"
+  },
+  "Qwen-Image-Edit-2511 model card": {
+    "ar": "بطاقة نموذج Qwen-Image-Edit-2511",
+    "es": "Ficha del modelo Qwen-Image-Edit-2511"
+  },
+  "Disclosure:": {
+    "ar": "إفصاح:",
+    "es": "Aviso:"
+  },
+  "the RunPod URL above is a referral link. This page does not claim a fixed hourly price or that one provider is always cheapest; verify current inventory and terms before paying.": {
+    "ar": "رابط RunPod أعلاه رابط إحالة. هذه الصفحة لا تدّعي سعراً ثابتاً للساعة ولا أن مزوداً واحداً هو الأرخص دائماً؛ تحقق من المخزون الحالي والشروط قبل الدفع.",
+    "es": "la URL de RunPod de arriba es un enlace de referido. Esta página no afirma un precio fijo por hora ni que un proveedor sea siempre el más barato; comprueba el inventario y las condiciones actuales antes de pagar."
+  },
+  "Choose a cloud GPU by the model": {
+    "ar": "اختر GPU سحابية حسب النموذج",
+    "es": "Elige una GPU en la nube según el modelo"
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}
