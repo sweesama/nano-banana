@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>API صور Gemini: ضبط متغيرات البيئة في Windows | Nano Banana</title>
+  <meta name="description" content="تعرّف كيف تضبط متغيرات بيئة API صور Gemini في Windows، من التصدير لجلسة واحدة إلى الإعداد الدائم على مستوى المستخدم باستخدام setx وPowerShell.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/gemini-image-api-environment-variables-windows.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/gemini-image-api-environment-variables-windows.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/gemini-image-api-environment-variables-windows.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/gemini-image-api-environment-variables-windows.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/gemini-image-api-environment-variables-windows.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="API صور Gemini: ضبط متغيرات البيئة في Windows | Nano Banana">
+<meta property="og:description" content="تعرّف كيف تضبط متغيرات بيئة API صور Gemini في Windows، من التصدير لجلسة واحدة إلى الإعداد الدائم على مستوى المستخدم باستخدام setx وPowerShell.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/gemini-image-api-environment-variables-windows.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="API صور Gemini: ضبط متغيرات البيئة في Windows | Nano Banana">
+<meta name="twitter:description" content="تعرّف كيف تضبط متغيرات بيئة API صور Gemini في Windows، من التصدير لجلسة واحدة إلى الإعداد الدائم على مستوى المستخدم باستخدام setx وPowerShell.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"API صور Gemini: ضبط متغيرات البيئة في Windows","description":"تعرّف كيف تضبط متغيرات بيئة API صور Gemini في Windows، من التصدير لجلسة واحدة إلى الإعداد الدائم على مستوى المستخدم باستخدام setx وPowerShell.","datePublished":"2026-09-02","dateModified":"2026-09-02","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/gemini-image-api-environment-variables-windows.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"API صور Gemini: ضبط متغيرات البيئة في Windows","item":"https://www.nano-banana.live/ar/blog/gemini-image-api-environment-variables-windows.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/gemini-image-api-environment-variables-windows.html" hreflang="en" lang="en">English</a>
+      <a href="gemini-image-api-environment-variables-windows.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/gemini-image-api-environment-variables-windows.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">API صور Gemini: ضبط متغيرات البيئة في Windows</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">درس API • 2 سبتمبر 2026</div>
+        <h1>API صور Gemini: ضبط متغيرات البيئة في Windows</h1>
+        <p class="lead" style="margin:20px auto;">تعرّف كيف تضبط متغيرات بيئة API صور Gemini في Windows، من التصدير لجلسة واحدة إلى الإعداد الدائم على مستوى المستخدم باستخدام setx وPowerShell.</p>
+      </header>
+      <div class="article-content">
+        <p>عندما تستدعي API صور Gemini من Python على Windows، يقرأ SDK مفتاح API من متغير بيئة لا من نص مثبّت في الشفرة. وتعرض البداية السريعة الرسمية أمر Unix <code>export</code> بصياغة (<a href="https://ai.google.dev/gemini-api/docs/quickstart" target="_blank" rel="noopener">البداية السريعة لـ Google AI</a>)، لكن Windows يحتاج إلى مجموعة أوامر مختلفة لضبط ذلك المتغير وإبقائه والتحقق منه. ويمر هذا الدليل بكل خطوة تهم لإعداد محلي نظيف على جهاز Windows.</p><h2>ما الذي يبحث عنه السكربت فعلاً</h2><p>يُظهر عميل Nano Banana المرجعي في <code>nano_api.py</code> أسماء المتغيرات التي يُتوقَّع أن تقرأها شفرة Python. والأسطر ذات الصلة هي:</p><pre><code>api_key = os.getenv("GOOGLE_API_KEY") or os.getenv("GEMINI_API_KEY")
+if not api_key:
+    raise RuntimeError("Set GOOGLE_API_KEY or GEMINI_API_KEY before running this script.")</code></pre><p>نتيجتان عمليتان تتبعان مباشرةً من هذا المصدر:</p><ul><li>إما <code>GOOGLE_API_KEY</code> أو <code>GEMINI_API_KEY</code> مقبول. وتؤكّد وثائق Google على <code>GEMINI_API_KEY</code>؛ ويقبل العميل المرجعي الاثنين للتوافق.</li><li>إذا لم يُضبط أي من المتغيرين، يتوقف السكربت بخطأ <code>RuntimeError</code>واضح. ولا يوجد رجوع ضمني إلى ملف إعداد أو مفتاح افتراضي.</li></ul><p>وهذا يعني أن إعداد Windows يحتاج فقط إلى تعريف أحد هذين الاسمين حتى يعمل المتغير مع مثال <a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">nano_api.py</a> .</p><h2>اضبط المتغير للجلسة الحالية</h2><p>المتغير المحدود بالجلسة يعيش فقط في النافذة التي ضبطته فيها. وهذه أسلم طريقة لاختبار مفتاح جديد دون التأثير في مشاريع أخرى.</p><p>في Command Prompt (<code>cmd.exe</code>):</p><pre><code>set GEMINI_API_KEY=your_api_key_here</code></pre><p>في PowerShell:</p><pre><code>$env:GEMINI_API_KEY = "your_api_key_here"</code></pre><p>تبقى القيمة متاحة فقط حتى تغلق الصدفة. افتح نافذة جديدة فيختفي المتغير، وهذا مناسب عندما تريد تدوير مفتاح بسرعة.</p><h2>أبقِ المتغير عبر الجلسات</h2><p>للتطوير المستمر تريد عادةً أن يبقى المتغير بعد تسجيل الخروج وإعادة التشغيل. ويقدّم Windows آليتين على مستوى المستخدم.</p><p>Command Prompt، الاستمرار على مستوى المستخدم:</p><pre><code>setx GEMINI_API_KEY "your_api_key_here"</code></pre><p>PowerShell، الاستمرار على مستوى المستخدم:</p><pre><code>[System.Environment]::SetEnvironmentVariable(
+    "GEMINI_API_KEY",
+    "your_api_key_here",
+    "User"
+)</code></pre><p>تكتب الطريقتان في خلية سجل بيئة المستخدم في Windows. وبعد تنفيذ أي من الأمرين، أغلق الطرف وأعد فتحه حتى تُحمَّل القيمة الجديدة في العملية. والمكافئ على مستوى الجهاز يستخدم <code>"Machine"</code> بدل <code>"User"</code> في PowerShell ويتطلب صدفة بصلاحيات مرتفعة؛ وللتطوير الشخصي يكفي نطاق المستخدم.</p><blockquote>مهم: <code>setx</code> يقطع القيم بصمت إذا احتوت على فواصل معينة ولا يطلب علامات اقتباس للمفاتيح الأبجدية الرقمية البسيطة. إذا احتوى مفتاحك على محارف غير معتادة، فضعه بين علامتي اقتباس مزدوجتين تماماً كما هو موضّح أعلاه، وتجنّب الكلمة المفتاحية <code>export</code> التي تعرضها <a href="https://ai.google.dev/gemini-api/docs/quickstart" target="_blank" rel="noopener">البداية السريعة لـ Google</a> لأصداف POSIX.</blockquote><h2>تحقق من أن المتغير ظاهر</h2><p>قبل تشغيل أي شفرة Python، تأكد من أن الصدفة ترى القيمة.</p><p>Command Prompt:</p><pre><code>echo %GEMINI_API_KEY%</code></pre><p>PowerShell:</p><pre><code>echo $env:GEMINI_API_KEY</code></pre><p>إذا كان السطر فارغاً، فالمتغير غير معرّف في النطاق الحالي. والسببان الأكثر شيوعاً هما تشغيل أمر التحقق في نافذة كانت مفتوحة قبل أن تستخدم <code>setx</code>، أو خلط الصياغتين (<code>%VAR%</code> في PowerShell، <code>$env:VAR</code> في Command Prompt).</p><h2>صِل المتغير باستدعاء API صور Gemini</h2><p>يُظهر سكربت Nano Banana المرجعي (<a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">nano_api.py</a>) كيف يستهلك SDK المفتاح بعد أن يصبح المتغير في مكانه:</p><pre><code>import base64
+import mimetypes
+import os
+from pathlib import Path
+from google import genai
+
+api_key = os.getenv("GOOGLE_API_KEY") or os.getenv("GEMINI_API_KEY")
+client = genai.Client(api_key=api_key)
+interaction = client.interactions.create(
+    model="gemini-3.1-flash-image",
+    input=[
+        {"type": "text", "text": prompt},
+        {
+            "type": "image",
+            "data": base64.b64encode(image_bytes).decode("utf-8"),
+            "mime_type": mime_type,
+        },
+    ],
+    response_format={"type": "image"},
+)</code></pre><p>بضع ملاحظات عمّا يخبرك به هذا المقطع وعمّا لا يخبرك به:</p><ul><li>تُرسل الصورة كبايتات مرمّزة بـ base64 مع نوع MIME مخمَّن، بما يطابق صيغة الإدخال متعدد الوسائط الموصوفة في <a href="https://ai.google.dev/gemini-api/docs/quickstart" target="_blank" rel="noopener">البداية السريعة لـ Google</a>.</li><li><code>response_format={"type": "image"}</code> يطلب إخراج صورة؛ ثم يكتب السكربت <code>interaction.output_image.data</code> على القرص.</li><li>هذا استدعاء API مستضاف. ويعمل نموذج صور Gemini على خوادم Google؛ ولا يرسل سكربت Python إلا البايتات عبر HTTPS. ولا تدخل GPU محلية في الأمر.</li></ul><p>ولخطوة التثبيت، تحدّد البداية السريعة <code>pip install -U google-genai</code>. شغّله مرة واحدة في بيئة Python التي تنوي استخدامها، ثم تحقق من كل شيء باستدعاء أدنى على ملف JPEG محلي صغير.</p><h2>قائمة تحقق عملية لـ Windows</h2><ol><li>افتح صدفة Windows التي تستخدمها عادةً لعمل Python.</li><li>شغّل <code>setx GEMINI_API_KEY "your_key"</code> في Command Prompt أو ما يقابله في PowerShell.</li><li>أغلق الصدفة وأعد فتحها حتى يُلتقط إدخال السجل الجديد.</li><li>تحقق باستخدام <code>echo %GEMINI_API_KEY%</code> أو <code>echo $env:GEMINI_API_KEY</code>.</li><li>ثبّت SDK: <code>pip install -U google-genai</code>.</li><li>شغّل <a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">العميل المرجعي</a> مع صورة محلية وأمر تحرير.</li></ol><h2>إلى أين بعد ذلك</h2><p>إذا عادت الصورة فارغة أو طبع السكربت <code>No image returned</code>، فراجع <a href="https://www.nano-banana.live/faq.html" target="_blank" rel="noopener">أسئلة Nano Banana الشائعة</a> لاستكشاف شكل الأمر والإخراج. ولشرح أوسع لمسار التحرير المستخدم في <code>nano_api.py</code>، انظر <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة لـ Nano Banana</a>. وإذا فضّلت تشغيل نموذج صور مفتوح الأوزان على عتادك بدل نقطة نهاية مستضافة، فإن <a href="https://www.nano-banana.live/blog/how-to-run-locally.html" target="_blank" rel="noopener">مقال التشغيل المحلي</a> يغطي الموازنات بين API صور Gemini السحابية والبدائل المستضافة ذاتياً.</p><p>متغير البيئة أصغر قطعة في اللغز، لكنه الأكثر تعطّلاً على Windows لأن البداية السريعة الرسمية لا توثّق إلا صدفة Unix. وبعد أن يستقر، يتبع باقي مسار Python لـ API صور Gemini النمط نفسه كما على أي منصة أخرى.</p>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://ai.google.dev/gemini-api/docs/quickstart" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/quickstart</a></li><li><a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

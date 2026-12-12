@@ -84,7 +84,7 @@ jobs:
           set -euo pipefail
           git config user.name "Nano Banana Blog Bot"
           git config user.email "bot@nano-banana.live"
-          git add web/blog.html web/blog web/sitemap.xml web/llms.txt web/llms-full.txt web/index.html web/guides/quickstart.html web/guides/cloud-deployment.html web/benchmarks/index.html web/faq.html web/ar/index.html web/es/index.html
+          git add web/blog.html web/blog web/sitemap.xml web/llms.txt web/llms-full.txt web/index.html web/guides/quickstart.html web/guides/cloud-deployment.html web/benchmarks/index.html web/faq.html web/ar web/es
           if git diff --staged --quiet; then
             echo "No article changes detected."
             exit 0

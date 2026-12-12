@@ -1,0 +1,386 @@
+{
+  "Local AI Image Model Comparison: VRAM, Speed, and License": {
+    "ar": "مقارنة نماذج الصور المحلية: VRAM والسرعة والترخيص",
+    "es": "Comparación de modelos locales de imagen: VRAM, velocidad y licencia"
+  },
+  "Local Models • Sep 21, 2026 • Updated Oct 20, 2026": {
+    "ar": "النماذج المحلية • 21 سبتمبر 2026 • محدَّث 20 أكتوبر 2026",
+    "es": "Modelos locales • 21 de septiembre de 2026 • Actualizado el 20 de octubre de 2026"
+  },
+  "FLUX.1-dev, HunyuanImage 3.0, and Qwen-Image-Edit-2511 compared only where a model card or repository states the fact. This page does not add a speed benchmark.": {
+    "ar": "تُقارَن FLUX.1-dev وHunyuanImage 3.0 وQwen-Image-Edit-2511 فقط حيث تذكر بطاقة النموذج أو المستودع الحقيقة. ولا تضيف هذه الصفحة معيار سرعة.",
+    "es": "FLUX.1-dev, HunyuanImage 3.0 y Qwen-Image-Edit-2511 se comparan solo donde una ficha de modelo o un repositorio afirma el hecho. Esta página no añade una prueba de velocidad."
+  },
+  "If you want to run a local AI image model, the practical decision comes down to three things: what your GPU can hold, what license you can live with, and whether you need text-to-image only or image editing too. This comparison covers FLUX.1-dev, HunyuanImage 3.0, and Qwen-Image-Edit-2511 using the official model cards and repository documentation. For the shorter route into ComfyUI, 8GB, and Mac, use the": {
+    "ar": "إذا أردت تشغيل نموذج صور محلي بالذكاء الاصطناعي، فالقرار العملي يقوم على ثلاثة أمور: ما الذي تتسع له GPU، وأي ترخيص يمكنك قبوله، وهل تحتاج إلى نص إلى صورة فقط أم إلى تحرير الصور أيضاً. وتغطي هذه المقارنة FLUX.1-dev وHunyuanImage 3.0 وQwen-Image-Edit-2511 باستخدام بطاقات النماذج الرسمية ووثائق المستودعات. وللطريق الأقصر إلى ComfyUI و8GB وMac، استخدم",
+    "es": "Si quieres ejecutar un modelo local de imágenes con IA, la decisión práctica se reduce a tres cosas: qué cabe en tu GPU, con qué licencia puedes vivir y si necesitas solo texto a imagen o también edición de imagen. Esta comparación cubre FLUX.1-dev, HunyuanImage 3.0 y Qwen-Image-Edit-2511 usando las fichas oficiales y la documentación de los repositorios. Para la vía más corta hacia ComfyUI, 8GB y Mac, usa la"
+  },
+  "local AI image generator guide": {
+    "ar": "دليل مولّد الصور المحلي بالذكاء الاصطناعي",
+    "es": "guía del generador local de imágenes con IA"
+  },
+  "VRAM, speed, and commercial use": {
+    "ar": "VRAM والسرعة والاستخدام التجاري",
+    "es": "VRAM, velocidad y uso comercial"
+  },
+  "The table keeps a cell only when the cited source states it. There is no images-per-second column because none of these three sources publishes one on the pages used here.": {
+    "ar": "يبقي الجدول خلية فقط عندما يذكرها المصدر المُستشهَد. ولا يوجد عمود للصور في الثانية لأن أياً من هذه المصادر الثلاثة لا ينشر واحداً في الصفحات المستخدمة هنا.",
+    "es": "La tabla conserva una celda solo cuando la fuente citada lo afirma. No hay una columna de imágenes por segundo porque ninguna de estas tres fuentes publica una en las páginas usadas aquí."
+  },
+  "Model": {
+    "ar": "النموذج",
+    "es": "Modelo"
+  },
+  "VRAM": {
+    "ar": "VRAM",
+    "es": "VRAM"
+  },
+  "Speed notes": {
+    "ar": "ملاحظات السرعة",
+    "es": "Notas de velocidad"
+  },
+  "Commercial use": {
+    "ar": "الاستخدام التجاري",
+    "es": "Uso comercial"
+  },
+  "FLUX.1-dev": {
+    "ar": "FLUX.1-dev",
+    "es": "FLUX.1-dev"
+  },
+  "12B parameters in BF16. The model card does not state a minimum. Its Diffusers example calls": {
+    "ar": "12B معاملاً بتنسيق BF16. ولا تذكر بطاقة النموذج حداً أدنى. ويستدعي مثال Diffusers فيها",
+    "es": "12B parámetros en BF16. La ficha del modelo no indica un mínimo. Su ejemplo de Diffusers llama a"
+  },
+  "The card says guidance distillation makes the model more efficient. The Diffusers example uses 50 steps. No latency figure is published.": {
+    "ar": "تقول البطاقة إن تقطير التوجيه يجعل النموذج أكفأ. ويستخدم مثال Diffusers 50 خطوة. ولم يُنشر رقم لزمن الاستجابة.",
+    "es": "La ficha dice que la destilación de la guía hace el modelo más eficiente. El ejemplo de Diffusers usa 50 pasos. No se publica una cifra de latencia."
+  },
+  "FLUX.1 [dev] Non-Commercial License. The card says generated outputs can be used for personal, scientific, and commercial purposes as described in that license.": {
+    "ar": "ترخيص FLUX.1 [dev] غير التجاري. وتقول البطاقة إن المخرجات المولَّدة يمكن استخدامها لأغراض شخصية وعلمية وتجارية كما يصف ذلك الترخيص.",
+    "es": "Licencia no comercial FLUX.1 [dev]. La ficha dice que las salidas generadas pueden usarse con fines personales, científicos y comerciales tal como describe esa licencia."
+  },
+  "HunyuanImage 3.0": {
+    "ar": "HunyuanImage 3.0",
+    "es": "HunyuanImage 3.0"
+  },
+  "The hardware guide, citing Tencent's model table, lists at least 3 × 80GB for the base checkpoint and at least 8 × 80GB for Instruct and Distil. Distillation does not lower that VRAM recommendation.": {
+    "ar": "يسرد دليل العتاد، نقلاً عن جدول نماذج Tencent، ما لا يقل عن 3 × 80GB لنقطة التحقق الأساسية وما لا يقل عن 8 × 80GB لكل من Instruct وDistil. ولا يخفض التقطير توصية VRAM تلك.",
+    "es": "La guía de hardware, citando la tabla de modelos de Tencent, indica al menos 3 × 80GB para el punto de control base y al menos 8 × 80GB para Instruct y Distil. La destilación no baja esa recomendación de VRAM."
+  },
+  "Distil is the faster-inference variant, with 8-step sampling recommended on this site's VRAM guide. The repository describes FlashInfer as enabling up to 3× faster inference. No images-per-second figure is published here.": {
+    "ar": "Distil هو متغير الاستدلال الأسرع، مع أخذ عيّنات من 8 خطوات موصى به في دليل VRAM على هذا الموقع. ويصف المستودع FlashInfer بأنه يتيح استدلالاً أسرع حتى 3×. ولم يُنشر هنا رقم للصور في الثانية.",
+    "es": "Distil es la variante de inferencia más rápida, con un muestreo de 8 pasos recomendado en la guía de VRAM de este sitio. El repositorio describe FlashInfer como capaz de habilitar una inferencia hasta 3× más rápida. Aquí no se publica una cifra de imágenes por segundo."
+  },
+  "Tencent Hunyuan Community License. Review the current terms before commercial deployment.": {
+    "ar": "ترخيص مجتمع Tencent Hunyuan. راجع الشروط الحالية قبل النشر التجاري.",
+    "es": "Licencia de la comunidad Tencent Hunyuan. Revisa las condiciones vigentes antes de un despliegue comercial."
+  },
+  "Qwen-Image-Edit-2511": {
+    "ar": "Qwen-Image-Edit-2511",
+    "es": "Qwen-Image-Edit-2511"
+  },
+  "20B parameters in BF16. The model card does not publish one universal minimum.": {
+    "ar": "20B معاملاً بتنسيق BF16. ولا تنشر بطاقة النموذج حداً أدنى عاماً واحداً.",
+    "es": "20B parámetros en BF16. La ficha del modelo no publica un mínimo universal único."
+  },
+  "The model-card example uses 40 steps. No latency figure is published.": {
+    "ar": "يستخدم مثال بطاقة النموذج 40 خطوة. ولم يُنشر رقم لزمن الاستجابة.",
+    "es": "El ejemplo de la ficha usa 40 pasos. No se publica una cifra de latencia."
+  },
+  "Apache 2.0 on the": {
+    "ar": "Apache 2.0 في",
+    "es": "Apache 2.0 en la"
+  },
+  "Qwen-Image-Edit-2511 model card": {
+    "ar": "بطاقة نموذج Qwen-Image-Edit-2511",
+    "es": "ficha del modelo Qwen-Image-Edit-2511"
+  },
+  "An 8GB figure elsewhere on this site is the hardware guide's floor for SDXL-class generation, not a minimum for the three models above.": {
+    "ar": "رقم 8GB في موضع آخر من هذا الموقع هو الحد الأدنى في دليل العتاد لتوليد من فئة SDXL، لا حداً أدنى للنماذج الثلاثة أعلاه.",
+    "es": "Una cifra de 8GB en otro lugar de este sitio es el suelo de la guía de hardware para la generación de clase SDXL, no un mínimo para los tres modelos de arriba."
+  },
+  "What each model actually is": {
+    "ar": "ما هو كل نموذج فعلاً",
+    "es": "Qué es realmente cada modelo"
+  },
+  "FLUX.1-dev is a 12 billion parameter rectified flow transformer from Black Forest Labs. The model card describes it as capable of generating images from text descriptions, with output quality second only to FLUX.1 [pro] and competitive prompt following. It is released under the FLUX.1 [dev] Non-Commercial License, and the Hugging Face repository is gated: you must accept the license terms before downloading files. The card also lists ComfyUI and Diffusers as supported local routes. The same Black Forest Labs model tree lists additional editing- and control-focused FLUX.1 variants, including FLUX.1-Fill-dev, FLUX.1-Redux-dev, FLUX.1-canny-dev, and FLUX.1-Depth-dev, which are sibling models in the FLUX.1 family rather than capabilities baked into FLUX.1-dev itself. See the": {
+    "ar": "FLUX.1-dev محوّل تدفق مصحَّح من 12 مليار معامل من Black Forest Labs. وتصف بطاقة النموذج قدرته على توليد صور من أوصاف نصية، بجودة إخراج لا يسبقها إلا FLUX.1 [pro] واتباع تنافسي للأوامر. ويصدر بموجب ترخيص FLUX.1 [dev] غير التجاري، ومستودع Hugging Face مقيّد: يجب أن تقبل شروط الترخيص قبل تنزيل الملفات. وتسرد البطاقة أيضاً ComfyUI وDiffusers كمسارين محليين مدعومين. وتسرد شجرة نماذج Black Forest Labs نفسها متغيرات FLUX.1 إضافية تركّز على التحرير والتحكم، منها FLUX.1-Fill-dev وFLUX.1-Redux-dev وFLUX.1-canny-dev وFLUX.1-Depth-dev، وهي نماذج شقيقة في عائلة FLUX.1 لا قدرات مدمجة في FLUX.1-dev نفسه. انظر",
+    "es": "FLUX.1-dev es un transformador de flujo rectificado de 12 mil millones de parámetros de Black Forest Labs. La ficha lo describe como capaz de generar imágenes a partir de descripciones de texto, con una calidad de salida solo por detrás de FLUX.1 [pro] y un seguimiento de indicaciones competitivo. Se publica bajo la licencia no comercial FLUX.1 [dev], y el repositorio de Hugging Face está cerrado: debes aceptar las condiciones de la licencia antes de descargar archivos. La ficha también enumera ComfyUI y Diffusers como vías locales admitidas. El mismo árbol de modelos de Black Forest Labs enumera variantes adicionales de FLUX.1 centradas en edición y control, entre ellas FLUX.1-Fill-dev, FLUX.1-Redux-dev, FLUX.1-canny-dev y FLUX.1-Depth-dev, que son modelos hermanos de la familia FLUX.1 y no capacidades integradas en el propio FLUX.1-dev. Consulta la"
+  },
+  "FLUX.1-dev model card": {
+    "ar": "بطاقة نموذج FLUX.1-dev",
+    "es": "ficha del modelo FLUX.1-dev"
+  },
+  "for the full license and usage details.": {
+    "ar": "للاطلاع على الترخيص الكامل وتفاصيل الاستخدام.",
+    "es": "para la licencia completa y los detalles de uso."
+  },
+  "HunyuanImage 3.0 is Tencent's native multimodal image generation model. The GitHub repository describes it as a Mixture-of-Experts model with 13 billion activated parameters per token, while the Nano Banana quickstart page lists it as an 80 billion parameter open-weight MoE. The two figures come from different sources and describe different things: the 80B is the model's total parameter count as listed on the quickstart page, and the 13B-activated figure is the per-token active parameter count from the GitHub repository. HunyuanImage 3.0 supports text-to-image, image-to-image editing, multi-image fusion with up to three reference images, and prompt self-rewrite. The repository provides three variants: HunyuanImage-3.0 for text-to-image, HunyuanImage-3.0-Instruct for editing and reasoning, and HunyuanImage-3.0-Instruct-Distil for faster inference. It is licensed under the Tencent Hunyuan Community License. See the": {
+    "ar": "HunyuanImage 3.0 هو نموذج توليد الصور متعدد الوسائط الأصلي من Tencent. ويصفه مستودع GitHub بأنه نموذج مزيج خبراء مع 13 مليار معامل مفعَّل لكل رمز، بينما تدرجه صفحة البداية السريعة في Nano Banana كـ MoE مفتوح الأوزان من 80 مليار معامل. ويأتي الرقمان من مصدرين مختلفين ويصفان شيئين مختلفين: 80B هو إجمالي عدد معاملات النموذج كما هو مدرج في صفحة البداية السريعة، ورقم 13B المفعَّل هو عدد المعاملات النشطة لكل رمز من مستودع GitHub. ويدعم HunyuanImage 3.0 النص إلى صورة وتحرير صورة إلى صورة ودمج عدة صور حتى ثلاث صور مرجعية وإعادة كتابة الأمر ذاتياً. ويقدّم المستودع ثلاثة متغيرات: HunyuanImage-3.0 للنص إلى صورة، وHunyuanImage-3.0-Instruct للتحرير والاستدلال، وHunyuanImage-3.0-Instruct-Distil لاستدلال أسرع. وهو مرخّص بموجب ترخيص مجتمع Tencent Hunyuan. انظر",
+    "es": "HunyuanImage 3.0 es el modelo nativo de generación de imágenes multimodal de Tencent. El repositorio de GitHub lo describe como un modelo de mezcla de expertos con 13 mil millones de parámetros activados por token, mientras que la página de inicio rápido de Nano Banana lo lista como un MoE de pesos abiertos de 80 mil millones de parámetros. Las dos cifras vienen de fuentes distintas y describen cosas distintas: los 80B son el recuento total de parámetros del modelo tal como figura en la página de inicio rápido, y la cifra de 13B activados es el recuento de parámetros activos por token del repositorio de GitHub. HunyuanImage 3.0 admite texto a imagen, edición de imagen a imagen, fusión de varias imágenes con hasta tres imágenes de referencia y reescritura automática de la indicación. El repositorio ofrece tres variantes: HunyuanImage-3.0 para texto a imagen, HunyuanImage-3.0-Instruct para edición y razonamiento, y HunyuanImage-3.0-Instruct-Distil para una inferencia más rápida. Está bajo la licencia de la comunidad Tencent Hunyuan. Consulta el"
+  },
+  "HunyuanImage 3.0 repository": {
+    "ar": "مستودع HunyuanImage 3.0",
+    "es": "repositorio de HunyuanImage 3.0"
+  },
+  "for installation and usage.": {
+    "ar": "للتثبيت والاستخدام.",
+    "es": "para la instalación y el uso."
+  },
+  "Qwen Image": {
+    "ar": "Qwen Image",
+    "es": "Qwen Image"
+  },
+  "Qwen Image on the quickstart page is a hosted dense-layout route for long prompts and information-rich images, with a 4.5K-token context. That page does not state a parameter count or VRAM figure for the hosted product. The open checkpoint in the table above is Qwen-Image-Edit-2511, which its model card lists at 20B parameters in BF16 and which has an official Diffusers pipeline. For the hosted route and the other local variants, use the": {
+    "ar": "Qwen Image في صفحة البداية السريعة مسار مستضاف للتخطيط الكثيف للأوامر الطويلة والصور الغنية بالمعلومات، بسياق من 4.5K رمز. ولا تذكر تلك الصفحة عدد معاملات أو رقم VRAM للمنتج المستضاف. ونقطة التحقق المفتوحة في الجدول أعلاه هي Qwen-Image-Edit-2511، وتدرجها بطاقة نموذجها عند 20B معاملاً بتنسيق BF16 ولها خط أنابيب Diffusers رسمي. للمسار المستضاف والمتغيرات المحلية الأخرى، استخدم",
+    "es": "Qwen Image en la página de inicio rápido es una vía alojada de diseño denso para indicaciones largas e imágenes ricas en información, con un contexto de 4.5K tokens. Esa página no indica un recuento de parámetros ni una cifra de VRAM para el producto alojado. El punto de control abierto de la tabla de arriba es Qwen-Image-Edit-2511, que su ficha sitúa en 20B parámetros en BF16 y que tiene un canal oficial de Diffusers. Para la vía alojada y las demás variantes locales, usa la"
+  },
+  "quickstart guide": {
+    "ar": "دليل البداية السريعة",
+    "es": "guía de inicio rápido"
+  },
+  "AI image model VRAM requirements": {
+    "ar": "متطلبات VRAM لنموذج الصور بالذكاء الاصطناعي",
+    "es": "Requisitos de VRAM de un modelo de imágenes con IA"
+  },
+  "VRAM is the first filter. The supplied sources give concrete numbers for some models and leave others unspecified.": {
+    "ar": "VRAM هو المرشّح الأول. وتعطي المصادر المقدَّمة أرقاماً ملموسة لبعض النماذج وتترك أخرى غير محددة.",
+    "es": "La VRAM es el primer filtro. Las fuentes aportadas dan cifras concretas para algunos modelos y dejan otros sin especificar."
+  },
+  "FLUX.1-dev:": {
+    "ar": "FLUX.1-dev:",
+    "es": "FLUX.1-dev:"
+  },
+  "The model card's Diffusers example uses": {
+    "ar": "يستخدم مثال Diffusers في بطاقة النموذج",
+    "es": "El ejemplo de Diffusers de la ficha del modelo usa"
+  },
+  "and calls": {
+    "ar": "ويستدعي",
+    "es": "y llama a"
+  },
+  "with the comment \"save some VRAM by offloading the model to CPU. Remove this if you have enough GPU power.\" The card does not state a minimum VRAM figure. The model is 12B parameters in BF16, so you can estimate the weight footprint, but the official minimum is not published in the source.": {
+    "ar": "مع التعليق \"وفّر بعض VRAM بإزاحة النموذج إلى CPU. أزل هذا إذا كانت لديك قدرة GPU كافية.\" ولا تذكر البطاقة رقماً أدنى لذاكرة VRAM. والنموذج 12B معاملاً بتنسيق BF16، فيمكنك تقدير بصمة الأوزان، لكن الحد الأدنى الرسمي غير منشور في المصدر.",
+    "es": "con el comentario \"ahorra algo de VRAM descargando el modelo a la CPU. Quita esto si tienes suficiente potencia de GPU.\" La ficha no indica una cifra mínima de VRAM. El modelo tiene 12B parámetros en BF16, así que puedes estimar la huella de los pesos, pero el mínimo oficial no está publicado en la fuente."
+  },
+  "HunyuanImage 3.0:": {
+    "ar": "HunyuanImage 3.0:",
+    "es": "HunyuanImage 3.0:"
+  },
+  "The quickstart page lists it as an 80B open-weight MoE. The": {
+    "ar": "تدرجه صفحة البداية السريعة كـ MoE مفتوح الأوزان بحجم 80B. و",
+    "es": "La página de inicio rápido lo lista como un MoE de pesos abiertos de 80B. La"
+  },
+  "hardware guide": {
+    "ar": "دليل العتاد",
+    "es": "guía de hardware"
+  },
+  ", citing Tencent's model table, recommends at least 3 × 80GB for the base checkpoint and at least 8 × 80GB for Instruct and Distil. The repository also recommends CUDA 12.8, PyTorch 2.8.0, and FlashInfer 0.5.0 for up to 3× faster inference.": {
+    "ar": "، نقلاً عن جدول نماذج Tencent، يوصي بما لا يقل عن 3 × 80GB لنقطة التحقق الأساسية وبما لا يقل عن 8 × 80GB لكل من Instruct وDistil. ويوصي المستودع أيضاً بـ CUDA 12.8 وPyTorch 2.8.0 وFlashInfer 0.5.0 لتسريع الاستدلال حتى 3×.",
+    "es": ", que cita la tabla de modelos de Tencent, recomienda al menos 3 × 80GB para el punto de control base y al menos 8 × 80GB para Instruct y Distil. El repositorio también recomienda CUDA 12.8, PyTorch 2.8.0 y FlashInfer 0.5.0 para una inferencia hasta 3× más rápida."
+  },
+  "Qwen-Image-Edit-2511:": {
+    "ar": "Qwen-Image-Edit-2511:",
+    "es": "Qwen-Image-Edit-2511:"
+  },
+  "The": {
+    "ar": "إن",
+    "es": "La"
+  },
+  "model card": {
+    "ar": "بطاقة النموذج",
+    "es": "ficha del modelo"
+  },
+  "lists 20B parameters in BF16 and an official Diffusers pipeline. It does not state one universal VRAM figure. The hosted Qwen Image product described on the quickstart page is a separate route, and this page does not copy a VRAM number for it.": {
+    "ar": "تسرد 20B معاملاً بتنسيق BF16 وخط أنابيب Diffusers رسمياً. ولا تذكر رقماً واحداً عاماً لذاكرة VRAM. منتج Qwen Image المستضاف الموصوف في صفحة البداية السريعة مسار منفصل، وهذه الصفحة لا تنسخ رقم VRAM له.",
+    "es": "indica 20B parámetros en BF16 y un canal oficial de Diffusers. No declara una cifra universal de VRAM. El producto alojado Qwen Image descrito en la página de inicio rápido es una vía distinta, y esta página no copia un número de VRAM para él."
+  },
+  "For a broader framework on estimating VRAM from parameter count, quantization, and offloading, see the": {
+    "ar": "ولإطار أوسع لتقدير VRAM من عدد المعاملات والتكميم والإزاحة، انظر",
+    "es": "Para un marco más amplio de estimación de la VRAM a partir del recuento de parámetros, la cuantización y la descarga, consulta la"
+  },
+  "hardware requirements guide": {
+    "ar": "دليل متطلبات العتاد",
+    "es": "guía de requisitos de hardware"
+  },
+  ". FLUX.1-dev is documented at 12B parameters without an official minimum, HunyuanImage 3.0 is documented at 80B total with 13B activated per token and a multi-GPU recommendation, and Qwen-Image-Edit-2511 is documented at 20B BF16 without one universal minimum. Those facts do not support a single light-to-heavy ranking that invents the missing minima.": {
+    "ar": ". FLUX.1-dev موثّق عند 12B معاملاً بلا حد أدنى رسمي، وHunyuanImage 3.0 موثّق عند 80B إجمالاً مع 13B مفعَّلة لكل رمز وتوصية بعدة GPU، وQwen-Image-Edit-2511 موثّق عند 20B بتنسيق BF16 بلا حد أدنى عام واحد. وهذه الحقائق لا تدعم ترتيباً واحداً من الخفيف إلى الثقيل يخترع الحدود الدنيا الناقصة.",
+    "es": ". FLUX.1-dev está documentado en 12B parámetros sin un mínimo oficial, HunyuanImage 3.0 está documentado en 80B en total con 13B activados por token y una recomendación multi-GPU, y Qwen-Image-Edit-2511 está documentado en 20B BF16 sin un mínimo universal. Esos hechos no sostienen una única escala de ligero a pesado que invente los mínimos que faltan."
+  },
+  "Installation: concrete steps": {
+    "ar": "التثبيت: خطوات ملموسة",
+    "es": "Instalación: pasos concretos"
+  },
+  "FLUX.1-dev with Diffusers": {
+    "ar": "FLUX.1-dev مع Diffusers",
+    "es": "FLUX.1-dev con Diffusers"
+  },
+  "The model card provides a reference Diffusers example. Install or upgrade Diffusers first:": {
+    "ar": "تقدّم بطاقة النموذج مثال Diffusers مرجعياً. ثبّت Diffusers أو رقِّه أولاً:",
+    "es": "La ficha del modelo ofrece un ejemplo de referencia de Diffusers. Instala o actualiza Diffusers primero:"
+  },
+  "Then run the pipeline. The card's example uses": {
+    "ar": "ثم شغّل خط الأنابيب. ويستخدم مثال البطاقة",
+    "es": "Después ejecuta el canal. El ejemplo de la ficha usa"
+  },
+  "and": {
+    "ar": "و",
+    "es": "y"
+  },
+  "Note that the repository is gated, so you must accept the license on Hugging Face before the download will work. The card also lists ComfyUI as a local inference option.": {
+    "ar": "لاحظ أن المستودع مقيّد، لذا يجب أن تقبل الترخيص على Hugging Face قبل أن يعمل التنزيل. وتسرد البطاقة أيضاً ComfyUI كخيار استدلال محلي.",
+    "es": "Ten en cuenta que el repositorio está cerrado, así que debes aceptar la licencia en Hugging Face antes de que la descarga funcione. La ficha también enumera ComfyUI como opción de inferencia local."
+  },
+  "HunyuanImage 3.0 local installation": {
+    "ar": "التثبيت المحلي لـ HunyuanImage 3.0",
+    "es": "Instalación local de HunyuanImage 3.0"
+  },
+  "The repository gives a step-by-step local install. The environment requires Python 3.12+ and CUDA 12.8. Install PyTorch first:": {
+    "ar": "يعطي المستودع تثبيتاً محلياً خطوة بخطوة. وتتطلب البيئة Python 3.12+ وCUDA 12.8. ثبّت PyTorch أولاً:",
+    "es": "El repositorio da una instalación local paso a paso. El entorno exige Python 3.12+ y CUDA 12.8. Instala PyTorch primero:"
+  },
+  "Then install the remaining dependencies:": {
+    "ar": "ثم ثبّت التبعيات المتبقية:",
+    "es": "Después instala las dependencias restantes:"
+  },
+  "For up to 3x faster inference, the repository recommends FlashInfer 0.5.0:": {
+    "ar": "لاستدلال أسرع حتى 3x، يوصي المستودع بـ FlashInfer 0.5.0:",
+    "es": "Para una inferencia hasta 3x más rápida, el repositorio recomienda FlashInfer 0.5.0:"
+  },
+  "Clone the repository and download weights:": {
+    "ar": "انسخ المستودع ونزّل الأوزان:",
+    "es": "Clona el repositorio y descarga los pesos:"
+  },
+  "Run the demo:": {
+    "ar": "شغّل العرض:",
+    "es": "Ejecuta la demostración:"
+  },
+  "The repository warns that when FlashInfer is enabled, the first inference may take about 10 minutes due to kernel compilation, and subsequent runs on the same machine will be much faster. It also notes that the CUDA version used by PyTorch must match the system CUDA version, and GCC 9 or higher is recommended.": {
+    "ar": "يحذّر المستودع من أن أول استدلال قد يستغرق نحو 10 دقائق عند تفعيل FlashInfer بسبب تجميع النواة، وأن التشغيلات اللاحقة على الجهاز نفسه ستكون أسرع بكثير. ويلاحظ أيضاً أن إصدار CUDA الذي يستخدمه PyTorch يجب أن يطابق إصدار CUDA في النظام، ويُوصى بـ GCC 9 أو أعلى.",
+    "es": "El repositorio advierte que, cuando FlashInfer está activado, la primera inferencia puede tardar unos 10 minutos por la compilación del núcleo, y que las ejecuciones posteriores en la misma máquina serán mucho más rápidas. También señala que la versión de CUDA usada por PyTorch debe coincidir con la versión de CUDA del sistema, y se recomienda GCC 9 o superior."
+  },
+  "Qwen Image local installation": {
+    "ar": "التثبيت المحلي لـ Qwen Image",
+    "es": "Instalación local de Qwen Image"
+  },
+  "The Qwen-Image-Edit-2511 model card documents an official Diffusers pipeline,": {
+    "ar": "توثّق بطاقة نموذج Qwen-Image-Edit-2511 خط أنابيب Diffusers رسمياً،",
+    "es": "La ficha del modelo Qwen-Image-Edit-2511 documenta un canal oficial de Diffusers,"
+  },
+  ", and tells you to install Diffusers from source. The worked example is on the": {
+    "ar": "، وتطلب منك تثبيت Diffusers من المصدر. والمثال المشروح موجود في",
+    "es": ", y te indica instalar Diffusers desde el código fuente. El ejemplo desarrollado está en la"
+  },
+  "Qwen local editing guide": {
+    "ar": "دليل التحرير المحلي لـ Qwen",
+    "es": "guía de edición local de Qwen"
+  },
+  "and the": {
+    "ar": "و",
+    "es": "y la"
+  },
+  ". This page does not invent a second install script.": {
+    "ar": ". ولا تخترع هذه الصفحة سكربت تثبيت ثانياً.",
+    "es": ". Esta página no inventa un segundo script de instalación."
+  },
+  "Which one should you choose?": {
+    "ar": "أي واحد ينبغي أن تختار؟",
+    "es": "¿Cuál deberías elegir?"
+  },
+  "Use this decision list:": {
+    "ar": "استخدم قائمة القرار هذه:",
+    "es": "Usa esta lista de decisión:"
+  },
+  "You have a mid-range GPU and want text-to-image only.": {
+    "ar": "لديك GPU متوسطة وتريد النص إلى صورة فقط.",
+    "es": "Tienes una GPU de gama media y quieres solo texto a imagen."
+  },
+  "Start with FLUX.1-dev. It is 12B parameters, has a documented Diffusers example with CPU offloading, and the model card describes cutting-edge output quality. Check the non-commercial license first.": {
+    "ar": "ابدأ بـ FLUX.1-dev. إنه 12B معاملاً، وله مثال Diffusers موثّق مع إزاحة إلى CPU، وتصف بطاقة النموذج جودة إخراج متقدمة. تحقق من الترخيص غير التجاري أولاً.",
+    "es": "Empieza por FLUX.1-dev. Tiene 12B parámetros, un ejemplo documentado de Diffusers con descarga a CPU, y la ficha describe una calidad de salida de vanguardia. Comprueba primero la licencia no comercial."
+  },
+  "You need image editing, multi-image fusion, or reasoning over prompts.": {
+    "ar": "تحتاج إلى تحرير الصور أو دمج عدة صور أو الاستدلال على الأوامر.",
+    "es": "Necesitas edición de imagen, fusión de varias imágenes o razonamiento sobre las indicaciones."
+  },
+  "Editing capability is not exclusive to one model in this comparison. The supplied sources document editing for HunyuanImage 3.0 (the Instruct variant), for the FLUX.1 family (FLUX.1-Fill-dev, FLUX.1-Redux-dev, FLUX.1-canny-dev, and FLUX.1-Depth-dev appear in the same model tree as FLUX.1-dev), and for Qwen-Image-Edit-2511, which the quickstart page lists as an open local image editing model with an official Diffusers pipeline. HunyuanImage 3.0 is also the heaviest documented here, so confirm your VRAM before committing.": {
+    "ar": "قدرة التحرير ليست حصراً على نموذج واحد في هذه المقارنة. وتوثّق المصادر المقدَّمة التحرير لـ HunyuanImage 3.0 (متغير Instruct)، ولعائلة FLUX.1 (تظهر FLUX.1-Fill-dev وFLUX.1-Redux-dev وFLUX.1-canny-dev وFLUX.1-Depth-dev في شجرة النماذج نفسها مع FLUX.1-dev)، ولـ Qwen-Image-Edit-2511، الذي تدرجه صفحة البداية السريعة كنموذج تحرير صور محلي مفتوح مع خط أنابيب Diffusers رسمي. وHunyuanImage 3.0 هو أيضاً الأثقل الموثّق هنا، لذا أكّد VRAM قبل الالتزام.",
+    "es": "La capacidad de edición no es exclusiva de un modelo en esta comparación. Las fuentes aportadas documentan edición para HunyuanImage 3.0 (la variante Instruct), para la familia FLUX.1 (FLUX.1-Fill-dev, FLUX.1-Redux-dev, FLUX.1-canny-dev y FLUX.1-Depth-dev aparecen en el mismo árbol de modelos que FLUX.1-dev) y para Qwen-Image-Edit-2511, que la página de inicio rápido lista como un modelo local abierto de edición de imágenes con un canal oficial de Diffusers. HunyuanImage 3.0 es también el más pesado documentado aquí, así que confirma tu VRAM antes de comprometerte."
+  },
+  "You need long prompts and information-rich layouts.": {
+    "ar": "تحتاج إلى أوامر طويلة وتخطيطات غنية بالمعلومات.",
+    "es": "Necesitas indicaciones largas y diseños ricos en información."
+  },
+  "The quickstart page positions Qwen Image as the dense-layout route with a 4.5K-token context. For local use, look at Qwen-Image-Edit-2511 and its official Diffusers pipeline.": {
+    "ar": "تضع صفحة البداية السريعة Qwen Image كمسار التخطيط الكثيف بسياق من 4.5K رمز. وللاستخدام المحلي، انظر إلى Qwen-Image-Edit-2511 وخط أنابيب Diffusers الرسمي.",
+    "es": "La página de inicio rápido sitúa Qwen Image como la vía de diseño denso con un contexto de 4.5K tokens. Para uso local, mira Qwen-Image-Edit-2511 y su canal oficial de Diffusers."
+  },
+  "You do not own a GPU.": {
+    "ar": "لا تملك GPU.",
+    "es": "No tienes una GPU."
+  },
+  "None of these are cloud APIs. If you want to run a hosted model, use a cloud route instead. The quickstart page separates hosted APIs from open local models, and the": {
+    "ar": "لا شيء من هذه واجهات API سحابية. إذا أردت تشغيل نموذج مستضاف، فاستخدم مساراً سحابياً بدلاً من ذلك. وتفصل صفحة البداية السريعة واجهات API المستضافة عن النماذج المحلية المفتوحة، و",
+    "es": "Ninguno de estos es una API en la nube. Si quieres ejecutar un modelo alojado, usa una vía en la nube. La página de inicio rápido separa las API alojadas de los modelos locales abiertos, y la"
+  },
+  "covers both.": {
+    "ar": "يغطي الاثنين.",
+    "es": "cubre ambos."
+  },
+  "Licensing and practical constraints": {
+    "ar": "الترخيص والقيود العملية",
+    "es": "Licencias y límites prácticos"
+  },
+  "FLUX.1-dev uses the FLUX.1 [dev] Non-Commercial License. The model card states that generated outputs can be used for personal, scientific, and commercial purposes as described in that license, so read the license before commercial deployment. HunyuanImage 3.0 uses the Tencent Hunyuan Community License; the quickstart page advises reviewing the repository's current license terms and restrictions before commercial deployment. Qwen-Image-Edit-2511 is Apache 2.0 on its model card. That license statement is about the Edit-2511 checkpoint, not a claim about every hosted Qwen product.": {
+    "ar": "يستخدم FLUX.1-dev ترخيص FLUX.1 [dev] غير التجاري. وتنص بطاقة النموذج على أن المخرجات المولَّدة يمكن استخدامها لأغراض شخصية وعلمية وتجارية كما يصف ذلك الترخيص، لذا اقرأ الترخيص قبل النشر التجاري. ويستخدم HunyuanImage 3.0 ترخيص مجتمع Tencent Hunyuan؛ وتنصح صفحة البداية السريعة بمراجعة شروط الترخيص الحالية في المستودع وقيوده قبل النشر التجاري. وQwen-Image-Edit-2511 هو Apache 2.0 في بطاقة نموذجه. وبيان الترخيص هذا عن نقطة تحقق Edit-2511، لا ادّعاء عن كل منتج Qwen مستضاف.",
+    "es": "FLUX.1-dev usa la licencia no comercial FLUX.1 [dev]. La ficha afirma que las salidas generadas pueden usarse con fines personales, científicos y comerciales tal como describe esa licencia, así que lee la licencia antes de un despliegue comercial. HunyuanImage 3.0 usa la licencia de la comunidad Tencent Hunyuan; la página de inicio rápido aconseja revisar las condiciones y restricciones vigentes de la licencia del repositorio antes de un despliegue comercial. Qwen-Image-Edit-2511 es Apache 2.0 en su ficha. Esa declaración de licencia trata del punto de control Edit-2511, no de una afirmación sobre cada producto alojado de Qwen."
+  },
+  "One more boundary: the supplied sources do not provide benchmark scores or Elo rankings for these three models. If you want to compare them on measured quality, the": {
+    "ar": "حد آخر: لا تقدّم المصادر المقدَّمة درجات معيار أو ترتيبات Elo لهذه النماذج الثلاثة. إذا أردت مقارنتها على جودة مقاسة، فإن",
+    "es": "Un límite más: las fuentes aportadas no ofrecen puntuaciones de referencia ni clasificaciones Elo para estos tres modelos. Si quieres compararlos por calidad medida, la"
+  },
+  "Nano Banana benchmarks page": {
+    "ar": "صفحة مقارنات Nano Banana",
+    "es": "página de comparativas de Nano Banana"
+  },
+  "is the place to look, but treat any single score as one snapshot rather than a permanent verdict.": {
+    "ar": "هي المكان الذي يُنظر فيه، لكن عامل أي درجة واحدة كلقطة لا كحكم دائم.",
+    "es": "es el lugar donde mirar, pero trata cualquier puntuación aislada como una instantánea y no como un veredicto permanente."
+  },
+  "Bottom line": {
+    "ar": "الخلاصة",
+    "es": "En resumen"
+  },
+  "FLUX.1-dev is the most documented local starting point for text-to-image, with a 12B parameter model and a Diffusers example that includes CPU offloading; editing-focused siblings exist in the same FLUX.1 family but are separate checkpoints. HunyuanImage 3.0 is documented as an 80B total-parameter MoE with 13B activated per token and as a heavy VRAM route, with editing and multi-image fusion covered by its Instruct variant. Qwen-Image-Edit-2511 is the open editing checkpoint in this comparison: 20B BF16, Apache 2.0, an official Diffusers pipeline, and no single published VRAM minimum. Editing is documented for more than one of these models. Pick based on your GPU, your license needs, and whether you need editing. Then follow the official install steps rather than improvising.": {
+    "ar": "FLUX.1-dev هو نقطة البداية المحلية الأكثر توثيقاً للنص إلى صورة، بنموذج من 12B معاملاً ومثال Diffusers يتضمّن إزاحة إلى CPU؛ وتوجد نماذج شقيقة تركّز على التحرير في عائلة FLUX.1 نفسها لكنها نقاط تحقق منفصلة. وHunyuanImage 3.0 موثّق كـ MoE بإجمالي 80B معاملاً و13B مفعَّلة لكل رمز وكمسار VRAM ثقيل، ويغطي متغير Instruct التحرير ودمج عدة صور. وQwen-Image-Edit-2511 هو نقطة تحقق التحرير المفتوحة في هذه المقارنة: 20B بتنسيق BF16، وApache 2.0، وخط أنابيب Diffusers رسمي، وبلا حد أدنى واحد منشور لذاكرة VRAM. والتحرير موثّق لأكثر من واحد من هذه النماذج. اختر بناءً على GPU واحتياج الترخيص وما إذا كنت تحتاج إلى التحرير. ثم اتبع خطوات التثبيت الرسمية بدل الارتجال.",
+    "es": "FLUX.1-dev es el punto de partida local más documentado para texto a imagen, con un modelo de 12B parámetros y un ejemplo de Diffusers que incluye descarga a CPU; en la misma familia FLUX.1 existen hermanos centrados en la edición, pero son puntos de control aparte. HunyuanImage 3.0 está documentado como un MoE de 80B parámetros en total con 13B activados por token y como una vía de VRAM pesada, con la edición y la fusión de varias imágenes cubiertas por su variante Instruct. Qwen-Image-Edit-2511 es el punto de control de edición abierto en esta comparación: 20B BF16, Apache 2.0, un canal oficial de Diffusers y ningún mínimo único de VRAM publicado. La edición está documentada para más de uno de estos modelos. Elige según tu GPU, tus necesidades de licencia y si necesitas edición. Después sigue los pasos oficiales de instalación en lugar de improvisar."
+  },
+  "https://huggingface.co/black-forest-labs/FLUX.1-dev": {
+    "ar": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
+    "es": "https://huggingface.co/black-forest-labs/FLUX.1-dev"
+  },
+  "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0": {
+    "ar": "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0",
+    "es": "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0"
+  },
+  "https://www.nano-banana.live/guides/quickstart.html": {
+    "ar": "https://www.nano-banana.live/guides/quickstart.html",
+    "es": "https://www.nano-banana.live/guides/quickstart.html"
+  },
+  "https://huggingface.co/Qwen/Qwen-Image-Edit-2511": {
+    "ar": "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+    "es": "https://huggingface.co/Qwen/Qwen-Image-Edit-2511"
+  },
+  "https://www.nano-banana.live/blog/hardware-requirements.html": {
+    "ar": "https://www.nano-banana.live/blog/hardware-requirements.html",
+    "es": "https://www.nano-banana.live/blog/hardware-requirements.html"
+  },
+  "Compare FLUX.1-dev, HunyuanImage 3.0, and Qwen-Image-Edit-2511 using published VRAM guidance, documented speed notes, and license terms. Missing numbers are omitted.": {
+    "ar": "قارن FLUX.1-dev وHunyuanImage 3.0 وQwen-Image-Edit-2511 باستخدام إرشاد VRAM المنشور وملاحظات السرعة الموثّقة وشروط الترخيص. والأرقام الناقصة محذوفة.",
+    "es": "Compara FLUX.1-dev, HunyuanImage 3.0 y Qwen-Image-Edit-2511 usando la orientación de VRAM publicada, las notas de velocidad documentadas y las condiciones de licencia. Los números que faltan se omiten."
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

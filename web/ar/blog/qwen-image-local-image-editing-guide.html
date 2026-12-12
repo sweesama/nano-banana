@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>تشغيل Qwen-Image-Edit-2511 محلياً باستخدام Diffusers</title>
+  <meta name="description" content="ثبّت Qwen-Image-Edit-2511 وشغّله باستخدام pipeline الرسمي في Diffusers، وافهم ترخيص Apache-2.0، وخطّط لذاكرة بطاقة الرسوم بصراحة.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/qwen-image-local-image-editing-guide.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/qwen-image-local-image-editing-guide.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/qwen-image-local-image-editing-guide.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/qwen-image-local-image-editing-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/qwen-image-local-image-editing-guide.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="تشغيل Qwen-Image-Edit-2511 محلياً باستخدام Diffusers">
+<meta property="og:description" content="ثبّت Qwen-Image-Edit-2511 وشغّله باستخدام pipeline الرسمي في Diffusers، وافهم ترخيص Apache-2.0، وخطّط لذاكرة بطاقة الرسوم بصراحة.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/qwen-image-local-image-editing-guide.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تشغيل Qwen-Image-Edit-2511 محلياً باستخدام Diffusers">
+<meta name="twitter:description" content="ثبّت Qwen-Image-Edit-2511 وشغّله باستخدام pipeline الرسمي في Diffusers، وافهم ترخيص Apache-2.0، وخطّط لذاكرة بطاقة الرسوم بصراحة.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","headline":"تشغيل Qwen-Image-Edit-2511 محلياً باستخدام Diffusers","description":"ثبّت Qwen-Image-Edit-2511 وشغّله باستخدام pipeline الرسمي في Diffusers، وافهم ترخيص Apache-2.0، وخطّط لذاكرة بطاقة الرسوم بصراحة.","datePublished":"2026-08-05","dateModified":"2026-08-13","author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/qwen-image-local-image-editing-guide.html"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"تشغيل Qwen-Image-Edit-2511 محلياً باستخدام Diffusers","item":"https://www.nano-banana.live/ar/blog/qwen-image-local-image-editing-guide.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/qwen-image-local-image-editing-guide.html" hreflang="en" lang="en">English</a>
+      <a href="qwen-image-local-image-editing-guide.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/qwen-image-local-image-editing-guide.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">تشغيل Qwen-Image-Edit-2511 محلياً باستخدام Diffusers</span></li></ol></nav>
+
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">نماذج محلية • محدَّث في 13 أغسطس 2026</div>
+        <h1>تشغيل Qwen-Image-Edit-2511 محلياً باستخدام Diffusers</h1>
+        <p class="lead" style="margin:20px auto;">نموذج تحرير من Qwen منشور، بأوزان رسمية وترخيص Apache-2.0 وpipeline موثّق.</p>
+      </header>
+
+      <div class="article-content">
+        <h2>ما المتاح فعلاً؟</h2>
+        <p><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">Qwen-Image-Edit-2511</a> هو نموذج صورة-إلى-صورة بأوزان مفتوحة. تدرج بطاقة النموذج الرسمية checkpoint بمعاملات 20B بصيغة BF16 تحت ترخيص Apache-2.0. وتبرز انحرافاً أقل في الصورة، وثباتاً أقوى لشخص واحد ولعدة أشخاص، وLoRAs مدمجة من المجتمع، ومسارات للتصميم الصناعي، واستدلالاً هندسياً.</p>
+
+        <p>هذا منتج مختلف عن إصدار Qwen-Image 3.0 المستضاف. استخدم معرّف النموذج الدقيق وبطاقة النموذج بدل اعتبار كل إصدار “Qwen Image” قابلاً للتبديل مع غيره.</p>
+
+        <h2>تخطيط العتاد من دون حد أدنى مخترع</h2>
+        <p>تحدد بطاقة النموذج الرسمية حجم النموذج ونوع موتر BF16، لكنها لا تنشر رقماً واحداً عاماً للحد الأدنى من VRAM. يعتمد استهلاك الذاكرة على إصدار الـ pipeline، وعدد صور الإدخال وحجمها، ودقة الإخراج، والدقة العددية، وتنفيذ الانتباه، وما إذا كانت المكونات مفرّغة أو مكمّمة.</p>
+
+        <ul>
+          <li>ابدأ على جهاز CUDA مخصص لخطوط الانتشار الكبيرة.</li>
+          <li>استخدم مثال BF16 الرسمي كخط أساس.</li>
+          <li>قس ذروة الذاكرة قبل أن تَعِد بمتطلب لبطاقة رسوم استهلاكية.</li>
+          <li>عامل تكميمات الأطراف الأخرى كملفات منفصلة، لكل منها مقايضته في الجودة والتوافق.</li>
+        </ul>
+
+        <h2>ثبّت تنفيذ Diffusers الحالي</h2>
+        <p>تطلب بطاقة النموذج الكاملة حالياً أحدث مصدر لـ Diffusers. استخدم بيئة افتراضية نظيفة حتى لا يمس التثبيت مشروعاً آخر.</p>
+
+        <pre><code>python -m venv .venv
+
+# PowerShell
+.venv\Scripts\Activate.ps1
+
+# macOS or Linux
+source .venv/bin/activate
+
+pip install git+https://github.com/huggingface/diffusers
+pip install -U transformers accelerate pillow</code></pre>
+
+        <h2>مثال التحرير بصورة واحدة</h2>
+        <p>يبقي ما يلي الـ pipeline المتخصص الرسمي وبنية المعاملات، ويختصر المثال إلى صورة إدخال محلية واحدة.</p>
+
+        <pre><code>import os
+import torch
+from PIL import Image
+from diffusers import QwenImageEditPlusPipeline
+
+pipeline = QwenImageEditPlusPipeline.from_pretrained(
+    "Qwen/Qwen-Image-Edit-2511",
+    torch_dtype=torch.bfloat16,
+)
+pipeline.to("cuda")
+pipeline.set_progress_bar_config(disable=None)
+
+source = Image.open("input.png").convert("RGB")
+prompt = (
+    "Replace the background with a quiet library. "
+    "Preserve the subject's identity, pose, clothing, and lighting direction."
+)
+
+with torch.inference_mode():
+    result = pipeline(
+        image=[source],
+        prompt=prompt,
+        generator=torch.manual_seed(0),
+        true_cfg_scale=4.0,
+        negative_prompt=" ",
+        num_inference_steps=40,
+        guidance_scale=1.0,
+        num_images_per_prompt=1,
+    ).images[0]
+
+result.save("qwen_edit_2511.png")
+print("Saved", os.path.abspath("qwen_edit_2511.png"))</code></pre>
+
+        <h2>التحرير بعدة صور</h2>
+        <p>يقبل المثال الرسمي عدة صور PIL في <code>image</code> القائمة. يدعم ذلك مهاماً مثل دمج العناصر أو استعارة سمات بصرية من أكثر من مرجع. ابدأ بمدخلين، واجعل التعليمات صريحة عن الصورة التي تقدّم كل عنصر، وافحص انحراف الهوية قبل زيادة التعقيد.</p>
+
+        <pre><code>image_a = Image.open("person.png").convert("RGB")
+image_b = Image.open("material.png").convert("RGB")
+
+result = pipeline(
+    image=[image_a, image_b],
+    prompt="Keep the person from image one; apply the material from image two to the jacket.",
+    generator=torch.manual_seed(0),
+    true_cfg_scale=4.0,
+    negative_prompt=" ",
+    num_inference_steps=40,
+    guidance_scale=1.0,
+).images[0]</code></pre>
+
+        <h2>متى يُستخدم هذا المسار</h2>
+        <ul>
+          <li>اختر Qwen-Image-Edit-2511 عندما تحتاج أوزاناً محلية، وترخيص Apache-2.0، ومسارات لتحرير الصور.</li>
+          <li>اختر Nano Banana 2 عندما تكون API المستضافة وأقل قدر من البنية المحلية أهم من التحكم دون اتصال.</li>
+          <li>لا تختر HunyuanImage 3.0 لمجرد أن أوزانه مفتوحة؛ فمتطلبه الرسمي لعدة بطاقات رسوم ينتمي إلى فئة مختلفة جداً. قارنه في <a href="hunyuanimage-local-deployment-requirements.html">دليل عتاد Hunyuan</a>.</li>
+        </ul>
+
+        <h2>المصادر الأساسية</h2>
+        <ul>
+          <li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">بطاقة نموذج Qwen-Image-Edit-2511 الرسمية وشفرته</a></li>
+          <li><a href="https://github.com/QwenLM/Qwen-Image" target="_blank" rel="noopener">مستودع Qwen-Image الرسمي</a></li>
+          <li><a href="../guides/quickstart.html">مختار مسار Nano Banana ومقارنة النماذج المحلية</a></li>
+        </ul>
+      </div>
+    </article>
+
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

@@ -6,6 +6,7 @@ const { SITE_URL } = require('./content-metadata.cjs');
 const { IMAGE_URL, HUBS, applyPageSeo, buildPageMetadata, breadcrumbsFor, renderBreadcrumbs, updateTopicHub } = require('./page-seo.cjs');
 const { syncPageSeo } = require('./sync-page-seo.cjs');
 const { LOCALE_FILES, renderLocaleHomepage } = require('./home-locale.cjs');
+const { syncLocaleSite, missingKeys, renderLocalePage } = require('./locale-site.cjs');
 const web = path.resolve(__dirname, '..', 'web');
 const articles = JSON.parse(fs.readFileSync(path.join(web, 'blog', 'articles.json'), 'utf8'));
 const graphFor = html => JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
@@ -92,7 +93,28 @@ assert.doesNotMatch(translatedHome, /A new Gemini image API guide/);
 assert.doesNotMatch(translatedHome, /locale-warning: omitted newly-published-locale/);
 assert.doesNotMatch(translatedHome, />Guides by task</);
 const workflow = fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'weekly-blog.yml'), 'utf8');
-assert.match(workflow, /git add [^\n]*web\/ar\/index\.html [^\n]*web\/es\/index\.html/);
+assert.match(workflow, /git add [^\n]*\bweb\/ar\b [^\n]*\bweb\/es\b/);
+const localeSync = syncLocaleSite({ webDir: web, write() { throw new Error('unexpected locale write'); } });
+assert.deepEqual(localeSync.written, []);
+assert.deepEqual(localeSync.warnings, []);
+for (const rel of ['about.html', 'faq.html', 'blog.html', 'guides/quickstart.html', 'blog/nano-banana-api-image-editing-python.html']) {
+  const english = fs.readFileSync(path.join(web, rel), 'utf8');
+  for (const locale of ['ar', 'es']) {
+    const localized = fs.readFileSync(path.join(web, locale, rel), 'utf8');
+    assert.equal((localized.match(/<section\b/g) || []).length, (english.match(/<section\b/g) || []).length, rel + ' ' + locale);
+    assert.equal((localized.match(/<img\b/g) || []).length, (english.match(/<img\b/g) || []).length, rel);
+    assert.doesNotMatch(localized, /\.\.\/\//);
+    assert.match(localized, /property="og:locale"/);
+    assert.match(localized, /class="lang-switch"/);
+  }
+  assert.match(english, /hreflang="ar"/);
+  assert.match(english, /hreflang="es"/);
+}
+const futureHtml = fs.readFileSync(path.join(web, 'blog/how-to-run-locally.html'), 'utf8');
+assert.ok(missingKeys(futureHtml, 'blog/future-untranslated-article.html').length > 0);
+const skipped = renderLocalePage(futureHtml, 'blog/future-untranslated-article.html', 'ar', new Set());
+assert.equal(skipped.html, '');
+assert.ok(skipped.missing.length > 0);
 assert.deepEqual(syncPageSeo({ webDir: web, write() { throw new Error('unexpected homepage write'); } }), []);
 function walk(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).filter(entry => !['node_modules', '.diagnostics'].includes(entry.name))

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>بطاقة رسوم سحابية لتوليد الصور: كلفة المحلي مقابل API | Nano Banana</title>
+  <meta name="description" content="قارن كلفة بطاقة الرسوم المحلية مقابل API لتحرير الصور. تعرّف إلى استئجار بطاقة رسوم سحابية، وافهم RunPod مقابل Vast.ai، وأوقف رسوم بطاقة الرسوم السحابية.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/local-gpu-versus-api-cost-image-editing.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/local-gpu-versus-api-cost-image-editing.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/local-gpu-versus-api-cost-image-editing.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/local-gpu-versus-api-cost-image-editing.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/local-gpu-versus-api-cost-image-editing.html">
+  <!-- PAGE-METADATA:START -->
+<meta property="og:title" content="بطاقة رسوم سحابية لتوليد الصور: كلفة المحلي مقابل API | Nano Banana">
+<meta property="og:description" content="قارن كلفة بطاقة الرسوم المحلية مقابل API لتحرير الصور. تعرّف إلى استئجار بطاقة رسوم سحابية، وافهم RunPod مقابل Vast.ai، وأوقف رسوم بطاقة الرسوم السحابية.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/local-gpu-versus-api-cost-image-editing.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="بطاقة رسوم سحابية لتوليد الصور: كلفة المحلي مقابل API | Nano Banana">
+<meta name="twitter:description" content="قارن كلفة بطاقة الرسوم المحلية مقابل API لتحرير الصور. تعرّف إلى استئجار بطاقة رسوم سحابية، وافهم RunPod مقابل Vast.ai، وأوقف رسوم بطاقة الرسوم السحابية.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"بطاقة رسوم سحابية لتوليد الصور: كلفة المحلي مقابل API","description":"قارن كلفة بطاقة الرسوم المحلية مقابل API لتحرير الصور. تعرّف إلى استئجار بطاقة رسوم سحابية، وافهم RunPod مقابل Vast.ai، وأوقف رسوم بطاقة الرسوم السحابية.","datePublished":"2026-10-14","dateModified":"2026-10-14","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/local-gpu-versus-api-cost-image-editing.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"بطاقة رسوم سحابية لتوليد الصور: كلفة المحلي مقابل API","item":"https://www.nano-banana.live/ar/blog/local-gpu-versus-api-cost-image-editing.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/local-gpu-versus-api-cost-image-editing.html" hreflang="en" lang="en">English</a>
+      <a href="local-gpu-versus-api-cost-image-editing.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/local-gpu-versus-api-cost-image-editing.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">بطاقة رسوم سحابية لتوليد الصور: كلفة المحلي مقابل API</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">بطاقة رسوم سحابية • 14 أكتوبر 2026</div>
+        <h1>بطاقة رسوم سحابية لتوليد الصور: كلفة المحلي مقابل API</h1>
+        <p class="lead" style="margin:20px auto;">قارن كلفة بطاقة الرسوم المحلية مقابل API لتحرير الصور. تعرّف إلى استئجار بطاقة رسوم سحابية، وافهم RunPod مقابل Vast.ai، وأوقف رسوم بطاقة الرسوم السحابية.</p>
+      </header>
+      <div class="article-content">
+        <p>إذا كنت تختار بين تشغيل نماذج تحرير الصور على عتادك أو الدفع لكل استدعاء عبر API، فالجواب الصادق أن الخيار الأرخص يعتمد على عدد الصور التي تولّدها وعلى وقت الإعداد الذي تقبل إنفاقه. يفوتر مزودو API لكل صورة أو لزمن الاستدلال، بينما تُفوتر بطاقة الرسوم السحابية المستأجرة عن ساعات عمل الآلة. إن <a href="https://artificialanalysis.ai/image/providers" target="_blank" rel="noopener">مقارنة مزودي API لدى Artificial Analysis</a> تتتبع زمن التوليد والسعر لكل 1,000 صورة للنماذج المستضافة، و <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">صفحة مقارنات Nano Banana</a> تتتبع ترتيب Elo للنص-إلى-صورة ولتحرير الصور، بما في ذلك النماذج ذات الأوزان المفتوحة. لا يعطيك أي المصدرين رقم تعادل واحداً، لأن المدخلات تتغير مع عبء عملك. يبيّن هذا المقال كيف تفكر في المقايضة، وكيف تستأجر بطاقة رسوم سحابية لتوليد الصور، وكيف تتجنب الدفع عن وقت الخمول.</p>
+
+<h2>على ماذا يُحسب كل خيار فعلاً</h2>
+<p>تستخدم API السحابية وبطاقات الرسوم المستأجرة وحدات فوترة مختلفة، فالمقارنة المباشرة مضللة ما لم تحوّل الاثنتين إلى مقياس مشترك.</p>
+<ul>
+  <li><strong>فوترة API:</strong> تعرض Artificial Analysis سعر API بالدولار الأمريكي لكل 1,000 عملية توليد صورة، وزمن التوليد بالثواني لتوليد صورة واحدة. بعض المزودين يسعّرون بزمن الاستدلال أو بالخطوات لا بسعر ثابت لكل صورة، ويقول الموقع إن صفحة المنهجية تشرح كيف تُحوَّل تلك الأسعار. إذا ولّدت 1,000 صورة، فكلفتك هي السعر المدرج لذلك النموذج وذلك المزود.</li>
+  <li><strong>فوترة بطاقة الرسوم المستأجرة:</strong> تدفع عن وقت تخصيص المثيل، لا عن عدد الصور. بطاقة رسوم خاملة ما زالت تكلف مالاً. لذلك السؤال العملي ليس «أيها أرخص لكل صورة» بل «كم صورة أستطيع إنتاجها في الساعة، وكم ساعة سأستخدم فعلاً؟»</li>
+  <li><strong>بطاقة الرسوم المملوكة:</strong> كلفة العتاد ثابتة، لكنك محدود بـ VRAM والحرارة ومتطلبات النموذج. إن <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">صفحة المقارنات</a> تربط بأدلة النشر المحلي للنماذج ذات الأوزان المفتوحة، وهو المكان المناسب للتحقق مما إذا كان النموذج يتسع على بطاقتك.</li>
+</ul>
+<p>لأن المصادر المقدَّمة لا تنشر نقطة تعادل عامة، عامل أي رقم تقاطع محدد كمثال تحسبه بنفسك، لا كحقيقة موثّقة.</p>
+
+<h2>كيف تقدّر نقطة التعادل بنفسك</h2>
+<p>يمكنك بناء نموذج تقريبي بثلاثة مدخلات: حجم صورك الشهري، وسعر API لكل 1,000 صورة للنموذج الذي ستستخدمه، وسعر الساعة لبطاقة الرسوم التي ستستأجرها. يأتي الأولان من <a href="https://artificialanalysis.ai/image/providers" target="_blank" rel="noopener">مقارنة المزودين في Artificial Analysis</a>. ويأتي الثالث من سوق بطاقات الرسوم الذي تختاره.</p>
+<ol>
+  <li>اختر النموذج الذي ستستخدمه فعلاً للتحرير. تحقق من سعر API لكل 1,000 صورة على Artificial Analysis.</li>
+  <li>قدّر حجمك الشهري. إذا ولّدت 500 صورة، فكلفة API نصف السعر المدرج لكل 1,000.</li>
+  <li>قدّر كم صورة في الساعة يمكن أن تنتجها بطاقة رسوم مستأجرة لذلك النموذج. يعتمد ذلك على النموذج وبطاقة الرسوم وحجم الدفعة، والمصادر المقدَّمة لا تعطي رقم إنتاجية واحداً.</li>
+  <li>اضرب الساعات التي ستحتاجها في سعر الساعة لبطاقة الرسوم. أضف وقت الإعداد، لأن تثبيت الاعتماديات وتنزيل الأوزان وقت مُفوتر.</li>
+  <li>قارن. إذا كان إجمالي بطاقة الرسوم أقل وكنت مرتاحاً لإدارة الآلة، فقد يفوز الاستئجار. إذا كان حجمك منخفضاً أو متقطعاً، فغالباً تفوز API لأنك تدفع فقط عما تستخدم.</li>
+</ol>
+<p>كمثال محسوب، افترض أن API تدرج سعراً قدره $40 لكل 1,000 صورة وأنك تولّد 2,000 صورة في الشهر. ذلك $80. إذا كانت بطاقة الرسوم المستأجرة تكلف $0.50 في الساعة وتحتاج 100 ساعة بما في ذلك الإعداد، فذلك $50. هذه الأرقام أمثلة افتراضية، وليست عروض أسعار من أي مزود، وينبغي أن تستبدلها بأرقام حالية من المصادر المرتبطة.</p>
+
+<h2>استئجار بطاقة رسوم سحابية: RunPod مقابل Vast.ai</h2>
+<p>عندما يبحث الناس عن بطاقة رسوم سحابية لتوليد الصور، فهم عادة يقصدون أحد أسواق استئجار بطاقات الرسوم. RunPod وVast.ai خياران شائعان، والمقارنة عادة تنتهي إلى مقدار التحكم الذي تريده مقابل مقدار الراحة الذي تريده.</p>
+<h3>RunPod</h3>
+<p>يُوصف RunPod عادة كمنصة مُدارة بقوالب وخيارات تخزين دائم. لتوليد الصور، يعني ذلك أنك تستطيع البدء من بيئة جاهزة بدل تثبيت CUDA وPyTorch وDiffusers من الصفر. المقايضة أنك تدفع مقابل الراحة، والسعر الدقيق للساعة يعتمد على طراز بطاقة الرسوم وتوفرها وقت الاستئجار. المصادر المقدَّمة لا تتضمن قائمة أسعار حالية لـ RunPod، فتحقق من صفحة التسعير لدى المزود نفسه قبل الالتزام.</p>
+<h3>Vast.ai</h3>
+<p>يُوصف Vast.ai عادة كسوق يعرض فيه مضيفون مستقلون بطاقات رسوم بأسعار متفاوتة. قد يعني ذلك أسعاراً أقل للساعة، وأيضاً تفاوتاً أكبر في العتاد والشبكة والاعتمادية. قد تحتاج إلى إعداد أكثر بنفسك. مرة أخرى، المصادر المقدَّمة لا تتضمن قائمة أسعار حالية لـ Vast.ai، فعامل أي سعر محدد كشيء تتحقق منه على موقع المزود.</p>
+<h3>ماذا تقارن</h3>
+<ul>
+  <li><strong>سعر الساعة:</strong> تحقق لدى المزودين من طراز بطاقة الرسوم نفسه. الأسعار تتغير، فأرّخ مقارنتك.</li>
+  <li><strong>وقت الإعداد:</strong> قالب يتضمن اعتماديات نموذجك مسبقاً يمكن أن يوفّر ساعة أو أكثر من الوقت المُفوتر.</li>
+  <li><strong>التخزين:</strong> وحدات التخزين الدائمة تكلف مالاً حتى عندما تتوقف بطاقة الرسوم. هذا مصدر شائع للرسوم المفاجئة.</li>
+  <li><strong>الاعتمادية:</strong> مضيفو السوق يتفاوتون. إذا فشلت مهمة في منتصفها، فما زلت تدفع عن الوقت.</li>
+  <li><strong>الأمان:</strong> أنت تشغّل شفرة على آلة شخص آخر. عامل مفاتيح API وأوزان النموذج كبيانات حساسة.</li>
+</ul>
+<p>لشرح النشر خطوة بخطوة، انظر <a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">دليل النشر السحابي</a>.</p>
+
+<h2>خطوات إعداد بطاقة رسوم مستأجرة</h2>
+<p>الأوامر الدقيقة تعتمد على المزود والصورة التي تختارها، لذلك لا تحتوي المصادر المقدَّمة على سكربت واحد جاهز للتشغيل. التسلسل العام هو:</p>
+<ol>
+  <li>أنشئ حساباً وأضف وسيلة دفع.</li>
+  <li>اختر بطاقة رسوم بـ VRAM كافية لنموذجك. إن <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">صفحة المقارنات</a> تربط بأدلة النشر المحلي التي تناقش متطلبات العتاد.</li>
+  <li>اختر قالباً أو صورة أساس تتضمن إطارك، أو ابدأ من صورة CUDA بسيطة وثبّت الاعتماديات بنفسك.</li>
+  <li>أرفق تخزيناً دائماً إذا أردت الإبقاء على أوزان النموذج بين الجلسات.</li>
+  <li>ابدأ المثيل واتصل عبر SSH أو طرفية ويب.</li>
+  <li>نزّل أوزان النموذج وشغّل أول توليد.</li>
+  <li>أوقف المثيل عندما تنتهي. الإيقاف ليس كالإنهاء؛ تحقق مما إذا كان التخزين ما زال يُفوتر.</li>
+</ol>
+<p>إذا كنت تفضّل ألا تدير بطاقة رسوم أصلاً، فإن <a href="https://www.nano-banana.live/blog/run-without-gpu.html" target="_blank" rel="noopener">دليل التشغيل دون بطاقة رسوم</a> يغطي البدائل. وإذا كنت جديداً على النماذج نفسها، فإن <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> هو مكان البدء.</p>
+
+<h2>الاعتمادية والأمان على العتاد المستأجر</h2>
+<p>بطاقات الرسوم المستأجرة بنية مشتركة. لذلك نتيجتان عمليتان.</p>
+<p>أولاً، الاعتمادية غير مضمونة. يمكن أن ينقطع مضيف السوق، ويمكن استرداد مثيل spot، ويمكن أن تفشل مهمة طويلة بعد أن تكون قد دفعت عن الساعات. ابنِ نقاط حفظ في التشغيلات الطويلة حتى لا تخسر كل شيء.</p>
+<p>ثانياً، الأمان مسؤوليتك. لا تلصق مفاتيح API الخاصة بالإنتاج في دفتر على آلة لا تتحكم بها. فضّل المفاتيح محدودة النطاق، وبدّلها بعد الجلسة، وتجنب تخزين البيانات الحساسة على القرص المحلي للمثيل. إن <a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">دليل النشر السحابي</a> يغطي جانب النشر بمزيد من التفصيل.</p>
+
+<h2>كيف توقف رسوم بطاقة الرسوم السحابية</h2>
+<p>الشكوى الأكثر شيوعاً عن بطاقات الرسوم المستأجرة ليست سعر الساعة؛ بل الفاتورة التي تصل بعد أن تنسى إغلاق شيء. الإصلاح إجرائي لا تقني.</p>
+<ul>
+  <li><strong>أنهٍ، لا تكتفِ بالإيقاف.</strong> المثيل المتوقف قد يبقى عليه رسوم تخزين. تحقق من وثائق المزود لمعنى «متوقف».</li>
+  <li><strong>ضع تنبيه ميزانية.</strong> معظم المزودين يتيحون لك ضبط حد إنفاق أو إشعاراً. استخدمه.</li>
+  <li><strong>استخدم مؤقتاً.</strong> إذا كنت تجرّب، ضع تذكيراً للتحقق من المثيل بعد ساعة.</li>
+  <li><strong>فضّل الفوترة بلا خادم أو بالثانية</strong> إذا كان المزود يتيحها وكان عبء عملك قصيراً. هذا يخفّض كلفة وقت الخمول.</li>
+  <li><strong>أبقِ قائمة تحقق.</strong> قبل أن تغلق حاسوبك المحمول، تأكد أن المثيل مُنهى وأن التخزين محذوف إذا لم تعد تحتاجه.</li>
+</ul>
+<p>لا شيء من هذه الخطوات خاص بتوليد الصور، لكنها أهم هنا لأن جلسة تحرير واحدة قد تستمر وقتاً طويلاً بينما تكرر الأوامر.</p>
+
+<h2>عندما تكون API الخيار الأفضل</h2>
+<p>لمعظم الناس الذين يحررون عدداً قليلاً من الصور في الأسبوع، تكون API أبسط وغالباً أرخص. لا تدير تعريفات، ولا تدفع عن ساعات الخمول، وتحصل على أحدث نموذج لدى المزود من دون تنزيل أوزان. إن <a href="https://artificialanalysis.ai/image/providers" target="_blank" rel="noopener">مقارنة المزودين في Artificial Analysis</a> تتيح لك التحقق من زمن التوليد والسعر لكل 1,000 صورة قبل أن تلتزم.</p>
+<p>تتجنب API أيضاً مسألة أمان تشغيل الشفرة على آلة غريب، لكنها تطرح مسألة أخرى: صورك تغادر جهازك. تلك المقايضة مغطاة في <a href="https://www.nano-banana.live/blog/run-without-gpu.html" target="_blank" rel="noopener">دليل التشغيل دون بطاقة رسوم</a>.</p>
+
+<h2>متى يكون لبطاقة الرسوم المستأجرة معنى</h2>
+<p>تستحق بطاقة الرسوم المستأجرة النظر عندما يكون لديك حجم مرتفع ومستمر، أو عندما تحتاج نموذجاً محدداً بأوزان مفتوحة لا تقدمه أي API، أو عندما تريد ضبط النموذج أو تعديل الـ pipeline. إن <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">صفحة المقارنات</a> تتتبع النماذج ذات الأوزان المفتوحة إلى جانب المستضافة، وهذا يساعدك على رؤية ما إذا كان النموذج الذي تريده متاحاً كأوزان مفتوحة أصلاً.</p>
+<p>إذا كنت ما زلت تقرر، ابدأ بـ API، وقس حجمك الشهري الفعلي، وانتقل إلى بطاقة رسوم مستأجرة فقط عندما تميل الأرقام إليها بوضوح. هذا الترتيب يتجنب الخطأ الأكثر شيوعاً: استئجار بطاقة رسوم لعبء كان سيكلف أقل عبر API.</p>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://artificialanalysis.ai/image/providers" target="_blank" rel="noopener">https://artificialanalysis.ai/image/providers</a></li><li><a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">https://www.nano-banana.live/benchmarks/</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

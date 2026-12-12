@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>كيف تقرأ فترات الثقة في مقارنات نماذج الصور بالذكاء الاصطناعي | Nano Banana</title>
+  <meta name="description" content="تعرّف كيف تفسّر تقديرات Elo وفترات 95% ونطاقات الترتيب وأدلة العيّنات في لوحة ترتيب الصور من Artificial Analysis قبل مقارنة النماذج.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/read-confidence-intervals-ai-leaderboards.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/read-confidence-intervals-ai-leaderboards.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/read-confidence-intervals-ai-leaderboards.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/read-confidence-intervals-ai-leaderboards.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/read-confidence-intervals-ai-leaderboards.html">
+  <!-- PAGE-METADATA:START -->
+<meta property="og:title" content="كيف تقرأ فترات الثقة في مقارنات نماذج الصور بالذكاء الاصطناعي | Nano Banana">
+<meta property="og:description" content="تعرّف كيف تفسّر تقديرات Elo وفترات 95% ونطاقات الترتيب وأدلة العيّنات في لوحة ترتيب الصور من Artificial Analysis قبل مقارنة النماذج.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/read-confidence-intervals-ai-leaderboards.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="كيف تقرأ فترات الثقة في مقارنات نماذج الصور بالذكاء الاصطناعي | Nano Banana">
+<meta name="twitter:description" content="تعرّف كيف تفسّر تقديرات Elo وفترات 95% ونطاقات الترتيب وأدلة العيّنات في لوحة ترتيب الصور من Artificial Analysis قبل مقارنة النماذج.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"كيف تقرأ فترات الثقة في مقارنات نماذج الصور بالذكاء الاصطناعي","description":"تعرّف كيف تفسّر تقديرات Elo وفترات 95% ونطاقات الترتيب وأدلة العيّنات في لوحة ترتيب الصور من Artificial Analysis قبل مقارنة النماذج.","datePublished":"2026-11-09","dateModified":"2026-11-09","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/read-confidence-intervals-ai-leaderboards.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"كيف تقرأ فترات الثقة في مقارنات نماذج الصور بالذكاء الاصطناعي","item":"https://www.nano-banana.live/ar/blog/read-confidence-intervals-ai-leaderboards.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/read-confidence-intervals-ai-leaderboards.html" hreflang="en" lang="en">English</a>
+      <a href="read-confidence-intervals-ai-leaderboards.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/read-confidence-intervals-ai-leaderboards.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار التنقل"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">كيف تقرأ فترات الثقة في مقارنات نماذج الصور بالذكاء الاصطناعي</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">المقارنات • 9 نوفمبر 2026</div>
+        <h1>كيف تقرأ فترات الثقة في مقارنات نماذج الصور بالذكاء الاصطناعي</h1>
+        <p class="lead" style="margin:20px auto;">تعرّف كيف تفسّر تقديرات Elo وفترات 95% ونطاقات الترتيب وأدلة العيّنات في لوحة ترتيب الصور من Artificial Analysis قبل مقارنة النماذج.</p>
+      </header>
+      <div class="article-content">
+        <p>لقراءة فترة الثقة في لوحة ترتيب نماذج الصور بالذكاء الاصطناعي، عامل رقم Elo كمركز لتقدير، والفترة كعدم يقين معلن، لا كضمان بأن نموذجاً واحداً يفوز في كل أمر. إن <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">لوحة ترتيب الصور من Artificial Analysis</a> تقول إنها ترتّب أنظمة النص إلى صورة بدرجة Elo مستمدة من أصوات التفضيل البشري بين أزواج من الصور، وتعرض هامش ± وفترة 95%. وللنماذج المتقاربة، اقرأ الفترة وعدد العيّنات ونطاق الترتيب المعروض معاً قبل إعلان فائز.</p>
+
+<h2>درجة Elo وجودة الصورة: ما الذي يُقاس؟</h2>
+<p>درجة Elo لنموذج صور في هذه اللوحة مقياس تفضيل نسبي: ترتّب الأنظمة وفق اختيارات البشر بين الصور المولَّدة. ليست نسبة مئوية، ولا قيمة دقة، ولا توقعاً لأمر بعينه. ولقطة المصدر التي جُلبت لهذا المقال تسمّي المقارنة <strong>AA-Image-T2I v2.1</strong>. قارن القيم داخل هذه المقارنة ما لم يقدّم مصدر مطابقة صالحة مع إصدار آخر.</p>
+<p>إذا عُرض الصف بالشكل <code>Elo ± margin</code>، فالحد الأدنى والحد الأعلى هما التقدير مطروحاً منه ذلك الهامش أو مضافاً إليه. وتسمّي اللوحة هذين الحدين فترة 95%. تصف فترة الثقة بنسبة 95% عدم اليقين في كمية مقدَّرة لمجتمع إحصائي وفق إجراء الحساب؛ وليست احتمالاً بنسبة 95% بأن تقع الصورة المولَّدة التالية داخلها. ولا يفصح المقتطف المقدَّم عن حساب الفترة، ولا مزيج الأوامر، ولا ترجيح الأصوات، ولا الوحدة التي تمثّلها «العيّنات»، فتبقى هذه التفاصيل المنهجية مجهولة.</p>
+<ul>
+<li><strong>التقدير النقطي:</strong> قيمة Elo المركزية المستخدمة في الترتيب.</li>
+<li><strong>± الهامش:</strong> المقدار الذي يُضاف ويُطرح للحصول على الحدين المعروضين.</li>
+<li><strong>فترة 95%:</strong> نطاق عدم اليقين الذي تضعه اللوحة حول التقدير.</li>
+<li><strong>العيّنات:</strong> عدد الأدلة الظاهر في اللوحة؛ والنص المقدَّم لا يعرّف وحدته.</li>
+<li><strong>النطاق:</strong> موضع اللوحة نفسه، وقد يغطي أكثر من مركز واحد للمدخلات المتقاربة في الترتيب.</li>
+</ul>
+<blockquote>
+<p><strong>قاعدة عملية:</strong> درجة Elo الأعلى تقدير نقطي أعلى، وليست تلقائياً فوزاً حاسماً. عندما تتداخل الفترات، لا تعرض الترتيب كأنه محسوم؛ وعندما لا تتداخل، عامل الفصل كدليل يستحق المراجعة لا كضمان لكل عبء عمل.</p>
+</blockquote>
+
+<h2>كيف تعمل ترتيبات الصور بالذكاء الاصطناعي: مسار مقارنة</h2>
+<ol>
+<li><strong>تأكد من المقارنة والإصدار.</strong> ابدأ من اللوحة نفسها. اللقطة المقدَّمة هي AA-Image-T2I v2.1؛ لا تدمج قيم Elo من مقارنة صور غير مرتبطة، ولا تقارن إصدارات مختلفة بصمت.</li>
+<li><strong>قِس فجوة الدرجة النقطية.</strong> الفرق الصغير جداً والفرق الأكبر بكثير ليسا متساويين في الدلالة، حتى لو شغلا صفين متجاورين. ولا يعرّف المصدر حداً أدنى لفرق مهم عملياً، فاذكر الفجوة الخام بدل اختراع عتبة.</li>
+<li><strong>افحص الفترتين معاً.</strong> <em>مثال افتراضي، وليس ترتيباً حالياً:</em> النموذج A عند 1200 ±10 والنموذج B عند 1198 ±15. ونطاقات 95% المعروضة هي 1190–1210 و1183–1213. الفجوة المركزية بنقطتين صغيرة والنطاقات متداخلة. الاستنتاج الذي يمكن الدفاع عنه هو «أضيق من أن يُحسم من هذا العرض»، لا «ثَبت إحصائياً أن النموذج A أفضل» ولا «النموذجان متطابقان».</li>
+<li><strong>راجع عمود العيّنات.</strong> أبقِ عدد الأدلة إلى جانب نطاق عدم اليقين. ولا يقول المصدر المقدَّم ما إذا كانت «العيّنات» تعني أصواتاً فردية أو أوامر أو مباريات أو وحدة أخرى، ولا ينشر المعادلة التي تربط عدد العيّنات بعرض الفترة؛ فتجنّب أيّاً من الادعاءين.</li>
+<li><strong>استخدم النطاق المعروض.</strong> تعرض اللوحة نطاقات ترتيب مثل مواضع مجمّعة لا رقماً صحيحاً واحداً فقط. استخدم موضع اللوحة كما هو مقدَّم، ولاحظ أن المقتطف لا يعرّف كيف تُحسب تلك النطاقات.</li>
+</ol>
+<p>نقطة دقيقة: تداخل الفترات تحذير من المبالغة في ترتيب صغير، وليس اختبار مساواة رسمياً. وفي المقابل، الفترات غير المتداخلة لا تثبت أن نموذجاً سيفوز في أوامرك أو قيود الإنتاج أو فحوصات السلامة. نتيجة Elo دليل على التفضيل البشري النسبي ضمن هذه المقارنة، وليست قرار شراء مكتملاً.</p>
+
+<h2>افصل الجودة وسعر كل 1000 صورة والنشر</h2>
+<p>لقطة اللوحة التي جُلبت لهذا المقال تعرض Elo والعيّنات ومعلومات الإصدار والتسعير في أعمدة منفصلة. وهي بذلك تدعم استخدام السعر كمتغير قرار منفصل بدل دمجه في جودة الصورة. عندما تقتبس <strong>سعر نموذج الصور لكل 1000 صورة</strong>، فسجّل تاريخ الجلب وضع رابطاً إلى <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">لوحة ترتيب الصور من Artificial Analysis</a>؛ وهذا المقال لا يعيد أسعاراً متقلبة ولا جدول ترتيب مباشراً.</p>
+<p>تعرض اللوحة أيضاً مرشح «الأوزان المفتوحة». يصف هذا الوسم طريقة توزيع النموذج، لا مكان التنفيذ. وتبقى API السحابية مستضافة عن بُعد حتى عندما يكون للنموذج المذكور أوزان مفتوحة، بينما يعمل مسار الأوزان المفتوحة المحلي على بنية تديرها أنت. لا تُوحِ بأن درجة لوحة الترتيب أو عميل API يحوّل نموذجاً مستضافاً إلى نموذج بلا اتصال. ولنظرة أوسع جنباً إلى جنب، استخدم <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">دليل Nano Banana لمقارنة المعايير</a>؛ وللبدء بسير عمل API، انظر <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة من Nano Banana</a>.</p>
+
+<h2>اقرأ الأدلة نفسها عبر Data API</h2>
+<p>إنّ <a href="https://artificialanalysis.ai/data-api/docs" target="_blank" rel="noopener">وثائق Data API من Artificial Analysis</a> تسرد نقطة نهاية لنماذج النص إلى صورة، وتبيّن أن الاستدعاءات المصادق عليها تستخدم <code>x-api-key</code> بوصفها ترويسة. والطلب الموثّق هو:</p>
+<pre><code>curl "https://artificialanalysis.ai/api/v2/media/text-to-image/models/free" \
+  -H "x-api-key: YOUR_API_KEY"</code></pre>
+<p>تقول وثائق API إن استجابات القوائم تشترك في غلاف يحتوي <code>tier</code>, <code>data</code>، والترقيم، بينما ينبغي أن يبقى مفتاح API على الخادم. ولا تُظهر الوثائق المقدَّمة أسماء حقول سجل الوسائط الدقيقة لـ Elo أو فترته أو العيّنات أو النطاق. لا تخمّن تلك المفاتيح في كود الإنتاج؛ راجع مرجع نقطة النهاية المرتبط ومواصفة OpenAPI للمخطط الحالي. وتقول الوثائق أيضاً إن <code>null</code> يعني «غير مقاس» أو «غير منطبق»، وليس صفراً أبداً، فحافظ على هذا التمييز عند توحيد السجلات.</p>
+<p>استخدام API يقتضي نسب المصدر عبر الفئات. إذا عرضت البيانات المجلوبة أو شاركتها، فضع توقيعاً ظاهراً أو رابط تذييل ينسب الفضل إلى <a href="https://artificialanalysis.ai/data-api/docs" target="_blank" rel="noopener">Artificial Analysis</a> بوصفه المصدر.</p>
+
+<h2>قائمة عملية لفحص فترة الثقة في لوحة ترتيب الذكاء الاصطناعي</h2>
+<ul>
+<li><strong>ثبّت المصدر:</strong> سجّل اللوحة وإصدار المقارنة وتاريخ الجلب.</li>
+<li><strong>اكتب التقدير:</strong> اذكر Elo المركزي وهامشه ± معاً.</li>
+<li><strong>أظهر النطاق:</strong> أدرج فترة 95% المعلنة لا الترتيب وحده.</li>
+<li><strong>أبقِ الأدلة ظاهرة:</strong> أدرج العيّنات، وسمِّ وحدتها مجهولة ما لم تعرّفها المنهجية.</li>
+<li><strong>استخدم لغة حذرة:</strong> قل «متقارب» أو «مؤقت» عندما لا تدعم الأدلة المعروضة ترتيباً حاسماً.</li>
+<li><strong>افصل الأبعاد:</strong> قيّم Elo وملاءمة الأمر وسعر كل 1000 صورة ونموذج النشر والاحتياجات التشغيلية كلّاً على حدة.</li>
+</ul>
+<p>الخلاصة مباشرة: تصبح مقارنة نماذج الصور بالذكاء الاصطناعي مفيدة عندما تُعامل الدرجة كتقدير، لا كحقيقة منفصلة عن عدم اليقين. ابدأ من التقدير النقطي لـ Elo، واقرأ فترة 95%، وافحص العيّنات ونطاق الترتيب المعروض، واذكر ما لا يثبته المصدر. هذا الأسلوب يُبقي ترتيبات الصور المتقاربة صادقة ويجعل المقارنات أسهل في المراجعة.</p>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">https://artificialanalysis.ai/image/leaderboard/text-to-image</a></li><li><a href="https://artificialanalysis.ai/data-api/docs" target="_blank" rel="noopener">https://artificialanalysis.ai/data-api/docs</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

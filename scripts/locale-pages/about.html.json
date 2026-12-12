@@ -1,0 +1,66 @@
+{
+  "About Nano Banana | Independent AI Image Reference": {
+    "ar": "حول Nano Banana | مرجع مستقل لصور الذكاء الاصطناعي",
+    "es": "Acerca de Nano Banana | Referencia independiente de imágenes con IA"
+  },
+  "About Nano Banana": {
+    "ar": "عن Nano Banana",
+    "es": "Acerca de Nano Banana"
+  },
+  "Nano Banana is an independent reference site about Google's hosted Gemini image models and separately released open-weight alternatives. It is not affiliated with or endorsed by Google.": {
+    "ar": "Nano Banana موقع مرجعي مستقل عن نماذج صور Gemini المستضافة لدى Google، وعن بدائل الأوزان المفتوحة التي تُنشر بشكل منفصل. وهو غير تابع لـ Google ولا يحظى بتأييدها.",
+    "es": "Nano Banana es un sitio de referencia independiente sobre los modelos de imagen de Gemini alojados por Google y sobre alternativas de pesos abiertos publicadas por separado. No está afiliado a Google ni cuenta con su respaldo."
+  },
+  "What this site tries to make clear": {
+    "ar": "ما يحاول هذا الموقع توضيحه",
+    "es": "Qué intenta dejar claro este sitio"
+  },
+  "A local Python client can call a cloud model; that does not make the model local or offline.": {
+    "ar": "يمكن لعميل Python محلي أن يستدعي نموذجاً سحابياً، وذلك لا يجعل النموذج محلياً ولا قادراً على العمل دون اتصال.",
+    "es": "Un cliente local de Python puede llamar a un modelo en la nube; eso no convierte el modelo en local ni en un modelo sin conexión."
+  },
+  "Model identity, capabilities, pricing, license, and hardware claims should link to current provider documentation, official repositories, or model cards.": {
+    "ar": "ينبغي أن تحيل الادعاءات عن هوية النموذج وقدراته وسعره وترخيصه وعتاده إلى وثائق المزود الحالية أو المستودعات الرسمية أو بطاقات النموذج.",
+    "es": "Las afirmaciones sobre la identidad, las capacidades, el precio, la licencia y el hardware del modelo deben enlazar a la documentación vigente del proveedor, a los repositorios oficiales o a las fichas del modelo."
+  },
+  "Third-party rankings are dated snapshots rather than permanent quality claims.": {
+    "ar": "ترتيبات الأطراف الأخرى لقطات مؤرخة، وليست ادعاءات دائمة عن الجودة.",
+    "es": "Las clasificaciones de terceros son instantáneas fechadas, no afirmaciones permanentes sobre la calidad."
+  },
+  "A visual example is not called a reproducible benchmark unless the necessary inputs, model versions, settings, and selection method are actually recorded.": {
+    "ar": "لا يُسمى المثال البصري مقارنة قابلة لإعادة الإنتاج إلا إذا سُجّلت فعلاً المدخلات اللازمة وإصدارات النموذج والإعدادات وطريقة الاختيار.",
+    "es": "Un ejemplo visual no se presenta como una comparativa reproducible salvo que de verdad estén registrados los insumos necesarios, las versiones del modelo, los ajustes y el método de selección."
+  },
+  "Evidence labels": {
+    "ar": "تسميات الدليل",
+    "es": "Etiquetas de la evidencia"
+  },
+  "Provider claims describe what an official source says. Third-party benchmark data is identified as such. First-party examples disclose the files and parameters that are available, as well as important missing data. Results can vary by model version, settings, hardware, and provider updates.": {
+    "ar": "ادعاءات المزود تصف ما يقوله مصدر رسمي. بيانات مقارنات الأطراف الأخرى تُبيَّن على أنها كذلك. أمثلة هذا الموقع تفصح عن الملفات والمعاملات المتاحة، وعن البيانات المهمة الناقصة. يمكن أن تختلف النتائج حسب إصدار النموذج والإعدادات والعتاد وتحديثات المزود.",
+    "es": "Las afirmaciones del proveedor describen lo que dice una fuente oficial. Los datos de comparativas de terceros se identifican como tales. Los ejemplos de este sitio divulgan los archivos y los parámetros disponibles, así como los datos importantes que faltan. Los resultados pueden variar según la versión del modelo, los ajustes, el hardware y las actualizaciones del proveedor."
+  },
+  "Use and disclaimer": {
+    "ar": "الاستخدام وإخلاء المسؤولية",
+    "es": "Uso y aviso"
+  },
+  "Scheduled articles are generated from readable sources and require a separate automated source audit plus site validation before publication. Automated review is not human review or first-hand testing. Repeated editorial failures are held for review; retained examples disclose missing evidence rather than inventing results.": {
+    "ar": "تُولَّد المقالات المجدولة من مصادر قابلة للقراءة، وتحتاج قبل النشر إلى تدقيق آلي منفصل للمصادر وإلى التحقق من الموقع. المراجعة الآلية ليست مراجعة بشرية ولا اختباراً مباشراً. الإخفاقات التحريرية المتكررة تُحبس للمراجعة، والأمثلة المحتفظ بها تفصح عن الدليل الناقص بدلاً من اختلاق النتائج.",
+    "es": "Los artículos programados se generan a partir de fuentes legibles y, antes de publicarse, necesitan una auditoría automática aparte de las fuentes y la validación del sitio. La revisión automática no es una revisión humana ni una prueba de primera mano. Los fallos editoriales repetidos quedan retenidos para revisión; los ejemplos que se conservan divulgan la evidencia que falta en lugar de inventar resultados."
+  },
+  "This site is for educational and informational use. Images and trademarks belong to their respective owners. Verify the current service terms or exact checkpoint license before commercial use.": {
+    "ar": "هذا الموقع للاستخدام التعليمي والإعلامي. الصور والعلامات التجارية ملك لأصحابها. تحقق من شروط الخدمة الحالية أو من ترخيص نقطة الحفظ المحددة قبل الاستخدام التجاري.",
+    "es": "Este sitio es para uso educativo e informativo. Las imágenes y las marcas pertenecen a sus respectivos titulares. Verifica las condiciones vigentes del servicio o la licencia exacta del checkpoint antes de un uso comercial."
+  },
+  "Nano Banana — English-first, static-first.": {
+    "ar": "Nano Banana — الإنجليزية أولاً، والصفحات الثابتة أولاً.",
+    "es": "Nano Banana — primero en inglés, primero estático."
+  },
+  "Learn how this independent Nano Banana reference site separates hosted APIs, local models, provider claims, benchmark snapshots, and visual examples.": {
+    "ar": "تعرّف كيف يفصل موقع Nano Banana المرجعي المستقل بين API المستضافة والنماذج المحلية وادعاءات المزود ولقطات المقارنات والأمثلة البصرية.",
+    "es": "Conoce cómo este sitio de referencia independiente sobre Nano Banana separa las API alojadas, los modelos locales, las afirmaciones de los proveedores, las instantáneas de comparativas y los ejemplos visuales."
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

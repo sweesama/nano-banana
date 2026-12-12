@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>كيف تثبّت نموذج صور محليًا بالذكاء الاصطناعي باستخدام Diffusers | Nano Banana</title>
+  <meta name="description" content="دليل عملي لتثبيت نموذج صور محلي بالذكاء الاصطناعي باستخدام Diffusers، ويغطي مسارات محلية مفتوحة مثل HunyuanImage 3.0 وQwen-Image-Edit-2511 وHiDream-O1-Image.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/install-local-ai-image-model-diffusers.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/install-local-ai-image-model-diffusers.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/install-local-ai-image-model-diffusers.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/install-local-ai-image-model-diffusers.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/install-local-ai-image-model-diffusers.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="كيف تثبّت نموذج صور محليًا بالذكاء الاصطناعي باستخدام Diffusers | Nano Banana">
+<meta property="og:description" content="دليل عملي لتثبيت نموذج صور محلي بالذكاء الاصطناعي باستخدام Diffusers، ويغطي مسارات محلية مفتوحة مثل HunyuanImage 3.0 وQwen-Image-Edit-2511 وHiDream-O1-Image.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/install-local-ai-image-model-diffusers.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="كيف تثبّت نموذج صور محليًا بالذكاء الاصطناعي باستخدام Diffusers | Nano Banana">
+<meta name="twitter:description" content="دليل عملي لتثبيت نموذج صور محلي بالذكاء الاصطناعي باستخدام Diffusers، ويغطي مسارات محلية مفتوحة مثل HunyuanImage 3.0 وQwen-Image-Edit-2511 وHiDream-O1-Image.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"كيف تثبّت نموذج صور محليًا بالذكاء الاصطناعي باستخدام Diffusers","description":"دليل عملي لتثبيت نموذج صور محلي بالذكاء الاصطناعي باستخدام Diffusers، ويغطي مسارات محلية مفتوحة مثل HunyuanImage 3.0 وQwen-Image-Edit-2511 وHiDream-O1-Image.","datePublished":"2026-09-23","dateModified":"2026-09-23","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/install-local-ai-image-model-diffusers.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"كيف تثبّت نموذج صور محليًا بالذكاء الاصطناعي باستخدام Diffusers","item":"https://www.nano-banana.live/ar/blog/install-local-ai-image-model-diffusers.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/install-local-ai-image-model-diffusers.html" hreflang="en" lang="en">English</a>
+      <a href="install-local-ai-image-model-diffusers.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/install-local-ai-image-model-diffusers.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">كيف تثبّت نموذج صور محليًا بالذكاء الاصطناعي باستخدام Diffusers</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">نماذج محلية • 23 سبتمبر 2026</div>
+        <h1>كيف تثبّت نموذج صور محليًا بالذكاء الاصطناعي باستخدام Diffusers</h1>
+        <p class="lead" style="margin:20px auto;">دليل عملي لتثبيت نموذج صور محلي بالذكاء الاصطناعي باستخدام Diffusers، ويغطي مسارات محلية مفتوحة مثل HunyuanImage 3.0 وQwen-Image-Edit-2511 وHiDream-O1-Image.</p>
+      </header>
+      <div class="article-content">
+        <p>لتثبيت نموذج صور محلي بالذكاء الاصطناعي باستخدام Diffusers، تحتاج إلى ثلاثة أشياء: بيئة Python مع PyTorch، ومكتبة Diffusers، وذاكرة GPU كافية للنموذج الذي تختاره. توفّر مكتبة Diffusers من Hugging Face <code>DiffusionPipeline</code> API تحمّل نماذج الانتشار المدرّبة مسبقًا وتنفّذ الاستدلال في أسطر قليلة من الشيفرة، مع تحسينات مثل التفريغ والتكميم للأجهزة محدودة الذاكرة (<a href="https://huggingface.co/docs/diffusers/index" target="_blank" rel="noopener">توثيق Diffusers</a>). يقارن هذا الدليل المسارات المحلية المفتوحة الرئيسية الموصوفة في المصادر المجلوبة ويسير في تثبيت ملموس.</p>
+
+<h2>أي نموذج صور محلي بالذكاء الاصطناعي ينبغي أن تثبّت؟</h2>
+<p>ليس كل نموذج تراه في مقارنة قابلًا للنشر المحلي. بحسب <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة لـ Nano Banana</a>، الفارق الأساسي هو ما إذا كان المسار سحابيًا مغلقًا فقط أو مفتوحًا وقابلًا للنشر المحلي. بحسب لقطة أبريل 2026 في تلك الصفحة:</p>
+<ul>
+  <li><strong>HunyuanImage 3.0</strong> — خليط خبراء MoE ذو أوزان مفتوحة بحجم 80B مع دعم التحرير واستدلال سلسلة التفكير. يمكن تشغيله محليًا، لكنه ثقيل على VRAM.</li>
+  <li><strong>Qwen-Image-Edit-2511</strong> — نموذج تحرير صور 20B بصيغة BF16 بترخيص Apache-2.0 ودعم Diffusers الرسمي. ولا تذكر بطاقة النموذج الرسمية رقم VRAM أدنى عامًا واحدًا.</li>
+  <li><strong>HiDream-O1-Image</strong> — محوّل Transformer موحّد على مستوى البكسل بحجم 8B (بدون VAE) بترخيص MIT، مع توليد أصيل بدقة 2048px. يمكن تشغيله محليًا.</li>
+  <li><strong>Z-Image / Turbo</strong> — مسار توليد محلي سريع بإصدار رسمي.</li>
+  <li><strong>GLM-Image</strong> — نموذج انحداري ذاتي هجين بحجم 9B لتوليد المعلومات الكثيفة. ومرجع التفريغ الرسمي نحو 23GB من ذاكرة GPU مع تفريغ CPU، بسرعة أبطأ.</li>
+</ul>
+<p>في المقابل، <strong>Qwen-Image 3.0</strong> مستضاف فقط: تذكر صفحة البداية السريعة أن الأوزان الرسمية والنشر المحلي لم يُصدرا. <strong>FLUX 3</strong> مُدرج كوصول مبكر مع وصول إلى الصور قريبًا ودون أوزان عامة أو نشر محلي بعد. <strong>Nano Banana 2</strong>, <strong>ChatGPT Image 2</strong>، و <strong>Seedream 4.5</strong> نماذج سحابية مغلقة لا يمكن تشغيلها محليًا. إذا أردت مسارًا مستضافًا بدل ذلك، يغطي دليل البداية السريعة خيارات API السحابية.</p>
+
+<h2>متطلبات VRAM لنموذج صور بالذكاء الاصطناعي: ماذا تتوقع</h2>
+<p>VRAM هي العامل الحاسم لمعظم التثبيتات المحلية. تعطي صفحة البداية السريعة رقمًا ملموسًا واحدًا: يحتاج GLM-Image إلى نحو 23GB من ذاكرة GPU مع تفريغ CPU، ويعمل أبطأ في ذلك الوضع. وبالنسبة إلى HunyuanImage 3.0، تصفه الصفحة كخليط خبراء MoE بحجم 80B ثقيل على VRAM لكنها لا تنشر رقمًا أدنى واحدًا. وبالنسبة إلى Qwen-Image-Edit-2511، لا تذكر بطاقة النموذج الرسمية رقم VRAM أدنى عامًا واحدًا. عامل أي رقم محدد تراه في مكان آخر على أنه غير متحقَّق منه ما لم يأتِ من بطاقة النموذج.</p>
+<p>توفّر Diffusers نفسها الأدوات لملاءمة النماذج الأكبر في ذاكرة أصغر: التفريغ والتكميم مدمجان، و <code>torch.compile</code> يمكن أن يرفع سرعة الاستدلال عندما لا تكون الذاكرة هي العائق (<a href="https://huggingface.co/docs/diffusers/index" target="_blank" rel="noopener">توثيق Diffusers</a>). لنقاش أوسع عن كيفية ربط VRAM بحجم النموذج، راجع <a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">دليل متطلبات العتاد</a>.</p>
+
+<h2>خطوة بخطوة: ثبّت Diffusers وشغّل نموذجًا</h2>
+<p>توصي وثائق Diffusers بالبدء بدورة Diffusion Models Course من Hugging Face إذا كنت جديدًا على نظرية الانتشار. وللتثبيت، تُوزَّع المكتبة على PyPI وتدرج الوثائق صفحة تثبيت كخطوة أولى. ولا يُعاد إنتاج الأمر الدقيق في نص المصدر المجلوب، لذا اتبع النسخة الرسمية من <a href="https://huggingface.co/docs/diffusers/index" target="_blank" rel="noopener">صفحة تثبيت Diffusers</a> للأمر الحالي.</p>
+<p>بعد تثبيت Diffusers، يكون سير العمل العام:</p>
+<ol>
+  <li><strong>ثبّت PyTorch</strong> مع دعم CUDA لـ GPU لديك. ويعرض بداية HunyuanImage السريعة في صفحة Nano Banana مثال CUDA 12.8: <code>pip install torch==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cu128</code>.</li>
+  <li><strong>ثبّت Diffusers</strong> من تعليمات التثبيت الرسمية.</li>
+  <li><strong>حمّل مسارًا</strong> باستخدام <code>DiffusionPipeline.from_pretrained(...)</code>. وتصف وثائق Diffusers <code>DiffusionPipeline</code> باعتبارها API الأساسية للاستدلال، ومزج المكوّنات ومطابقتها، وتحميل المحوّلات مثل LoRA.</li>
+  <li><strong>طبّق تحسينات الذاكرة</strong> عند الحاجة — التفريغ والتكميم موثّقان في المكتبة.</li>
+  <li><strong>ولّد</strong> باستدعاء المسار بأمر وحفظ صورة المخرج.</li>
+</ol>
+<p>بالنسبة إلى HunyuanImage 3.0 تحديدًا، تعرض البداية السريعة لـ Nano Banana مسارًا مبنيًا على Transformers لا مسار Diffusers. يحمّل المثال النموذج باستخدام <code>AutoModelForCausalLM.from_pretrained</code> ويستدعي <code>model.generate_image(...)</code>:</p>
+<pre><code>from transformers import AutoModelForCausalLM
+
+model_id = "./HunyuanImage-3-Instruct"
+kwargs = dict(
+    attn_implementation="sdpa",
+    trust_remote_code=True,
+    torch_dtype="auto",
+    device_map="auto",
+    moe_impl="eager",  # Use "flashinfer" if installed
+    moe_drop_tokens=True,
+)
+model = AutoModelForCausalLM.from_pretrained(model_id, **kwargs)
+model.load_tokenizer(model_id)
+
+prompt = "A futuristic city at sunset with flying vehicles"
+cot_text, samples = model.generate_image(
+    prompt=prompt,
+    seed=42,
+    image_size="1024x1024",
+    use_system_prompt="en_unified",
+    bot_task="think_recaption",
+    diff_infer_steps=50,
+    verbose=2
+)
+samples[0].save("output.png")</code></pre>
+<p>هذا المقتطف من صفحة البداية السريعة لـ Nano Banana وهو مثال HunyuanImage الوحيد القابل للتشغيل في الدليل المجلوب. إذا أردت مسارًا أصيلًا في Diffusers، فإن Qwen-Image-Edit-2511 هو النموذج الذي تقول صفحة البداية السريعة صراحة إن له دعم Diffusers الرسمي. واسم صنف المسار الدقيق غير موجود في المصدر المجلوب، لذا راجع بطاقة النموذج على Hugging Face قبل كتابة الشيفرة.</p>
+
+<h2>تثبيت HunyuanImage المحلي مقابل Qwen Image المحلي مقابل تثبيت FLUX المحلي</h2>
+<p>إليك كيف تقارن المسارات الثلاثة بناءً على الدليل المجلوب:</p>
+<ul>
+  <li><strong>HunyuanImage 3.0</strong> — خليط خبراء MoE بحجم 80B، وأوزان مفتوحة، ودعم التحرير والاستدلال، وVRAM ثقيلة. تدرج صفحة البداية السريعة ثلاث نسخ: HunyuanImage-3.0 (نص إلى صورة، 50 خطوة)، وHunyuanImage-3.0-Instruct (تحرير + استدلال، 50 خطوة)، وHunyuanImage-3.0-Instruct-Distil (استدلال سريع، 8 خطوات). الترخيص هو Tencent Hunyuan Community License؛ راجع الشروط الحالية للمستودع قبل النشر التجاري.</li>
+  <li><strong>Qwen Image المحلي</strong> — Qwen-Image-Edit-2511 نموذج تحرير 20B بصيغة BF16 بترخيص Apache-2.0 ودعم Diffusers الرسمي. وQwen-Image 3.0 مستضاف فقط، لذا فهو ليس خيارًا محليًا. ولا يُذكر حد VRAM أدنى عام على بطاقة النموذج.</li>
+  <li><strong>تثبيت FLUX المحلي</strong> — FLUX 3 وصول مبكر دون أوزان عامة أو نشر محلي بعد. تذكر صفحة البداية السريعة خارطة طريق FLUX 3 Dev لكنها لا تؤكد التوفر. لا تخطط لتثبيت FLUX 3 محلي حتى تُصدر الأوزان.</li>
+</ul>
+<p>إذا أردت أصغر بصمة محلية بين النماذج المفتوحة ذات الأحجام المذكورة، فإن HiDream-O1-Image عند 8B هو الأخف، رغم أنه Transformer على مستوى البكسل بدون VAE. إذا أردت أسرع توليد محلي، يوصف Z-Image Turbo بأنه المسار المحلي الكفء، رغم أن عدد معاملاته غير مذكور في الدليل المجلوب.</p>
+
+<h2>قائمة تثبيت عملية</h2>
+<ul>
+  <li>تأكد من أن GPU لديك تملك VRAM كافية لفئة النموذج التي اخترتها. يحتاج GLM-Image إلى نحو 23GB مع تفريغ CPU؛ وHunyuanImage 3.0 أثقل لكن لا يُنشر رقم واحد.</li>
+  <li>ثبّت PyTorch ببناء CUDA المطابق لبرنامج التشغيل. يستخدم مثال البداية السريعة CUDA 12.8.</li>
+  <li>ثبّت Diffusers من صفحة التثبيت الرسمية.</li>
+  <li>نزّل أوزان النموذج من Hugging Face. وبالنسبة إلى HunyuanImage، يستخدم المثال مسارًا محليًا <code>./HunyuanImage-3-Instruct</code>.</li>
+  <li>اضبط <code>device_map="auto"</code> وفكّر في <code>moe_impl="eager"</code> إذا لم يكن flashinfer مثبّتًا.</li>
+  <li>شغّل أمر اختبار صغيرًا بدقة 1024x1024 قبل التوسعة.</li>
+  <li>إذا نفدت الذاكرة، فعّل التفريغ أو التكميم في Diffusers.</li>
+</ul>
+
+<h2>عندما يكون المحلي الخيار الخطأ</h2>
+<p>التثبيتات المحلية ليست دائمًا أفضل مسار. إذا لم تكن تملك GPU، توصي صفحة البداية السريعة بمسارات API السحابية على CPU. والنماذج المغلقة مثل Nano Banana 2 وChatGPT Image 2 وSeedream 4.5 لا يمكن تشغيلها محليًا أصلًا. لمقارنة جنبًا إلى جنب بين مقايضات السحابة والمحلي، راجع <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">صفحة المقارنات</a>. وتذكّر: تثبيت عميل أو غلاف API لا يجعل نموذجًا مستضافًا محليًا أو دون اتصال — وحدها النماذج ذات الأوزان المفتوحة والأوزان المنشورة يمكنها العمل على عتادك.</p>
+
+<h2>الأسئلة</h2>
+<h3>هل يمكنني تشغيل Qwen Image محليًا؟</h3>
+<p>يمكن تشغيل Qwen-Image-Edit-2511 محليًا وله دعم Diffusers الرسمي. وQwen-Image 3.0 مستضاف فقط، دون أوزان منشورة للنشر المحلي.</p>
+<h3>ما مقدار VRAM الذي يحتاجه HunyuanImage 3.0؟</h3>
+<p>لا تذكر المصادر المجلوبة رقم VRAM أدنى واحدًا لـ HunyuanImage 3.0. ويوصف كخليط خبراء MoE بحجم 80B ثقيل على VRAM. راجع بطاقة النموذج للمتطلبات الحالية.</p>
+<h3>هل FLUX متاح للتثبيت المحلي؟</h3>
+<p>يُدرج FLUX 3 كوصول مبكر دون أوزان عامة أو نشر محلي بعد. وتُذكر خارطة طريق FLUX 3 Dev، لكن التوفر غير مؤكد في الدليل المجلوب.</p>
+<h3>هل أحتاج إلى Diffusers لكل نموذج محلي؟</h3>
+<p>لا. يستخدم مثال البداية السريعة لـ HunyuanImage 3.0 مكتبة Transformers، لا Diffusers. وDiffusers هو المسار الموصى به للنماذج ذات دعم المسار الرسمي، مثل Qwen-Image-Edit-2511.</p>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://huggingface.co/docs/diffusers/index" target="_blank" rel="noopener">https://huggingface.co/docs/diffusers/index</a></li><li><a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">https://www.nano-banana.live/guides/quickstart.html</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

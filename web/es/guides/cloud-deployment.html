@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758496128431673" crossorigin="anonymous"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0f14">
+  <meta name="color-scheme" content="dark">
+  <title>Planificar una GPU en la nube para modelos de imagen abiertos | Guía de RunPod</title>
+  <meta name="description" content="Elige una GPU en la nube según el modelo's official VRAM requirement, compare single- and multi-GPU routes, and avoid paying for the wrong RunPod configuration.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/guides/cloud-deployment.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/guides/cloud-deployment.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/guides/cloud-deployment.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/guides/cloud-deployment.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/guides/cloud-deployment.html">
+  <link rel="icon" href="../../favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+  <style>
+    .tutorial-step { background: rgba(255,255,255,.02); border: 1px solid var(--glass-border); border-radius: 12px; padding: 24px; margin-bottom: 24px; }
+    .step-number { display: inline-block; width: 32px; height: 32px; background: var(--primary); color: #0b0f14; border-radius: 50%; text-align: center; line-height: 32px; font-weight: bold; margin-right: 12px; }
+  </style>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="Planificar una GPU en la nube para modelos de imagen abiertos | Guía de RunPod">
+<meta property="og:description" content="Elige una GPU en la nube según el modelo&#39;s official VRAM requirement, compare single- and multi-GPU routes, and avoid paying for the wrong RunPod configuration.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/guides/cloud-deployment.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Planificar una GPU en la nube para modelos de imagen abiertos | Guía de RunPod">
+<meta name="twitter:description" content="Elige una GPU en la nube según el modelo&#39;s official VRAM requirement, compare single- and multi-GPU routes, and avoid paying for the wrong RunPod configuration.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"Choose a Cloud GPU Without Renting the Wrong Machine","description":"Elige una GPU en la nube según el modelo's official VRAM requirement, compare single- and multi-GPU routes, and avoid paying for the wrong RunPod configuration.","url":"https://www.nano-banana.live/guides/cloud-deployment.html","headline":"Elige una GPU en la nube sin alquilar la máquina equivocada","dateModified":"2026-10-22","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/guides/cloud-deployment.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Inicio rápido","item":"https://www.nano-banana.live/es/guides/quickstart.html"},{"@type":"ListItem","position":3,"name":"Elige una GPU en la nube sin alquilar la máquina equivocada","item":"https://www.nano-banana.live/es/guides/cloud-deployment.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html" class="logo"><img src="../../favicon.png" alt="Nano Banana" width="24" height="24">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="quickstart.html" class="active">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../blog.html">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../guides/cloud-deployment.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/guides/cloud-deployment.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="cloud-deployment.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="quickstart.html">Inicio rápido</a></li><li><span aria-current="page">Elige una GPU en la nube sin alquilar la máquina equivocada</span></li></ol></nav>
+
+    <header style="max-width:800px;margin:40px auto 0;">
+      <h1 style="font-size:2.8em;margin-bottom:16px;line-height:1.2;">Elige una GPU en la nube sin alquilar la máquina equivocada</h1>
+      <p class="lead">Empieza por el requisito oficial del modelo y luego compara el inventario actual de instancias y el coste total.</p>
+    </header>
+
+    <section class="section" style="max-width:800px;margin:0 auto;">
+      <div class="highlight-box">
+        <strong>No empieces por un proveedor ni por un precio.</strong> Nano Banana 2 no necesita una GPU alquilada porque es una API en la nube de Google. Los modelos de pesos abiertos tienen requisitos distintos, y HunyuanImage 3.0 es un despliegue de clase multi-GPU en la tabla oficial de Tencent.
+      </div>
+
+      <h2>Planificación desde el modelo</h2>
+      <table class="data-table">
+        <thead><tr><th>Ruta</th><th>Qué establece la fuente oficial</th><th>Acción de planificación</th></tr></thead>
+        <tbody>
+          <tr><td>Nano Banana 2</td><td>Alojado en Google <code>gemini-3.1-flash-image</code></td><td>Usa la API; no alquiles una GPU para el modelo</td></tr>
+          <tr><td>Qwen-Image-Edit-2511</td><td>20B BF16; la ficha oficial no da un mínimo universal de VRAM</td><td>Elige un candidato CUDA de mucha memoria y mide el pipeline exacto</td></tr>
+          <tr><td>HunyuanImage-3.0 base</td><td>Recomendación oficial ≥3 × 80GB</td><td>Busca una configuración multi-GPU compatible</td></tr>
+          <tr><td>HunyuanImage-3.0 Instruct</td><td>Recomendación oficial ≥8 × 80GB</td><td>Pon precio a toda la configuración, no a una sola A100</td></tr>
+        </tbody>
+      </table>
+
+      <p>Para otros modelos, abre el repositorio exacto o la ficha del modelo desde el <a href="quickstart.html">inicio rápido</a>. Las cuantizaciones de la comunidad pueden reducir la memoria, pero son artefactos distintos y conviene probarlas antes de publicar un requisito.</p>
+
+      <h2>Qué comparar en un mercado en la nube</h2>
+      <ul>
+        <li><strong>GPUs totales y VRAM:</strong> Cuenta cada GPU exigida, no solo la memoria de una tarjeta.</li>
+        <li><strong>Interconexión y topología:</strong> Las cargas multi-GPU pueden depender de cómo se comunican las tarjetas.</li>
+        <li><strong>Imagen de software:</strong> Haz coincidir los requisitos del repositorio para Python, CUDA, PyTorch y los controladores.</li>
+        <li><strong>Almacenamiento:</strong> Incluye los pesos del modelo, las cachés, los contenedores y las salidas.</li>
+        <li><strong>Estado de facturación:</strong> Confirma qué sigue facturando mientras una instancia está detenida.</li>
+        <li><strong>Precio actual:</strong> El inventario y las tarifas cambian; usa la pantalla de pago como fuente de verdad.</li>
+      </ul>
+
+      <h2>Lista de preparación en RunPod</h2>
+      <div class="tutorial-step">
+        <h3><span class="step-number">1</span>Abrir el inventario actual</h3>
+        <p><a href="https://runpod.io?ref=jcni0c53" target="_blank" rel="noopener" data-track="runpod_signup">Abre RunPod mediante el enlace de referido de este sitio</a>, y luego compara las configuraciones de GPU disponibles y los precios actuales. El uso que cumpla las condiciones puede apoyar este sitio sin coste adicional para ti.</p>
+      </div>
+
+      <div class="tutorial-step">
+        <h3><span class="step-number">2</span>Coincide con el modelo exacto</h3>
+        <p>Anota el checkpoint, la variante, la precisión, el número de entradas y la resolución objetivo. Para Hunyuan, consulta la <a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">tabla oficial de Tencent</a>. Para Qwen, empieza por la <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">ficha oficial del modelo</a>.</p>
+      </div>
+
+      <div class="tutorial-step">
+        <h3><span class="step-number">3</span>Arrancar un entorno limpio</h3>
+        <p>Elige una imagen de PyTorch documentada con controladores compatibles. Instala primero el proyecto oficial y genera una salida de referencia antes de añadir nodos de ComfyUI, cuantización o kernels propios.</p>
+      </div>
+
+      <div class="tutorial-step">
+        <h3><span class="step-number">4</span>Medir antes de escalar</h3>
+        <p>Registra el pico de VRAM, el tiempo de carga, el tiempo de generación, los ajustes de salida y la factura total de un trabajo. Esa evidencia te dice si mantener la instancia, cambiar la precisión o elegir otro modelo.</p>
+      </div>
+
+      <div class="tutorial-step">
+        <h3><span class="step-number">5</span>Detener la facturación a propósito</h3>
+        <p>Guarda las salidas, quita los secretos de los notebooks y detén o termina los recursos que ya no necesitas. Comprueba si el almacenamiento y las IP públicas siguen facturando después de que pare el cómputo.</p>
+      </div>
+
+      <h2>Fuentes primarias</h2>
+      <!-- TOPIC-LINKS:START -->
+<section class="section guide-index" id="related-guides"><h2>Guías por tarea</h2><div class="guide-index-grid">
+<div><h3>GPU en la nube y opciones de despliegue</h3><ul><li><a href="../blog/stop-cloud-gpu-avoid-charges.html">Cómo detener una GPU en la nube para generar imágenes con IA y evitar cargos</a></li><li><a href="../blog/local-gpu-versus-api-cost-image-editing.html">GPU en la nube para generar imágenes con IA: coste local frente a la API</a></li><li><a href="../blog/cloud-gpu-security-checklist-ai-images.html">GPU en la nube para generar imágenes con IA: lista de seguridad</a></li><li><a href="../blog/rent-gpu-for-one-ai-image-project.html">Alquilar una GPU en la nube para generar imágenes con IA: preparación y fiabilidad</a></li><li><a href="../blog/runpod-versus-vastai-image-generation.html">RunPod frente a Vast.ai: elegir una GPU en la nube para generar imágenes con IA</a></li></ul></div>
+<div><h3>Modelos sin conexión y hardware</h3><ul><li><a href="../blog/open-weights-versus-open-source-image-models.html">Pesos abiertos frente a código abierto: elegir un modelo local de imágenes con IA</a></li><li><a href="../blog/install-local-ai-image-model-diffusers.html">Cómo instalar un modelo local de imágenes con IA con Diffusers</a></li><li><a href="../blog/flux-hunyuanimage-qwen-image-comparison.html">Comparación de modelos locales de imagen con IA: VRAM, velocidad y licencia</a></li><li><a href="../blog/local-ai-image-model-vram-requirements.html">¿Cuánta VRAM necesita un modelo local de imágenes con IA? HunyuanImage, Qwen</a></li><li><a href="../blog/hunyuanimage-versus-qwen-image-local-editing.html">HunyuanImage frente a Qwen Image: elegir un modelo local de imágenes con IA</a></li><li><a href="local-ai-image-generator.html">Guía del generador local de imágenes con IA</a></li><li><a href="hidream-o1-image.html">Guía de instalación de HiDream-O1-Image</a></li><li><a href="z-image.html">Guía del modelo Z-Image</a></li><li><a href="minimax-h3-locally.html">Ejecutar MiniMax H3 en local</a></li><li><a href="first-last-frame-video.html">Vídeo del primer y último fotograma</a></li></ul></div>
+</div></section>
+<!-- TOPIC-LINKS:END -->
+
+      <h3>Documentación del proveedor y del modelo</h3>
+      <ul>
+        <li><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Documentación de la API de imágenes de Gemini de Google</a></li>
+        <li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">Repositorio HunyuanImage-3.0 de Tencent</a></li>
+        <li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">Ficha del modelo Qwen-Image-Edit-2511</a></li>
+      </ul>
+
+      <p class="disclosure"><strong>Aviso:</strong> la URL de RunPod de arriba es un enlace de referido. Esta página no afirma un precio fijo por hora ni que un proveedor sea siempre el más barato; comprueba el inventario y las condiciones actuales antes de pagar.</p>
+    </section>
+
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

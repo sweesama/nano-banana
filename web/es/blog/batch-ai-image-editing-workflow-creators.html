@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Flujo de edición de imágenes con IA por lotes: una guía práctica de Python | Nano Banana</title>
+  <meta name="description" content="Construye un flujo fiable de edición de imágenes con IA por lotes en Python, compara el procesamiento en la nube y en local, controla las salidas de imagen y corrige fallos habituales de API.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/blog/batch-ai-image-editing-workflow-creators.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/batch-ai-image-editing-workflow-creators.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/batch-ai-image-editing-workflow-creators.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/batch-ai-image-editing-workflow-creators.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/batch-ai-image-editing-workflow-creators.html">
+  <!-- PAGE-METADATA:START -->
+<meta property="og:title" content="Flujo de edición de imágenes con IA por lotes: una guía práctica de Python | Nano Banana">
+<meta property="og:description" content="Construye un flujo fiable de edición de imágenes con IA por lotes en Python, compara el procesamiento en la nube y en local, controla las salidas de imagen y corrige fallos habituales de API.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/batch-ai-image-editing-workflow-creators.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Flujo de edición de imágenes con IA por lotes: una guía práctica de Python | Nano Banana">
+<meta name="twitter:description" content="Construye un flujo fiable de edición de imágenes con IA por lotes en Python, compara el procesamiento en la nube y en local, controla las salidas de imagen y corrige fallos habituales de API.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"Flujo de edición de imágenes con IA por lotes: una guía práctica de Python","description":"Construye un flujo fiable de edición de imágenes con IA por lotes en Python, compara el procesamiento en la nube y en local, controla las salidas de imagen y corrige fallos habituales de API.","datePublished":"2026-11-02","dateModified":"2026-11-02","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/batch-ai-image-editing-workflow-creators.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"Flujo de edición de imágenes con IA por lotes: una guía práctica de Python","item":"https://www.nano-banana.live/es/blog/batch-ai-image-editing-workflow-creators.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="../guides/quickstart.html">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../blog.html" class="active">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/batch-ai-image-editing-workflow-creators.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/batch-ai-image-editing-workflow-creators.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="batch-ai-image-editing-workflow-creators.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">Flujo de edición de imágenes con IA por lotes: una guía práctica de Python</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">← Volver al blog</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Flujos de trabajo • 2 nov 2026</div>
+        <h1>Flujo de edición de imágenes con IA por lotes: una guía práctica de Python</h1>
+        <p class="lead" style="margin:20px auto;">Construye un flujo fiable de edición de imágenes con IA por lotes en Python, compara el procesamiento en la nube y en local, controla las salidas de imagen y corrige fallos habituales de API.</p>
+      </header>
+      <div class="article-content">
+        <p>Este <strong>flujo de edición de imágenes con IA por lotes</strong> completa un trabajo de creador de extremo a extremo: envía cada imagen local más una instrucción de edición a la API de imágenes alojada de Nano Banana, guarda un resultado por entrada y sigue adelante tras el fallo de una solicitud individual. También te da una forma concreta de <strong>corregir los errores de la API de imágenes con IA</strong> en lugar de reiniciar la colección. Los pasos proceden de los <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">ejemplos oficiales de generación de imágenes de Google</a> y <a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">el cliente de Python de Nano Banana</a>; «local» describe el script y los archivos, no el modelo alojado.</p>
+
+<h2>Convierte una edición en edición de imágenes con IA por lotes</h2>
+<p>La herramienta del repositorio <code>edit_image()</code> ofrece una unidad de automatización útil. Comprueba la clave de API y la ruta de entrada, lee los bytes del archivo, estima un tipo MIME, codifica la imagen en base64 y envía el texto junto con la imagen mediante <code>client.interactions.create</code>, comprueba <code>output_image</code>, y decodifica los datos devueltos en un archivo de salida. Un flujo por lotes mantiene ese contrato para cada recurso, pero aísla una solicitud fallida para que los demás archivos puedan seguir ejecutándose. <a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">La implementación de referencia</a> proporciona la estructura exacta del cliente usada abajo.</p>
+<ul>
+<li><strong>Entradas:</strong> Pon las imágenes de origen en un directorio y conserva los originales fuera de la ejecución.</li>
+<li><strong>Instrucción:</strong> Empieza con una edición repetible, como una sustitución de fondo controlada.</li>
+<li><strong>Solicitudes:</strong> Codifica cada archivo en base64 y adjúntalo a una instrucción de texto en el mismo <code>input</code> matriz.</li>
+<li><strong>Salidas:</strong> Decodifica <code>output_image.data</code> y guarda un archivo con nombre claro por cada edición correcta.</li>
+<li><strong>Fallos:</strong> Anota el nombre del archivo y la excepción completa, continúa con el recurso siguiente e informa un resumen después del bucle.</li>
+</ul>
+<p>Esta separación es útil cuando un creador procesa un conjunto de productos, una serie de retratos o variaciones de una campaña. Los ejemplos oficiales de Google muestran imágenes individuales e interacciones de varios turnos, mientras que el repositorio muestra cómo empaquetar un archivo local para la API alojada. <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">La documentación oficial</a> proporciona el formato subyacente de solicitud y respuesta.</p>
+
+<h2>API de imágenes con IA frente a modelo local: elige la vía de ejecución</h2>
+<p>El cliente proporcionado es cuidadoso con lo que significa «local». Su comentario indica que envía una imagen y una instrucción de edición al modelo de imagen Gemini alojado de Google y que el modelo en sí no se ejecuta en la máquina local. La solicitud contiene datos de imagen en base64, no una ruta que el servicio alojado pueda abrir. Esa es la distinción central en la decisión de <strong>API de imágenes con IA frente a modelo local</strong> . <a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">El cliente de Nano Banana</a> envía la solicitud; no convierte Gemini en un generador sin conexión.</p>
+<ul>
+<li><strong>Ruta de API en la nube:</strong> El cliente del SDK se ejecuta en tu ordenador, pero <code>interactions.create</code> envía la indicación y la imagen codificada al servicio alojado de Google. La respuesta se decodifica y se vuelve a escribir en el almacenamiento local.</li>
+<li><strong>Ruta local de pesos abiertos:</strong> Un flujo local usaría pesos del modelo y un entorno de inferencia en la máquina que hace la edición. Ninguna de las fuentes suministradas implementa esa ruta, así que aquí siguen sin conocerse la paridad de salida, las dependencias y los requisitos de hardware.</li>
+</ul>
+<p>Al comparar un <strong>generador de imágenes con IA en la nube y uno local</strong> , no infieras capacidades a partir del nombre del archivo <code>nano_api.py</code>. Si hace falta ejecución local, empieza por la <a href="https://www.nano-banana.live/blog/troubleshooting-install.html" target="_blank" rel="noopener">guía de instalación y resolución de problemas de Nano Banana</a>. Para la ruta alojada, usa el <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">inicio rápido de Nano Banana</a>. El cliente de API suministrado no demuestra que exista un modelo local ni un procedimiento sin conexión.</p>
+
+<h2>Prepara el lote sin cambiar el contrato de la API</h2>
+<p>Instala el SDK y expón la clave en el entorno usado para lanzar Python. El repositorio indica <code>google-genai</code> y acepta <code>GOOGLE_API_KEY</code> o <code>GEMINI_API_KEY</code>. Lee esas variables directamente y no carga un archivo de clave de forma automática. <a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">Los requisitos previos del repositorio</a> muestran la preparación admitida.</p>
+<pre><code>python -m pip install -U google-genai
+export GEMINI_API_KEY='your-key-here'</code></pre>
+<p>Mantén separadas las entradas y las salidas. Por ejemplo:</p>
+<pre><code>inputs/
+  portrait.jpg
+  product.jpg
+outputs/</code></pre>
+<p>El cliente de origen usa <code>mimetypes.guess_type()</code>, y los ejemplos oficiales muestran entradas de imagen JPEG y PNG. Haz que las extensiones reflejen los archivos reales en lugar de depender de la alternativa PNG del cliente para un tipo desconocido. Para la instrucción en sí, la <a href="https://www.nano-banana.live/prompts/" target="_blank" rel="noopener">biblioteca de indicaciones de Nano Banana</a> ofrece un lugar útil para elaborar una edición precisa y repetible antes de aplicarla a una colección.</p>
+
+<h2>Ejecuta un lote de Python que tolere fallos</h2>
+<p>Antes de copiar código, observa una diferencia entre las fuentes suministradas. El ejemplo oficial de interacción de Google usa <code>gemini-nano-banana-2.1</code>, mientras que la instantánea del repositorio llama a <code>gemini-3.1-flash-image</code>. Las pruebas no explican la compatibilidad entre esos identificadores. La muestra de abajo conserva el valor mostrado en el ejemplo suministrado por Google usando <code>MODEL</code> como constante; confirma el identificador en la <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">documentación oficial de Gemini</a> antes de una ejecución larga.</p>
+<p>El código usa solo la superficie de API demostrada y envía un archivo cada vez. A propósito no añade reintentos automáticos, porque las fuentes suministradas no definen una política de reintento.</p>
+<pre><code>import base64
+import mimetypes
+import os
+from pathlib import Path
+
+from google import genai
+
+MODEL = 'gemini-nano-banana-2.1'
+
+
+def edit_batch(input_dir, output_dir, prompt):
+    api_key = os.getenv('GOOGLE_API_KEY') or os.getenv('GEMINI_API_KEY')
+    if not api_key:
+        raise RuntimeError(
+            'Set GOOGLE_API_KEY or GEMINI_API_KEY before running this script.'
+        )
+
+    client = genai.Client(api_key=api_key)
+    input_dir = Path(input_dir)
+    output_dir = Path(output_dir)
+    output_dir.mkdir(parents=True, exist_ok=True)
+    failures = []
+
+    for input_file in sorted(input_dir.iterdir()):
+        if not input_file.is_file():
+            continue
+
+        mime_type = mimetypes.guess_type(input_file.name)[0] or 'image/png'
+        if not mime_type.startswith('image/'):
+            failures.append(input_file.name)
+            print(f'[!] Unsupported input type: {mime_type}')
+            continue
+
+        image_bytes = input_file.read_bytes()
+        try:
+            interaction = client.interactions.create(
+                model=MODEL,
+                input=[
+                    {'type': 'text', 'text': prompt},
+                    {
+                        'type': 'image',
+                        'data': base64.b64encode(image_bytes).decode('utf-8'),
+                        'mime_type': mime_type,
+                    },
+                ],
+                response_format={
+                    'type': 'image',
+                    'mime_type': 'image/png',
+                },
+            )
+        except Exception as error:
+            failures.append(input_file.name)
+            print(f'[!] API Error for {input_file.name}: {error}')
+            continue
+
+        if not interaction.output_image:
+            failures.append(input_file.name)
+            print('[!] No image returned. Check the prompt and safety filters.')
+            continue
+
+        output_path = output_dir / f'{input_file.stem}_edited.png'
+        output_path.write_bytes(
+            base64.b64decode(interaction.output_image.data)
+        )
+        print(f'[+] Saved: {output_path}')
+
+    if failures:
+        raise RuntimeError(
+            f'{len(failures)} image(s) failed: {failures}'
+        )
+
+
+edit_batch(
+    'inputs',
+    'outputs',
+    'Replace the background with a neon cyberpunk city while preserving subject lighting.',
+)</code></pre>
+<p>La llamada final aplica la misma instrucción a cada imagen. Una excepción de solicitud se anota con su nombre de archivo, y si falta <code>output_image</code> se informa de ello, y los datos correctos se decodifican en la salida PNG correspondiente. El error de resumen aparece solo después de intentar todos los archivos, así que una sola solicitud incorrecta no elimina en silencio las demás salidas.</p>
+
+<h2>Controla los formatos de salida de imágenes con IA y las revisiones</h2>
+<p>Los ejemplos oficiales de Google muestran un <code>response_format</code> de tipo <code>image</code>, tipos MIME <code>image/jpeg</code> y <code>image/png</code>, una relación de aspecto de <code>16:9</code>, y un tamaño de imagen de <code>2K</code>. El extracto suministrado no publica la matriz permitida completa, así que trata estos valores como demostrados y no como una lista exhaustiva de compatibilidad. Consulta la <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">documentación oficial actual de generación de imágenes</a> antes de cambiar el formato, la relación o el tamaño.</p>
+<ul>
+<li>Mantén alineados el tipo MIME pedido y la extensión del archivo; el ejemplo pide PNG y escribe la salida <code>.png</code> en un archivo.</li>
+<li>Decodifica <code>output_image.data</code> antes de escribirlo, en lugar de guardar el texto base64 como imagen.</li>
+<li>Anota el modelo, la indicación y el nombre del archivo de entrada con cada resultado para poder reproducir a propósito una corrección posterior.</li>
+</ul>
+<p>Para cambios posteriores, Google describe la conversación de varios turnos como la forma recomendada de iterar sobre una imagen. Conserva <code>interaction.id</code> junto con el nombre del archivo de origen y pásalo como <code>previous_interaction_id</code> en la solicitud siguiente:</p>
+<pre><code>revision = client.interactions.create(
+    model=MODEL,
+    input='Update this infographic to be in Spanish. Do not change other elements.',
+    previous_interaction_id=interaction.id,
+    response_format={
+        'type': 'image',
+        'mime_type': 'image/png',
+        'aspect_ratio': '16:9',
+        'image_size': '2K',
+    },
+)</code></pre>
+<p>Esto ata una corrección a la interacción generada en lugar de volver a ejecutar a ciegas la imagen de origen. El mismo paso de decodificación base64 puede guardar la salida revisada.</p>
+
+<h2>Corrige errores de la API de imágenes con IA sin volver a empezar</h2>
+<p>Las comprobaciones y los mensajes de error del repositorio ofrecen una secuencia concreta de diagnóstico:</p>
+<ol>
+<li><strong>Falta la clave de API:</strong> Si Python lanza <code>Set GOOGLE_API_KEY or GEMINI_API_KEY before running this script.</code>, define una de esas variables en el proceso que inicia el script. No pongas la clave en el código fuente ni en la salida de diagnóstico.</li>
+<li><strong>No se encuentra el archivo de entrada:</strong> El ayudante de referencia lanza <code>FileNotFoundError</code> con la ruta que falta. Comprueba que la ruta sea relativa al directorio desde el que se lanzó Python, no necesariamente al directorio que contiene el script.</li>
+<li><strong>Tipo de entrada no admitido:</strong> El ayudante rechaza un tipo MIME detectado que no empieza por <code>image/</code>. Si la detección no devuelve nada, la fuente recurre a <code>image/png</code>; no uses esa alternativa para disimular un archivo desconocido o con un nombre incorrecto.</li>
+<li><strong>No se devolvió imagen:</strong> Cuando <code>interaction.output_image</code> está ausente, el repositorio dice que revises la indicación y los filtros de seguridad. Haz la instrucción de edición más específica y prueba ese único archivo antes de volver a ejecutar la colección.</li>
+<li><strong>Otra excepción de API:</strong> El repositorio captura la excepción e imprime <code>[!] API Error</code> seguido de su mensaje. Conserva ese texto completo. Luego reproduce el problema con un archivo usando la referencia <code>edit_image()</code> como ayudante: una solicitud de un solo archivo que funciona apunta a la lógica del lote, mientras que el mismo fallo en las dos rutas apunta a la solicitud misma.</li>
+<li><strong>Error de proxy de la API de imágenes en Python:</strong> El archivo <code>nano_api.py</code> suministrado es un cliente del SDK, no un proxy documentado. Por tanto, las pruebas no pueden identificar una causa propia del proxy. Si otro envoltorio de Python se sitúa delante, conserva la excepción completa del envoltorio y el texto de diagnóstico, y compara una solicitud directa con la solicitud que pasa por el proxy antes de decidir qué capa falló.</li>
+</ol>
+<p>Las fuentes suministradas no ofrecen remedios según el estado, límites de solicitud ni reglas de reintento, así que evita inventarlos a partir de un mensaje de error genérico. Usa la documentación oficial actual de la API para esos casos. Para fallos de preparación antes de enviar una solicitud, la <a href="https://www.nano-banana.live/blog/troubleshooting-install.html" target="_blank" rel="noopener">guía de instalación y resolución de problemas</a> es la referencia adecuada; para una solicitud válida que no devuelve imagen, vuelve a la <a href="https://www.nano-banana.live/prompts/" target="_blank" rel="noopener">biblioteca de indicaciones</a> y aísla la instrucción en una entrada que sepas que es válida.</p>
+        <h2>Fuentes</h2>
+        <ul><li><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/image-generation</a></li><li><a href="https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py" target="_blank" rel="noopener">https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

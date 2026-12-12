@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>API de imágenes de Gemini: relación de aspecto y resolución 4K | Nano Banana</title>
+  <meta name="description" content="Cómo se corresponden los tokens image_size de Gemini con los píxeles. Nano Banana 2.1 documenta 1K, 2K y 4K, y 4K no es un único tamaño fijo en píxeles.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/blog/gemini-image-api-aspect-ratio-resolution.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/gemini-image-api-aspect-ratio-resolution.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/gemini-image-api-aspect-ratio-resolution.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/gemini-image-api-aspect-ratio-resolution.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/gemini-image-api-aspect-ratio-resolution.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="API de imágenes de Gemini: relación de aspecto y resolución 4K | Nano Banana">
+<meta property="og:description" content="Cómo se corresponden los tokens image_size de Gemini con los píxeles. Nano Banana 2.1 documenta 1K, 2K y 4K, y 4K no es un único tamaño fijo en píxeles.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/gemini-image-api-aspect-ratio-resolution.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="API de imágenes de Gemini: relación de aspecto y resolución 4K | Nano Banana">
+<meta name="twitter:description" content="Cómo se corresponden los tokens image_size de Gemini con los píxeles. Nano Banana 2.1 documenta 1K, 2K y 4K, y 4K no es un único tamaño fijo en píxeles.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"API de imágenes de Gemini: relación de aspecto y resolución 4K","description":"Cómo se corresponden los tokens image_size de Gemini con los píxeles. Nano Banana 2.1 documenta 1K, 2K y 4K, y 4K no es un único tamaño fijo en píxeles.","datePublished":"2026-09-04","dateModified":"2026-10-20","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/gemini-image-api-aspect-ratio-resolution.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"API de imágenes de Gemini: relación de aspecto y resolución 4K","item":"https://www.nano-banana.live/es/blog/gemini-image-api-aspect-ratio-resolution.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="../guides/quickstart.html">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../blog.html" class="active">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/gemini-image-api-aspect-ratio-resolution.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/gemini-image-api-aspect-ratio-resolution.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="gemini-image-api-aspect-ratio-resolution.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">API de imágenes de Gemini: relación de aspecto y resolución 4K</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">← Volver al blog</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Tutorial de API • 4 de septiembre de 2026 • Actualizado el 20 de octubre de 2026</div>
+        <h1>API de imágenes de Gemini: relación de aspecto y resolución 4K</h1>
+        <p class="lead" style="margin:20px auto;">Cómo funcionan aspect_ratio e image_size en la API de imágenes de Gemini, incluidos los tamaños 1K, 2K y 4K documentados para Nano Banana 2.1.</p>
+      </header>
+      <div class="article-content">
+        <p>Si ya has hecho una llamada a la <strong>API de imágenes de Gemini</strong> y has acabado con una forma incorrecta o una salida de aspecto suave, la corrección suele estar en un solo lugar: el objeto <code>response_format</code> que se pasa a <code>interactions.create()</code>. Dos campos anidados, <code>aspect_ratio</code> y <code>image_size</code>, controlan la imagen renderizada, y fijarlos de forma explícita es la diferencia entre un recurso predecible y una generación aislada. El comportamiento siguiente está tomado de la documentación de generación de imágenes de Google, para que puedas cotejarlo con la página en vivo si cambia un token.</p>
+
+<h2>Dónde viven la relación de aspecto y la resolución en la petición</h2>
+<p>La <strong>API de imágenes de Gemini</strong> expone los controles de salida de imagen a través de un único <code>response_format</code> objeto. Dentro de ese objeto, <code>aspect_ratio</code> acepta una cadena como <code>"16:9"</code> y <code>image_size</code> acepta un token como <code>"2K"</code>. Según <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">ai.google.dev/gemini-api/docs/image-generation</a>, puedes controlar "la relación de aspecto y el tamaño de la imagen de salida usando los <code>aspect_ratio</code> y <code>image_size</code> campos dentro de <code>response_format</code>". Si omites ambos, el comportamiento predeterminado documentado es que el tamaño de salida coincide automáticamente con la imagen de entrada, o el modelo recurre a cuadrados 1:1 cuando no hay entrada.</p>
+
+<h2>El campo response_format, en breve</h2>
+<p><code>response_format</code> acepta un solo objeto o un array. Pasa un solo objeto cuando quieras que vuelva solo una imagen; pasa un array cuando quieras texto más imagen. La forma usada en el ejemplo oficial de Python para una imagen 2K y 16:9 es:</p>
+<pre><code>response_format = {
+    "type": "image",
+    "mime_type": "image/jpeg",
+    "aspect_ratio": "16:9",
+    "image_size": "2K",
+}</code></pre>
+<p>Al fijar <code>type</code> en <code>"image"</code> se suprime la respuesta conversacional de texto y se devuelve solo la imagen generada, que es el patrón más limpio para un flujo solo de generación. Si necesitas un pie más una imagen, cambia el objeto único por una lista como <code>[{"type": "text"}, {"type": "image"}]</code>, como se muestra en la misma página de la documentación.</p>
+
+<h2>Elegir un aspect_ratio</h2>
+<p>El único valor de relación de aspecto mostrado explícitamente en la documentación actual de generación de imágenes es <code>"16:9"</code>, usado dentro de <code>response_format</code> para el ejemplo oficial de infografía apaisada. En las peticiones solo con indicación y sin <code>response_format</code> suministrado, el valor predeterminado documentado son cuadrados 1:1. La documentación no enumera en esta página una lista más amplia de tokens de relación de aspecto admitidos, así que el camino más seguro es partir del ejemplo oficial y confirmar cualquier token adicional en la referencia del modelo en <a href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener">ai.google.dev/gemini-api/docs/models</a> antes de usarlos. Pasa el valor como una cadena exactamente como aparece en la referencia del modelo, no como un número ni como una abreviatura sin dos puntos.</p>
+
+<h2>Elegir un image_size</h2>
+<p>Revisado <time datetime="2026-10-20">el 20 de octubre de 2026</time> frente a <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">la documentación de generación de imágenes de Google</a>: los modelos de imagen Gemini 3 generan imágenes 1K de forma predeterminada y también pueden producir 2K y 4K. El <code>image_size</code> debe usar una K mayúscula en el valor, como <code>"1K"</code>, <code>"2K"</code>, o <code>"4K"</code>. Los valores en minúscula se rechazan. Un tamaño de 512px está documentado solo para Gemini 3.1 Flash Image, y el modelo de imagen Gemini 3.1 Flash Lite está documentado solo para 1K.</p>
+<p>El ejemplo de Python más adelante en esta página permanece fijado a <code>gemini-3.1-flash-image</code> y <code>"2K"</code>, que sigue siendo un token documentado. Para un proyecto nuevo, la lista de modelos de Google recomienda Nano Banana 2.1, <code>gemini-nano-banana-2.1</code>.</p>
+
+<h2>El 4K nativo no es un solo tamaño en píxeles</h2>
+<p>En la tabla de Nano Banana 2.1 de esa documentación, la fila 1:1 es 1024×1024 en 1K, 2048×2048 en 2K y 4096×4096 en 4K. La misma etiqueta "4K" en la fila 16:9 es 5504×3072, no 4096×4096. Así que 4K es un token <code>image_size</code> cuyas dimensiones en píxeles dependen de la relación de aspecto. La documentación enumera las demás relaciones; esta nota no repite cada celda.</p>
+<p>Ese tamaño de API también es distinto de la resolución nativa de un modelo local. El inicio rápido describe HiDream-O1-Image como un modelo de 8B con generación nativa a 2048px. Esa frase trata de un punto de control de pesos abiertos, no del token 4K de Gemini, y no es una comparación de calidad.</p>
+
+<h2>Valores predeterminados y cuándo entran en juego</h2>
+<p>La documentación de Google afirma que el tamaño de salida "coincide automáticamente con el tamaño de la imagen de entrada, o se genera como cuadrados 1:1." Eso tiene dos consecuencias prácticas:</p>
+<ol>
+<li>Si envías una petición de edición con una imagen de referencia y no pasas <code>response_format</code>, la salida hereda la resolución y la relación de aspecto de la referencia.</li>
+<li>Si envías una petición de texto a imagen sin imagen de entrada y sin <code>response_format</code>, obtienes una imagen 1:1 cuya resolución la decide el modelo.</li>
+</ol>
+<p>Para resultados predecibles y repetibles, por ejemplo un recurso de banner o una ficha de producto, fija ambos <code>aspect_ratio</code> y <code>image_size</code> de forma explícita en cada llamada.</p>
+
+<h2>Ejemplo de Python paso a paso</h2>
+<p>El ejemplo siguiente de la <strong>API de imágenes de Gemini</strong> reproduce el patrón oficial de "actualizar una infografía", condensado para centrarse en los campos de resolución y relación de aspecto. Supone que tienes el paquete <code>google-genai</code> instalado y una <code>GEMINI_API_KEY</code> disponible como variable de entorno; para una configuración nueva, consulta <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">el inicio rápido de Nano Banana</a> y <a href="https://www.nano-banana.live/blog/how-to-run-locally.html" target="_blank" rel="noopener">la guía de ejecución en local</a> para el contexto sobre la API en la nube frente a los modelos locales de pesos abiertos.</p>
+<pre><code>import base64
+from google import genai
+
+client = genai.Client()  # reads GEMINI_API_KEY from the environment
+
+interaction = client.interactions.create(
+    model="gemini-3.1-flash-image",
+    input="Update this infographic to be in Spanish. Do not change any other elements of the image.",
+    previous_interaction_id="&lt;PREVIOUS_INTERACTION_ID&gt;",
+    response_format={
+        "type": "image",
+        "mime_type": "image/jpeg",
+        "aspect_ratio": "16:9",
+        "image_size": "2K",
+    },
+)
+
+if interaction.output_image:
+    with open("hero.jpg", "wb") as f:
+        f.write(base64.b64decode(interaction.output_image.data))
+</code></pre>
+<p>Los bytes devueltos en <code>interaction.output_image.data</code> están codificados en base64; el auxiliar de arriba los descodifica y los escribe en disco. Confirma los nombres exactos de los campos y los tokens admitidos frente a la referencia en vivo en <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">ai.google.dev/gemini-api/docs/image-generation</a> antes de publicar, porque los nombres de campo del modelo pueden cambiar entre versiones.</p>
+
+<h2>Edición a lo largo de los turnos</h2>
+<p>Para ediciones de varios turnos, pasa <code>previous_interaction_id</code> en lugar de volver a subir la imagen, como se muestra en el ejemplo oficial de infografía a español. Aun así puedes fijar <code>response_format</code> en la llamada de seguimiento, que es como la documentación oficial convierte una infografía en inglés a una versión en español 16:9 y 2K sin volver a indicar el diseño. Si un turno devuelve una relación o un tamaño que no esperabas, ten en cuenta que la documentación afirma que, sin <code>response_format</code>, el tamaño de salida coincide automáticamente con el tamaño de la imagen de entrada o vuelve a cuadrados 1:1; no afirma que herede la forma del turno anterior en una edición de varios turnos. Para asegurar la salida deseada, fija explícitamente <code>response_format</code> en cada llamada.</p>
+
+<h2>Lista rápida antes de publicar</h2>
+<ul>
+<li>Confirma el nombre del modelo en la referencia de modelos en <a href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener">ai.google.dev/gemini-api/docs/models</a>. El ejemplo de abajo se mantiene en <code>gemini-3.1-flash-image</code>. La documentación de imágenes de Google recomienda <code>gemini-nano-banana-2.1</code> para proyectos nuevos.</li>
+<li>Pasa siempre <code>aspect_ratio</code> y <code>image_size</code> para una salida de tipo recurso, en lugar de depender de los valores predeterminados.</li>
+<li>Fija <code>type: "image"</code> en <code>response_format</code> cuando no quieras una respuesta de texto, o usa una forma de array para texto más imagen.</li>
+<li>Recuerda que cada imagen generada lleva una marca de agua SynthID, según la documentación de generación de imágenes.</li>
+<li>Si algo no cuadra, las <a href="https://www.nano-banana.live/faq.html" target="_blank" rel="noopener">preguntas frecuentes de Nano Banana</a> cubren la configuración de variables de entorno y los errores habituales de forma de la petición.</li>
+</ul>
+        <h2>Fuentes</h2>
+        <ul><li><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/image-generation</a></li><li><a href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/models</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

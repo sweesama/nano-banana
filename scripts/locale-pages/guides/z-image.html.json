@@ -1,0 +1,446 @@
+{
+  "Z-Image Documentation | Efficient 6B Image Generation | Nano Banana": {
+    "ar": "وثائق Z-Image | توليد صور فعّال من 6B | Nano Banana",
+    "es": "Documentación de Z-Image | Generación de imágenes eficiente de 6B | Nano Banana"
+  },
+  "Z-Image": {
+    "ar": "Z-Image",
+    "es": "Z-Image"
+  },
+  "Efficient Image Generation with Single-Stream Diffusion": {
+    "ar": "توليد صور فعّال بانتشار أحادي التدفق",
+    "es": "Generación de imágenes eficiente con difusión de un solo flujo"
+  },
+  "An efficient 6-billion-parameter foundation model for image generation. Through systematic optimization, it proves that top-tier performance is achievable without relying on enormous model sizes.": {
+    "ar": "نموذج أساس فعّال لتوليد الصور من 6 مليارات معامل. يثبت بالتحسين المنهجي أن الأداء المتقدم ممكن من دون الاعتماد على أحجام نماذج هائلة.",
+    "es": "Un modelo fundacional eficiente de 6 mil millones de parámetros para generar imágenes. Mediante una optimización sistemática, demuestra que un rendimiento de primer nivel es posible sin depender de tamaños de modelo enormes."
+  },
+  "欢迎来到 Z-Image 项目！我们很高兴地推出 Z-Image，一个高效的60亿参数图像生成基础模型。它通过系统性的优化证明了顶尖性能的实现无需依赖巨大规模，在照片级真实感图像生成和中英双语文本渲染方面效果突出。": {
+    "ar": "欢迎来到 Z-Image 项目！我们很高兴地推出 Z-Image，一个高效的60亿参数图像生成基础模型。它通过系统性的优化证明了顶尖性能的实现无需依赖巨大规模，在照片级真实感图像生成和中英双语文本渲染方面效果突出。",
+    "es": "欢迎来到 Z-Image 项目！我们很高兴地推出 Z-Image，一个高效的60亿参数图像生成基础模型。它通过系统性的优化证明了顶尖性能的实现无需依赖巨大规模，在照片级真实感图像生成和中英双语文本渲染方面效果突出。"
+  },
+  "🤗 Hugging Face": {
+    "ar": "🤗 Hugging Face",
+    "es": "🤗 Hugging Face"
+  },
+  "🤖 ModelScope": {
+    "ar": "🤖 ModelScope",
+    "es": "🤖 ModelScope"
+  },
+  "📦 GitHub": {
+    "ar": "📦 GitHub",
+    "es": "📦 GitHub"
+  },
+  "Core Features 核心特性": {
+    "ar": "الخصائص الأساسية 核心特性",
+    "es": "Funciones principales 核心特性"
+  },
+  "Photorealistic": {
+    "ar": "واقعي كالصور",
+    "es": "Fotorrealista"
+  },
+  "Photography-level Realism": {
+    "ar": "واقعية بمستوى التصوير",
+    "es": "Realismo de nivel fotográfico"
+  },
+  "1 Second": {
+    "ar": "ثانية واحدة",
+    "es": "1 segundo"
+  },
+  "Ultra-fast Inference": {
+    "ar": "استدلال فائق السرعة",
+    "es": "Inferencia ultrarrápida"
+  },
+  "6B+ Params": {
+    "ar": "6B+ معاملات",
+    "es": "6B+ parámetros"
+  },
+  "Efficient Architecture": {
+    "ar": "معمارية فعّالة",
+    "es": "Arquitectura eficiente"
+  },
+  "Bilingual Text": {
+    "ar": "نص ثنائي اللغة",
+    "es": "Texto bilingüe"
+  },
+  "CN/EN Text Rendering": {
+    "ar": "عرض النص CN/EN",
+    "es": "Renderizado de texto CN/EN"
+  },
+  "16 GB VRAM": {
+    "ar": "16 GB VRAM",
+    "es": "16 GB VRAM"
+  },
+  "Consumer GPU Friendly": {
+    "ar": "مناسب لـ GPU الاستهلاكية",
+    "es": "Apto para GPU de consumo"
+  },
+  "World Knowledge": {
+    "ar": "معرفة بالعالم",
+    "es": "Conocimiento del mundo"
+  },
+  "Deep Understanding": {
+    "ar": "فهم عميق",
+    "es": "Comprensión profunda"
+  },
+  "Models 模型系列": {
+    "ar": "النماذج 模型系列",
+    "es": "Modelos 模型系列"
+  },
+  "At just 6 billion parameters, Z-Image produces photorealistic images on par with models an order of magnitude larger.": {
+    "ar": "بـ 6 مليارات معامل فقط، ينتج Z-Image صوراً واقعية كالتصوير بمستوى نماذج أكبر بمرتبة حجم.",
+    "es": "Con solo 6 mil millones de parámetros, Z-Image produce imágenes fotorrealistas a la altura de modelos un orden de magnitud mayores."
+  },
+  "仅以60亿参数的规模，Z-Image 能生成与参数量大一个数量级的模型相媲美的照片级真实感图像。": {
+    "ar": "仅以60亿参数的规模，Z-Image 能生成与参数量大一个数量级的模型相媲美的照片级真实感图像。",
+    "es": "仅以60亿参数的规模，Z-Image 能生成与参数量大一个数量级的模型相媲美的照片级真实感图像。"
+  },
+  "🔧 Z-Image-Omni-Base": {
+    "ar": "🔧 Z-Image-Omni-Base",
+    "es": "🔧 Z-Image-Omni-Base"
+  },
+  "A foundation model designed for easy fine-tuning, unifying image generation and editing capabilities.": {
+    "ar": "نموذج أساس مصمّم لضبط دقيق سهل، ويوحّد قدرتي توليد الصور وتحريرها.",
+    "es": "Un modelo fundacional pensado para un ajuste fino sencillo, que unifica la generación y la edición de imágenes."
+  },
+  "⚡ Z-Image-Turbo": {
+    "ar": "⚡ Z-Image-Turbo",
+    "es": "⚡ Z-Image-Turbo"
+  },
+  "A distilled version with strong photorealistic generation, accurate bilingual text rendering. Achieves top performance with only": {
+    "ar": "نسخة مقطّرة بتوليد واقعي قوي وعرض دقيق للنص ثنائي اللغة. تبلغ أداءً متقدماً بـ",
+    "es": "Una versión destilada con generación fotorrealista sólida y un renderizado preciso de texto bilingüe. Alcanza un rendimiento alto con solo"
+  },
+  "8 steps": {
+    "ar": "8 خطوات",
+    "es": "8 pasos"
+  },
+  "🤗 Download": {
+    "ar": "🤗 تنزيل",
+    "es": "🤗 Descargar"
+  },
+  "✏️ Z-Image-Edit": {
+    "ar": "✏️ Z-Image-Edit",
+    "es": "✏️ Z-Image-Edit"
+  },
+  "Specialized for image editing. Excels at complex instructions, from local modifications to global style transformations.": {
+    "ar": "مخصّص لتحرير الصور. يتقن التعليمات المعقّدة، من التعديلات الموضعية إلى تحويلات الأسلوب الشاملة.",
+    "es": "Especializado en editar imágenes. Destaca en instrucciones complejas, desde cambios locales hasta transformaciones globales de estilo."
+  },
+  "Architecture 架构": {
+    "ar": "المعمارية 架构",
+    "es": "Arquitectura 架构"
+  },
+  "Z-Image adopts a": {
+    "ar": "يعتمد Z-Image تصميم",
+    "es": "Z-Image adopta el diseño"
+  },
+  "Single-Stream Diffusion Transformer": {
+    "ar": "Single-Stream Diffusion Transformer",
+    "es": "Single-Stream Diffusion Transformer"
+  },
+  "architecture. This design unifies the processing of various conditional inputs (text, image embeddings) with noisy image latents into a single sequence fed into the Transformer backbone.": {
+    "ar": "المعماري. يوحّد هذا التصميم معالجة مدخلات شرطية متنوعة (النص وتضمينات الصورة) مع المتغيرات الكامنة المشوشة للصورة في تسلسل واحد يُدخل إلى عمود Transformer.",
+    "es": "como arquitectura. Este diseño unifica el procesamiento de varias entradas condicionales (texto, incrustaciones de imagen) con los latentes ruidosos de la imagen en una sola secuencia que entra en la red principal del Transformer."
+  },
+  "Z-Image 模型采用单流扩散 Transformer 架构。该设计将文本、图像嵌入等多种条件输入与带噪声的图像潜变量统一为单个序列，并送入 Transformer 主干网络进行处理。": {
+    "ar": "Z-Image 模型采用单流扩散 Transformer 架构。该设计将文本、图像嵌入等多种条件输入与带噪声的图像潜变量统一为单个序列，并送入 Transformer 主干网络进行处理。",
+    "es": "Z-Image 模型采用单流扩散 Transformer 架构。该设计将文本、图像嵌入等多种条件输入与带噪声的图像潜变量统一为单个序列，并送入 Transformer 主干网络进行处理。"
+  },
+  "Arena Ranking 竞技场排名": {
+    "ar": "ترتيب الساحة 竞技场排名",
+    "es": "Clasificación de la arena 竞技场排名"
+  },
+  "According to Elo-based Human Preference Evaluation (Alibaba AI Arena), Z-Image shows highly competitive performance against leading models and was presented as one of the strongest open-source image systems of its release window.": {
+    "ar": "وفق تقييم التفضيل البشري القائم على Elo (Alibaba AI Arena)، يُظهر Z-Image أداءً تنافسياً عالياً أمام النماذج الرائدة، وقُدّم كأحد أقوى أنظمة الصور مفتوحة المصدر في نافذة إصداره.",
+    "es": "Según la evaluación de preferencia humana basada en Elo (Alibaba AI Arena), Z-Image muestra un rendimiento muy competitivo frente a los modelos líderes y se presentó como uno de los sistemas de imagen de código abierto más fuertes de su ventana de publicación."
+  },
+  "根据 Elo 人类偏好评估（在 Alibaba AI Arena 上），Z-Image 与其他领先模型相比表现出极强的竞争力，并在其发布阶段被视为最强的开源图像模型之一。": {
+    "ar": "根据 Elo 人类偏好评估（在 Alibaba AI Arena 上），Z-Image 与其他领先模型相比表现出极强的竞争力，并在其发布阶段被视为最强的开源图像模型之一。",
+    "es": "根据 Elo 人类偏好评估（在 Alibaba AI Arena 上），Z-Image 与其他领先模型相比表现出极强的竞争力，并在其发布阶段被视为最强的开源图像模型之一。"
+  },
+  "🏆 Top Open-Source Tier": {
+    "ar": "🏆 الفئة العليا مفتوحة المصدر",
+    "es": "🏆 Nivel superior de código abierto"
+  },
+  "⚡ 8-Step Inference": {
+    "ar": "⚡ استدلال من 8 خطوات",
+    "es": "⚡ Inferencia de 8 pasos"
+  },
+  "💾 16GB VRAM": {
+    "ar": "💾 16GB VRAM",
+    "es": "💾 16GB VRAM"
+  },
+  "1. Efficient Photorealistic Quality 极致高效的照片级真实感": {
+    "ar": "1. جودة واقعية كالتصوير بكفاءة 极致高效的照片级真实感",
+    "es": "1. Calidad fotorrealista eficiente 极致高效的照片级真实感"
+  },
+  "Z-Image-Turbo excels at producing images with photography-level realism, demonstrating fine control over details, lighting, and textures. It balances high fidelity with strong aesthetic quality in composition and overall mood.": {
+    "ar": "يتقن Z-Image-Turbo إنتاج صور بواقعية بمستوى التصوير، مع تحكم دقيق في التفاصيل والإضاءة والملمس. يوازن بين الدقة العالية وجودة جمالية قوية في التكوين والمزاج العام.",
+    "es": "Z-Image-Turbo destaca al producir imágenes con realismo de nivel fotográfico, y muestra un control fino del detalle, la luz y las texturas. Equilibra la alta fidelidad con una calidad estética sólida en la composición y el ambiente general."
+  },
+  "Z-Image-Turbo 擅长生成具有摄影级别真实感的图像，能够精细控制画面的细节、光影和纹理。它在保证高保真度的同时，兼顾了构图与整体氛围上的美学表现。": {
+    "ar": "Z-Image-Turbo 擅长生成具有摄影级别真实感的图像，能够精细控制画面的细节、光影和纹理。它在保证高保真度的同时，兼顾了构图与整体氛围上的美学表现。",
+    "es": "Z-Image-Turbo 擅长生成具有摄影级别真实感的图像，能够精细控制画面的细节、光影和纹理。它在保证高保真度的同时，兼顾了构图与整体氛围上的美学表现。"
+  },
+  "2. Excellent Bilingual Text Rendering 卓越的中英双语文本渲染": {
+    "ar": "2. عرض ممتاز للنص ثنائي اللغة 卓越的中英双语文本渲染",
+    "es": "2. Excelente renderizado de texto bilingüe 卓越的中英双语文本渲染"
+  },
+  "Z-Image-Turbo can accurately render Chinese and English text while preserving facial realism and aesthetic composition, with results comparable to top-tier closed-source models. Even in challenging scenarios with small font sizes, it delivers designs that are both textually precise and visually compelling.": {
+    "ar": "يستطيع Z-Image-Turbo عرض النص الصيني والإنجليزي بدقة مع الحفاظ على واقعية الوجوه والتكوين الجمالي، بنتائج تقارن بنماذج مغلقة المصدر من الفئة العليا. حتى في الحالات الصعبة ذات الخط الصغير، يقدّم تصاميم دقيقة نصاً ومقنعة بصرياً.",
+    "es": "Z-Image-Turbo puede renderizar con precisión texto chino e inglés y conservar el realismo facial y la composición estética, con resultados comparables a modelos cerrados de primer nivel. Incluso en casos difíciles de letra pequeña, ofrece diseños precisos en el texto y convincentes a la vista."
+  },
+  "Z-Image-Turbo 能准确渲染中英文文本，同时保持人脸真实性和画面美感，效果媲美顶尖闭源模型。即使在小字号等高难度场景下，模型也能高质量地渲染文字。": {
+    "ar": "Z-Image-Turbo 能准确渲染中英文文本，同时保持人脸真实性和画面美感，效果媲美顶尖闭源模型。即使在小字号等高难度场景下，模型也能高质量地渲染文字。",
+    "es": "Z-Image-Turbo 能准确渲染中英文文本，同时保持人脸真实性和画面美感，效果媲美顶尖闭源模型。即使在小字号等高难度场景下，模型也能高质量地渲染文字。"
+  },
+  "3. Rich World Knowledge 广博的知识与文化理解": {
+    "ar": "3. معرفة غنية بالعالم 广博的知识与文化理解",
+    "es": "3. Amplio conocimiento del mundo 广博的知识与文化理解"
+  },
+  "Z-Image possesses a vast understanding of world knowledge and diverse cultural concepts. This allows it to accurately generate famous landmarks, well-known characters, and specific real-world objects.": {
+    "ar": "يمتلك Z-Image فهماً واسعاً لمعارف العالم ومفاهيم ثقافية متنوعة. يتيح له ذلك توليد المعالم الشهيرة والشخصيات المعروفة والأشياء الواقعية المحددة بدقة.",
+    "es": "Z-Image tiene una comprensión amplia del conocimiento del mundo y de conceptos culturales diversos. Eso le permite generar con precisión monumentos famosos, personajes conocidos y objetos concretos del mundo real."
+  },
+  "Z-Image 具备广博的世界知识与对多元文化的深刻理解。这使其能够精确生成各种主题，包括著名地标、知名人物和特定的现实世界物体。": {
+    "ar": "Z-Image 具备广博的世界知识与对多元文化的深刻理解。这使其能够精确生成各种主题，包括著名地标、知名人物和特定的现实世界物体。",
+    "es": "Z-Image 具备广博的世界知识与对多元文化的深刻理解。这使其能够精确生成各种主题，包括著名地标、知名人物和特定的现实世界物体。"
+  },
+  "4. Deep Semantic Understanding 引入先验知识的深度语义理解": {
+    "ar": "4. فهم دلالي عميق 引入先验知识的深度语义理解",
+    "es": "4. Comprensión semántica profunda 引入先验知识的深度语义理解"
+  },
+  "The powerful prompt enhancer (PE) uses a structured reasoning chain to inject logic and common sense, enabling the model to handle complex tasks like the \"chicken-and-rabbit problem\" or visualizing classical Chinese poetry.": {
+    "ar": "يستخدم محسّن الأوامر القوي (PE) سلسلة استدلال منظّمة لحقن المنطق والحس السليم، فيقدر النموذج على مهام معقّدة مثل «مسألة الدجاج والأرانب» أو تصوّر الشعر الصيني الكلاسيكي.",
+    "es": "El potente mejorador de indicaciones (PE) usa una cadena de razonamiento estructurada para inyectar lógica y sentido común, y así el modelo aborda tareas complejas como el «problema del pollo y el conejo» o visualizar poesía china clásica."
+  },
+  "强大的提示词增强器（PE）通过结构化推理链注入逻辑与常识，使模型能处理诸如\"鸡兔同笼\"或古诗可视化等复杂任务。在编辑任务中，即使用户指令模糊不清，模型也能运用其推理能力来推断用户的潜在意图。": {
+    "ar": "强大的提示词增强器（PE）通过结构化推理链注入逻辑与常识，使模型能处理诸如\"鸡兔同笼\"或古诗可视化等复杂任务。在编辑任务中，即使用户指令模糊不清，模型也能运用其推理能力来推断用户的潜在意图。",
+    "es": "强大的提示词增强器（PE）通过结构化推理链注入逻辑与常识，使模型能处理诸如\"鸡兔同笼\"或古诗可视化等复杂任务。在编辑任务中，即使用户指令模糊不清，模型也能运用其推理能力来推断用户的潜在意图。"
+  },
+  "5. Strong Instruction-Following 强大的指令遵循与创意编辑": {
+    "ar": "5. اتباع قوي للتعليمات 强大的指令遵循与创意编辑",
+    "es": "5. Seguimiento firme de instrucciones 强大的指令遵循与创意编辑"
+  },
+  "Z-Image-Edit can precisely execute complex instructions, such as simultaneously modifying a character's expression and pose while adding specified text. It maintains strong consistency even during significant transformations.": {
+    "ar": "يستطيع Z-Image-Edit تنفيذ تعليمات معقّدة بدقة، مثل تعديل تعبير الشخصية ووضعتها في الوقت نفسه مع إضافة نص محدّد. يحافظ على اتساق قوي حتى أثناء التحويلات الكبيرة.",
+    "es": "Z-Image-Edit puede ejecutar con precisión instrucciones complejas, como modificar a la vez la expresión y la pose de un personaje mientras añade un texto indicado. Mantiene una consistencia sólida incluso en transformaciones grandes."
+  },
+  "Z-Image-Edit 可精准执行复合指令，如同时修改人物的表情、动作并添加指定文字。即便在如此大幅的图像变换中，它也能保持极高的一致性，体现了对画面每一处元素的精细控制。": {
+    "ar": "Z-Image-Edit 可精准执行复合指令，如同时修改人物的表情、动作并添加指定文字。即便在如此大幅的图像变换中，它也能保持极高的一致性，体现了对画面每一处元素的精细控制。",
+    "es": "Z-Image-Edit 可精准执行复合指令，如同时修改人物的表情、动作并添加指定文字。即便在如此大幅的图像变换中，它也能保持极高的一致性，体现了对画面每一处元素的精细控制。"
+  },
+  "Summary 总结": {
+    "ar": "الخلاصة 总结",
+    "es": "Resumen 总结"
+  },
+  "Z-Image demonstrates that top-tier performance is not solely dependent on massive models and computational resources. This lowers the technical and cost barriers for researchers and developers, paving the way for more accessible and innovative applications.": {
+    "ar": "يُظهر Z-Image أن الأداء المتقدم لا يعتمد فقط على النماذج الضخمة وموارد الحوسبة. هذا يخفض الحواجز التقنية والكلفة للباحثين والمطورين، ويمهّد لتطبيقات أيسر وأكثر ابتكاراً.",
+    "es": "Z-Image demuestra que el rendimiento de primer nivel no depende solo de modelos enormes y de recursos de cómputo. Eso baja las barreras técnicas y de coste para investigadores y desarrolladores, y abre camino a aplicaciones más accesibles e innovadoras."
+  },
+  "Z-Image 证明了顶尖性能并非只依赖于巨大的模型和计算资源。这为更广泛的研究者和开发者降低了技术与成本门槛，为更多普惠、创新的应用铺平了道路。我们期待社区的积极参与和反馈。": {
+    "ar": "Z-Image 证明了顶尖性能并非只依赖于巨大的模型和计算资源。这为更广泛的研究者和开发者降低了技术与成本门槛，为更多普惠、创新的应用铺平了道路。我们期待社区的积极参与和反馈。",
+    "es": "Z-Image 证明了顶尖性能并非只依赖于巨大的模型和计算资源。这为更广泛的研究者和开发者降低了技术与成本门槛，为更多普惠、创新的应用铺平了道路。我们期待社区的积极参与和反馈。"
+  },
+  "Citation 引用": {
+    "ar": "الاستشهاد 引用",
+    "es": "Cita 引用"
+  },
+  "Welcome to cite our work. 欢迎引用我们的工作。": {
+    "ar": "نرحب بالاستشهاد بعملنا. 欢迎引用我们的工作。",
+    "es": "Te invitamos a citar nuestro trabajo. 欢迎引用我们的工作。"
+  },
+  "← Back to Quickstart": {
+    "ar": "→ العودة إلى البداية السريعة",
+    "es": "← Volver al inicio rápido"
+  },
+  "© 2026 Nano Banana — English‑first, static‑first.": {
+    "ar": "© 2026 Nano Banana — الإنجليزية أولاً، والصفحات الثابتة أولاً.",
+    "es": "© 2026 Nano Banana — primero en inglés, y estático."
+  },
+  "Complete Z-Image documentation. 6B parameter model with photorealistic quality, bilingual text rendering, and 16GB VRAM efficiency. Z-Image-Turbo for generation, Z-Image-Edit for editing.": {
+    "ar": "وثائق Z-Image الكاملة. نموذج من 6B معاملات بجودة واقعية كالتصوير، وعرض نص ثنائي اللغة، وكفاءة 16GB VRAM. Z-Image-Turbo للتوليد، وZ-Image-Edit للتحرير.",
+    "es": "Documentación completa de Z-Image. Modelo de 6B parámetros con calidad fotorrealista, renderizado de texto bilingüe y eficiencia de 16GB VRAM. Z-Image-Turbo para generar, Z-Image-Edit para editar."
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  },
+  "Z-Image Architecture: Single-Stream Diffusion Transformer": {
+    "ar": "معمارية Z-Image: محوّل انتشار أحادي التدفق",
+    "es": "Arquitectura de Z-Image: Transformer de difusión de un solo flujo"
+  },
+  "Z-Image Arena Ranking": {
+    "ar": "ترتيب Z-Image في الساحة",
+    "es": "Clasificación de Z-Image en la arena"
+  },
+  "Previous": {
+    "ar": "السابق",
+    "es": "Anterior"
+  },
+  "Sculpture": {
+    "ar": "منحوتة",
+    "es": "Escultura"
+  },
+  "Hand nail": {
+    "ar": "ظفر يد",
+    "es": "Uña de la mano"
+  },
+  "Hand ring": {
+    "ar": "خاتم في اليد",
+    "es": "Anillo en la mano"
+  },
+  "Girl reading": {
+    "ar": "فتاة تقرأ",
+    "es": "Chica leyendo"
+  },
+  "Man in suit": {
+    "ar": "رجل ببدلة",
+    "es": "Hombre de traje"
+  },
+  "Portrait": {
+    "ar": "صورة شخصية",
+    "es": "Retrato"
+  },
+  "Group photo": {
+    "ar": "صورة جماعية",
+    "es": "Foto de grupo"
+  },
+  "Girl in car": {
+    "ar": "فتاة في السيارة",
+    "es": "Chica en un coche"
+  },
+  "Beijing opera": {
+    "ar": "أوبرا بكين",
+    "es": "Ópera de Pekín"
+  },
+  "Lotus": {
+    "ar": "لوتس",
+    "es": "Loto"
+  },
+  "Girl with mask": {
+    "ar": "فتاة بقناع",
+    "es": "Chica con máscara"
+  },
+  "Next": {
+    "ar": "التالي",
+    "es": "Siguiente"
+  },
+  "Mid-Autumn": {
+    "ar": "منتصف الخريف",
+    "es": "Medio otoño"
+  },
+  "Sunday Sale": {
+    "ar": "تخفيضات الأحد",
+    "es": "Rebajas del domingo"
+  },
+  "CHUANGWEI": {
+    "ar": "CHUANGWEI",
+    "es": "CHUANGWEI"
+  },
+  "Journey": {
+    "ar": "رحلة",
+    "es": "Travesía"
+  },
+  "Pearl of Orient": {
+    "ar": "لؤلؤة الشرق",
+    "es": "Perla de Oriente"
+  },
+  "Horse Spirit": {
+    "ar": "روح الحصان",
+    "es": "Espíritu del caballo"
+  },
+  "Festive": {
+    "ar": "احتفالي",
+    "es": "Festivo"
+  },
+  "Design Contest": {
+    "ar": "مسابقة تصميم",
+    "es": "Concurso de diseño"
+  },
+  "Notre Dame": {
+    "ar": "نوتردام",
+    "es": "Notre Dame"
+  },
+  "Empire State": {
+    "ar": "إمباير ستيت",
+    "es": "Empire State"
+  },
+  "Hagia Sophia": {
+    "ar": "آيا صوفيا",
+    "es": "Santa Sofía"
+  },
+  "Taj Mahal": {
+    "ar": "تاج محل",
+    "es": "Taj Mahal"
+  },
+  "Myanmar Pagoda": {
+    "ar": "باغودا ميانمار",
+    "es": "Pagoda de Myanmar"
+  },
+  "Acropolis": {
+    "ar": "الأكروبوليس",
+    "es": "Acrópolis"
+  },
+  "Forbidden City": {
+    "ar": "المدينة المحرمة",
+    "es": "Ciudad Prohibida"
+  },
+  "St Paul": {
+    "ar": "سانت بول",
+    "es": "San Pablo"
+  },
+  "Golden Gate": {
+    "ar": "البوابة الذهبية",
+    "es": "Golden Gate"
+  },
+  "Moscow Cathedral": {
+    "ar": "كاتدرائية موسكو",
+    "es": "Catedral de Moscú"
+  },
+  "Temple": {
+    "ar": "معبد",
+    "es": "Templo"
+  },
+  "Chicken rabbit": {
+    "ar": "دجاج وأرانب",
+    "es": "Pollo y conejo"
+  },
+  "Horse riding": {
+    "ar": "ركوب الخيل",
+    "es": "Equitación"
+  },
+  "Tea cup": {
+    "ar": "فنجان شاي",
+    "es": "Taza de té"
+  },
+  "West Lake": {
+    "ar": "البحيرة الغربية",
+    "es": "Lago del Oeste"
+  },
+  "Water town": {
+    "ar": "بلدة مائية",
+    "es": "Pueblo del agua"
+  },
+  "Girl with dog": {
+    "ar": "فتاة مع كلب",
+    "es": "Chica con perro"
+  },
+  "Roasted food": {
+    "ar": "طعام مشوي",
+    "es": "Comida asada"
+  },
+  "Dog in hoodie": {
+    "ar": "كلب بهودي",
+    "es": "Perro con sudadera"
+  },
+  "Dog and owner": {
+    "ar": "كلب وصاحبه",
+    "es": "Perro y su dueño"
+  },
+  "Hoodie dog": {
+    "ar": "كلب الهودي",
+    "es": "Perro de sudadera"
+  }
+}

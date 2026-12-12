@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية | Nano Banana</title>
+  <meta name="description" content="أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية، منظّمة كهدف وإبقاء ودمج وقيود، مع خطوات API من Gemini الموثّقة.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/ai-image-prompt-recipes-background-replacement.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/ai-image-prompt-recipes-background-replacement.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/ai-image-prompt-recipes-background-replacement.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/ai-image-prompt-recipes-background-replacement.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/ai-image-prompt-recipes-background-replacement.html">
+  <!-- PAGE-METADATA:START -->
+<meta property="og:title" content="أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية | Nano Banana">
+<meta property="og:description" content="أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية، منظّمة كهدف وإبقاء ودمج وقيود، مع خطوات API من Gemini الموثّقة.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/ai-image-prompt-recipes-background-replacement.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية | Nano Banana">
+<meta name="twitter:description" content="أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية، منظّمة كهدف وإبقاء ودمج وقيود، مع خطوات API من Gemini الموثّقة.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية","description":"أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية، منظّمة كهدف وإبقاء ودمج وقيود، مع خطوات API من Gemini الموثّقة.","datePublished":"2026-10-23","dateModified":"2026-10-23","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/ai-image-prompt-recipes-background-replacement.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية","item":"https://www.nano-banana.live/ar/blog/ai-image-prompt-recipes-background-replacement.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/ai-image-prompt-recipes-background-replacement.html" hreflang="en" lang="en">English</a>
+      <a href="ai-image-prompt-recipes-background-replacement.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/ai-image-prompt-recipes-background-replacement.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار التنقل"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">صياغة الأوامر • 23 أكتوبر 2026</div>
+        <h1>أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية</h1>
+        <p class="lead" style="margin:20px auto;">أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية، منظّمة كهدف وإبقاء ودمج وقيود، مع خطوات API من Gemini الموثّقة.</p>
+      </header>
+      <div class="article-content">
+        <p>يفصل أمر استبدال الخلفية العملي ما يجب تغييره وما يُطلب إبقاؤه وكيف يتصل المشهد الجديد بالعنصر. إنّ <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">وثائق Gemini الرسمية لتوليد الصور</a> توضّح تمرير تعليمة نصية وصورة مصدر مرمّزة بـ base64 في التفاعل نفسه. إنّ <a href="https://www.nano-banana.live/blog/top-prompt-recipes.html" target="_blank" rel="noopener">دليل الوصفات</a> يوصي بتعليمات محددة تصف ما يُغيَّر وما يُبقى بدل قائمة من الوسوم.</p>
+
+<h2>أمر الهدف والإبقاء والدمج والتقييد</h2>
+<p>إنّ <a href="https://www.nano-banana.live/prompts/" target="_blank" rel="noopener">مجموعة وصفات استبدال الخلفية</a> توفّر أوامر قابلة للنسخ تتناول هوية العنصر والوضعية والإضاءة والظلال وهندسة المنتج. يمكن تنظيم هذه العناصر في موجز تحرير من أربعة أجزاء: الهدف، والإبقاء، والدمج، والتقييد.</p>
+
+<blockquote>استبدل الخلفية فقط بـ[بيئة جديدة]. أبقِ [الهوية أو هندسة المنتج] و[الوضعية والإطار والتفاصيل الثابتة الأخرى]. طابق إضاءة البيئة الجديدة ولونها وظلالها ومنظورها مع العنصر. لا تقصّ ولا تضف عناصر ولا تغيّر أسلوب العنصر.</blockquote>
+
+<p>هنا «أبقِ» تعليمة للمحرّر، لا ضماناً لنتيجة مطابقة. افحص التفاصيل المهمة للصورة النهائية بعد كل تعديل.</p>
+
+<ul>
+<li><strong>الهدف:</strong> سمِّ بيئة استبدال واحدة واحصر التعديل المطلوب في الخلفية.</li>
+<li><strong>الإبقاء:</strong> اسرد الهوية وملامح الوجه والوضعية والملابس وهندسة المنتج وزاوية الكاميرا والإطار أو غيرها من التفاصيل التي ينبغي أن تبقى ثابتة.</li>
+<li><strong>الدمج:</strong> حدّد اتجاه الضوء الجديد ودرجة حرارة اللون والظلال والمنظور حتى يتصل العنصر والخلفية بصرياً.</li>
+<li><strong>التقييد:</strong> اذكر ما لا ينبغي للمحرّر تغييره، بما في ذلك القص والعناصر المضافة والخطوط أو إعادة الأسلوب.</li>
+</ul>
+
+<h2>كيف تشغّل سير عمل التحرير</h2>
+<ol>
+<li><strong>افحص المصدر.</strong> تحقق من الشعر واليدين والمواد الشفافة وحواف المنتج والنص الموجود والوضعية والإطار قبل كتابة الأمر.</li>
+<li><strong>ابنِ التعليمة.</strong> سمِّ بيئة الاستبدال، واسرد التفاصيل المطلوب إبقاؤها، وصف الإضاءة والظلال التي يجب مطابقتها.</li>
+<li><strong>اختر مسار تنفيذ.</strong> استخدم تفاعل Gemini الموثّق لمسار السحابة. وللبديل من دون اتصال المدعوم، استخدم الوصفة المطابقة وإعدادات الانطلاق المذكورة حيث تنطبق.</li>
+<li><strong>قارن ونقّح.</strong> قارن الناتج بالمصدر بالحجم الكامل. تصف الوثائق الرسمية الحوار متعدد الجولات بأنه الطريقة الموصى بها لتكرار العمل على الصور.</li>
+</ol>
+
+<h2>شغّل الأمر عبر API الصور في Gemini</h2>
+<p>ما يلي يتبع بنية الإدخال والإخراج في Python الظاهرة في <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">مثال Gemini الرسمي لتوليد الصور</a>. يطابق معرّف النموذج وأسماء حقول API المثال المذكور، وصياغة استبدال الخلفية هي الأمر المستخدم في هذا المسار.</p>
+
+<pre><code>from google import genai
+import base64
+
+client = genai.Client()
+
+with open('input.png', 'rb') as f:
+    image_data = f.read()
+
+prompt = (
+    'Replace only the background with a bright modern studio. '
+    'Preserve the subject identity, face, expression, hairstyle, clothing, '
+    'pose, camera angle, and framing. Match the studio lighting, edge light, '
+    'and soft contact shadow to the subject. Do not change the subject.'
+)
+
+interaction = client.interactions.create(
+    model='gemini-nano-banana-2.1',
+    input=[
+        {'type': 'text', 'text': prompt},
+        {
+            'type': 'image',
+            'data': base64.b64encode(image_data).decode('utf-8'),
+            'mime_type': 'image/png'
+        }
+    ]
+)
+
+with open('background-replaced.png', 'wb') as f:
+    f.write(base64.b64decode(interaction.output_image.data))</code></pre>
+
+<p>للمتابعة، تستخدم الوثائق <code>previous_interaction_id</code> لمواصلة تفاعل سابق. يمكن أن يركّز تصحيح ضيق على الاختلاف الظاهر: «أبقِ الوجه والوضعية والإطار والملابس من دون تغيير. صحّح حافة الخلفية فقط وطابق ظل العنصر مع اتجاه الضوء الجديد.»</p>
+
+<h2>API السحابية ومسارات النماذج المفتوحة المتوافقة</h2>
+<p>إنّ <a href="https://www.nano-banana.live/blog/top-prompt-recipes.html" target="_blank" rel="noopener">دليل الوصفات</a> يصف سير عمل Nano Banana 2 الذي يناقشه بأنه مغلق ومستضاف في السحابة. إنّ <a href="https://www.nano-banana.live/prompts/" target="_blank" rel="noopener">مجموعة الأوامر</a> تقول إن وصفاتها يمكن استخدامها مع عميل سحابي أو بدائل من دون اتصال مدعومة. وتحدّد على حدة <code>seed</code>, <code>steps</code>, <code>guidance</code>، و <code>strength</code> كنقاط انطلاق لمسارات النماذج المفتوحة المتوافقة، لا كمعاملات API من Gemini.</p>
+
+<ul>
+<li><strong>API من Gemini:</strong> أرسل صورة المصدر والتعليمة النصية معاً، ثم استخدم تفاعلاً لاحقاً إذا لزم تعديل آخر.</li>
+<li><strong>مسار نموذج مفتوح متوافق:</strong> تبدأ وصفة الخلفية المذكورة بـ«استبدل الخلفية بمدينة سايبربانك نيون، وأبقِ إضاءة العنصر ووضعيته». ونقطة انطلاقها المذكورة هي <code>seed=42</code>, <code>steps=30</code>, <code>guidance=4.0</code>، و <code>strength=0.6</code>. لا تضف معاملات المسار تلك إلى طلب Gemini.</li>
+</ul>
+
+<h2>أربع وصفات أوامر مرتبطة بالخلفية للتعديل</h2>
+
+<h3>1. هوية الصورة الشخصية أو الشخصية</h3>
+<blockquote>غيّر الخلفية إلى شاطئ مشمس. أبقِ هوية الشخصية وملامح الوجه، وحافظ على الوضعية. طابق الإضاءة والظلال مع الشاطئ.</blockquote>
+<p>يجمع هذا مثال اتساق الهوية في مجموعة الأوامر مع تعليمة إضاءة الخلفية. اذكر تفاصيل الشخصية التي يجب أن تبقى ثابتة قبل إضافة طلبات تعديل غير مرتبطة.</p>
+
+<h3>2. منتج على خلفية متصلة</h3>
+<blockquote>ضع المنتج على خلفية بيضاء متصلة مع ظل طبيعي ناعم. أبقِ هندسة المنتج. لا تعد تصميم المنتج.</blockquote>
+<p>تعرّف مجموعة الأوامر هذه بوصفها وصفة ظل المنتج. قارن هندسة المنتج وتفاصيله الظاهرة بالمصدر بعد التوليد بدل افتراض أن تغيير الخلفية تركها كما هي.</p>
+
+<h3>3. أمر صورة بالذكاء الاصطناعي للنص والشعارات</h3>
+<blockquote>أضف لافتة نيون على جدار المبنى مكتوب عليها «CAFE OPEN 24H» بخط بأسلوب Art Deco. طابق منظور المشهد وإضاءته. أبقِ عنصر المقدمة من دون تغيير.</blockquote>
+<p>إنّ <a href="https://www.nano-banana.live/prompts/" target="_blank" rel="noopener">مجموعة الأوامر</a> تتضمن مثال رسم النص المعقد هذا. إذا شمل التعديل شعاراً أو حروفاً أخرى، قدّم السلسلة الظاهرة بالحرف والأسلوب والموضع، ثم افحص كل حرف. المصادر المذكورة لا تعد بنسخ الشعار أو النص بدقة البكسل.</p>
+
+<h3>4. بيئة نيون مع إضاءة مطابقة</h3>
+<blockquote>غيّر الخلفية إلى شارع سايبربانك ممطر ليلاً. مهم جداً: حدّث الإضاءة على وجه العنصر لتطابق لافتات النيون الزرقاء والوردية في الشارع.</blockquote>
+<p>يعرض دليل الوصفات اتساق الإضاءة بوصفه مهماً عند تغيير الخلفيات. في التكوين الأوسع، افحص أيضاً الإضاءة والظلال على الجسم وحول حواف العنصر.</p>
+
+<h2>افحص مواضع الفشل الشائعة</h2>
+<ul>
+<li><strong>تغيّر الهوية:</strong> أعد تعليمة تغيير البيئة فقط، وأعد ذكر أقفال الهوية والوجه ذات الصلة.</li>
+<li><strong>اختلاف الإضاءة أو الحواف:</strong> سمِّ اتجاه الضوء الجديد ولونه، واطلب إضاءة وظلالاً مطابقة، وافحص حواف العنصر.</li>
+<li><strong>تغيّر الوضعية أو القص:</strong> أعد ذكر الوضعية الأصلية وزاوية الكاميرا والإطار ومقياس العنصر وتعليمة عدم القص أو تغيير الأسلوب.</li>
+<li><strong>عناصر خلفية غير مرغوبة:</strong> استخدم أمراً مباشراً مثل «أزل الحشد في الخلفية. استبدلهم بكراسٍ فارغة. تأكد من أن الكراسي تلقي ظلالاً متسقة مع الشمس.»</li>
+<li><strong>اختلاف الحروف:</strong> انقل السلسلة الحرفية وأسلوب الخط والموضع، ثم افحص كل حرف ظاهر بدل افتراض أن الخط مطابق.</li>
+</ul>
+
+<p>تصف صياغة الأمر التعديل المقصود، ولا تضمن نتيجة كاملة. قارن المصدر والناتج من حيث الهوية والهندسة والحواف والظلال والإطار والإضاءة وكل حرف ظاهر. استخدم <a href="https://www.nano-banana.live/prompts/" target="_blank" rel="noopener">مجموعة وصفات أوامر صور الذكاء الاصطناعي</a> لمزيد من الأمثلة، و <a href="https://www.nano-banana.live/blog/top-prompt-recipes.html" target="_blank" rel="noopener">دليل الوصفات</a> لأمثلة الإضاءة والخطوط، و <a href="https://www.nano-banana.live/faq.html" target="_blank" rel="noopener">أسئلة Nano Banana الشائعة</a> لمعلومات ذات صلة بالمشروع.</p>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/image-generation</a></li><li><a href="https://www.nano-banana.live/prompts/" target="_blank" rel="noopener">https://www.nano-banana.live/prompts/</a></li><li><a href="https://www.nano-banana.live/blog/top-prompt-recipes.html" target="_blank" rel="noopener">https://www.nano-banana.live/blog/top-prompt-recipes.html</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

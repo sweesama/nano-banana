@@ -1,0 +1,346 @@
+{
+  "RunPod GPU pricing: choosing a cloud GPU for AI image generation | Nano Banana": {
+    "ar": "تسعير GPU لدى RunPod: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي | Nano Banana",
+    "es": "Precios de GPU en RunPod: elegir una GPU en la nube para la generación de imágenes con IA | Nano Banana"
+  },
+  "RunPod GPU pricing: choosing a cloud GPU for AI image generation": {
+    "ar": "تسعير GPU لدى RunPod: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي",
+    "es": "Precios de GPU en RunPod: elegir una GPU en la nube para la generación de imágenes con IA"
+  },
+  "Cloud GPU • Sep 28, 2026 • Updated Oct 9, 2026": {
+    "ar": "GPU سحابية • 28 سبتمبر 2026 • محدَّث 9 أكتوبر 2026",
+    "es": "GPU en la nube • 28 sep 2026 • Actualizado el 9 oct 2026"
+  },
+  "A practical guide to picking a RunPod GPU for open-weight image models, comparing per-hour pricing, setup steps, and reliability against Vast.ai.": {
+    "ar": "دليل عملي لاختيار GPU من RunPod لنماذج الصور ذات الأوزان المفتوحة، مع مقارنة التسعير بالساعة وخطوات الإعداد والموثوقية مقابل Vast.ai.",
+    "es": "Una guía práctica para elegir una GPU de RunPod para modelos de imagen de pesos abiertos, comparando el precio por hora, los pasos de configuración y la fiabilidad frente a Vast.ai."
+  },
+  "If you want to run an open-weight image model like Qwen-Image-Edit-2511 or HunyuanImage 3.0 without buying a workstation, renting a cloud GPU is the fastest path. But the wrong instance wastes money and time. This guide walks through how to choose a RunPod GPU for AI image generation, using current RunPod GPU pricing and a model-first planning checklist. It also covers where RunPod vs Vast.ai decisions usually go wrong, and how to stop cloud GPU charges when you are done.": {
+    "ar": "إذا أردت تشغيل نموذج صور بأوزان مفتوحة مثل Qwen-Image-Edit-2511 أو HunyuanImage 3.0 من دون شراء محطة عمل، فاستئجار GPU سحابية هو أسرع مسار. لكن النسخة الخطأ تُضيع المال والوقت. يشرح هذا الدليل كيف تختار GPU من RunPod لتوليد الصور بالذكاء الاصطناعي، باستخدام تسعير GPU الحالي لدى RunPod وقائمة تخطيط تبدأ بالنموذج. ويغطي أيضاً أين تخطئ قرارات RunPod مقابل Vast.ai عادةً، وكيف توقف رسوم GPU السحابية عند الانتهاء.",
+    "es": "Si quieres ejecutar un modelo de imagen de pesos abiertos como Qwen-Image-Edit-2511 o HunyuanImage 3.0 sin comprar una estación de trabajo, alquilar una GPU en la nube es el camino más rápido. Pero la instancia equivocada malgasta dinero y tiempo. Esta guía explica cómo elegir una GPU de RunPod para la generación de imágenes con IA, usando el precio actual de GPU de RunPod y una lista de planificación que empieza por el modelo. También cubre dónde suelen fallar las decisiones de RunPod frente a Vast.ai, y cómo detener los cargos de la GPU en la nube cuando termines."
+  },
+  "Start with the model, not the GPU": {
+    "ar": "ابدأ بالنموذج لا بـ GPU",
+    "es": "Empieza por el modelo, no por la GPU"
+  },
+  "The most common mistake is opening a GPU marketplace and sorting by price. Instead, start with the model's official requirement. The": {
+    "ar": "الخطأ الأكثر شيوعاً هو فتح سوق GPU والفرز حسب السعر. بدلاً من ذلك، ابدأ من المتطلب الرسمي للنموذج. إن",
+    "es": "El error más habitual es abrir un mercado de GPU y ordenar por precio. En su lugar, empieza por el requisito oficial del modelo. La"
+  },
+  "cloud deployment guide": {
+    "ar": "دليل النشر السحابي",
+    "es": "guía de despliegue en la nube"
+  },
+  "lays out a model-first route:": {
+    "ar": "يرسم مساراً يبدأ بالنموذج:",
+    "es": "expone una ruta que empieza por el modelo:"
+  },
+  "Nano Banana 2": {
+    "ar": "Nano Banana 2",
+    "es": "Nano Banana 2"
+  },
+  "is a Google-hosted API (gemini-3.1-flash-image). You do not rent a GPU for it. Use the API.": {
+    "ar": "عبارة عن API مستضافة من Google (gemini-3.1-flash-image). لا تستأجر لها GPU. استخدم API.",
+    "es": "es una API alojada en Google (gemini-3.1-flash-image). No alquilas una GPU para ella. Usa la API."
+  },
+  "Qwen-Image-Edit-2511": {
+    "ar": "Qwen-Image-Edit-2511",
+    "es": "Qwen-Image-Edit-2511"
+  },
+  "is a 20B BF16 model. Its official card gives no universal minimum VRAM, so you must pick a high-memory CUDA candidate and measure the exact pipeline.": {
+    "ar": "نموذج 20B BF16. لا تعطي بطاقته الرسمية حداً أدنى عاماً لذاكرة VRAM، فعليك اختيار مرشح CUDA ذي ذاكرة عالية وقياس المسار بدقة.",
+    "es": "es un modelo 20B BF16. Su ficha oficial no da un mínimo universal de VRAM, así que debes elegir un candidato CUDA de mucha memoria y medir el canal exacto."
+  },
+  "HunyuanImage-3.0 base": {
+    "ar": "HunyuanImage-3.0 base",
+    "es": "HunyuanImage-3.0 base"
+  },
+  "officially recommends at least 3 × 80GB GPUs.": {
+    "ar": "يوصي رسمياً بما لا يقل عن 3 × 80GB من GPU.",
+    "es": "recomienda oficialmente al menos 3 × 80GB de GPU."
+  },
+  "HunyuanImage-3.0 Instruct": {
+    "ar": "HunyuanImage-3.0 Instruct",
+    "es": "HunyuanImage-3.0 Instruct"
+  },
+  "officially recommends at least 8 × 80GB GPUs.": {
+    "ar": "يوصي رسمياً بما لا يقل عن 8 × 80GB من GPU.",
+    "es": "recomienda oficialmente al menos 8 × 80GB de GPU."
+  },
+  "That last point matters for budgeting. A single A100 is not enough for HunyuanImage Instruct. You need to price the entire multi-GPU configuration, not one card. Community quantizations can reduce memory, but they are separate artifacts and should be tested before you treat them as a requirement.": {
+    "ar": "تلك النقطة الأخيرة مهمة للميزانية. A100 واحدة لا تكفي لـ HunyuanImage Instruct. عليك تسعير تهيئة GPU المتعددة كلها، لا بطاقة واحدة. يمكن لتكميمات المجتمع أن تخفّض الذاكرة، لكنها آثار منفصلة وينبغي اختبارها قبل أن تعاملها كمتطلب.",
+    "es": "Ese último punto importa para el presupuesto. Una sola A100 no basta para HunyuanImage Instruct. Tienes que poner precio a toda la configuración multi-GPU, no a una sola tarjeta. Las cuantizaciones de la comunidad pueden reducir la memoria, pero son artefactos aparte y conviene probarlos antes de tratarlos como un requisito."
+  },
+  "RunPod GPU pricing: what you actually pay": {
+    "ar": "تسعير GPU لدى RunPod: ما الذي تدفعه فعلاً",
+    "es": "Precios de GPU en RunPod: lo que realmente pagas"
+  },
+  "RunPod publishes per-hour and per-second rates for Pods, Serverless, and Clusters. The table below uses the": {
+    "ar": "ينشر RunPod أسعاراً بالساعة وبالثانية لـ Pods وServerless وClusters. والجدول أدناه يستخدم",
+    "es": "RunPod publica tarifas por hora y por segundo para Pods, Serverless y Clusters. La tabla de abajo usa la"
+  },
+  "official RunPod GPU pricing page": {
+    "ar": "صفحة تسعير GPU الرسمية من RunPod",
+    "es": "página oficial de precios de GPU de RunPod"
+  },
+  "(updated September 27, 2026). Prices are volatile, so treat these as a snapshot and verify at checkout.": {
+    "ar": "(المحدَّثة في 27 سبتمبر 2026). الأسعار متقلبة، فتعامل معها كلقطة وتحقق منها عند الدفع.",
+    "es": "(actualizada el 27 de septiembre de 2026). Los precios son volátiles, así que trátalos como una instantánea y verifícalos al pagar."
+  },
+  "Pods (dedicated instances)": {
+    "ar": "Pods (نسخ مخصصة)",
+    "es": "Pods (instancias dedicadas)"
+  },
+  "RTX A5000 24GB": {
+    "ar": "RTX A5000 24GB",
+    "es": "RTX A5000 24GB"
+  },
+  "— $0.27/hr": {
+    "ar": "— $0.27/ساعة",
+    "es": "— $0.27/h"
+  },
+  "A40 48GB": {
+    "ar": "A40 48GB",
+    "es": "A40 48GB"
+  },
+  "— $0.49/hr": {
+    "ar": "— $0.49/ساعة",
+    "es": "— $0.49/h"
+  },
+  "L4 24GB": {
+    "ar": "L4 24GB",
+    "es": "L4 24GB"
+  },
+  "RTX 3090 24GB": {
+    "ar": "RTX 3090 24GB",
+    "es": "RTX 3090 24GB"
+  },
+  "— $0.50/hr": {
+    "ar": "— $0.50/ساعة",
+    "es": "— $0.50/h"
+  },
+  "RTX A6000 48GB": {
+    "ar": "RTX A6000 48GB",
+    "es": "RTX A6000 48GB"
+  },
+  "— $0.53/hr": {
+    "ar": "— $0.53/ساعة",
+    "es": "— $0.53/h"
+  },
+  "RTX 4090 24GB": {
+    "ar": "RTX 4090 24GB",
+    "es": "RTX 4090 24GB"
+  },
+  "— $0.74/hr": {
+    "ar": "— $0.74/ساعة",
+    "es": "— $0.74/h"
+  },
+  "L40S 48GB": {
+    "ar": "L40S 48GB",
+    "es": "L40S 48GB"
+  },
+  "— $1.09/hr": {
+    "ar": "— $1.09/ساعة",
+    "es": "— $1.09/h"
+  },
+  "A100 PCIe / SXM 80GB": {
+    "ar": "A100 PCIe / SXM 80GB",
+    "es": "A100 PCIe / SXM 80GB"
+  },
+  "— $1.59/hr": {
+    "ar": "— $1.59/ساعة",
+    "es": "— $1.59/h"
+  },
+  "H100 PCIe 80GB": {
+    "ar": "H100 PCIe 80GB",
+    "es": "H100 PCIe 80GB"
+  },
+  "— $2.89/hr": {
+    "ar": "— $2.89/ساعة",
+    "es": "— $2.89/h"
+  },
+  "H100 SXM 80GB": {
+    "ar": "H100 SXM 80GB",
+    "es": "H100 SXM 80GB"
+  },
+  "— $3.49/hr": {
+    "ar": "— $3.49/ساعة",
+    "es": "— $3.49/h"
+  },
+  "H200 141GB": {
+    "ar": "H200 141GB",
+    "es": "H200 141GB"
+  },
+  "— $4.59/hr": {
+    "ar": "— $4.59/ساعة",
+    "es": "— $4.59/h"
+  },
+  "B200 180GB": {
+    "ar": "B200 180GB",
+    "es": "B200 180GB"
+  },
+  "— $6.79/hr": {
+    "ar": "— $6.79/ساعة",
+    "es": "— $6.79/h"
+  },
+  "Serverless (per-second inference)": {
+    "ar": "Serverless (استدلال بالثانية)",
+    "es": "Serverless (inferencia por segundo)"
+  },
+  "Serverless bills workers by usage and is aimed at API-style inference. Examples from the same page include 24GB 4090 PRO at $1.10/hr, 48GB A6000/A40 at $1.22/hr, and 80GB A100 at $2.72/hr. RunPod states Serverless saves 25% over other Serverless cloud providers on flex workers alone.": {
+    "ar": "يحاسب Serverless العمال حسب الاستخدام ويستهدف استدلالاً بأسلوب API. وتشمل الأمثلة من الصفحة نفسها 24GB 4090 PRO بسعر $1.10/hr، و48GB A6000/A40 بسعر $1.22/hr، و80GB A100 بسعر $2.72/hr. ويذكر RunPod أن Serverless يوفّر 25% مقارنة بمزودي Serverless السحابيين الآخرين على عمال flex وحدهم.",
+    "es": "Serverless factura a los workers según el uso y está orientado a la inferencia al estilo de una API. Los ejemplos de la misma página incluyen 24GB 4090 PRO a $1.10/hr, 48GB A6000/A40 a $1.22/hr y 80GB A100 a $2.72/hr. RunPod afirma que Serverless ahorra un 25% frente a otros proveedores de Serverless en la nube solo en los workers flex."
+  },
+  "Storage and billing state": {
+    "ar": "التخزين وحالة الفوترة",
+    "es": "Almacenamiento y estado de facturación"
+  },
+  "Storage starts at $0.05/GB/mo for network standard over 1TB, with container disk at $0.10/GB/mo. Volume disk is $0.10/GB/mo running and $0.20/GB/mo idle. That idle rate is the detail most people miss: a stopped instance can still bill for storage. The": {
+    "ar": "يبدأ التخزين من $0.05/GB/mo للشبكة القياسية فوق 1TB، مع قرص الحاوية بسعر $0.10/GB/mo. قرص الحجم $0.10/GB/mo أثناء التشغيل و$0.20/GB/mo في الخمول. سعر الخمول هذا هو التفصيل الذي يفوته أكثر الناس: النسخة المتوقفة قد تظل تُفوتر مقابل التخزين. إن",
+    "es": "El almacenamiento empieza en $0.05/GB/mo para la red estándar por encima de 1TB, con el disco del contenedor a $0.10/GB/mo. El disco de volumen cuesta $0.10/GB/mo en ejecución y $0.20/GB/mo en inactividad. Esa tarifa de inactividad es el detalle que más gente pasa por alto: una instancia detenida aún puede facturar por almacenamiento. La"
+  },
+  "deployment guide": {
+    "ar": "دليل النشر",
+    "es": "guía de despliegue"
+  },
+  "explicitly says to confirm what continues billing while an instance is stopped.": {
+    "ar": "يقول صراحةً أن تتأكد مما يستمر في الفوترة بينما النسخة متوقفة.",
+    "es": "dice explícitamente que confirmes qué sigue facturando mientras una instancia está detenida."
+  },
+  "RunPod vs Vast.ai: cost, setup, reliability": {
+    "ar": "RunPod مقابل Vast.ai: الكلفة والإعداد والموثوقية",
+    "es": "RunPod frente a Vast.ai: coste, configuración y fiabilidad"
+  },
+  "Both are marketplaces for renting a GPU for AI image generation, but they differ in how much control you get. The supplied evidence covers RunPod's pricing and setup in detail; it does not include a Vast.ai pricing page, so any specific Vast.ai rate is unknown here. What you can compare is structure:": {
+    "ar": "كلاهما سوق لاستئجار GPU لتوليد الصور بالذكاء الاصطناعي، لكنهما يختلفان في مقدار التحكم الذي تحصل عليه. تغطي الأدلة المقدَّمة تسعير RunPod وإعداده بالتفصيل؛ ولا تتضمن صفحة تسعير لـ Vast.ai، فأي سعر محدد لـ Vast.ai مجهول هنا. وما يمكن مقارنته هو البنية:",
+    "es": "Los dos son mercados para alquilar una GPU para la generación de imágenes con IA, pero difieren en cuánto control obtienes. La evidencia aportada cubre el precio y la configuración de RunPod con detalle; no incluye una página de precios de Vast.ai, así que cualquier tarifa concreta de Vast.ai es desconocida aquí. Lo que puedes comparar es la estructura:"
+  },
+  "Cost model:": {
+    "ar": "نموذج الكلفة:",
+    "es": "Modelo de coste:"
+  },
+  "RunPod lists per-hour and per-second Pods, Serverless, and Clusters. Vast.ai's exact rates are not in the supplied sources, so verify them directly before comparing.": {
+    "ar": "يسرد RunPod أسعار Pods وServerless وClusters بالساعة وبالثانية. أسعار Vast.ai الدقيقة ليست في المصادر المقدَّمة، فتحقق منها مباشرة قبل المقارنة.",
+    "es": "RunPod lista Pods, Serverless y Clusters por hora y por segundo. Las tarifas exactas de Vast.ai no están en las fuentes aportadas, así que verifícalas directamente antes de comparar."
+  },
+  "Setup:": {
+    "ar": "الإعداد:",
+    "es": "Configuración:"
+  },
+  "RunPod offers documented PyTorch images and a Hub with templates. The deployment guide recommends selecting a documented PyTorch image with compatible drivers, installing the official project first, and generating one baseline output before adding ComfyUI nodes or custom kernels.": {
+    "ar": "يقدّم RunPod صور PyTorch موثَّقة وHub فيه قوالب. ويوصي دليل النشر باختيار صورة PyTorch موثَّقة بتعريفات متوافقة، وتثبيت المشروع الرسمي أولاً، وتوليد مخرج أساس واحد قبل إضافة عقد ComfyUI أو نوى مخصصة.",
+    "es": "RunPod ofrece imágenes de PyTorch documentadas y un Hub con plantillas. La guía de despliegue recomienda elegir una imagen de PyTorch documentada con controladores compatibles, instalar primero el proyecto oficial y generar una salida de referencia antes de añadir nodos de ComfyUI o kernels personalizados."
+  },
+  "Reliability:": {
+    "ar": "الموثوقية:",
+    "es": "Fiabilidad:"
+  },
+  "RunPod advertises 31 global regions and reserved clusters with SLA-backed uptime for enterprises. For single-instance work, reliability mostly means matching the software image to the repository's Python, CUDA, PyTorch, and driver requirements.": {
+    "ar": "يعلن RunPod عن 31 منطقة عالمية وتجمعات محجوزة بوقت تشغيل مدعوم بـ SLA للمؤسسات. وللعمل على نسخة واحدة، تعني الموثوقية في الغالب مطابقة صورة البرمجيات لمتطلبات Python وCUDA وPyTorch والتعريفات في المستودع.",
+    "es": "RunPod anuncia 31 regiones globales y clústeres reservados con tiempo de actividad respaldado por un SLA para empresas. Para el trabajo de una sola instancia, la fiabilidad significa sobre todo ajustar la imagen de software a los requisitos de Python, CUDA, PyTorch y controladores del repositorio."
+  },
+  "If you only need occasional inference and do not want to manage a machine, a hosted API may be cheaper and simpler. The": {
+    "ar": "إذا كنت تحتاج استدلالاً عارضاً فقط ولا تريد إدارة آلة، فقد تكون API المستضافة أرخص وأبسط. ومقال",
+    "es": "Si solo necesitas inferencia ocasional y no quieres administrar una máquina, una API alojada puede ser más barata y más simple. El artículo sobre"
+  },
+  "run without a GPU": {
+    "ar": "التشغيل دون GPU",
+    "es": "ejecutar sin una GPU"
+  },
+  "article covers that route. Renting a GPU only makes sense when you need open weights, custom nodes, or full control.": {
+    "ar": "يغطي ذلك المسار. ولا يكون استئجار GPU مجدياً إلا عندما تحتاج أوزاناً مفتوحة أو عقداً مخصصة أو تحكماً كاملاً.",
+    "es": "cubre esa ruta. Alquilar una GPU solo tiene sentido cuando necesitas pesos abiertos, nodos personalizados o control total."
+  },
+  "A practical RunPod setup checklist": {
+    "ar": "قائمة إعداد عملية على RunPod",
+    "es": "Una lista práctica de configuración en RunPod"
+  },
+  "Open current inventory.": {
+    "ar": "افتح المخزون الحالي.",
+    "es": "Abre el inventario actual."
+  },
+  "Compare available GPU configurations and current prices on RunPod. Inventory and rates change, so the checkout screen is the source of truth.": {
+    "ar": "قارن تهيئات GPU المتاحة والأسعار الحالية على RunPod. يتغير المخزون والأسعار، فشاشة الدفع هي مصدر الحقيقة.",
+    "es": "Compara las configuraciones de GPU disponibles y los precios actuales en RunPod. El inventario y las tarifas cambian, así que la pantalla de pago es la fuente de verdad."
+  },
+  "Match the exact model.": {
+    "ar": "طابق النموذج بدقة.",
+    "es": "Coincide con el modelo exacto."
+  },
+  "Write down the checkpoint, variant, precision, number of inputs, and target resolution. For Hunyuan, check the official Tencent table. For Qwen, begin with the official model card.": {
+    "ar": "دوّن نقطة الحفظ والمتغير والدقة وعدد المدخلات والاستبانة المستهدفة. وبالنسبة إلى Hunyuan، راجع جدول Tencent الرسمي. وبالنسبة إلى Qwen، ابدأ من بطاقة النموذج الرسمية.",
+    "es": "Anota el checkpoint, la variante, la precisión, el número de entradas y la resolución objetivo. Para Hunyuan, consulta la tabla oficial de Tencent. Para Qwen, empieza por la ficha oficial del modelo."
+  },
+  "Launch a clean environment.": {
+    "ar": "شغّل بيئة نظيفة.",
+    "es": "Lanza un entorno limpio."
+  },
+  "Select a documented PyTorch image with compatible drivers. Install the official project first and generate one baseline output before adding quantization or custom kernels.": {
+    "ar": "اختر صورة PyTorch موثَّقة بتعريفات متوافقة. ثبّت المشروع الرسمي أولاً وولّد مخرجاً أساساً واحداً قبل إضافة التكميم أو النوى المخصصة.",
+    "es": "Elige una imagen de PyTorch documentada con controladores compatibles. Instala primero el proyecto oficial y genera una salida de referencia antes de añadir cuantización o kernels personalizados."
+  },
+  "Measure before scaling.": {
+    "ar": "قِس قبل التوسيع.",
+    "es": "Mide antes de escalar."
+  },
+  "Record peak VRAM, load time, generation time, output settings, and total bill for one job. That evidence tells you whether to keep the instance, change precision, or choose another model.": {
+    "ar": "سجّل ذروة VRAM وزمن التحميل وزمن التوليد وإعدادات المخرج والفاتورة الإجمالية لمهمة واحدة. تلك الأدلة تخبرك هل تبقي النسخة أم تغيّر الدقة أم تختار نموذجاً آخر.",
+    "es": "Anota la VRAM máxima, el tiempo de carga, el tiempo de generación, los ajustes de salida y la factura total de un trabajo. Esa evidencia te dice si mantienes la instancia, cambias la precisión o eliges otro modelo."
+  },
+  "Stop billing deliberately.": {
+    "ar": "أوقف الفوترة عمداً.",
+    "es": "Detén la facturación de forma deliberada."
+  },
+  "Save outputs, remove secrets from notebooks, and stop or terminate resources you no longer need. Check whether storage and public IPs continue billing after compute stops.": {
+    "ar": "احفظ المخرجات، وأزل الأسرار من الدفاتر، وأوقف الموارد التي لم تعد تحتاجها أو أنهاها. تحقق مما إذا كان التخزين وعناوين IP العامة يستمران في الفوترة بعد توقف الحوسبة.",
+    "es": "Guarda las salidas, quita los secretos de los cuadernos y detén o termina los recursos que ya no necesites. Comprueba si el almacenamiento y las IP públicas siguen facturando después de que se detenga el cómputo."
+  },
+  "Security and cost control on rented GPUs": {
+    "ar": "الأمن وضبط الكلفة على GPU المستأجرة",
+    "es": "Seguridad y control del coste en GPU alquiladas"
+  },
+  "Cloud GPU security is mostly about secrets and persistence. The deployment guide advises removing secrets from notebooks before you stop an instance. Treat any rented machine as shared infrastructure: do not leave API keys in environment files, and do not assume a stopped instance is a private one.": {
+    "ar": "أمن GPU السحابية يتعلق في الغالب بالأسرار والبقاء. ينصح دليل النشر بإزالة الأسرار من الدفاتر قبل إيقاف النسخة. عامل أي آلة مستأجرة كبنية مشتركة: لا تترك مفاتيح API في ملفات البيئة، ولا تفترض أن النسخة المتوقفة خاصة.",
+    "es": "La seguridad de la GPU en la nube trata sobre todo de secretos y de persistencia. La guía de despliegue aconseja quitar los secretos de los cuadernos antes de detener una instancia. Trata cualquier máquina alquilada como infraestructura compartida: no dejes claves de API en archivos de entorno, y no supongas que una instancia detenida es privada."
+  },
+  "To stop cloud GPU charges, you need to do more than stop compute. RunPod's pricing page shows volume disk billing at $0.20/GB/mo when idle, so a large model cache can keep costing money after the GPU is off. Terminate the instance and delete volumes you no longer need. If you are still deciding whether to rent at all, the": {
+    "ar": "لإيقاف رسوم GPU السحابية، تحتاج إلى أكثر من إيقاف الحوسبة. تُظهر صفحة تسعير RunPod فوترة قرص الحجم بسعر $0.20/GB/mo عند الخمول، لذا قد تظل ذاكرة نموذج كبيرة تكلف مالاً بعد إطفاء GPU. أنهِ النسخة واحذف الأحجام التي لم تعد تحتاجها. إذا كنت ما زلت تقرر هل تستأجر أصلاً، فإن",
+    "es": "Para detener los cargos de la GPU en la nube, necesitas hacer más que detener el cómputo. La página de precios de RunPod muestra la facturación del disco de volumen a $0.20/GB/mo en inactividad, así que una caché grande del modelo puede seguir costando dinero después de apagar la GPU. Termina la instancia y borra los volúmenes que ya no necesites. Si todavía decides si alquilar o no, la"
+  },
+  "quickstart guide": {
+    "ar": "دليل البداية السريعة",
+    "es": "guía de inicio rápido"
+  },
+  "is a better first stop than a GPU marketplace.": {
+    "ar": "أفضل كمحطة أولى من سوق GPU.",
+    "es": "es una primera parada mejor que un mercado de GPU."
+  },
+  "What to do next": {
+    "ar": "ماذا تفعل بعد ذلك",
+    "es": "Qué hacer a continuación"
+  },
+  "Pick the model first, then the GPU. For Qwen-Image-Edit-2511, a 48GB card like the L40S or A6000 is a reasonable starting candidate, but the official card gives no universal minimum, so measure. For HunyuanImage-3.0, price the full multi-GPU configuration. For Nano Banana 2, do not rent anything — it is a Google-hosted API. Verify every price on the": {
+    "ar": "اختر النموذج أولاً ثم GPU. وبالنسبة إلى Qwen-Image-Edit-2511، بطاقة 48GB مثل L40S أو A6000 مرشح بداية معقول، لكن البطاقة الرسمية لا تعطي حداً أدنى عاماً، فقِس. وبالنسبة إلى HunyuanImage-3.0، سعّر تهيئة GPU المتعددة كاملة. وبالنسبة إلى Nano Banana 2، لا تستأجر شيئاً — إنها API مستضافة من Google. تحقق من كل سعر على",
+    "es": "Elige primero el modelo y después la GPU. Para Qwen-Image-Edit-2511, una tarjeta de 48GB como la L40S o la A6000 es un candidato inicial razonable, pero la ficha oficial no da un mínimo universal, así que mide. Para HunyuanImage-3.0, pon precio a la configuración multi-GPU completa. Para Nano Banana 2, no alquiles nada: es una API alojada en Google. Verifica cada precio en la"
+  },
+  "RunPod pricing page": {
+    "ar": "صفحة أسعار RunPod",
+    "es": "página de precios de RunPod"
+  },
+  "before you pay, and stop or terminate resources when the job is done.": {
+    "ar": "قبل أن تدفع، وأوقف الموارد أو أنهاها عند انتهاء المهمة.",
+    "es": "antes de pagar, y detén o termina los recursos cuando termine el trabajo."
+  },
+  "https://www.runpod.io/gpu-instance/pricing": {
+    "ar": "https://www.runpod.io/gpu-instance/pricing",
+    "es": "https://www.runpod.io/gpu-instance/pricing"
+  },
+  "https://www.nano-banana.live/guides/cloud-deployment.html": {
+    "ar": "https://www.nano-banana.live/guides/cloud-deployment.html",
+    "es": "https://www.nano-banana.live/guides/cloud-deployment.html"
+  },
+  "Breadcrumb": {
+    "ar": "مسار التنقل",
+    "es": "Ruta de navegación"
+  }
+}

@@ -29,11 +29,11 @@
   <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/" />
   <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
   <link rel="preconnect" href="https://www.google-analytics.com" crossorigin>
-  <link rel="apple-touch-icon" href="..//apple-touch-icon.png" />
-  <link rel="icon" href="..//favicon.png" type="image/png" />
-  <link rel="icon" type="image/png" sizes="32x32" href="..//favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="..//favicon-16x16.png" />
-  <link rel="icon" type="image/x-icon" href="..//favicon.ico" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="stylesheet" href="../styles.css" />
   <script src="../analytics.js" defer></script>
   <style>
@@ -114,15 +114,15 @@
   <!-- LOCALE-HOME: copied from the English homepage by scripts/home-locale.cjs. Edit scripts/home-locale-strings.cjs. -->
   <div class="container">
     <nav class="nav">
-      <a href="../index.html" class="logo"><img src="../favicon.png" alt="Nano Banana" width="24" height="24">Nano
+      <a href="./index.html" class="logo"><img src="../favicon.png" alt="Nano Banana" width="24" height="24">Nano
         Banana</a>
       <div class="nav-links">
-        <a href="../benchmarks/index.html">Comparativas</a>
-        <a href="../prompts/index.html">Indicaciones</a>
-        <a href="../guides/quickstart.html">Inicio rápido</a>
-        <a href="../faq.html">Preguntas</a>
-        <a href="../about.html">Acerca de</a>
-        <a href="../blog.html">Blog</a>
+        <a href="./benchmarks/index.html">Comparativas</a>
+        <a href="./prompts/index.html">Indicaciones</a>
+        <a href="./guides/quickstart.html">Inicio rápido</a>
+        <a href="./faq.html">Preguntas</a>
+        <a href="./about.html">Acerca de</a>
+        <a href="./blog.html">Blog</a>
       </div>
     </nav>
     <p class="lang-switch" dir="ltr">
@@ -149,9 +149,9 @@
         <div>
           <h1>¿Qué es Nano Banana?</h1>
           <p><strong>Nano Banana es el modelo de imagen de Gemini alojado por Google</strong> para generar y editar. Nano Banana 2 es Gemini 3.1 Flash Image, y los pesos permanecen en la nube de Google. Puedes llamarlo desde un script local de Python, o alojar por tu cuenta una alternativa distinta de pesos abiertos, como <strong>Qwen-Image-Edit-2511</strong>, <strong>HiDream-O1-Image</strong> o <strong>HunyuanImage 3.0</strong>. Este resumen independiente mantiene esas dos rutas separadas.</p>
-          <p>Si buscas un <a href="../blog/how-to-run-locally.html">modelo local de Nano Banana 2</a> o cómo ejecutar Nano Banana en local, usa la guía de instalación. Cubre solo el cliente de la API: Google no ha publicado un checkpoint descargable de Nano Banana 2. Las respuestas breves, incluida si Nano Banana es de código abierto, están en las <a href="../faq.html">preguntas frecuentes</a>.</p>
+          <p>Si buscas un <a href="blog/how-to-run-locally.html">modelo local de Nano Banana 2</a> o cómo ejecutar Nano Banana en local, usa la guía de instalación. Cubre solo el cliente de la API: Google no ha publicado un checkpoint descargable de Nano Banana 2. Las respuestas breves, incluida si Nano Banana es de código abierto, están en las <a href="faq.html">preguntas frecuentes</a>.</p>
           <p class="source-note">La selección de modelo se revisó el <time datetime="2026-10-09">9 de octubre de 2026</time>: Google recomienda ahora <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Nano Banana 2.1 para proyectos nuevos</a>. Los ejemplos de Nano Banana 2 en esta página siguen identificados por versión; un modelo más nuevo de la API no cambia la distinción entre nube y local.</p>
-          <p><a class="btn" href="../benchmarks/index.html">Ver los datos de comparativas</a><span style="margin-inline-start:12px"></span><a class="btn" style="background:#52b788;color:#001428" href="../guides/quickstart.html#nano-banana" data-track="quickstart_cta">Abrir el inicio rápido</a></p>
+          <p><a class="btn" href="benchmarks/index.html">Ver los datos de comparativas</a><span style="margin-inline-start:12px"></span><a class="btn" style="background:#52b788;color:#001428" href="guides/quickstart.html#nano-banana" data-track="quickstart_cta">Abrir el inicio rápido</a></p>
           <div class="tags">
             <span class="tag">Editor de imágenes con IA</span>
             <span class="tag">Alternativas de pesos abiertos</span>
@@ -184,20 +184,20 @@
         <table class="route-table">
           <thead><tr><th scope="col">Tu requisito</th><th scope="col">Dónde corre la inferencia</th><th scope="col">Siguiente paso</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Usar Nano Banana sin una GPU local</th><td>La nube de Google; tu ordenador ejecuta el cliente de la API</td><td><a href="../blog/how-to-run-locally.html">Configurar el cliente de Python</a></td></tr>
-            <tr><th scope="row">Mantener la inferencia en tu propio hardware</th><td>Un modelo distinto de pesos abiertos en tu máquina</td><td><a href="../guides/local-ai-image-generator.html">Leer la guía del generador local de imágenes</a></td></tr>
-            <tr><th scope="row">Ejecutar pesos abiertos sin tener GPUs adecuadas</th><td>Una máquina alquilada, no tu ordenador local</td><td><a href="../guides/cloud-deployment.html">Planificar un despliegue en GPU en la nube</a></td></tr>
+            <tr><th scope="row">Usar Nano Banana sin una GPU local</th><td>La nube de Google; tu ordenador ejecuta el cliente de la API</td><td><a href="blog/how-to-run-locally.html">Configurar el cliente de Python</a></td></tr>
+            <tr><th scope="row">Mantener la inferencia en tu propio hardware</th><td>Un modelo distinto de pesos abiertos en tu máquina</td><td><a href="guides/local-ai-image-generator.html">Leer la guía del generador local de imágenes</a></td></tr>
+            <tr><th scope="row">Ejecutar pesos abiertos sin tener GPUs adecuadas</th><td>Una máquina alquilada, no tu ordenador local</td><td><a href="guides/cloud-deployment.html">Planificar un despliegue en GPU en la nube</a></td></tr>
           </tbody>
         </table>
       </div>
-      <p>Para las diferencias de privacidad, hardware, coste y mantenimiento, lee <a href="../blog/cloud-api-versus-local-ai-image-models.html">las API en la nube frente a los modelos de imagen locales</a>. Un alquiler sigue siendo infraestructura remota, no una solución sin conexión.</p>
+      <p>Para las diferencias de privacidad, hardware, coste y mantenimiento, lee <a href="blog/cloud-api-versus-local-ai-image-models.html">las API en la nube frente a los modelos de imagen locales</a>. Un alquiler sigue siendo infraestructura remota, no una solución sin conexión.</p>
     </section>
 
     <section class="section" id="download">
       <h2>¿Se puede descargar Nano Banana?</h2>
       <p><strong>No.</strong> Nano Banana es el modelo de imagen de Gemini alojado por Google. No hay pesos descargables, ni aplicación oficial de escritorio ni un .exe, y no puede ejecutarse sin conexión.</p>
-      <p>Puedes usarlo en la app de Gemini o en la web, en <a href="https://aistudio.google.com/" target="_blank" rel="noopener">Google AI Studio</a>, o llamar a la API de Gemini desde un cliente o script local. El <a href="../guides/quickstart.html">inicio rápido</a> es el camino para empezar, y la <a href="../blog/how-to-run-locally.html">guía local</a> cubre ese cliente de la API. También puedes descargar las imágenes que generes. Esos pasos siguen necesitando conexión, porque el modelo permanece en la nube de Google.</p>
-      <p>Si necesitas pesos que se ejecuten de verdad en tu máquina, <a href="../guides/quickstart.html#installation-guides">elige un modelo de imagen distinto de pesos abiertos</a>. Eso no es una descarga de Nano Banana.</p>
+      <p>Puedes usarlo en la app de Gemini o en la web, en <a href="https://aistudio.google.com/" target="_blank" rel="noopener">Google AI Studio</a>, o llamar a la API de Gemini desde un cliente o script local. El <a href="guides/quickstart.html">inicio rápido</a> es el camino para empezar, y la <a href="blog/how-to-run-locally.html">guía local</a> cubre ese cliente de la API. También puedes descargar las imágenes que generes. Esos pasos siguen necesitando conexión, porque el modelo permanece en la nube de Google.</p>
+      <p>Si necesitas pesos que se ejecuten de verdad en tu máquina, <a href="guides/quickstart.html#installation-guides">elige un modelo de imagen distinto de pesos abiertos</a>. Eso no es una descarga de Nano Banana.</p>
     </section>
 
     <section class="section" id="what">
@@ -222,7 +222,7 @@
     <section class="section" id="benchmarks">
       <h2>Comparativas y evidencia</h2>
       <p class="lead">Nuestras comparaciones propias publican las entradas y los ajustes cuando están disponibles. La clasificación más amplia es una instantánea fechada de Artificial Analysis y está marcada como datos de terceros. Trata los rankings como evidencia que cambia, no como afirmaciones permanentes del producto.</p>
-      <p><a href="../benchmarks/portrait-editing.html">Revisa un ejemplo de edición con datos publicados</a> o aprende <a href="../blog/ai-image-model-benchmark-elo-explained.html">cómo interpretar las puntuaciones Elo de modelos de imagen</a>.</p>
+      <p><a href="benchmarks/portrait-editing.html">Revisa un ejemplo de edición con datos publicados</a> o aprende <a href="blog/ai-image-model-benchmark-elo-explained.html">cómo interpretar las puntuaciones Elo de modelos de imagen</a>.</p>
     </section>
 
     <section class="section" id="why">
@@ -302,9 +302,9 @@
     <div id="latest">
       <!-- TOPIC-LINKS:START -->
 <section class="section guide-index" id="related-guides"><h2>Guías por tarea</h2><div class="guide-index-grid">
-<div><h3>API en la nube y resolución de problemas</h3><ul><li><a href="../blog/batch-ai-image-editing-workflow-creators.html">Flujo de edición de imágenes por lotes: una guía práctica de Python</a></li><li><a href="../blog/gemini-image-api-privacy-cloud-processing.html">Privacidad de la API de imágenes de Gemini y el procesamiento en la nube</a></li><li><a href="../blog/gemini-image-api-403-quota-model-errors.html">Flujo de edición de imágenes: corregir los errores 403 y 429 de la API de imágenes de Gemini</a></li></ul></div>
-<div><h3>Modelos sin conexión y hardware</h3><ul><li><a href="../blog/open-weights-versus-open-source-image-models.html">Pesos abiertos frente a código abierto: elegir un modelo local de imágenes</a></li><li><a href="../blog/install-local-ai-image-model-diffusers.html">Cómo instalar un modelo local de imágenes con Diffusers</a></li><li><a href="../blog/flux-hunyuanimage-qwen-image-comparison.html">Comparación de modelos locales de imagen: VRAM, velocidad y licencia</a></li><li><a href="../guides/local-ai-image-generator.html">Guía del generador local de imágenes con IA</a></li><li><a href="../guides/hidream-o1-image.html">Guía de instalación de HiDream-O1-Image</a></li><li><a href="../guides/z-image.html">Guía del modelo Z-Image</a></li><li><a href="../guides/minimax-h3-locally.html">Ejecutar MiniMax H3 en local</a></li><li><a href="../guides/first-last-frame-video.html">Vídeo del primer y último fotograma</a></li></ul></div>
-<div><h3>GPU en la nube y opciones de despliegue</h3><ul><li><a href="../blog/stop-cloud-gpu-avoid-charges.html">Cómo detener una GPU en la nube para generar imágenes y evitar cargos</a></li><li><a href="../blog/local-gpu-versus-api-cost-image-editing.html">GPU en la nube para generar imágenes: coste local frente a la API</a></li><li><a href="../blog/cloud-gpu-security-checklist-ai-images.html">GPU en la nube para generar imágenes: lista de seguridad</a></li></ul></div>
+<div><h3>API en la nube y resolución de problemas</h3><ul><li><a href="blog/batch-ai-image-editing-workflow-creators.html">Flujo de edición de imágenes por lotes: una guía práctica de Python</a></li><li><a href="blog/gemini-image-api-privacy-cloud-processing.html">Privacidad de la API de imágenes de Gemini y el procesamiento en la nube</a></li><li><a href="blog/gemini-image-api-403-quota-model-errors.html">Flujo de edición de imágenes: corregir los errores 403 y 429 de la API de imágenes de Gemini</a></li></ul></div>
+<div><h3>Modelos sin conexión y hardware</h3><ul><li><a href="blog/open-weights-versus-open-source-image-models.html">Pesos abiertos frente a código abierto: elegir un modelo local de imágenes</a></li><li><a href="blog/install-local-ai-image-model-diffusers.html">Cómo instalar un modelo local de imágenes con Diffusers</a></li><li><a href="blog/flux-hunyuanimage-qwen-image-comparison.html">Comparación de modelos locales de imagen: VRAM, velocidad y licencia</a></li><li><a href="guides/local-ai-image-generator.html">Guía del generador local de imágenes con IA</a></li><li><a href="guides/hidream-o1-image.html">Guía de instalación de HiDream-O1-Image</a></li><li><a href="guides/z-image.html">Guía del modelo Z-Image</a></li><li><a href="guides/minimax-h3-locally.html">Ejecutar MiniMax H3 en local</a></li><li><a href="guides/first-last-frame-video.html">Vídeo del primer y último fotograma</a></li></ul></div>
+<div><h3>GPU en la nube y opciones de despliegue</h3><ul><li><a href="blog/stop-cloud-gpu-avoid-charges.html">Cómo detener una GPU en la nube para generar imágenes y evitar cargos</a></li><li><a href="blog/local-gpu-versus-api-cost-image-editing.html">GPU en la nube para generar imágenes: coste local frente a la API</a></li><li><a href="blog/cloud-gpu-security-checklist-ai-images.html">GPU en la nube para generar imágenes: lista de seguridad</a></li></ul></div>
 </div></section>
 <!-- TOPIC-LINKS:END -->
     </div>
@@ -314,25 +314,25 @@
         <div class="footer-section">
           <h4>Producto</h4>
           <ul>
-            <li><a href="../benchmarks/index.html">Comparativas</a></li>
-            <li><a href="../prompts/index.html">Recetas de indicaciones</a></li>
-            <li><a href="../guides/quickstart.html">Guía de inicio rápido</a></li>
-            <li><a href="../faq.html">Preguntas</a></li>
+            <li><a href="benchmarks/index.html">Comparativas</a></li>
+            <li><a href="prompts/index.html">Recetas de indicaciones</a></li>
+            <li><a href="guides/quickstart.html">Guía de inicio rápido</a></li>
+            <li><a href="faq.html">Preguntas</a></li>
           </ul>
         </div>
         <div class="footer-section">
           <h4>Recursos</h4>
           <ul>
-            <li><a href="../blog.html">Blog</a></li>
-            <li><a href="../about.html">Acerca de</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="about.html">Acerca de</a></li>
             <li><a href="https://lmarena.ai/?chat-modality=image" target="_blank" rel="noopener">Probar en LMArena</a></li>
           </ul>
         </div>
         <div class="footer-section">
           <h4>Legal</h4>
           <ul>
-            <li><a href="../privacy.html">Política de privacidad</a></li>
-            <li><a href="../terms.html">Condiciones del servicio</a></li>
+            <li><a href="privacy.html">Política de privacidad</a></li>
+            <li><a href="terms.html">Condiciones del servicio</a></li>
           </ul>
         </div>
         <div class="footer-section">

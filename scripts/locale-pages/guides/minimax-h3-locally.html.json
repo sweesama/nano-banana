@@ -1,0 +1,1082 @@
+{
+  "Run MiniMax H3 Locally: Hardware and the API Boundary": {
+    "ar": "تشغيل MiniMax H3 محلياً: العتاد وحد API",
+    "es": "Ejecutar MiniMax H3 en local: el hardware y el límite de la API"
+  },
+  "How to Run MiniMax H3 Locally": {
+    "ar": "كيف تشغّل MiniMax H3 محلياً",
+    "es": "Cómo ejecutar MiniMax H3 en local"
+  },
+  "Local models • Hardware notes checked October 22, 2026 • H3-Image API checked November 12, 2026 • Price comparison checked November 2026": {
+    "ar": "نماذج محلية • رُوجعت ملاحظات العتاد في 22 أكتوبر 2026 • رُوجعت API صور H3 في 12 نوفمبر 2026 • قورنت الأسعار في نوفمبر 2026",
+    "es": "Modelos locales • Notas de hardware revisadas el 22 de octubre de 2026 • API de imagen H3 revisada el 12 de noviembre de 2026 • Comparación de precios revisada en noviembre de 2026"
+  },
+  "MiniMax H3 can run as open H3-Base video weights on hardware you control, or as a hosted MiniMax API. Those are different systems. The hardware notes below stay on that video boundary. A later section covers the separate still-image model, MiniMax-H3-Image, through the hosted API. This site has not benchmarked either one.": {
+    "ar": "يمكن تشغيل MiniMax H3 كأوزان فيديو مفتوحة من H3-Base على عتاد تتحكم فيه، أو كـ API مستضافة لدى MiniMax. هذان نظامان مختلفان. ملاحظات العتاد أدناه تبقى على حد الفيديو ذاك. قسم لاحق يغطي نموذج الصور الثابتة المنفصل، MiniMax-H3-Image، عبر API المستضافة. هذا الموقع لم يقارن أياً منهما.",
+    "es": "MiniMax H3 puede ejecutarse como pesos de vídeo abiertos de H3-Base en hardware que controlas, o como una API alojada de MiniMax. Son sistemas distintos. Las notas de hardware de abajo se quedan en ese límite de vídeo. Una sección posterior cubre el modelo de imagen fija aparte, MiniMax-H3-Image, a través de la API alojada. Este sitio no ha comparado ninguno de los dos."
+  },
+  "nano-banana.live is not a MiniMax site, does not distribute H3 weights, and has not benchmarked H3. Figures below are transcribed from MiniMax's model card, repository, and local-deploy guide, re-read on October 22, 2026. The deploy guide itself says it was last reviewed on August 26, 2026. Re-check those pages before you buy hardware or pin a commit.": {
+    "ar": "nano-banana.live ليس موقع MiniMax، ولا يوزّع أوزان H3، ولم يقارن H3. الأرقام أدناه منقولة من بطاقة نموذج MiniMax ومستودعه ودليل النشر المحلي، وأُعيدت قراءتها في 22 أكتوبر 2026. دليل النشر نفسه يقول إن آخر مراجعة له كانت في 26 أغسطس 2026. أعد فحص تلك الصفحات قبل شراء العتاد أو تثبيت التزام.",
+    "es": "nano-banana.live no es un sitio de MiniMax, no distribuye los pesos de H3 y no ha comparado H3. Las cifras de abajo están transcritas de la ficha del modelo de MiniMax, de su repositorio y de la guía de despliegue local, releídas el 22 de octubre de 2026. La propia guía de despliegue dice que se revisó por última vez el 26 de agosto de 2026. Vuelve a mirar esas páginas antes de comprar hardware o de fijar un commit."
+  },
+  "A local client is not local inference": {
+    "ar": "العميل المحلي ليس استدلالاً محلياً",
+    "es": "Un cliente local no es inferencia local"
+  },
+  "The": {
+    "ar": "تسرد",
+    "es": "La"
+  },
+  "MiniMax-H3 model card": {
+    "ar": "بطاقة نموذج MiniMax-H3",
+    "es": "ficha del modelo MiniMax-H3"
+  },
+  "lists two hosted ways to use the full product: the Open Platform API at platform.minimax.io (global) or platform.minimaxi.com (China), and the Hailuo apps at hailuoai.video and hailuoai.com. A Python script on your laptop that calls those endpoints is a client. The model still runs on MiniMax's service.": {
+    "ar": "طريقتين مستضافتين لاستخدام المنتج الكامل: API المنصة المفتوحة على platform.minimax.io (عالمياً) أو platform.minimaxi.com (الصين)، وتطبيقات Hailuo على hailuoai.video وhailuoai.com. سكربت Python على حاسوبك المحمول يستدعي تلك النقاط هو عميل. النموذج ما زال يعمل على خدمة MiniMax.",
+    "es": "indica dos formas alojadas de usar el producto completo: la API de la plataforma abierta en platform.minimax.io (global) o platform.minimaxi.com (China), y las apps de Hailuo en hailuoai.video y hailuoai.com. Un script de Python en tu portátil que llama a esos puntos es un cliente. El modelo sigue ejecutándose en el servicio de MiniMax."
+  },
+  "True local inference means the open weights execute on a machine you control. The same card says the complete H3 system has three modules, and only one of them is in the open release:": {
+    "ar": "الاستدلال المحلي حقاً يعني أن الأوزان المفتوحة تُنفَّذ على جهاز تتحكم فيه. تقول البطاقة نفسها إن نظام H3 الكامل فيه ثلاث وحدات، وواحدة فقط منها في الإصدار المفتوح:",
+    "es": "La inferencia local de verdad significa que los pesos abiertos se ejecutan en una máquina que controlas. La misma ficha dice que el sistema H3 completo tiene tres módulos, y que solo uno está en la publicación abierta:"
+  },
+  "H3-Context-IR": {
+    "ar": "H3-Context-IR",
+    "es": "H3-Context-IR"
+  },
+  "turns free-form multimodal instructions into a structured representation. MiniMax says it depends on hosted models and is not in the open-source release.": {
+    "ar": "تحوّل التعليمات متعددة الوسائط الحرة إلى تمثيل منظّم. تقول MiniMax إنها تعتمد على نماذج مستضافة وليست في الإصدار مفتوح المصدر.",
+    "es": "convierte instrucciones multimodales libres en una representación estructurada. MiniMax dice que depende de modelos alojados y que no está en la publicación de código abierto."
+  },
+  "H3-Base": {
+    "ar": "H3-Base",
+    "es": "H3-Base"
+  },
+  "generates 768p video with synchronized stereo audio. This is the part you can download.": {
+    "ar": "يولّد فيديو 768p مع صوت مجسم متزامن. هذا هو الجزء الذي يمكنك تنزيله.",
+    "es": "genera vídeo a 768p con audio estéreo sincronizado. Esta es la parte que puedes descargar."
+  },
+  "H3-Regenerate-2K": {
+    "ar": "H3-Regenerate-2K",
+    "es": "H3-Regenerate-2K"
+  },
+  "regenerates a 2K result from the 768p output and the original context. MiniMax says this module is not open-sourced yet. The card's \"2K\" line is this hosted step, not a flag on the local checkpoint.": {
+    "ar": "يعيد توليد نتيجة 2K من إخراج 768p والسياق الأصلي. تقول MiniMax إن هذه الوحدة لم تُفتح مصدرها بعد. سطر «2K» في البطاقة هو هذه الخطوة المستضافة، وليس خياراً على نقطة الحفظ المحلية.",
+    "es": "regenera un resultado 2K a partir de la salida 768p y del contexto original. MiniMax dice que este módulo aún no es de código abierto. La línea «2K» de la ficha es este paso alojado, no una opción del checkpoint local."
+  },
+  "MiniMax's": {
+    "ar": "لدى MiniMax،",
+    "es": "De MiniMax, la"
+  },
+  "local-deploy guide": {
+    "ar": "دليل النشر المحلي",
+    "es": "guía de despliegue local"
+  },
+  "states the consequence directly: a self-hosted H3-Base service does not reproduce the complete platform Context-IR and 2K workflow. The \"Full 2K workflow\" on the model card mixes a local SGLang process with those two hosted APIs. That mix is not offline.": {
+    "ar": "ينص على النتيجة مباشرة: خدمة H3-Base التي تستضيفها بنفسك لا تعيد مسار Context-IR و2K الكامل في المنصة. «مسار 2K الكامل» في بطاقة النموذج يخلط عملية SGLang محلية مع هاتين الواجهتين المستضافتين. ذلك الخليط ليس دون اتصال.",
+    "es": "indica directamente la consecuencia: un servicio H3-Base autoalojado no reproduce el flujo completo de Context-IR y 2K de la plataforma. El «flujo 2K completo» de la ficha mezcla un proceso local de SGLang con esas dos API alojadas. Esa mezcla no es sin conexión."
+  },
+  "What the open release contains": {
+    "ar": "ماذا يحتوي الإصدار المفتوح",
+    "es": "Qué contiene la publicación abierta"
+  },
+  "The model card and the": {
+    "ar": "تصف بطاقة النموذج و",
+    "es": "La ficha del modelo y el"
+  },
+  "MiniMax-H3 repository": {
+    "ar": "مستودع MiniMax-H3",
+    "es": "repositorio MiniMax-H3"
+  },
+  "describe two task checkpoints. Both are CFG-distilled Omni Transformer weights, shipped with a processor, tokenizer, text encoder, visual VAE, and audio VAE.": {
+    "ar": "نقطتي حفظ لمهمتين. كلتاهما أوزان Omni Transformer مقطّرة بـ CFG، وتُشحن مع معالج ومرمّز ومشفّر نص وVAE بصري وVAE صوتي.",
+    "es": "describen dos checkpoints de tarea. Los dos son pesos Omni Transformer destilados con CFG, y se entregan con un procesador, un tokenizador, un codificador de texto, un VAE visual y un VAE de audio."
+  },
+  "Checkpoint": {
+    "ar": "نقطة الحفظ",
+    "es": "Checkpoint"
+  },
+  "Tasks": {
+    "ar": "المهام",
+    "es": "Tareas"
+  },
+  "Inputs": {
+    "ar": "المدخلات",
+    "es": "Entradas"
+  },
+  "Output": {
+    "ar": "الإخراج",
+    "es": "Salida"
+  },
+  "H3-Base FL2VA": {
+    "ar": "H3-Base FL2VA",
+    "es": "H3-Base FL2VA"
+  },
+  "text-to-audio-video, and": {
+    "ar": "من نص إلى فيديو مع صوت، و",
+    "es": "de texto a vídeo con audio, y"
+  },
+  "first/last-frame-to-audio-video": {
+    "ar": "من الإطار الأول أو الأخير إلى فيديو مع صوت",
+    "es": "del primer o último fotograma a vídeo con audio"
+  },
+  "Text. Optionally a first frame, a last frame, or both.": {
+    "ar": "نص. واختيارياً إطار أول أو إطار أخير أو كلاهما.",
+    "es": "Texto. De forma opcional, un primer fotograma, un último fotograma o ambos."
+  },
+  "Video and audio, BF16": {
+    "ar": "فيديو وصوت، BF16",
+    "es": "Vídeo y audio, BF16"
+  },
+  "H3-Base Ref2VA": {
+    "ar": "H3-Base Ref2VA",
+    "es": "H3-Base Ref2VA"
+  },
+  "reference-to-audio-video": {
+    "ar": "من مرجع إلى فيديو مع صوت",
+    "es": "de referencia a vídeo con audio"
+  },
+  "Text plus reference images, videos, and/or audio. The card caps this at 9 images, 3 video clips, and 3 audio clips, with at most 12 files combined. Each clip is 2–15 seconds, and the combined duration of each modality is at most 15 seconds.": {
+    "ar": "نص مع صور مرجعية أو فيديو أو صوت أو بعضها. تضع البطاقة حداً عند 9 صور و3 مقاطع فيديو و3 مقاطع صوت، وبما لا يزيد على 12 ملفاً مجتمعة. كل مقطع من 2 إلى 15 ثانية، والمدة المجمّعة لكل وسيط 15 ثانية على الأكثر.",
+    "es": "Texto más imágenes, vídeos o audio de referencia, o una combinación. La ficha lo limita a 9 imágenes, 3 clips de vídeo y 3 clips de audio, con 12 archivos como máximo en total. Cada clip dura de 2 a 15 segundos, y la duración combinada de cada modalidad es de 15 segundos como máximo."
+  },
+  "The card's published output contract, checked the same day, is 4–15 seconds, a short side of 768 pixels by default, 24 FPS, and 32 kHz stereo. Aspect ratios it names include 21:9, 16:9, 4:3, 1:1, 3:4, and 9:16. Dialogue has stable support for Arabic, Chinese, English, French, German, Italian, Japanese, Korean, Portuguese, Russian, and Spanish. FL2VA and Ref2VA are not interchangeable: the deploy guide says an FL2VA server will not serve": {
+    "ar": "عقد الإخراج المنشور في البطاقة، الذي رُوجع في اليوم نفسه، هو 4–15 ثانية، وضلع قصير من 768 بكسل افتراضياً، و24 FPS، وصوت مجسم 32 kHz. نسب الأبعاد التي تسمّيها تشمل 21:9 و16:9 و4:3 و1:1 و3:4 و9:16. للحوار دعم مستقر للعربية والصينية والإنجليزية والفرنسية والألمانية والإيطالية واليابانية والكورية والبرتغالية والروسية والإسبانية. FL2VA وRef2VA غير قابلين للتبادل: يقول دليل النشر إن خادم FL2VA لن يقدّم",
+    "es": "El contrato de salida publicado en la ficha, revisado el mismo día, es de 4–15 segundos, un lado corto de 768 píxeles por defecto, 24 FPS y estéreo a 32 kHz. Las relaciones de aspecto que nombra incluyen 21:9, 16:9, 4:3, 1:1, 3:4 y 9:16. El diálogo tiene soporte estable para árabe, chino, inglés, francés, alemán, italiano, japonés, coreano, portugués, ruso y español. FL2VA y Ref2VA no son intercambiables: la guía de despliegue dice que un servidor FL2VA no servirá"
+  },
+  "On architecture, the card says H3-Omni-Transformer is a 33B-parameter dense model, with about 13B of those parameters in AdaLN branches that do not need to be loaded for inference-only deployment. The text encoder uses the full Qwen3-VL-32B weights and reads hidden states from layer 50. Those are parameter counts, not a measured VRAM minimum.": {
+    "ar": "في المعمارية، تقول البطاقة إن H3-Omni-Transformer نموذج كثيف من 33 مليار معامل، منها نحو 13 ملياراً في فروع AdaLN لا يلزم تحميلها لنشر الاستدلال فقط. يستخدم مشفّر النص أوزان Qwen3-VL-32B كاملة ويقرأ الحالات المخفية من الطبقة 50. تلك أعداد معاملات، وليست حد VRAM أدنى مقيساً.",
+    "es": "Sobre la arquitectura, la ficha dice que H3-Omni-Transformer es un modelo denso de 33 mil millones de parámetros, de los cuales unos 13 mil millones están en ramas AdaLN que no hace falta cargar para un despliegue solo de inferencia. El codificador de texto usa los pesos completos de Qwen3-VL-32B y lee los estados ocultos de la capa 50. Son recuentos de parámetros, no un mínimo de VRAM medido."
+  },
+  "The weights are under the MiniMax H3 Community License Agreement. The license text on the model card and in the repository is the authority for territory, commercial use, and acceptable use. This page does not restate those terms.": {
+    "ar": "الأوزان تحت اتفاقية ترخيص مجتمع MiniMax H3. نص الترخيص في بطاقة النموذج وفي المستودع هو المرجع للإقليم والاستخدام التجاري والاستخدام المقبول. هذه الصفحة لا تعيد صياغة تلك الشروط.",
+    "es": "Los pesos están bajo el acuerdo de licencia de la comunidad MiniMax H3. El texto de la licencia en la ficha del modelo y en el repositorio es la autoridad para el territorio, el uso comercial y el uso aceptable. Esta página no reformula esas condiciones."
+  },
+  "How to run MiniMax H3 locally": {
+    "ar": "كيف تشغّل MiniMax H3 محلياً",
+    "es": "Cómo ejecutar MiniMax H3 en local"
+  },
+  "The model card names four inference frameworks and points each one at its own guide: SGLang, vLLM, Diffusers, and ComfyUI. MiniMax's deploy guide, last reviewed August 26, 2026, splits them into a visual ComfyUI path and a pinned SGLang service. It treats the vLLM-Omni recipe as community-maintained, not as that page's reproducible baseline.": {
+    "ar": "تسمّي بطاقة النموذج أربعة أطر استدلال وتوجّه كل واحد إلى دليله: SGLang وvLLM وDiffusers وComfyUI. يقسم دليل النشر لدى MiniMax، الذي رُوجع آخر مرة في 26 أغسطس 2026، ذلك إلى مسار ComfyUI بصري وخدمة SGLang مثبّتة. ويعامل وصفة vLLM-Omni كأنها يصونها المجتمع، لا كخط أساس قابل للإعادة في تلك الصفحة.",
+    "es": "La ficha del modelo nombra cuatro marcos de inferencia y apunta cada uno a su propia guía: SGLang, vLLM, Diffusers y ComfyUI. La guía de despliegue de MiniMax, revisada por última vez el 26 de agosto de 2026, los separa en una ruta visual de ComfyUI y un servicio SGLang fijado. Trata la receta de vLLM-Omni como mantenida por la comunidad, no como la base reproducible de esa página."
+  },
+  "ComfyUI on a workstation": {
+    "ar": "ComfyUI على محطة عمل",
+    "es": "ComfyUI en una estación de trabajo"
+  },
+  "This is the path the deploy guide recommends for interactive local use. It is still local inference only for the converted weights ComfyUI downloads. Those files come from": {
+    "ar": "هذا هو المسار الذي يوصي به دليل النشر للاستخدام المحلي التفاعلي. يظل استدلالاً محلياً فقط للأوزان المحوّلة التي ينزّلها ComfyUI. تلك الملفات تأتي من",
+    "es": "Esta es la ruta que la guía de despliegue recomienda para un uso local interactivo. Sigue siendo inferencia local solo para los pesos convertidos que descarga ComfyUI. Esos archivos vienen de"
+  },
+  ", including INT8 and NVFP4 components. MiniMax says they are not the same numerical baseline as the official mixed BF16/FP32 checkpoint, so memory and quality can differ.": {
+    "ar": "، بما فيها مكونات INT8 وNVFP4. تقول MiniMax إنها ليست خط الأساس العددي نفسه لنقطة الحفظ الرسمية المختلطة BF16/FP32، لذلك قد تختلف الذاكرة والجودة.",
+    "es": ", incluidos componentes INT8 y NVFP4. MiniMax dice que no son la misma base numérica que el checkpoint oficial mixto BF16/FP32, así que la memoria y la calidad pueden diferir."
+  },
+  "The guide's reviewed baseline is ComfyUI": {
+    "ar": "خط الأساس الذي راجعه الدليل هو ComfyUI",
+    "es": "La base revisada de la guía es ComfyUI"
+  },
+  "or later, with built-in T2V, I2V, and R2V templates. It also says a minimum GPU memory figure is not published for that ComfyUI guide. The steps it lists are:": {
+    "ar": "أو أحدث، مع قوالب T2V وI2V وR2V المدمجة. ويقول أيضاً إن رقم ذاكرة GPU الأدنى غير منشور لدليل ComfyUI ذاك. الخطوات التي يسردها هي:",
+    "es": "o posterior, con plantillas integradas de T2V, I2V y R2V. También dice que no se publica una cifra mínima de memoria de GPU para esa guía de ComfyUI. Los pasos que enumera son:"
+  },
+  "Update ComfyUI to": {
+    "ar": "حدّث ComfyUI إلى",
+    "es": "Actualiza ComfyUI a"
+  },
+  "or later and start it.": {
+    "ar": "أو أحدث ثم شغّله.",
+    "es": "o posterior y ábrelo."
+  },
+  "Open Template Library, then Video.": {
+    "ar": "افتح مكتبة القوالب، ثم الفيديو.",
+    "es": "Abre la biblioteca de plantillas y luego Vídeo."
+  },
+  "Choose MiniMax H3 T2V, I2V, or R2V. T2V and I2V use the FL2VA diffusion model. R2V uses the separate Ref2VA model.": {
+    "ar": "اختر MiniMax H3 بصيغة T2V أو I2V أو R2V. يستخدم T2V وI2V نموذج انتشار FL2VA. يستخدم R2V نموذج Ref2VA المنفصل.",
+    "es": "Elige MiniMax H3 en T2V, I2V o R2V. T2V e I2V usan el modelo de difusión FL2VA. R2V usa el modelo Ref2VA aparte."
+  },
+  "Let the model-scan pop-up download the files the template asks for. Restart ComfyUI if the model list does not refresh.": {
+    "ar": "دع نافذة فحص النموذج تنزّل الملفات التي يطلبها القالب. أعد تشغيل ComfyUI إذا لم تتحدّث قائمة النماذج.",
+    "es": "Deja que la ventana de exploración del modelo descargue los archivos que pide la plantilla. Reinicia ComfyUI si la lista de modelos no se actualiza."
+  },
+  "Set the prompt and any image, video, or audio references. I2V takes an input image, with optional first and last frames.": {
+    "ar": "اضبط الأمر وأي مراجع صورة أو فيديو أو صوت. يأخذ I2V صورة مدخل، مع إطار أول وإطار أخير اختياريين.",
+    "es": "Define la indicación y cualquier referencia de imagen, vídeo o audio. I2V toma una imagen de entrada, con un primer fotograma y un último fotograma opcionales."
+  },
+  "In Resolution Selector, use 0.98 megapixels with dimensions that are multiples of 32, or set 1344×768 directly. The guide says not to use the 1.0 megapixel step, because it resolves to 1376×768, above the H3-Base 768×1344 pixel-area limit.": {
+    "ar": "في محدّد الدقة، استخدم 0.98 ميغابكسل بأبعاد من مضاعفات 32، أو اضبط 1344×768 مباشرة. يقول الدليل ألا تستخدم خطوة 1.0 ميغابكسل، لأنها تصير 1376×768، فوق حد مساحة البكسل 768×1344 في H3-Base.",
+    "es": "En el selector de resolución, usa 0.98 megapíxeles con dimensiones múltiplos de 32, o fija 1344×768 directamente. La guía dice que no uses el paso de 1.0 megapíxeles, porque se resuelve en 1376×768, por encima del límite de área de píxeles 768×1344 de H3-Base."
+  },
+  "Queue the workflow. The documented result is an MP4 with a 24 FPS video stream and synchronized stereo audio.": {
+    "ar": "أدرج مسار العمل في الطابور. النتيجة الموثقة هي MP4 ببث فيديو 24 FPS وصوت مجسم متزامن.",
+    "es": "Pon el flujo en cola. El resultado documentado es un MP4 con un flujo de vídeo a 24 FPS y audio estéreo sincronizado."
+  },
+  "Duration snaps to the model's": {
+    "ar": "تُضبط المدة على شبكة",
+    "es": "La duración se ajusta a la rejilla"
+  },
+  "frame grid at 24 FPS, so a requested length can move to a legal frame count. The example FL2VA workflow uses 20 steps, with an optional 8-step Turbo LoRA that the guide says can reduce motion and audio quality. Record the LoRA if you compare outputs.": {
+    "ar": "إطارات النموذج عند 24 FPS، لذلك قد تنتقل المدة المطلوبة إلى عدد إطارات مسموح. يستخدم مثال مسار FL2VA ‏20 خطوة، مع LoRA اختياري من 8 خطوات باسم Turbo يقول الدليل إنه قد يقلل جودة الحركة والصوت. سجّل الـ LoRA إذا قارنت المخرجات.",
+    "es": "de fotogramas del modelo a 24 FPS, así que una longitud pedida puede pasar a un recuento de fotogramas válido. El flujo de ejemplo FL2VA usa 20 pasos, con una LoRA Turbo opcional de 8 pasos que la guía dice que puede reducir la calidad del movimiento y del audio. Anota la LoRA si comparas salidas."
+  },
+  "SGLang for a self-hosted API": {
+    "ar": "SGLang لـ API تستضيفها بنفسك",
+    "es": "SGLang para una API autoalojada"
+  },
+  "The model card's short FL2VA example is a four-GPU serve command. It does not name the GPU:": {
+    "ar": "مثال FL2VA القصير في بطاقة النموذج أمر تقديم بأربع GPU. وهو لا يسمّي الـ GPU:",
+    "es": "El ejemplo corto de FL2VA en la ficha del modelo es un comando de servicio con cuatro GPU. No nombra la GPU:"
+  },
+  "Read that host flag carefully. The deploy guide's pinned quickstart binds": {
+    "ar": "اقرأ علامة المضيف تلك بعناية. البداية السريعة المثبّتة في دليل النشر تربط",
+    "es": "Lee con cuidado esa opción de host. El inicio rápido fijado de la guía de despliegue enlaza"
+  },
+  "instead, and it says to put authentication, TLS, quotas, and the license's hosted-service safeguards in front of the port before anyone changes the bind to": {
+    "ar": "بدلاً من ذلك، ويقول إن تضع المصادقة وTLS والحصص وضمانات الخدمة المستضافة في الترخيص أمام المنفذ قبل أن يغيّر أحد الربط إلى",
+    "es": "en su lugar, y dice que hay que poner la autenticación, TLS, las cuotas y las salvaguardas del servicio alojado de la licencia delante del puerto antes de que alguien cambie el enlace a"
+  },
+  ". Copying the model-card command onto a public interface is not the guide's baseline.": {
+    "ar": ". نسخ أمر بطاقة النموذج إلى واجهة عامة ليس خط أساس الدليل.",
+    "es": ". Copiar el comando de la ficha del modelo a una interfaz pública no es la base de la guía."
+  },
+  "The same guide's reproducible baseline, reviewed August 26, 2026, is narrower than \"install SGLang and go\":": {
+    "ar": "خط الأساس القابل للإعادة في الدليل نفسه، الذي رُوجع في 26 أغسطس 2026، أضيق من «ثبّت SGLang وانطلق»:",
+    "es": "La base reproducible de la misma guía, revisada el 26 de agosto de 2026, es más estrecha que «instala SGLang y adelante»:"
+  },
+  "Model": {
+    "ar": "النموذج",
+    "es": "Modelo"
+  },
+  "at revision": {
+    "ar": "عند المراجعة",
+    "es": "en la revisión"
+  },
+  "SGLang source commit": {
+    "ar": "التزام شفرة SGLang",
+    "es": "commit del código de SGLang"
+  },
+  ". The page says H3 support ships in SGLang v0.5.17 and later on PyPI, and that the diffusion install still uses": {
+    "ar": ". تقول الصفحة إن دعم H3 يُشحن في SGLang v0.5.17 وما بعده على PyPI، وإن تثبيت الانتشار ما زال يستخدم",
+    "es": ". La página dice que el soporte de H3 llega en SGLang v0.5.17 y posteriores en PyPI, y que la instalación de difusión sigue usando"
+  },
+  ". It also says H3 diffusion serving is not yet a stable SGLang release contract.": {
+    "ar": ". وتقول أيضاً إن تقديم انتشار H3 ليس بعد عقد إصدار مستقر من SGLang.",
+    "es": ". También dice que servir la difusión de H3 aún no es un contrato de publicación estable de SGLang."
+  },
+  "Download only the partition you will serve. For FL2VA that is": {
+    "ar": "نزّل القسم الذي ستقدّمه فقط. لـ FL2VA ذلك هو",
+    "es": "Descarga solo la partición que vas a servir. Para FL2VA eso es"
+  },
+  "plus": {
+    "ar": "مع",
+    "es": "más"
+  },
+  ". Keep the repository root as": {
+    "ar": ". أبقِ جذر المستودع كـ",
+    "es": ". Mantén la raíz del repositorio como"
+  },
+  "and select the partition with": {
+    "ar": "واختر القسم بواسطة",
+    "es": "y selecciona la partición con"
+  },
+  ". Do not point the server at the": {
+    "ar": ". لا توجّه الخادم إلى",
+    "es": ". No apuntes el servidor al"
+  },
+  "subdirectory.": {
+    "ar": "الدليل الفرعي.",
+    "es": "subdirectorio."
+  },
+  "The quickstart hardware line is one node with 8× NVIDIA B200, Ulysses degree 8, and resident components. The page calls this a reference configuration, not a minimum.": {
+    "ar": "سطر عتاد البداية السريعة هو عقدة واحدة بـ 8× NVIDIA B200، ودرجة Ulysses ‏8، ومكونات مقيمة. تسمي الصفحة هذا إعداداً مرجعياً، لا حداً أدنى.",
+    "es": "La línea de hardware del inicio rápido es un nodo con 8× NVIDIA B200, grado Ulysses 8 y componentes residentes. La página llama a esto una configuración de referencia, no un mínimo."
+  },
+  "Readiness is": {
+    "ar": "الجاهزية هي",
+    "es": "La disponibilidad es"
+  },
+  "returning": {
+    "ar": "التي تعيد",
+    "es": "que devuelve"
+  },
+  "only means the HTTP process is up.": {
+    "ar": "يعني فقط أن عملية HTTP تعمل.",
+    "es": "solo significa que el proceso HTTP está en marcha."
+  },
+  "The model card's download for a single task family is:": {
+    "ar": "تنزيل بطاقة النموذج لعائلة مهام واحدة هو:",
+    "es": "La descarga de la ficha del modelo para una sola familia de tareas es:"
+  },
+  "For an air-gapped machine, the deploy guide says to run that download on a connected computer, copy the directory, confirm": {
+    "ar": "للجهاز المعزول عن الشبكة، يقول دليل النشر أن تشغّل ذلك التنزيل على حاسوب متصل، وتنسخ المجلد، وتتأكد من",
+    "es": "Para una máquina aislada de la red, la guía de despliegue dice que ejecutes esa descarga en un ordenador conectado, copies el directorio y confirmes"
+  },
+  "and the chosen": {
+    "ar": "وأن المجلد المختار",
+    "es": "y que el directorio elegido,"
+  },
+  "or": {
+    "ar": "أو",
+    "es": "o"
+  },
+  "directory are present, and start with": {
+    "ar": "موجود، وابدأ بـ",
+    "es": "esté presente, y arranca con"
+  },
+  ". The mainland China mirror": {
+    "ar": ". مرآة بر الصين الرئيسي",
+    "es": ". La réplica de China continental"
+  },
+  "is mentioned, and the guide says revision parity with the pinned Hugging Face commit has not been documented, so the pinned baseline does not use it.": {
+    "ar": "مذكورة، ويقول الدليل إن تكافؤ المراجعة مع التزام Hugging Face المثبّت لم يُوثَّق، لذلك لا يستخدمها خط الأساس المثبّت.",
+    "es": "se menciona, y la guía dice que no se ha documentado la paridad de revisión con el commit fijado de Hugging Face, así que la base fijada no la usa."
+  },
+  "The model card also points at Diffusers and at a vLLM recipe. Diffusers is a loader for the same Hugging Face repository, not a second model. The vLLM-Omni section on MiniMax's deploy page is labeled experimental and community-maintained. Neither one turns the hosted Context-IR or 2K modules into local code.": {
+    "ar": "تشير بطاقة النموذج أيضاً إلى Diffusers وإلى وصفة vLLM. Diffusers محمّل للمستودع نفسه على Hugging Face، وليس نموذجاً ثانياً. قسم vLLM-Omni في صفحة النشر لدى MiniMax موسوم بأنه تجريبي ويصونه المجتمع. لا أحد منهما يحوّل وحدتي Context-IR أو 2K المستضافتين إلى شفرة محلية.",
+    "es": "La ficha del modelo también apunta a Diffusers y a una receta de vLLM. Diffusers es un cargador del mismo repositorio de Hugging Face, no un segundo modelo. La sección vLLM-Omni de la página de despliegue de MiniMax está marcada como experimental y mantenida por la comunidad. Ninguna de las dos convierte los módulos alojados Context-IR o 2K en código local."
+  },
+  "Hardware and system requirements": {
+    "ar": "متطلبات العتاد والنظام",
+    "es": "Requisitos de hardware y de sistema"
+  },
+  "There is no single \"minimum PC\" in the sources read on October 22, 2026. The deploy guide says an unpublished requirement is not the same thing as no requirement. Use the row that matches the path you actually install.": {
+    "ar": "لا يوجد «حاسوب أدنى» واحد في المصادر التي قُرئت في 22 أكتوبر 2026. يقول دليل النشر إن متطلباً غير منشور ليس كغياب المتطلب. استخدم الصف الذي يطابق المسار الذي تثبّته فعلاً.",
+    "es": "No hay un único «PC mínimo» en las fuentes leídas el 22 de octubre de 2026. La guía de despliegue dice que un requisito no publicado no es lo mismo que la ausencia de requisito. Usa la fila que coincida con la ruta que instales de verdad."
+  },
+  "Path": {
+    "ar": "المسار",
+    "es": "Ruta"
+  },
+  "What MiniMax published": {
+    "ar": "ما نشرته MiniMax",
+    "es": "Qué publicó MiniMax"
+  },
+  "How to read it": {
+    "ar": "كيف تقرأه",
+    "es": "Cómo leerlo"
+  },
+  "SGLang quickstart": {
+    "ar": "البداية السريعة لـ SGLang",
+    "es": "Inicio rápido de SGLang"
+  },
+  "8× NVIDIA B200 on one node, Ulysses degree 8, official mixed BF16/FP32 weights, resident components. Linux and Python 3.12 for that page's source install.": {
+    "ar": "‏8× NVIDIA B200 على عقدة واحدة، ودرجة Ulysses ‏8، وأوزان BF16/FP32 المختلطة الرسمية، ومكونات مقيمة. Linux وPython 3.12 لتثبيت المصدر في تلك الصفحة.",
+    "es": "8× NVIDIA B200 en un nodo, grado Ulysses 8, pesos oficiales mixtos BF16/FP32 y componentes residentes. Linux y Python 3.12 para la instalación desde el código de esa página."
+  },
+  "Reference topology in the deploy guide, last reviewed August 26, 2026. Not a minimum. Host RAM for this recipe is not published. No H3-specific CUDA or driver minimum is published.": {
+    "ar": "طوبولوجيا مرجعية في دليل النشر، رُوجعت آخر مرة في 26 أغسطس 2026. ليست حداً أدنى. ذاكرة RAM للمضيف في هذه الوصفة غير منشورة. لا يوجد حد أدنى منشور لـ CUDA أو التعريف خاص بـ H3.",
+    "es": "Topología de referencia en la guía de despliegue, revisada por última vez el 26 de agosto de 2026. No es un mínimo. La RAM del host para esta receta no está publicada. No hay un mínimo publicado de CUDA o de controlador específico de H3."
+  },
+  "Model-card SGLang example": {
+    "ar": "مثال SGLang في بطاقة النموذج",
+    "es": "Ejemplo de SGLang en la ficha del modelo"
+  },
+  "and": {
+    "ar": "و",
+    "es": "y"
+  },
+  "The deploy guide says this command does not name the GPU and does not publish peak VRAM, host RAM, disk, interconnect, driver, CUDA, or latency for that command.": {
+    "ar": "يقول دليل النشر إن هذا الأمر لا يسمّي الـ GPU ولا ينشر ذروة VRAM ولا ذاكرة المضيف ولا القرص ولا الربط البيني ولا التعريف ولا CUDA ولا زمن الاستجابة لذلك الأمر.",
+    "es": "La guía de despliegue dice que este comando no nombra la GPU y no publica el pico de VRAM, la RAM del host, el disco, la interconexión, el controlador, CUDA ni la latencia de ese comando."
+  },
+  "Disk for the official weights": {
+    "ar": "القرص للأوزان الرسمية",
+    "es": "Disco para los pesos oficiales"
+  },
+  "The SGLang section says the exact requirement is not published, and that the upstream cookbook reports approximately 108 GB of model weights. The vLLM section on the same page says about 135 GiB per checkpoint partition, or roughly 270 GiB if you keep both.": {
+    "ar": "يقول قسم SGLang إن المتطلب الدقيق غير منشور، وإن كتاب الطبخ في المنبع يذكر نحو 108 GB من أوزان النموذج. يقول قسم vLLM في الصفحة نفسها نحو 135 GiB لكل قسم من نقطة الحفظ، أو نحو 270 GiB إذا أبقيت الاثنين.",
+    "es": "La sección de SGLang dice que el requisito exacto no está publicado, y que el recetario de origen informa de aproximadamente 108 GB de pesos del modelo. La sección de vLLM en la misma página dice unos 135 GiB por partición de checkpoint, o unos 270 GiB si conservas las dos."
+  },
+  "Two different upstream write-ups. Reserve extra space for caches and outputs. Do not add the numbers together.": {
+    "ar": "كتابتان مختلفتان من المنبع. احجز مساحة إضافية لذاكرات التخزين المؤقت والمخرجات. لا تجمع الرقمين.",
+    "es": "Dos escritos distintos de origen. Reserva espacio extra para cachés y salidas. No sumes los números."
+  },
+  "ComfyUI": {
+    "ar": "ComfyUI",
+    "es": "ComfyUI"
+  },
+  "ComfyUI 0.30.0 or later. Minimum GPU memory and performance are not published in the ComfyUI H3 guide.": {
+    "ar": "ComfyUI 0.30.0 أو أحدث. ذاكرة GPU الدنيا والأداء غير منشورين في دليل H3 لـ ComfyUI.",
+    "es": "ComfyUI 0.30.0 o posterior. La memoria mínima de GPU y el rendimiento no están publicados en la guía de H3 para ComfyUI."
+  },
+  "Validate the selected template on your machine. Pruned and quantized Comfy-Org files are a different artifact from the BF16/FP32 baseline.": {
+    "ar": "تحقق من القالب المختار على جهازك. ملفات Comfy-Org المشذّبة والمكمّمة قطعة مختلفة عن خط الأساس BF16/FP32.",
+    "es": "Valida la plantilla elegida en tu máquina. Los archivos recortados y cuantizados de Comfy-Org son un artefacto distinto de la base BF16/FP32."
+  },
+  "SGLang upstream, consumer GPUs": {
+    "ar": "منبع SGLang، وGPU استهلاكية",
+    "es": "Origen de SGLang, GPUs de consumo"
+  },
+  "2× RTX 5090 32 GB, TP 2 plus layerwise offload, lossless, the quickstart profile at 50 steps: 559.67 s end to end and 26.3 GiB sampled peak per GPU. 1× RTX 4090 24 GB with layerwise offload and": {
+    "ar": "‏2× RTX 5090 ‏32 GB، وTP 2 مع تفريغ طبقة بطبقة، ومن دون فقد، وملف البداية السريعة عند 50 خطوة: 559.67 ثانية من الطرف إلى الطرف و26.3 GiB ذروة مأخوذة لكل GPU. و1× RTX 4090 ‏24 GB مع تفريغ طبقة بطبقة و",
+    "es": "2× RTX 5090 de 32 GB, TP 2 más volcado por capas, sin pérdida, el perfil del inicio rápido a 50 pasos: 559.67 s de extremo a extremo y 26.3 GiB de pico muestreado por GPU. 1× RTX 4090 de 24 GB con volcado por capas y"
+  },
+  ": about 18 GB GPU peak, with latency depending on host RAM and offload bandwidth.": {
+    "ar": ": نحو 18 GB ذروة على GPU، مع زمن استجابة يعتمد على ذاكرة المضيف وعرض نطاق التفريغ.",
+    "es": ": unos 18 GB de pico en la GPU, con una latencia que depende de la RAM del host y del ancho de banda del volcado."
+  },
+  "Transcribed on MiniMax's page from SGLang upstream. The page says to treat consumer, offload, quantization, AMD, and multi-node recipes as upstream configurations, not as MiniMax-verified hardware, until MiniMax publishes a test matrix.": {
+    "ar": "منقول في صفحة MiniMax من منبع SGLang. تقول الصفحة أن تُعامل وصفات الاستهلاك والتفريغ والتكميم وAMD والعقد المتعددة كإعدادات منبع، لا كعتاد تحققته MiniMax، إلى أن تنشر MiniMax مصفوفة اختبار.",
+    "es": "Transcrito en la página de MiniMax desde el origen de SGLang. La página dice que hay que tratar las recetas de consumo, volcado, cuantización, AMD y varios nodos como configuraciones de origen, no como hardware verificado por MiniMax, hasta que MiniMax publique una matriz de pruebas."
+  },
+  "vLLM-Omni upstream": {
+    "ar": "منبع vLLM-Omni",
+    "es": "Origen de vLLM-Omni"
+  },
+  "The two-GPU offload recipe requires at least 200 GiB of available system RAM, and a 384 GiB host is recommended. One published consumer row is 2× RTX 5090 32 GB, TP 2 plus distributed layerwise offload, T2VA at 1344×768, 124 frames, 50 steps: 8 min 38 s client end to end and about 22.6 GiB sampled peak per GPU, from a single validation run.": {
+    "ar": "تتطلب وصفة التفريغ ببطاقتين 200 GiB على الأقل من ذاكرة النظام المتاحة، ويُستحسن مضيف بـ 384 GiB. صف استهلاكي منشور واحد هو 2× RTX 5090 ‏32 GB، وTP 2 مع تفريغ طبقي موزّع، وT2VA عند 1344×768 و124 إطاراً و50 خطوة: 8 دقائق و38 ثانية من طرف العميل إلى الطرف ونحو 22.6 GiB ذروة مأخوذة لكل GPU، من تشغيل تحقق واحد.",
+    "es": "La receta de volcado con dos GPU exige al menos 200 GiB de RAM de sistema disponible, y se recomienda un host de 384 GiB. Una fila de consumo publicada es 2× RTX 5090 de 32 GB, TP 2 más volcado por capas distribuido, T2VA a 1344×768, 124 fotogramas y 50 pasos: 8 min 38 s de extremo a extremo en el cliente y unos 22.6 GiB de pico muestreado por GPU, de una sola ejecución de validación."
+  },
+  "Community recipe reviewed August 26, 2026. Not the pinned SGLang baseline, and not comparable to the SGLang rows unless the workload matches.": {
+    "ar": "وصفة مجتمع رُوجعت في 26 أغسطس 2026. ليست خط أساس SGLang المثبّت، ولا تُقارن بصفوف SGLang إلا إذا تطابق الحمل.",
+    "es": "Receta de la comunidad revisada el 26 de agosto de 2026. No es la base fijada de SGLang, y no es comparable con las filas de SGLang salvo que la carga coincida."
+  },
+  "must be on": {
+    "ar": "يجب أن يكونا على",
+    "es": "deben estar en"
+  },
+  "The deploy guide also transcribes data-center timings, including a 4× H200 lossless mean of 75.10 seconds for a 1344×768, 124-frame, 24 FPS, 50-step, 5-second T2VA workload. Those rows were measured on upstream builds, not on the exact commit the page pins. They are capacity notes from that page, not a result from this site.": {
+    "ar": "ينقل دليل النشر أيضاً أزمنة مراكز البيانات، ومنها متوسط 4× H200 من دون فقد قدره 75.10 ثانية لحمل T2VA بأبعاد 1344×768 و124 إطاراً و24 FPS و50 خطوة و5 ثوانٍ. قِيست تلك الصفوف على بناءات المنبع، لا على الالتزام الذي تثبّته الصفحة بالضبط. هي ملاحظات سعة من تلك الصفحة، وليست نتيجة من هذا الموقع.",
+    "es": "La guía de despliegue también transcribe tiempos de centros de datos, incluido un promedio sin pérdida de 4× H200 de 75.10 segundos para una carga T2VA de 1344×768, 124 fotogramas, 24 FPS, 50 pasos y 5 segundos. Esas filas se midieron en compilaciones de origen, no en el commit exacto que fija la página. Son notas de capacidad de esa página, no un resultado de este sitio."
+  },
+  "If the published multi-GPU shape does not fit the computer you own, a rented machine is still remote hardware. The": {
+    "ar": "إذا كان شكل تعدد GPU المنشور لا يناسب الحاسوب الذي تملكه، فالجهاز المستأجر يظل عتاداً بعيداً. يشرح",
+    "es": "Si la forma multi-GPU publicada no cabe en el ordenador que tienes, una máquina alquilada sigue siendo hardware remoto. La"
+  },
+  "cloud GPU guide": {
+    "ar": "دليل GPU السحابية",
+    "es": "guía de GPU en la nube"
+  },
+  "on this site is about planning a rental for image checkpoints. It does not add an H3 VRAM number, and a rental does not make H3-Context-IR or H3-Regenerate-2K local.": {
+    "ar": "في هذا الموقع تخطيط استئجار لنقاط حفظ الصور. وهو لا يضيف رقم VRAM لـ H3، والاستئجار لا يجعل H3-Context-IR أو H3-Regenerate-2K محليين.",
+    "es": "de este sitio trata de planificar un alquiler para checkpoints de imagen. No añade una cifra de VRAM de H3, y un alquiler no vuelve locales H3-Context-IR ni H3-Regenerate-2K."
+  },
+  "MiniMax H3 versus the hosted API": {
+    "ar": "MiniMax H3 مقابل API المستضافة",
+    "es": "MiniMax H3 frente a la API alojada"
+  },
+  "The useful comparison is the system boundary, not a quality ranking. This site has not run a side-by-side.": {
+    "ar": "المقارنة المفيدة هي حد النظام، لا ترتيب جودة. هذا الموقع لم يُجرِ مقارنة جنباً إلى جنب.",
+    "es": "La comparación útil es el límite del sistema, no un ranking de calidad. Este sitio no ha hecho una comparación en paralelo."
+  },
+  "Hosted API or Hailuo app.": {
+    "ar": "API مستضافة أو تطبيق Hailuo.",
+    "es": "API alojada o app de Hailuo."
+  },
+  "You send the request to MiniMax. The full stack can include Context-IR and 2K regeneration. You do not install weights. Inference is not local.": {
+    "ar": "ترسل الطلب إلى MiniMax. قد تشمل الحزمة الكاملة Context-IR وإعادة توليد 2K. أنت لا تثبّت أوزاناً. الاستدلال ليس محلياً.",
+    "es": "Envías la petición a MiniMax. La pila completa puede incluir Context-IR y la regeneración 2K. No instalas pesos. La inferencia no es local."
+  },
+  "Local H3-Base.": {
+    "ar": "H3-Base المحلي.",
+    "es": "H3-Base local."
+  },
+  "You download FL2VA, Ref2VA, or both, and you run SGLang, vLLM, Diffusers, or the Comfy-Org conversion. Output stays in the 768p contract above unless you call the hosted 2K API afterward.": {
+    "ar": "تنزّل FL2VA أو Ref2VA أو كليهما، وتشغّل SGLang أو vLLM أو Diffusers أو تحويل Comfy-Org. يبقى الإخراج في عقد 768p أعلاه إلا إذا استدعيت API ‏2K المستضافة بعد ذلك.",
+    "es": "Descargas FL2VA, Ref2VA o ambos, y ejecutas SGLang, vLLM, Diffusers o la conversión de Comfy-Org. La salida se queda en el contrato 768p de arriba salvo que llames después a la API 2K alojada."
+  },
+  "Comfy-Org weights versus the official checkpoint.": {
+    "ar": "أوزان Comfy-Org مقابل نقطة الحفظ الرسمية.",
+    "es": "Pesos de Comfy-Org frente al checkpoint oficial."
+  },
+  "Both can run on your machine. MiniMax says they are different artifacts. Do not mix their benchmark claims.": {
+    "ar": "كلاهما يمكن أن يعمل على جهازك. تقول MiniMax إنهما قطعتان مختلفتان. لا تخلط ادعاءات المقارنة بينهما.",
+    "es": "Los dos pueden ejecutarse en tu máquina. MiniMax dice que son artefactos distintos. No mezcles sus afirmaciones de comparativa."
+  },
+  "Image models already documented here are a different task, not a substitute checkpoint for H3.": {
+    "ar": "نماذج الصور الموثقة هنا أصلاً مهمة مختلفة، وليست نقطة حفظ بديلة عن H3.",
+    "es": "Los modelos de imagen ya documentados aquí son una tarea distinta, no un checkpoint sustituto de H3."
+  },
+  "FLUX.1-dev": {
+    "ar": "FLUX.1-dev",
+    "es": "FLUX.1-dev"
+  },
+  "HiDream-O1-Image": {
+    "ar": "HiDream-O1-Image",
+    "es": "HiDream-O1-Image"
+  },
+  "Z-Image": {
+    "ar": "Z-Image",
+    "es": "Z-Image"
+  },
+  "Qwen-Image-Edit-2511": {
+    "ar": "Qwen-Image-Edit-2511",
+    "es": "Qwen-Image-Edit-2511"
+  },
+  ", and": {
+    "ar": "، و",
+    "es": " y"
+  },
+  "HunyuanImage 3.0": {
+    "ar": "HunyuanImage 3.0",
+    "es": "HunyuanImage 3.0"
+  },
+  "generate or edit still images. They do not implement H3's": {
+    "ar": "تولّد صوراً ثابتة أو تحرّرها. وهي لا تنفّذ مهمة",
+    "es": "generan o editan imágenes fijas. No implementan la tarea de"
+  },
+  "audio-video task. No latency or preference score between those models and H3 is claimed here.": {
+    "ar": "للفيديو والصوت لدى H3. لا يُدّعى هنا أي زمن استجابة أو درجة تفضيل بين تلك النماذج وH3.",
+    "es": "de audio y vídeo de H3. Aquí no se afirma ninguna latencia ni puntuación de preferencia entre esos modelos y H3."
+  },
+  "Prompt structure from the official skill": {
+    "ar": "بنية الأمر من المهارة الرسمية",
+    "es": "Estructura de la indicación según la habilidad oficial"
+  },
+  "MiniMax ships a prompt-writing skill in the": {
+    "ar": "توفّر MiniMax مهارة لكتابة الأوامر في",
+    "es": "MiniMax incluye una habilidad de redacción de indicaciones en el"
+  },
+  "H3 repository": {
+    "ar": "مستودع H3",
+    "es": "repositorio H3"
+  },
+  ". It is a format guide, not a measured quality score. For the base modes the skill says to keep three fields in this order:": {
+    "ar": ". هي دليل تنسيق، وليست درجة جودة مقيسة. لأوضاع الأساس تقول المهارة أن تُبقى ثلاثة حقول بهذا الترتيب:",
+    "es": ". Es una guía de formato, no una puntuación de calidad medida. Para los modos base, la habilidad dice que se mantengan tres campos en este orden:"
+  },
+  ", then": {
+    "ar": "، ثم",
+    "es": ", y después"
+  },
+  ". The modes it names are:": {
+    "ar": ". الأوضاع التي تسمّيها هي:",
+    "es": ". Los modos que nombra son:"
+  },
+  "T2VA:": {
+    "ar": "T2VA:",
+    "es": "T2VA:"
+  },
+  "build the audiovisual timeline from text.": {
+    "ar": "ابنِ الخط الزمني السمعي البصري من النص.",
+    "es": "construye la línea de tiempo audiovisual a partir del texto."
+  },
+  "I2VA:": {
+    "ar": "I2VA:",
+    "es": "I2VA:"
+  },
+  "start from the first frame and move forward.": {
+    "ar": "ابدأ من الإطار الأول وتقدّم إلى الأمام.",
+    "es": "empieza en el primer fotograma y avanza."
+  },
+  "FL2VA:": {
+    "ar": "FL2VA:",
+    "es": "FL2VA:"
+  },
+  "describe a continuous path between the first and last frames.": {
+    "ar": "صِف مساراً متصلاً بين الإطار الأول والإطار الأخير.",
+    "es": "describe un recorrido continuo entre el primer fotograma y el último."
+  },
+  "L2VA:": {
+    "ar": "L2VA:",
+    "es": "L2VA:"
+  },
+  "infer a plausible opening that lands on the supplied last frame.": {
+    "ar": "استنتج بداية معقولة تنتهي على الإطار الأخير المعطى.",
+    "es": "infiere una apertura verosímil que aterrice en el último fotograma aportado."
+  },
+  "Ref2VA is a separate six-part rewrite:": {
+    "ar": "Ref2VA إعادة كتابة منفصلة من ستة أجزاء:",
+    "es": "Ref2VA es una reescritura aparte de seis partes:"
+  },
+  ". The skill says to write the rewrite in English, keep dialogue and on-screen text in their original language, match the description to the requested duration (4–15 seconds), and state how a keyframe connects to the timeline. The full templates are": {
+    "ar": ". تقول المهارة أن تكتب الإعادة بالإنجليزية، وأن تبقي الحوار والنص الظاهر بلغتهما الأصلية، وأن تطابق الوصف مع المدة المطلوبة (4–15 ثانية)، وأن تذكر كيف يتصل الإطار المفتاح بالخط الزمني. القوالب الكاملة هي",
+    "es": ". La habilidad dice que escribas la reescritura en inglés, que mantengas el diálogo y el texto en pantalla en su idioma original, que ajustes la descripción a la duración pedida (4–15 segundos) y que indiques cómo se conecta un fotograma clave con la línea de tiempo. Las plantillas completas son"
+  },
+  "next to that skill. This page does not add prompts of its own.": {
+    "ar": "بجانب تلك المهارة. هذه الصفحة لا تضيف أوامر من عندها.",
+    "es": "junto a esa habilidad. Esta página no añade indicaciones propias."
+  },
+  "First and last frame": {
+    "ar": "الإطار الأول والأخير",
+    "es": "Primer y último fotograma"
+  },
+  "FL2VA is the local checkpoint for that job. The model card says zero images means text-to-video, one image means a first-frame or last-frame condition, and two images mean first-and-last-frame generation. The deploy guide maps the same idea to SGLang task": {
+    "ar": "FL2VA هي نقطة الحفظ المحلية لتلك المهمة. تقول بطاقة النموذج إن صفر صور يعني من نص إلى فيديو، وصورة واحدة تعني شرط الإطار الأول أو الأخير، وصورتان تعنيان توليد الإطار الأول والأخير. يقابل دليل النشر الفكرة نفسها بمهمة SGLang",
+    "es": "FL2VA es el checkpoint local para ese trabajo. La ficha del modelo dice que cero imágenes significa texto a vídeo, que una imagen significa una condición de primer o último fotograma, y que dos imágenes significan generación de primer y último fotograma. La guía de despliegue asigna la misma idea a la tarea de SGLang"
+  },
+  "with one or two image conditions whose role is": {
+    "ar": "مع شرط صورة واحد أو اثنين ودوره",
+    "es": "con una o dos condiciones de imagen cuyo papel es"
+  },
+  ", and to the ComfyUI I2V template.": {
+    "ar": "، وإلى قالب I2V في ComfyUI.",
+    "es": ", y a la plantilla I2V de ComfyUI."
+  },
+  "This site cannot run that generation. If you already have a clip and need the opening and closing images as files, the": {
+    "ar": "هذا الموقع لا يستطيع تشغيل ذلك التوليد. إذا كان لديك مقطع أصلاً وتحتاج صورتي البداية والنهاية كملفات، فإن صفحة",
+    "es": "Este sitio no puede ejecutar esa generación. Si ya tienes un clip y necesitas las imágenes de apertura y de cierre como archivos, la página de"
+  },
+  "first and last frame video": {
+    "ar": "فيديو الإطار الأول والأخير",
+    "es": "vídeo del primer y último fotograma"
+  },
+  "page extracts them in the browser. It does not call MiniMax.": {
+    "ar": "تستخرجها في المتصفح. وهي لا تستدعي MiniMax.",
+    "es": "las extrae en el navegador. No llama a MiniMax."
+  },
+  "MiniMax-H3-Image through the hosted API": {
+    "ar": "MiniMax-H3-Image عبر API المستضافة",
+    "es": "MiniMax-H3-Image a través de la API alojada"
+  },
+  "MiniMax-H3-Image is the still-image model: text-to-image and image editing. It is not an H3-Base video checkpoint, and a call to the hosted image API is not local inference. The facts in this section were read on November 12, 2026 from MiniMax's API reference, pricing page, and the": {
+    "ar": "MiniMax-H3-Image هو نموذج الصور الثابتة: من نص إلى صورة وتحرير الصور. ليس نقطة حفظ فيديو من H3-Base، واستدعاء API الصور المستضافة ليس استدلالاً محلياً. قُرئت وقائع هذا القسم في 12 نوفمبر 2026 من مرجع API لدى MiniMax وصفحة الأسعار و",
+    "es": "MiniMax-H3-Image es el modelo de imagen fija: texto a imagen y edición de imágenes. No es un checkpoint de vídeo de H3-Base, y una llamada a la API de imagen alojada no es inferencia local. Los datos de esta sección se leyeron el 12 de noviembre de 2026 en la referencia de la API de MiniMax, en la página de precios y en la"
+  },
+  "MiniMax-H3-Image model card": {
+    "ar": "بطاقة نموذج MiniMax-H3-Image",
+    "es": "ficha del modelo MiniMax-H3-Image"
+  },
+  ". Google's image prices were read the same day from the Gemini pricing page.": {
+    "ar": ". قُرئت أسعار الصور لدى Google في اليوم نفسه من صفحة أسعار Gemini.",
+    "es": ". Los precios de imagen de Google se leyeron el mismo día en la página de precios de Gemini."
+  },
+  "Endpoint and API key": {
+    "ar": "نقطة النهاية ومفتاح API",
+    "es": "Punto de conexión y clave de API"
+  },
+  "The model card names two hosts. Global requests use": {
+    "ar": "تسمّي بطاقة النموذج مضيفين. الطلبات العالمية تستخدم",
+    "es": "La ficha del modelo nombra dos hosts. Las peticiones globales usan"
+  },
+  ". The China host in the same card is": {
+    "ar": ". مضيف الصين في البطاقة نفسها هو",
+    "es": ". El host de China en la misma ficha es"
+  },
+  ". Text-to-image is": {
+    "ar": ". من نص إلى صورة هو",
+    "es": ". El texto a imagen es"
+  },
+  ". Image editing, 1 to 16 reference images, is": {
+    "ar": ". تحرير الصور، من صورة مرجعية واحدة إلى 16، هو",
+    "es": ". La edición de imágenes, de 1 a 16 imágenes de referencia, es"
+  },
+  ". Both accept": {
+    "ar": ". كلاهما يقبل",
+    "es": ". Los dos aceptan"
+  },
+  ". The OpenAPI security scheme is": {
+    "ar": ". مخطط أمان OpenAPI هو",
+    "es": ". El esquema de seguridad de OpenAPI es"
+  },
+  "plus the API key.": {
+    "ar": "إضافة إلى مفتاح API.",
+    "es": "más la clave de API."
+  },
+  "preparation guide": {
+    "ar": "دليل التحضير",
+    "es": "guía de preparación"
+  },
+  "says to register or log in on the API platform, then open API Keys and choose “Create new secret key” for pay-as-you-go. That guide says pay-as-you-go covers image models. The key is a credential: the": {
+    "ar": "يقول أن تسجّل أو تدخل إلى منصة API، ثم تفتح مفاتيح API وتختار «إنشاء مفتاح سرّي جديد» للدفع حسب الاستخدام. يقول ذلك الدليل إن الدفع حسب الاستخدام يغطي نماذج الصور. المفتاح اعتماد: ",
+    "es": "dice que te registres o entres en la plataforma de la API, y que luego abras API Keys y elijas «Crear una clave secreta nueva» para el pago por uso. Esa guía dice que el pago por uso cubre los modelos de imagen. La clave es una credencial: la"
+  },
+  "API FAQ": {
+    "ar": "أسئلة API الشائعة",
+    "es": "preguntas frecuentes de la API"
+  },
+  "says not to share it or put it in browser or other client-side code. Store it in an environment variable such as": {
+    "ar": "يقول ألا تشاركه وألا تضعه في المتصفح أو في شفرة أخرى على جهة العميل. خزنه في متغير بيئة مثل",
+    "es": "dice que no la compartas ni la pongas en el navegador ni en otro código del lado del cliente. Guárdala en una variable de entorno como"
+  },
+  ". M Plan uses a separate subscription key; do not treat the two keys as interchangeable. Pay-as-you-go charges the account balance. This site does not issue a MiniMax key and does not add credit to an account.": {
+    "ar": ". تستخدم M Plan مفتاح اشتراك منفصلاً؛ لا تعامل المفتاحين كأنهما قابلان للتبادل. الدفع حسب الاستخدام يخصم من رصيد الحساب. هذا الموقع لا يصدر مفتاح MiniMax ولا يضيف رصيداً إلى حساب.",
+    "es": ". M Plan usa una clave de suscripción aparte; no trates las dos claves como intercambiables. El pago por uso carga el saldo de la cuenta. Este sitio no emite una clave de MiniMax ni añade crédito a una cuenta."
+  },
+  "The generations reference says the server waits up to 600 seconds, so the client timeout should be at least that long. The endpoint is not idempotent: after the request is sent, MiniMax finishes generation and charges for successful images even if the client disconnects, and a retry generates and charges again.": {
+    "ar": "يقول مرجع التوليد إن الخادم ينتظر حتى 600 ثانية، لذلك ينبغي أن يكون انتهاء مهلة العميل بذلك الطول على الأقل. النقطة ليست متماثلة المفعول: بعد إرسال الطلب، تُنهي MiniMax التوليد وتحاسب على الصور الناجحة حتى إذا انقطع العميل، وإعادة المحاولة تولّد وتحاسب من جديد.",
+    "es": "La referencia de generaciones dice que el servidor espera hasta 600 segundos, así que el tiempo de espera del cliente debería ser al menos ese. El punto no es idempotente: después de enviar la petición, MiniMax termina la generación y cobra las imágenes correctas aunque el cliente se desconecte, y un reintento genera y cobra otra vez."
+  },
+  "A basic text-to-image request": {
+    "ar": "طلب أساسي من نص إلى صورة",
+    "es": "Una petición básica de texto a imagen"
+  },
+  "The reference marks": {
+    "ar": "تحدد المرجعية",
+    "es": "La referencia marca"
+  },
+  "as required.": {
+    "ar": "كمطلوبين.",
+    "es": "como obligatorios."
+  },
+  "defaults to 1. The body below uses the prompt and the": {
+    "ar": "قيمته الافتراضية 1. يستخدم المتن أدناه الأمر و",
+    "es": "tiene el valor predeterminado 1. El cuerpo de abajo usa la indicación y el"
+  },
+  "size from the documented example, with one image and a URL response. Replace nothing except the key, which should already be in the environment.": {
+    "ar": "المقاس من المثال الموثق، مع صورة واحدة واستجابة برابط. لا تستبدل شيئاً سوى المفتاح، الذي ينبغي أن يكون في البيئة أصلاً.",
+    "es": "tamaño del ejemplo documentado, con una imagen y una respuesta por URL. No sustituyas nada excepto la clave, que ya debería estar en el entorno."
+  },
+  "For the China host, change the origin to": {
+    "ar": "لمضيف الصين، غيّر الأصل إلى",
+    "es": "Para el host de China, cambia el origen a"
+  },
+  "and keep the same path. Download the image from the returned URL yourself; the reference says that URL is not guaranteed to remain available. Editing uses the other path and is documented separately.": {
+    "ar": "وأبقِ المسار نفسه. نزّل الصورة من الرابط المعاد بنفسك؛ تقول المرجعية إن ذلك الرابط غير مضمون البقاء. التحرير يستخدم المسار الآخر وهو موثّق على حدة.",
+    "es": "y conserva la misma ruta. Descarga tú la imagen desde la URL devuelta; la referencia dice que esa URL no tiene garantizada su disponibilidad. La edición usa la otra ruta y está documentada aparte."
+  },
+  "Price: hosted API, local weights, and Nano Banana": {
+    "ar": "السعر: API المستضافة، والأوزان المحلية، وNano Banana",
+    "es": "Precio: API alojada, pesos locales y Nano Banana"
+  },
+  "MiniMax bills the hosted image API in tokens, and also publishes illustrative per-image totals. On the": {
+    "ar": "تحاسب MiniMax على API الصور المستضافة بالرموز، وتنشر أيضاً مجاميع توضيحية لكل صورة. في",
+    "es": "MiniMax factura la API de imagen alojada en tokens, y también publica totales ilustrativos por imagen. En"
+  },
+  "pricing overview": {
+    "ar": "نظرة الأسعار",
+    "es": "el resumen de precios"
+  },
+  ", standard": {
+    "ar": "، القياسي",
+    "es": ", el estándar"
+  },
+  "is $2.30 per million input text tokens, $1.50 per million input image tokens, and $3.80 per million output image tokens.": {
+    "ar": "هو $2.30 لكل مليون رمز نصي في الإدخال، و$1.50 لكل مليون رمز صورة في الإدخال، و$3.80 لكل مليون رمز صورة في الإخراج.",
+    "es": "cuesta $2.30 por millón de tokens de texto de entrada, $1.50 por millón de tokens de imagen de entrada y $3.80 por millón de tokens de imagen de salida."
+  },
+  "is $2.30, $3.00, and $7.60 on those same three meters. The page says the per-image amounts are estimates for one image and can change with the text-token count, including tokens added by prompt enhancement.": {
+    "ar": "هو $2.30 و$3.00 و$7.60 على العدادات الثلاثة نفسها. تقول الصفحة إن مبالغ كل صورة تقديرات لصورة واحدة وقد تتغيّر مع عدد رموز النص، بما فيها الرموز التي تضيفها تحسينات الأمر.",
+    "es": "cuesta $2.30, $3.00 y $7.60 en esos mismos tres medidores. La página dice que los importes por imagen son estimaciones para una imagen y pueden cambiar con el número de tokens de texto, incluidos los tokens que añade la mejora de la indicación."
+  },
+  "Hosted example, read November 12, 2026": {
+    "ar": "مثال مستضاف، قُرئ في 12 نوفمبر 2026",
+    "es": "Ejemplo alojado, leído el 12 de noviembre de 2026"
+  },
+  "Standard MiniMax-H3-Image": {
+    "ar": "MiniMax-H3-Image القياسي",
+    "es": "MiniMax-H3-Image estándar"
+  },
+  "MiniMax-H3-Image-Highspeed": {
+    "ar": "MiniMax-H3-Image-Highspeed",
+    "es": "MiniMax-H3-Image-Highspeed"
+  },
+  "Text-to-image, no input image, 1K (1024×1024)": {
+    "ar": "من نص إلى صورة، بلا صورة مدخل، 1K ‏(1024×1024)",
+    "es": "Texto a imagen, sin imagen de entrada, 1K (1024×1024)"
+  },
+  "Text-to-image, no input image, 2K (2048×2048)": {
+    "ar": "من نص إلى صورة، بلا صورة مدخل، 2K ‏(2048×2048)",
+    "es": "Texto a imagen, sin imagen de entrada, 2K (2048×2048)"
+  },
+  "Text-to-image, no input image, 4K (4096×4096)": {
+    "ar": "من نص إلى صورة، بلا صورة مدخل، 4K ‏(4096×4096)",
+    "es": "Texto a imagen, sin imagen de entrada, 4K (4096×4096)"
+  },
+  "$0.06879, or $0.03439 while the listed 50% offer applies": {
+    "ar": "$0.06879، أو $0.03439 بينما يسري العرض المذكور بنسبة 50%",
+    "es": "$0.06879, o $0.03439 mientras se aplica la oferta indicada del 50%"
+  },
+  "$0.13001, or $0.06501 while the listed 50% offer applies": {
+    "ar": "$0.13001، أو $0.06501 بينما يسري العرض المذكور بنسبة 50%",
+    "es": "$0.13001, o $0.06501 mientras se aplica la oferta indicada del 50%"
+  },
+  "Edit, one 1K reference, 1K output": {
+    "ar": "تحرير، مرجع واحد بدقة 1K، وإخراج 1K",
+    "es": "Edición, una referencia 1K, salida 1K"
+  },
+  "The same page says the 50% reduction runs until November 17, 2026 at 16:00 UTC, exclusive, and only when the delivered image has at least 16,600,000 pixels. The example table applies that note to the 4K rows. It is a dated offer, not the underlying token rate. A 4096×4096 image is 16,777,216 pixels, which meets the pixel test MiniMax wrote down; a 2048×2048 image does not.": {
+    "ar": "تقول الصفحة نفسها إن التخفيض بنسبة 50% يسري حتى 17 نوفمبر 2026 عند الساعة 16:00 UTC، دون شمول تلك اللحظة، وفقط حين تكون الصورة المسلّمة 16,600,000 بكسل على الأقل. يطبّق جدول المثال تلك الملاحظة على صفوف 4K. هو عرض مؤرخ، وليس معدل الرموز الأساسي. صورة 4096×4096 هي 16,777,216 بكسل، وهو ما يستوفي اختبار البكسل الذي دوّنته MiniMax؛ وصورة 2048×2048 لا تستوفيه.",
+    "es": "La misma página dice que la reducción del 50% dura hasta el 17 de noviembre de 2026 a las 16:00 UTC, sin incluir ese instante, y solo cuando la imagen entregada tiene al menos 16,600,000 píxeles. La tabla de ejemplo aplica esa nota a las filas 4K. Es una oferta fechada, no la tarifa de tokens subyacente. Una imagen de 4096×4096 tiene 16,777,216 píxeles, lo que cumple la prueba de píxeles que escribió MiniMax; una imagen de 2048×2048 no."
+  },
+  "Running the weights yourself does not have a dollar price on the model card or on that pricing page. The card lists the image repository at 68.65 GB, of which the DiT files are 66.28 GB and the image VAE is 2.34 GB, plus a 66.7 GB text encoder loaded from": {
+    "ar": "تشغيل الأوزان بنفسك ليس له سعر بالدولار في بطاقة النموذج ولا في صفحة الأسعار تلك. تذكر البطاقة مستودع الصور عند 68.65 GB، منها ملفات DiT بـ 66.28 GB وVAE الصورة بـ 2.34 GB، إضافة إلى مشفّر نص من 66.7 GB يُحمّل من",
+    "es": "Ejecutar los pesos tú mismo no tiene un precio en dólares en la ficha del modelo ni en esa página de precios. La ficha sitúa el repositorio de imagen en 68.65 GB, de los cuales los archivos DiT son 66.28 GB y el VAE de imagen es 2.34 GB, más un codificador de texto de 66.7 GB cargado desde"
+  },
+  "rather than from the image repository. An optional prompt expander is listed at 17.9 GB. Those are download sizes. MiniMax does not publish electricity, a GPU purchase price, or a local cost per image, and this page does not invent one. A rented GPU would be a third bill, from the rental provider, and it would still be remote hardware.": {
+    "ar": "بدلاً من مستودع الصور. مُوسّع أوامر اختياري مذكور عند 17.9 GB. تلك أحجام تنزيل. لا تنشر MiniMax الكهرباء ولا سعر شراء GPU ولا كلفة محلية لكل صورة، وهذه الصفحة لا تخترع واحدة. GPU مستأجرة تكون فاتورة ثالثة، من مزود الاستئجار، وتظل عتاداً بعيداً.",
+    "es": "en lugar del repositorio de imágenes. Un expansor de indicaciones opcional figura en 17.9 GB. Esos son tamaños de descarga. MiniMax no publica la electricidad, un precio de compra de GPU ni un coste local por imagen, y esta página no inventa uno. Una GPU alquilada sería una tercera factura, del proveedor del alquiler, y seguiría siendo hardware remoto."
+  },
+  "Google's": {
+    "ar": "لدى Google،",
+    "es": "De Google, los"
+  },
+  "Gemini API pricing": {
+    "ar": "أسعار Gemini API",
+    "es": "precios de la API de Gemini"
+  },
+  ", read the same day, prices Nano Banana by tokens as well, and it prints image-output equivalents that are not the same kind of total as MiniMax's examples. For standard": {
+    "ar": "، التي قُرئت في اليوم نفسه، تسعّر Nano Banana بالرموز أيضاً، وتطبع مكافئات إخراج الصورة وهي ليست من نوع المجموع نفسه كأمثلة MiniMax. للقياسي",
+    "es": ", leídos el mismo día, ponen precio a Nano Banana también por tokens, e imprimen equivalentes de salida de imagen que no son el mismo tipo de total que los ejemplos de MiniMax. Para el estándar"
+  },
+  "(Nano Banana 2.1), the free tier is listed as not available. Input is $1.50 per million tokens for text, image, and video. Image output is $30 per million tokens, which the footnote equates to $0.0336 for a 1K image (1024×1024, 1120 tokens), $0.0504 for 2K (2048×2048, 1680 tokens), and $0.113 for 4K (4096×4096, 3780 tokens). Text and thinking output is a separate $7.50 per million tokens. The same footnote prices Batch image output at $15 per million tokens. Those per-image lines are image-output equivalents. Input tokens, and any search grounding, are extra.": {
+    "ar": "(Nano Banana 2.1)، الطبقة المجانية مذكورة كغير متاحة. الإدخال $1.50 لكل مليون رمز للنص والصورة والفيديو. إخراج الصورة $30 لكل مليون رمز، وتعادله الحاشية بـ $0.0336 لصورة 1K ‏(1024×1024، ‏1120 رمزاً)، و$0.0504 لـ 2K ‏(2048×2048، ‏1680 رمزاً)، و$0.113 لـ 4K ‏(4096×4096، ‏3780 رمزاً). إخراج النص والتفكير منفصل بـ $7.50 لكل مليون رمز. تسعّر الحاشية نفسها إخراج الصورة بالدفعات عند $15 لكل مليون رمز. أسطر كل صورة تلك مكافئات لإخراج الصورة. رموز الإدخال، وأي تأريض بحث، إضافية.",
+    "es": "(Nano Banana 2.1), el nivel gratuito figura como no disponible. La entrada es $1.50 por millón de tokens para texto, imagen y vídeo. La salida de imagen es $30 por millón de tokens, que la nota equipara a $0.0336 para una imagen 1K (1024×1024, 1120 tokens), $0.0504 para 2K (2048×2048, 1680 tokens) y $0.113 para 4K (4096×4096, 3780 tokens). La salida de texto y de pensamiento es aparte, $7.50 por millón de tokens. La misma nota pone la salida de imagen por lotes en $15 por millón de tokens. Esas líneas por imagen son equivalentes de salida de imagen. Los tokens de entrada, y cualquier anclaje de búsqueda, van aparte."
+  },
+  "Nano Banana 2,": {
+    "ar": "Nano Banana 2،",
+    "es": "Nano Banana 2,"
+  },
+  ", is another row. Its standard image output is $60 per million tokens: the footnote equates that to $0.067 at 1K, $0.101 at 2K, and $0.151 at 4K, with input at $0.50 per million text or image tokens, and the free tier again listed as not available. The English overview on this site says Google recommends Nano Banana 2.1 for new projects, as checked on October 9, 2026. That is a model-selection note, not a statement that 2.1 costs the same as Nano Banana 2.": {
+    "ar": "، صف آخر. إخراج الصورة القياسي $60 لكل مليون رمز: تعادل الحاشية ذلك بـ $0.067 عند 1K، و$0.101 عند 2K، و$0.151 عند 4K، مع إدخال $0.50 لكل مليون رمز نص أو صورة، والطبقة المجانية مذكورة مرة أخرى كغير متاحة. تقول النظرة الإنجليزية في هذا الموقع إن Google توصي بـ Nano Banana 2.1 للمشاريع الجديدة، كما رُوجع في 9 أكتوبر 2026. تلك ملاحظة اختيار نموذج، وليست قولاً إن 2.1 يكلف مثل Nano Banana 2.",
+    "es": ", es otra fila. Su salida de imagen estándar es $60 por millón de tokens: la nota lo equipara a $0.067 a 1K, $0.101 a 2K y $0.151 a 4K, con la entrada a $0.50 por millón de tokens de texto o de imagen, y el nivel gratuito otra vez como no disponible. El resumen en inglés de este sitio dice que Google recomienda Nano Banana 2.1 para proyectos nuevos, según la revisión del 9 de octubre de 2026. Es una nota de elección de modelo, no una afirmación de que 2.1 cueste lo mismo que Nano Banana 2."
+  },
+  "Do not subtract MiniMax's $0.02179 example from Google's $0.0336 image-output equivalent and call the difference a saving. One figure is MiniMax's illustrative total for a sample prompt. The other is Google's image-output token price before input. Use the vendor page for the exact model ID, resolution, and prompt you will send.": {
+    "ar": "لا تطرح مثال MiniMax البالغ $0.02179 من مكافئ إخراج الصورة لدى Google البالغ $0.0336 وتسمِّ الفارق توفيراً. رقم هو المجموع التوضيحي لدى MiniMax لأمر عيّنة. والآخر هو سعر رمز إخراج الصورة لدى Google قبل الإدخال. استخدم صفحة البائع لمعرّف النموذج والدقة والأمر الذي سترسله بالضبط.",
+    "es": "No restes el ejemplo de $0.02179 de MiniMax del equivalente de salida de imagen de $0.0336 de Google y llames a la diferencia un ahorro. Una cifra es el total ilustrativo de MiniMax para una indicación de muestra. La otra es el precio de token de salida de imagen de Google antes de la entrada. Usa la página del proveedor para el ID de modelo, la resolución y la indicación exactos que vas a enviar."
+  },
+  "What each route costs": {
+    "ar": "ماذا يكلف كل مسار",
+    "es": "Qué cuesta cada ruta"
+  },
+  "This table compares one still from MiniMax-H3-Image. Every figure was read from that provider’s own public pricing page in November 2026 (2026-11). If the page does not state a price, the cell says “not published”. This site did not call the APIs. The video checkpoint further up the page is a different product from these still-image rates.": {
+    "ar": "يقارن هذا الجدول صورة ثابتة واحدة من MiniMax-H3-Image. قُرأ كل رقم من صفحة الأسعار العامة لدى ذلك المزود في نوفمبر 2026 (2026-11). إذا لم تذكر الصفحة سعراً، تقول الخلية «غير منشور». هذا الموقع لم يستدعِ واجهات API. نقطة حفظ الفيديو أعلى الصفحة منتج مختلف عن أسعار الصور الثابتة هذه.",
+    "es": "Esta tabla compara una imagen fija de MiniMax-H3-Image. Cada cifra se leyó en la página pública de precios de ese proveedor en noviembre de 2026 (2026-11). Si la página no indica un precio, la celda dice «no publicado». Este sitio no llamó a las API. El checkpoint de vídeo más arriba en la página es un producto distinto de estas tarifas de imagen fija."
+  },
+  "Route": {
+    "ar": "المسار",
+    "es": "Ruta"
+  },
+  "Published price": {
+    "ar": "السعر المنشور",
+    "es": "Precio publicado"
+  },
+  "Source, checked 2026-11": {
+    "ar": "المصدر، رُوجع 2026-11",
+    "es": "Fuente, revisada 2026-11"
+  },
+  "Local MiniMax-H3-Image": {
+    "ar": "MiniMax-H3-Image المحلي",
+    "es": "MiniMax-H3-Image local"
+  },
+  "$0 API fee per image. Electricity is extra, and a dollar cost per image is not published. Disk for the original checkpoint plus the MiniMax-H3 text encoder is about 135 GB. The full Hugging Face repository, including the diffusers copy, is about 204 GB. The optional prompt expander is 17.9 GB. vLLM-Omni: one B200 or B300 holds the whole model in about 135 GiB, and one H200 offloads the text encoder. SGLang offloads components when less than 130 GiB is free. A single minimum VRAM figure for a consumer GPU is not published in that README.": {
+    "ar": "رسوم API قدرها $0 لكل صورة. الكهرباء إضافية، وكلفة بالدولار لكل صورة غير منشورة. القرص لنقطة الحفظ الأصلية مع مشفّر النص MiniMax-H3 نحو 135 GB. مستودع Hugging Face الكامل، بما فيه نسخة diffusers، نحو 204 GB. مُوسّع الأوامر الاختياري 17.9 GB. في vLLM-Omni: بطاقة B200 أو B300 واحدة تحمل النموذج كله في نحو 135 GiB، وبطاقة H200 واحدة تفرّغ مشفّر النص. يفرّغ SGLang المكونات حين يقل المتاح عن 130 GiB. رقم VRAM أدنى واحد لـ GPU استهلاكية غير منشور في ذلك README.",
+    "es": "Tarifa de API de $0 por imagen. La electricidad va aparte, y un coste en dólares por imagen no está publicado. El disco para el checkpoint original más el codificador de texto MiniMax-H3 es de unos 135 GB. El repositorio completo de Hugging Face, incluida la copia de diffusers, es de unos 204 GB. El expansor de indicaciones opcional es de 17.9 GB. vLLM-Omni: una B200 o una B300 contiene el modelo entero en unos 135 GiB, y una H200 vuelca el codificador de texto. SGLang vuelca componentes cuando quedan libres menos de 130 GiB. Una cifra mínima única de VRAM para una GPU de consumo no está publicada en ese README."
+  },
+  "https://github.com/MiniMax-AI/MiniMax-H3-Image/blob/main/README.md": {
+    "ar": "https://github.com/MiniMax-AI/MiniMax-H3-Image/blob/main/README.md",
+    "es": "https://github.com/MiniMax-AI/MiniMax-H3-Image/blob/main/README.md"
+  },
+  "MiniMax API, standard": {
+    "ar": "MiniMax API، القياسي",
+    "es": "MiniMax API, estándar"
+  },
+  "$2.30 per million input text tokens, $1.50 per million input image tokens, $3.80 per million output image tokens. Illustrative totals for one image: 1K text-to-image $0.02179, 2K $0.02333, 4K $0.06879 or $0.03439 while the 50% offer applies. One 1K reference edited to 1K: $0.02654. The 50% offer runs until 17 November 2026 at 16:00 UTC, exclusive, and only when the delivered image has at least 16,600,000 pixels.": {
+    "ar": "$2.30 لكل مليون رمز نصي في الإدخال، و$1.50 لكل مليون رمز صورة في الإدخال، و$3.80 لكل مليون رمز صورة في الإخراج. مجاميع توضيحية لصورة واحدة: من نص إلى صورة بدقة 1K ‏$0.02179، و2K ‏$0.02333، و4K ‏$0.06879 أو $0.03439 بينما يسري عرض 50%. مرجع واحد بدقة 1K يُحرَّر إلى 1K: ‏$0.02654. يسري عرض 50% حتى 17 نوفمبر 2026 عند الساعة 16:00 UTC، دون شمول تلك اللحظة، وفقط حين تكون الصورة المسلّمة 16,600,000 بكسل على الأقل.",
+    "es": "$2.30 por millón de tokens de texto de entrada, $1.50 por millón de tokens de imagen de entrada y $3.80 por millón de tokens de imagen de salida. Totales ilustrativos para una imagen: texto a imagen 1K $0.02179, 2K $0.02333, 4K $0.06879 o $0.03439 mientras se aplica la oferta del 50%. Una referencia 1K editada a 1K: $0.02654. La oferta del 50% dura hasta el 17 de noviembre de 2026 a las 16:00 UTC, sin incluir ese instante, y solo cuando la imagen entregada tiene al menos 16,600,000 píxeles."
+  },
+  "https://platform.minimax.io/docs/pricing/overview": {
+    "ar": "https://platform.minimax.io/docs/pricing/overview",
+    "es": "https://platform.minimax.io/docs/pricing/overview"
+  },
+  "MiniMax API,": {
+    "ar": "MiniMax API،",
+    "es": "MiniMax API,"
+  },
+  "$2.30, $3.00, and $7.60 per million on those same three meters. Illustrative 1K text-to-image total: $0.03529. Illustrative 4K text-to-image total: $0.13001, or $0.06501 during the same 50% offer.": {
+    "ar": "$2.30 و$3.00 و$7.60 لكل مليون على العدادات الثلاثة نفسها. المجموع التوضيحي من نص إلى صورة بدقة 1K: ‏$0.03529. المجموع التوضيحي من نص إلى صورة بدقة 4K: ‏$0.13001، أو $0.06501 أثناء عرض 50% نفسه.",
+    "es": "$2.30, $3.00 y $7.60 por millón en esos mismos tres medidores. Total ilustrativo de texto a imagen a 1K: $0.03529. Total ilustrativo de texto a imagen a 4K: $0.13001, o $0.06501 durante la misma oferta del 50%."
+  },
+  "fal.ai, standard text-to-image and edit": {
+    "ar": "fal.ai، من نص إلى صورة وتحرير، القياسي",
+    "es": "fal.ai, texto a imagen y edición, estándar"
+  },
+  "$2.30 per million input text tokens, $1.50 per million input image tokens, $3.80 per million output image tokens. A per-image total is not published.": {
+    "ar": "$2.30 لكل مليون رمز نصي في الإدخال، و$1.50 لكل مليون رمز صورة في الإدخال، و$3.80 لكل مليون رمز صورة في الإخراج. مجموع لكل صورة غير منشور.",
+    "es": "$2.30 por millón de tokens de texto de entrada, $1.50 por millón de tokens de imagen de entrada y $3.80 por millón de tokens de imagen de salida. No se publica un total por imagen."
+  },
+  "text-to-image": {
+    "ar": "نص إلى صورة",
+    "es": "texto a imagen"
+  },
+  "edit": {
+    "ar": "تحرير",
+    "es": "edición"
+  },
+  "fal.ai, Highspeed": {
+    "ar": "fal.ai، عالي السرعة",
+    "es": "fal.ai, Highspeed"
+  },
+  "Text-to-image: $23 per 10 million input text tokens and $76 per 10 million output image tokens, which is $2.30 and $7.60 per million. An input-image rate is not published on that text-to-image page. Edit: $23, $30, and $76 per 10 million input text, input image, and output image tokens, which is $2.30, $3.00, and $7.60 per million. A per-image total is not published.": {
+    "ar": "من نص إلى صورة: $23 لكل 10 ملايين رمز نصي في الإدخال و$76 لكل 10 ملايين رمز صورة في الإخراج، أي $2.30 و$7.60 لكل مليون. معدل صورة الإدخال غير منشور في صفحة النص إلى صورة تلك. التحرير: $23 و$30 و$76 لكل 10 ملايين من رموز النص الداخل وصورة الدخل وصورة الخرج، أي $2.30 و$3.00 و$7.60 لكل مليون. مجموع لكل صورة غير منشور.",
+    "es": "Texto a imagen: $23 por cada 10 millones de tokens de texto de entrada y $76 por cada 10 millones de tokens de imagen de salida, que son $2.30 y $7.60 por millón. En esa página de texto a imagen no se publica una tarifa de imagen de entrada. Edición: $23, $30 y $76 por cada 10 millones de tokens de texto de entrada, de imagen de entrada y de imagen de salida, que son $2.30, $3.00 y $7.60 por millón. No se publica un total por imagen."
+  },
+  "Highspeed text-to-image": {
+    "ar": "نص إلى صورة عالي السرعة",
+    "es": "texto a imagen Highspeed"
+  },
+  "Highspeed edit": {
+    "ar": "تحرير عالي السرعة",
+    "es": "edición Highspeed"
+  },
+  "Replicate": {
+    "ar": "Replicate",
+    "es": "Replicate"
+  },
+  "A still-image MiniMax-H3-Image price is not published. The public MiniMax H3 model on Replicate is video: $0.08 per second at 768P and $0.13 per second at 2K.": {
+    "ar": "سعر MiniMax-H3-Image لصورة ثابتة غير منشور. نموذج MiniMax H3 العام على Replicate فيديو: $0.08 للثانية عند 768P و$0.13 للثانية عند 2K.",
+    "es": "No se publica un precio de MiniMax-H3-Image para imagen fija. El modelo público MiniMax H3 en Replicate es de vídeo: $0.08 por segundo a 768P y $0.13 por segundo a 2K."
+  },
+  "https://replicate.com/minimax/h3": {
+    "ar": "https://replicate.com/minimax/h3",
+    "es": "https://replicate.com/minimax/h3"
+  },
+  "OpenRouter,": {
+    "ar": "OpenRouter،",
+    "es": "OpenRouter,"
+  },
+  "$2.30 per million text-input tokens, $1.50 per million image-input tokens, $3.80 per million image-output tokens. A per-image total is not published.": {
+    "ar": "$2.30 لكل مليون رمز إدخال نص، و$1.50 لكل مليون رمز إدخال صورة، و$3.80 لكل مليون رمز إخراج صورة. مجموع لكل صورة غير منشور.",
+    "es": "$2.30 por millón de tokens de entrada de texto, $1.50 por millón de tokens de entrada de imagen y $3.80 por millón de tokens de salida de imagen. No se publica un total por imagen."
+  },
+  "https://openrouter.ai/minimax/minimax-h3-image": {
+    "ar": "https://openrouter.ai/minimax/minimax-h3-image",
+    "es": "https://openrouter.ai/minimax/minimax-h3-image"
+  },
+  "$2.30, $3.00, and $7.60 per million on those three meters. A per-image total is not published.": {
+    "ar": "$2.30 و$3.00 و$7.60 لكل مليون على تلك العدادات الثلاثة. مجموع لكل صورة غير منشور.",
+    "es": "$2.30, $3.00 y $7.60 por millón en esos tres medidores. No se publica un total por imagen."
+  },
+  "https://openrouter.ai/minimax/minimax-h3-image-highspeed": {
+    "ar": "https://openrouter.ai/minimax/minimax-h3-image-highspeed",
+    "es": "https://openrouter.ai/minimax/minimax-h3-image-highspeed"
+  },
+  "Nano Banana 2.1,": {
+    "ar": "Nano Banana 2.1،",
+    "es": "Nano Banana 2.1,"
+  },
+  "Free tier: not available. Input is $1.50 per million tokens for text, image, and video. Image output is $30 per million tokens: $0.0336 for a 1K image (1024×1024, 1120 tokens), $0.0504 for 2K (1680 tokens), and $0.113 for 4K (3780 tokens). Text and thinking output is a separate $7.50 per million tokens. Batch image output is $15 per million tokens ($0.0168, $0.0252, and $0.0567). The per-image lines are image-output equivalents. Input tokens are extra.": {
+    "ar": "الطبقة المجانية: غير متاحة. الإدخال $1.50 لكل مليون رمز للنص والصورة والفيديو. إخراج الصورة $30 لكل مليون رمز: $0.0336 لصورة 1K ‏(1024×1024، ‏1120 رمزاً)، و$0.0504 لـ 2K ‏(1680 رمزاً)، و$0.113 لـ 4K ‏(3780 رمزاً). إخراج النص والتفكير منفصل بـ $7.50 لكل مليون رمز. إخراج الصورة بالدفعات $15 لكل مليون رمز ($0.0168 و$0.0252 و$0.0567). أسطر كل صورة مكافئات لإخراج الصورة. رموز الإدخال إضافية.",
+    "es": "Nivel gratuito: no disponible. La entrada es $1.50 por millón de tokens para texto, imagen y vídeo. La salida de imagen es $30 por millón de tokens: $0.0336 para una imagen 1K (1024×1024, 1120 tokens), $0.0504 para 2K (1680 tokens) y $0.113 para 4K (3780 tokens). La salida de texto y de pensamiento es aparte, $7.50 por millón de tokens. La salida de imagen por lotes es $15 por millón de tokens ($0.0168, $0.0252 y $0.0567). Las líneas por imagen son equivalentes de salida de imagen. Los tokens de entrada van aparte."
+  },
+  "https://ai.google.dev/gemini-api/docs/pricing": {
+    "ar": "https://ai.google.dev/gemini-api/docs/pricing",
+    "es": "https://ai.google.dev/gemini-api/docs/pricing"
+  },
+  "Free tier: not available. Input is $0.50 per million text or image tokens. Image output is $60 per million tokens: $0.045 at 0.5K (512px, 747 tokens), $0.067 at 1K (1120 tokens), $0.101 at 2K (1680 tokens), and $0.151 at 4K (2520 tokens). Text and thinking output is $3 per million tokens. Input tokens are extra.": {
+    "ar": "الطبقة المجانية: غير متاحة. الإدخال $0.50 لكل مليون رمز نص أو صورة. إخراج الصورة $60 لكل مليون رمز: $0.045 عند 0.5K ‏(512px، ‏747 رمزاً)، و$0.067 عند 1K ‏(1120 رمزاً)، و$0.101 عند 2K ‏(1680 رمزاً)، و$0.151 عند 4K ‏(2520 رمزاً). إخراج النص والتفكير $3 لكل مليون رمز. رموز الإدخال إضافية.",
+    "es": "Nivel gratuito: no disponible. La entrada es $0.50 por millón de tokens de texto o de imagen. La salida de imagen es $60 por millón de tokens: $0.045 a 0.5K (512px, 747 tokens), $0.067 a 1K (1120 tokens), $0.101 a 2K (1680 tokens) y $0.151 a 4K (2520 tokens). La salida de texto y de pensamiento es $3 por millón de tokens. Los tokens de entrada van aparte."
+  },
+  "Local weights charge $0 in API fees per image, with electricity and the GPU on top, and that is cheaper only after you already own a machine on the order of the README’s 135 GiB resident footprint on one B200 or B300; MiniMax does not publish electricity as a dollar cost per image. For a few stills, MiniMax’s standard 1K example of $0.02179 is the lowest published sample total here, fal.ai and OpenRouter list the same standard token rates without a lower per-image price, and Nano Banana 2.1’s $0.0336 at 1K is image output only, before input tokens, so the gap is not a like-for-like saving. Replicate does not publish a still-image H3 price, because its H3 page bills video by the second: use a host when you lack that GPU, and do not treat the 4K 50% offer, which ends at 16:00 UTC on 17 November 2026, as the lasting rate.": {
+    "ar": "الأوزان المحلية تتقاضى $0 رسوم API لكل صورة، مع الكهرباء وGPU فوق ذلك، وذلك أرخص فقط بعد أن تملك أصلاً جهازاً في حدود البصمة المقيمة في README وهي 135 GiB على B200 أو B300 واحدة؛ لا تنشر MiniMax الكهرباء ككلفة بالدولار لكل صورة. لبضع صور ثابتة، مثال MiniMax القياسي بدقة 1K وهو $0.02179 هو أدنى مجموع عيّنة منشور هنا، وfal.ai وOpenRouter يسردان معدلات الرموز القياسية نفسها من دون سعر أقل لكل صورة، و$0.0336 لدى Nano Banana 2.1 عند 1K هو إخراج الصورة فقط، قبل رموز الإدخال، فالفارق ليس توفيراً متماثلاً. لا ينشر Replicate سعر H3 لصورة ثابتة، لأن صفحته لـ H3 تحاسب الفيديو بالثانية: استخدم مضيفاً حين تفتقد تلك GPU، ولا تعامل عرض 50% لدقة 4K، الذي ينتهي عند 16:00 UTC في 17 نوفمبر 2026، كأنه السعر الدائم.",
+    "es": "Los pesos locales cobran $0 de tarifa de API por imagen, con la electricidad y la GPU encima, y eso sale más barato solo después de que ya tengas una máquina del orden de la huella residente del README, 135 GiB en una B200 o B300; MiniMax no publica la electricidad como un coste en dólares por imagen. Para unas pocas imágenes fijas, el ejemplo estándar de MiniMax a 1K de $0.02179 es el total de muestra publicado más bajo aquí, fal.ai y OpenRouter listan las mismas tarifas estándar por token sin un precio menor por imagen, y los $0.0336 de Nano Banana 2.1 a 1K son solo la salida de imagen, antes de los tokens de entrada, así que la diferencia no es un ahorro equivalente. Replicate no publica un precio de H3 para imagen fija, porque su página de H3 factura el vídeo por segundo: usa un host cuando te falte esa GPU, y no trates la oferta del 50% a 4K, que termina a las 16:00 UTC del 17 de noviembre de 2026, como la tarifa duradera."
+  },
+  "https://huggingface.co/MiniMaxAI/MiniMax-H3": {
+    "ar": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+    "es": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
+  },
+  "— video model card, re-read October 22, 2026.": {
+    "ar": "— بطاقة نموذج الفيديو، أُعيدت قراءتها في 22 أكتوبر 2026.",
+    "es": "— ficha del modelo de vídeo, releída el 22 de octubre de 2026."
+  },
+  "https://github.com/MiniMax-AI/MiniMax-H3": {
+    "ar": "https://github.com/MiniMax-AI/MiniMax-H3",
+    "es": "https://github.com/MiniMax-AI/MiniMax-H3"
+  },
+  "— repository, including the prompt skill.": {
+    "ar": "— المستودع، بما فيه مهارة الأمر.",
+    "es": "— repositorio, incluida la habilidad de indicaciones."
+  },
+  "https://platform.minimax.io/docs/guides/local-deploy-h3": {
+    "ar": "https://platform.minimax.io/docs/guides/local-deploy-h3",
+    "es": "https://platform.minimax.io/docs/guides/local-deploy-h3"
+  },
+  "— local-deploy guide, last reviewed August 26, 2026, re-read October 22, 2026.": {
+    "ar": "— دليل النشر المحلي، رُوجع آخر مرة في 26 أغسطس 2026، وأُعيدت قراءته في 22 أكتوبر 2026.",
+    "es": "— guía de despliegue local, revisada por última vez el 26 de agosto de 2026 y releída el 22 de octubre de 2026."
+  },
+  "https://github.com/MiniMax-AI/MiniMax-H3/blob/main/skills/h3-prompt-writing/SKILL.md": {
+    "ar": "https://github.com/MiniMax-AI/MiniMax-H3/blob/main/skills/h3-prompt-writing/SKILL.md",
+    "es": "https://github.com/MiniMax-AI/MiniMax-H3/blob/main/skills/h3-prompt-writing/SKILL.md"
+  },
+  "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image": {
+    "ar": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
+    "es": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+  },
+  "— image model card, read November 12, 2026.": {
+    "ar": "— بطاقة نموذج الصورة، قُرئت في 12 نوفمبر 2026.",
+    "es": "— ficha del modelo de imagen, leída el 12 de noviembre de 2026."
+  },
+  "https://platform.minimax.io/docs/api-reference/image-generation-h3-generations": {
+    "ar": "https://platform.minimax.io/docs/api-reference/image-generation-h3-generations",
+    "es": "https://platform.minimax.io/docs/api-reference/image-generation-h3-generations"
+  },
+  "— hosted text-to-image reference.": {
+    "ar": "— مرجع النص إلى صورة المستضاف.",
+    "es": "— referencia de texto a imagen alojado."
+  },
+  "https://platform.minimax.io/docs/api-reference/image-generation-h3-edits": {
+    "ar": "https://platform.minimax.io/docs/api-reference/image-generation-h3-edits",
+    "es": "https://platform.minimax.io/docs/api-reference/image-generation-h3-edits"
+  },
+  "— hosted image-edit reference.": {
+    "ar": "— مرجع تحرير الصور المستضاف.",
+    "es": "— referencia de edición de imagen alojada."
+  },
+  "https://platform.minimax.io/docs/guides/quickstart-preparation": {
+    "ar": "https://platform.minimax.io/docs/guides/quickstart-preparation",
+    "es": "https://platform.minimax.io/docs/guides/quickstart-preparation"
+  },
+  "— account and API key.": {
+    "ar": "— الحساب ومفتاح API.",
+    "es": "— cuenta y clave de API."
+  },
+  "— image-model disk and memory notes, read November 2026.": {
+    "ar": "— ملاحظات القرص والذاكرة لنموذج الصورة، قُرئت في نوفمبر 2026.",
+    "es": "— notas de disco y de memoria del modelo de imagen, leídas en noviembre de 2026."
+  },
+  "— hosted image prices, read November 12, 2026 and rechecked November 2026.": {
+    "ar": "— أسعار الصور المستضافة، قُرئت في 12 نوفمبر 2026 وأُعيد فحصها في نوفمبر 2026.",
+    "es": "— precios de imagen alojada, leídos el 12 de noviembre de 2026 y revisados en noviembre de 2026."
+  },
+  "https://fal.ai/models/minimax/h3-image/text-to-image/llms.txt": {
+    "ar": "https://fal.ai/models/minimax/h3-image/text-to-image/llms.txt",
+    "es": "https://fal.ai/models/minimax/h3-image/text-to-image/llms.txt"
+  },
+  "— fal standard text-to-image price, read November 2026.": {
+    "ar": "— سعر fal للنص إلى صورة القياسي، قُرئ في نوفمبر 2026.",
+    "es": "— precio estándar de texto a imagen en fal, leído en noviembre de 2026."
+  },
+  "https://fal.ai/models/minimax/h3-image/edit/llms.txt": {
+    "ar": "https://fal.ai/models/minimax/h3-image/edit/llms.txt",
+    "es": "https://fal.ai/models/minimax/h3-image/edit/llms.txt"
+  },
+  "— fal standard edit price, read November 2026.": {
+    "ar": "— سعر التحرير القياسي في fal، قُرئ في نوفمبر 2026.",
+    "es": "— precio estándar de edición en fal, leído en noviembre de 2026."
+  },
+  "https://fal.ai/models/minimax/h3-image/highspeed/text-to-image/llms.txt": {
+    "ar": "https://fal.ai/models/minimax/h3-image/highspeed/text-to-image/llms.txt",
+    "es": "https://fal.ai/models/minimax/h3-image/highspeed/text-to-image/llms.txt"
+  },
+  "— fal Highspeed text-to-image price, read November 2026.": {
+    "ar": "— سعر النص إلى صورة عالي السرعة في fal، قُرئ في نوفمبر 2026.",
+    "es": "— precio Highspeed de texto a imagen en fal, leído en noviembre de 2026."
+  },
+  "https://fal.ai/models/minimax/h3-image/highspeed/edit/llms.txt": {
+    "ar": "https://fal.ai/models/minimax/h3-image/highspeed/edit/llms.txt",
+    "es": "https://fal.ai/models/minimax/h3-image/highspeed/edit/llms.txt"
+  },
+  "— fal Highspeed edit price, read November 2026.": {
+    "ar": "— سعر التحرير عالي السرعة في fal، قُرئ في نوفمبر 2026.",
+    "es": "— precio Highspeed de edición en fal, leído en noviembre de 2026."
+  },
+  "— Replicate lists video billing, not a still-image H3 price, read November 2026.": {
+    "ar": "— يسرد Replicate فوترة الفيديو، لا سعر H3 لصورة ثابتة، قُرئ في نوفمبر 2026.",
+    "es": "— Replicate lista la facturación de vídeo, no un precio de H3 para imagen fija, leído en noviembre de 2026."
+  },
+  "— OpenRouter standard price, read November 2026.": {
+    "ar": "— سعر OpenRouter القياسي، قُرئ في نوفمبر 2026.",
+    "es": "— precio estándar de OpenRouter, leído en noviembre de 2026."
+  },
+  "— OpenRouter Highspeed price, read November 2026.": {
+    "ar": "— سعر OpenRouter عالي السرعة، قُرئ في نوفمبر 2026.",
+    "es": "— precio Highspeed de OpenRouter, leído en noviembre de 2026."
+  },
+  "— Nano Banana API prices, read November 12, 2026 and rechecked November 2026.": {
+    "ar": "— أسعار API لدى Nano Banana، قُرئت في 12 نوفمبر 2026 وأُعيد فحصها في نوفمبر 2026.",
+    "es": "— precios de la API de Nano Banana, leídos el 12 de noviembre de 2026 y revisados en noviembre de 2026."
+  },
+  "Nano Banana. Independent notes, not an official MiniMax site.": {
+    "ar": "Nano Banana. ملاحظات مستقلة، وليس موقعاً رسمياً لـ MiniMax.",
+    "es": "Nano Banana. Notas independientes, no un sitio oficial de MiniMax."
+  },
+  "How to run MiniMax H3 locally, with hardware notes and published still-image prices for the MiniMax API, fal.ai, OpenRouter, Replicate, and Nano Banana.": {
+    "ar": "كيف تشغّل MiniMax H3 محلياً، مع ملاحظات العتاد وأسعار الصور الثابتة المنشورة لـ API لدى MiniMax وfal.ai وOpenRouter وReplicate وNano Banana.",
+    "es": "Cómo ejecutar MiniMax H3 en local, con notas de hardware y precios publicados de imagen fija para la API de MiniMax, fal.ai, OpenRouter, Replicate y Nano Banana."
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

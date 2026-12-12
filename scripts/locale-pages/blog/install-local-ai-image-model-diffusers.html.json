@@ -1,0 +1,366 @@
+{
+  "How to Install a Local AI Image Model with Diffusers | Nano Banana": {
+    "ar": "كيف تثبّت نموذج صور محليًا بالذكاء الاصطناعي باستخدام Diffusers | Nano Banana",
+    "es": "Cómo instalar un modelo local de imagen con IA con Diffusers | Nano Banana"
+  },
+  "How to Install a Local AI Image Model with Diffusers": {
+    "ar": "كيف تثبّت نموذج صور محليًا بالذكاء الاصطناعي باستخدام Diffusers",
+    "es": "Cómo instalar un modelo local de imagen con IA con Diffusers"
+  },
+  "Local Models • Sep 23, 2026": {
+    "ar": "نماذج محلية • 23 سبتمبر 2026",
+    "es": "Modelos locales • 23 sep 2026"
+  },
+  "A practical guide to installing a local AI image model with Diffusers, covering open local routes such as HunyuanImage 3.0, Qwen-Image-Edit-2511, HiDream-O1-Image.": {
+    "ar": "دليل عملي لتثبيت نموذج صور محلي بالذكاء الاصطناعي باستخدام Diffusers، ويغطي مسارات محلية مفتوحة مثل HunyuanImage 3.0 وQwen-Image-Edit-2511 وHiDream-O1-Image.",
+    "es": "Una guía práctica para instalar un modelo local de imagen con IA con Diffusers, que cubre rutas locales abiertas como HunyuanImage 3.0, Qwen-Image-Edit-2511 y HiDream-O1-Image."
+  },
+  "To install a local AI image model with Diffusers, you need three things: a Python environment with PyTorch, the Diffusers library, and enough GPU memory for the model you choose. The Hugging Face Diffusers library provides a": {
+    "ar": "لتثبيت نموذج صور محلي بالذكاء الاصطناعي باستخدام Diffusers، تحتاج إلى ثلاثة أشياء: بيئة Python مع PyTorch، ومكتبة Diffusers، وذاكرة GPU كافية للنموذج الذي تختاره. توفّر مكتبة Diffusers من Hugging Face",
+    "es": "Para instalar un modelo local de imagen con IA con Diffusers, necesitas tres cosas: un entorno de Python con PyTorch, la biblioteca Diffusers y memoria de GPU suficiente para el modelo que elijas. La biblioteca Diffusers de Hugging Face ofrece una"
+  },
+  "API that loads pretrained diffusion models and runs inference in a few lines of code, with optimizations like offloading and quantization for memory-constrained devices (": {
+    "ar": "API تحمّل نماذج الانتشار المدرّبة مسبقًا وتنفّذ الاستدلال في أسطر قليلة من الشيفرة، مع تحسينات مثل التفريغ والتكميم للأجهزة محدودة الذاكرة (",
+    "es": "API que carga modelos de difusión preentrenados y ejecuta la inferencia en pocas líneas de código, con optimizaciones como la descarga de memoria y la cuantización para dispositivos con poca memoria ("
+  },
+  "Diffusers documentation": {
+    "ar": "توثيق Diffusers",
+    "es": "documentación de Diffusers"
+  },
+  "). This guide compares the main open local routes described in the fetched sources and walks through a concrete install.": {
+    "ar": "). يقارن هذا الدليل المسارات المحلية المفتوحة الرئيسية الموصوفة في المصادر المجلوبة ويسير في تثبيت ملموس.",
+    "es": "). Esta guía compara las principales rutas locales abiertas descritas en las fuentes obtenidas y recorre una instalación concreta."
+  },
+  "Which local AI image model should you install?": {
+    "ar": "أي نموذج صور محلي بالذكاء الاصطناعي ينبغي أن تثبّت؟",
+    "es": "¿Qué modelo local de imagen con IA deberías instalar?"
+  },
+  "Not every model you see in a benchmark is locally deployable. According to the": {
+    "ar": "ليس كل نموذج تراه في مقارنة قابلًا للنشر المحلي. بحسب",
+    "es": "No todos los modelos que ves en una comparativa se pueden desplegar en local. Según la"
+  },
+  "Nano Banana quickstart guide": {
+    "ar": "دليل البداية السريعة لـ Nano Banana",
+    "es": "guía de inicio rápido de Nano Banana"
+  },
+  ", the key distinction is whether a route is closed cloud-only or open and locally deployable. As of the April 2026 snapshot on that page:": {
+    "ar": "، الفارق الأساسي هو ما إذا كان المسار سحابيًا مغلقًا فقط أو مفتوحًا وقابلًا للنشر المحلي. بحسب لقطة أبريل 2026 في تلك الصفحة:",
+    "es": ", la distinción clave es si una ruta es cerrada y solo en la nube o abierta y desplegable en local. Según la instantánea de abril de 2026 en esa página:"
+  },
+  "HunyuanImage 3.0": {
+    "ar": "HunyuanImage 3.0",
+    "es": "HunyuanImage 3.0"
+  },
+  "— an 80B open-weight MoE with editing support and Chain-of-Thought reasoning. It can run locally, but it is heavy on VRAM.": {
+    "ar": "— خليط خبراء MoE ذو أوزان مفتوحة بحجم 80B مع دعم التحرير واستدلال سلسلة التفكير. يمكن تشغيله محليًا، لكنه ثقيل على VRAM.",
+    "es": "— un MoE de pesos abiertos de 80B con soporte de edición y razonamiento de cadena de pensamiento. Puede ejecutarse en local, pero exige mucha VRAM."
+  },
+  "Qwen-Image-Edit-2511": {
+    "ar": "Qwen-Image-Edit-2511",
+    "es": "Qwen-Image-Edit-2511"
+  },
+  "— a 20B BF16 image-editing model with an Apache-2.0 license and official Diffusers support. The official model card does not state one universal minimum VRAM figure.": {
+    "ar": "— نموذج تحرير صور 20B بصيغة BF16 بترخيص Apache-2.0 ودعم Diffusers الرسمي. ولا تذكر بطاقة النموذج الرسمية رقم VRAM أدنى عامًا واحدًا.",
+    "es": "— un modelo de edición de imágenes de 20B en BF16 con licencia Apache-2.0 y soporte oficial de Diffusers. La ficha oficial no indica una cifra mínima universal de VRAM."
+  },
+  "HiDream-O1-Image": {
+    "ar": "HiDream-O1-Image",
+    "es": "HiDream-O1-Image"
+  },
+  "— an 8B pixel-level unified Transformer (no VAE) under the MIT license, with native 2048px generation. It can run locally.": {
+    "ar": "— محوّل Transformer موحّد على مستوى البكسل بحجم 8B (بدون VAE) بترخيص MIT، مع توليد أصيل بدقة 2048px. يمكن تشغيله محليًا.",
+    "es": "— un Transformer unificado a nivel de píxel de 8B (sin VAE) bajo la licencia MIT, con generación nativa a 2048px. Puede ejecutarse en local."
+  },
+  "Z-Image / Turbo": {
+    "ar": "Z-Image / Turbo",
+    "es": "Z-Image / Turbo"
+  },
+  "— a fast local generation route with an official release.": {
+    "ar": "— مسار توليد محلي سريع بإصدار رسمي.",
+    "es": "— una ruta local de generación rápida con un lanzamiento oficial."
+  },
+  "GLM-Image": {
+    "ar": "GLM-Image",
+    "es": "GLM-Image"
+  },
+  "— a 9B hybrid autoregressive model for dense information generation. The official offload reference is about 23GB GPU memory with CPU offload, at slower speed.": {
+    "ar": "— نموذج انحداري ذاتي هجين بحجم 9B لتوليد المعلومات الكثيفة. ومرجع التفريغ الرسمي نحو 23GB من ذاكرة GPU مع تفريغ CPU، بسرعة أبطأ.",
+    "es": "— un modelo autorregresivo híbrido de 9B para generación de información densa. La referencia oficial de descarga es de unos 23GB de memoria de GPU con descarga a CPU, a menor velocidad."
+  },
+  "By contrast,": {
+    "ar": "في المقابل،",
+    "es": "En cambio,"
+  },
+  "Qwen-Image 3.0": {
+    "ar": "Qwen-Image 3.0",
+    "es": "Qwen-Image 3.0"
+  },
+  "is hosted only: the quickstart page states that official weights and local deployment have not been released.": {
+    "ar": "مستضاف فقط: تذكر صفحة البداية السريعة أن الأوزان الرسمية والنشر المحلي لم يُصدرا.",
+    "es": "está solo alojado: la página de inicio rápido indica que no se han publicado pesos oficiales ni un despliegue local."
+  },
+  "FLUX 3": {
+    "ar": "FLUX 3",
+    "es": "FLUX 3"
+  },
+  "is listed as early access with image access coming soon and no public weights or local deployment yet.": {
+    "ar": "مُدرج كوصول مبكر مع وصول إلى الصور قريبًا ودون أوزان عامة أو نشر محلي بعد.",
+    "es": "figura como acceso anticipado, con acceso a imágenes próximamente y aún sin pesos públicos ni despliegue local."
+  },
+  "Nano Banana 2": {
+    "ar": "Nano Banana 2",
+    "es": "Nano Banana 2"
+  },
+  "ChatGPT Image 2": {
+    "ar": "ChatGPT Image 2",
+    "es": "ChatGPT Image 2"
+  },
+  ", and": {
+    "ar": "، و",
+    "es": ", y"
+  },
+  "Seedream 4.5": {
+    "ar": "Seedream 4.5",
+    "es": "Seedream 4.5"
+  },
+  "are closed cloud models that cannot run locally. If you want a hosted route instead, the quickstart guide covers cloud API options.": {
+    "ar": "نماذج سحابية مغلقة لا يمكن تشغيلها محليًا. إذا أردت مسارًا مستضافًا بدل ذلك، يغطي دليل البداية السريعة خيارات API السحابية.",
+    "es": "son modelos cerrados en la nube que no pueden ejecutarse en local. Si prefieres una ruta alojada, la guía de inicio rápido cubre opciones de API en la nube."
+  },
+  "AI image model VRAM requirements: what to expect": {
+    "ar": "متطلبات VRAM لنموذج صور بالذكاء الاصطناعي: ماذا تتوقع",
+    "es": "Requisitos de VRAM de un modelo de imagen con IA: qué esperar"
+  },
+  "VRAM is the deciding factor for most local installs. The quickstart page gives one concrete figure: GLM-Image needs about 23GB GPU memory with CPU offload, and runs slower in that mode. For HunyuanImage 3.0, the page describes it as an 80B MoE that is heavy on VRAM but does not publish a single minimum number. For Qwen-Image-Edit-2511, the official model card does not state one universal minimum VRAM figure. Treat any specific number you see elsewhere as unverified unless it comes from the model card.": {
+    "ar": "VRAM هي العامل الحاسم لمعظم التثبيتات المحلية. تعطي صفحة البداية السريعة رقمًا ملموسًا واحدًا: يحتاج GLM-Image إلى نحو 23GB من ذاكرة GPU مع تفريغ CPU، ويعمل أبطأ في ذلك الوضع. وبالنسبة إلى HunyuanImage 3.0، تصفه الصفحة كخليط خبراء MoE بحجم 80B ثقيل على VRAM لكنها لا تنشر رقمًا أدنى واحدًا. وبالنسبة إلى Qwen-Image-Edit-2511، لا تذكر بطاقة النموذج الرسمية رقم VRAM أدنى عامًا واحدًا. عامل أي رقم محدد تراه في مكان آخر على أنه غير متحقَّق منه ما لم يأتِ من بطاقة النموذج.",
+    "es": "VRAM es el factor decisivo en la mayoría de instalaciones locales. La página de inicio rápido da una cifra concreta: GLM-Image necesita unos 23GB de memoria de GPU con descarga a CPU, y va más lento en ese modo. Para HunyuanImage 3.0, la página lo describe como un MoE de 80B que exige mucha VRAM, pero no publica un único número mínimo. Para Qwen-Image-Edit-2511, la ficha oficial no indica una cifra mínima universal de VRAM. Trata cualquier cifra concreta que veas en otro lugar como no verificada salvo que proceda de la ficha del modelo."
+  },
+  "Diffusers itself provides the tools to fit larger models into smaller memory: offloading and quantization are built in, and": {
+    "ar": "توفّر Diffusers نفسها الأدوات لملاءمة النماذج الأكبر في ذاكرة أصغر: التفريغ والتكميم مدمجان، و",
+    "es": "La propia Diffusers ofrece herramientas para encajar modelos más grandes en menos memoria: la descarga y la cuantización están integradas, y"
+  },
+  "can boost inference speed when memory is not the bottleneck (": {
+    "ar": "يمكن أن يرفع سرعة الاستدلال عندما لا تكون الذاكرة هي العائق (",
+    "es": "puede aumentar la velocidad de inferencia cuando la memoria no es el cuello de botella ("
+  },
+  "). For a broader discussion of how VRAM maps to model size, see the": {
+    "ar": "). لنقاش أوسع عن كيفية ربط VRAM بحجم النموذج، راجع",
+    "es": "). Para un análisis más amplio de cómo se relaciona VRAM con el tamaño del modelo, consulta la"
+  },
+  "hardware requirements guide": {
+    "ar": "دليل متطلبات العتاد",
+    "es": "guía de requisitos de hardware"
+  },
+  "Step-by-step: install Diffusers and run a model": {
+    "ar": "خطوة بخطوة: ثبّت Diffusers وشغّل نموذجًا",
+    "es": "Paso a paso: instala Diffusers y ejecuta un modelo"
+  },
+  "The Diffusers documentation recommends starting with the Hugging Face Diffusion Models Course if you are new to diffusion theory. For installation, the library is distributed on PyPI and the docs list an Installation page as the first step. The exact command is not reproduced in the fetched source text, so follow the official": {
+    "ar": "توصي وثائق Diffusers بالبدء بدورة Diffusion Models Course من Hugging Face إذا كنت جديدًا على نظرية الانتشار. وللتثبيت، تُوزَّع المكتبة على PyPI وتدرج الوثائق صفحة تثبيت كخطوة أولى. ولا يُعاد إنتاج الأمر الدقيق في نص المصدر المجلوب، لذا اتبع النسخة الرسمية من",
+    "es": "La documentación de Diffusers recomienda empezar por el curso Diffusion Models Course de Hugging Face si eres nuevo en la teoría de la difusión. Para la instalación, la biblioteca se distribuye en PyPI y la documentación lista una página de instalación como primer paso. El comando exacto no se reproduce en el texto de la fuente obtenida, así que sigue, en su versión oficial, la"
+  },
+  "Diffusers installation page": {
+    "ar": "صفحة تثبيت Diffusers",
+    "es": "página de instalación de Diffusers"
+  },
+  "for the current command.": {
+    "ar": "للأمر الحالي.",
+    "es": "para el comando actual."
+  },
+  "Once Diffusers is installed, the general workflow is:": {
+    "ar": "بعد تثبيت Diffusers، يكون سير العمل العام:",
+    "es": "Una vez instalado Diffusers, el flujo general es:"
+  },
+  "Install PyTorch": {
+    "ar": "ثبّت PyTorch",
+    "es": "Instala PyTorch"
+  },
+  "with CUDA support for your GPU. The HunyuanImage quickstart on the Nano Banana page shows a CUDA 12.8 example:": {
+    "ar": "مع دعم CUDA لـ GPU لديك. ويعرض بداية HunyuanImage السريعة في صفحة Nano Banana مثال CUDA 12.8:",
+    "es": "con soporte de CUDA para tu GPU. El inicio rápido de HunyuanImage en la página de Nano Banana muestra un ejemplo de CUDA 12.8:"
+  },
+  "Install Diffusers": {
+    "ar": "ثبّت Diffusers",
+    "es": "Instala Diffusers"
+  },
+  "from the official installation instructions.": {
+    "ar": "من تعليمات التثبيت الرسمية.",
+    "es": "desde las instrucciones oficiales de instalación."
+  },
+  "Load a pipeline": {
+    "ar": "حمّل مسارًا",
+    "es": "Carga un pipeline"
+  },
+  "with": {
+    "ar": "باستخدام",
+    "es": "con"
+  },
+  ". The Diffusers docs describe the": {
+    "ar": ". وتصف وثائق Diffusers",
+    "es": ". La documentación de Diffusers describe"
+  },
+  "as the core API for inference, mixing and matching components, and loading adapters like LoRA.": {
+    "ar": "باعتبارها API الأساسية للاستدلال، ومزج المكوّنات ومطابقتها، وتحميل المحوّلات مثل LoRA.",
+    "es": "como la API central para la inferencia, la combinación de componentes y la carga de adaptadores como LoRA."
+  },
+  "Apply memory optimizations": {
+    "ar": "طبّق تحسينات الذاكرة",
+    "es": "Aplica optimizaciones de memoria"
+  },
+  "if needed — offloading and quantization are documented in the library.": {
+    "ar": "عند الحاجة — التفريغ والتكميم موثّقان في المكتبة.",
+    "es": "si hace falta — la descarga y la cuantización están documentadas en la biblioteca."
+  },
+  "Generate": {
+    "ar": "ولّد",
+    "es": "Genera"
+  },
+  "by calling the pipeline with a prompt and saving the output image.": {
+    "ar": "باستدعاء المسار بأمر وحفظ صورة المخرج.",
+    "es": "llamando al pipeline con una indicación y guardando la imagen de salida."
+  },
+  "For HunyuanImage 3.0 specifically, the Nano Banana quickstart shows a Transformers-based path rather than a Diffusers pipeline. The example loads the model with": {
+    "ar": "بالنسبة إلى HunyuanImage 3.0 تحديدًا، تعرض البداية السريعة لـ Nano Banana مسارًا مبنيًا على Transformers لا مسار Diffusers. يحمّل المثال النموذج باستخدام",
+    "es": "Para HunyuanImage 3.0 en concreto, el inicio rápido de Nano Banana muestra una ruta basada en Transformers y no un pipeline de Diffusers. El ejemplo carga el modelo con"
+  },
+  "and calls": {
+    "ar": "ويستدعي",
+    "es": "y llama a"
+  },
+  "That snippet is from the Nano Banana quickstart page and is the only runnable HunyuanImage example in the fetched evidence. If you want a Diffusers-native pipeline, Qwen-Image-Edit-2511 is the model the quickstart page explicitly says has official Diffusers support. The exact pipeline class name is not in the fetched source, so check the model card on Hugging Face before writing code.": {
+    "ar": "هذا المقتطف من صفحة البداية السريعة لـ Nano Banana وهو مثال HunyuanImage الوحيد القابل للتشغيل في الدليل المجلوب. إذا أردت مسارًا أصيلًا في Diffusers، فإن Qwen-Image-Edit-2511 هو النموذج الذي تقول صفحة البداية السريعة صراحة إن له دعم Diffusers الرسمي. واسم صنف المسار الدقيق غير موجود في المصدر المجلوب، لذا راجع بطاقة النموذج على Hugging Face قبل كتابة الشيفرة.",
+    "es": "Ese fragmento es de la página de inicio rápido de Nano Banana y es el único ejemplo ejecutable de HunyuanImage en la evidencia obtenida. Si quieres un pipeline nativo de Diffusers, Qwen-Image-Edit-2511 es el modelo del que la página de inicio rápido dice explícitamente que tiene soporte oficial de Diffusers. El nombre exacto de la clase del pipeline no está en la fuente obtenida, así que consulta la ficha del modelo en Hugging Face antes de escribir código."
+  },
+  "HunyuanImage local vs Qwen Image local vs FLUX local installation": {
+    "ar": "تثبيت HunyuanImage المحلي مقابل Qwen Image المحلي مقابل تثبيت FLUX المحلي",
+    "es": "Instalación local de HunyuanImage frente a Qwen Image local frente a la instalación local de FLUX"
+  },
+  "Here is how the three routes compare based on the fetched evidence:": {
+    "ar": "إليك كيف تقارن المسارات الثلاثة بناءً على الدليل المجلوب:",
+    "es": "Así se comparan las tres rutas según la evidencia obtenida:"
+  },
+  "— 80B MoE, open weights, editing and reasoning support, heavy VRAM. The quickstart page lists three variants: HunyuanImage-3.0 (text-to-image, 50 steps), HunyuanImage-3.0-Instruct (editing + reasoning, 50 steps), and HunyuanImage-3.0-Instruct-Distil (fast inference, 8 steps). License is the Tencent Hunyuan Community License; review the repository's current terms before commercial deployment.": {
+    "ar": "— خليط خبراء MoE بحجم 80B، وأوزان مفتوحة، ودعم التحرير والاستدلال، وVRAM ثقيلة. تدرج صفحة البداية السريعة ثلاث نسخ: HunyuanImage-3.0 (نص إلى صورة، 50 خطوة)، وHunyuanImage-3.0-Instruct (تحرير + استدلال، 50 خطوة)، وHunyuanImage-3.0-Instruct-Distil (استدلال سريع، 8 خطوات). الترخيص هو Tencent Hunyuan Community License؛ راجع الشروط الحالية للمستودع قبل النشر التجاري.",
+    "es": "— MoE de 80B, pesos abiertos, soporte de edición y razonamiento, mucha VRAM. La página de inicio rápido lista tres variantes: HunyuanImage-3.0 (texto a imagen, 50 pasos), HunyuanImage-3.0-Instruct (edición + razonamiento, 50 pasos) y HunyuanImage-3.0-Instruct-Distil (inferencia rápida, 8 pasos). La licencia es la Tencent Hunyuan Community License; revisa las condiciones actuales del repositorio antes de un despliegue comercial."
+  },
+  "Qwen Image local": {
+    "ar": "Qwen Image المحلي",
+    "es": "Qwen Image local"
+  },
+  "— Qwen-Image-Edit-2511 is a 20B BF16 editing model with Apache-2.0 and official Diffusers support. Qwen-Image 3.0 is hosted only, so it is not a local option. No universal minimum VRAM is stated on the model card.": {
+    "ar": "— Qwen-Image-Edit-2511 نموذج تحرير 20B بصيغة BF16 بترخيص Apache-2.0 ودعم Diffusers الرسمي. وQwen-Image 3.0 مستضاف فقط، لذا فهو ليس خيارًا محليًا. ولا يُذكر حد VRAM أدنى عام على بطاقة النموذج.",
+    "es": "— Qwen-Image-Edit-2511 es un modelo de edición de 20B en BF16 con Apache-2.0 y soporte oficial de Diffusers. Qwen-Image 3.0 está solo alojado, así que no es una opción local. En la ficha del modelo no se indica un mínimo universal de VRAM."
+  },
+  "FLUX local installation": {
+    "ar": "تثبيت FLUX المحلي",
+    "es": "Instalación local de FLUX"
+  },
+  "— FLUX 3 is early access with no public weights or local deployment yet. The quickstart page mentions a FLUX 3 Dev roadmap but does not confirm availability. Do not plan a FLUX 3 local install until weights are released.": {
+    "ar": "— FLUX 3 وصول مبكر دون أوزان عامة أو نشر محلي بعد. تذكر صفحة البداية السريعة خارطة طريق FLUX 3 Dev لكنها لا تؤكد التوفر. لا تخطط لتثبيت FLUX 3 محلي حتى تُصدر الأوزان.",
+    "es": "— FLUX 3 es acceso anticipado, aún sin pesos públicos ni despliegue local. La página de inicio rápido menciona una hoja de ruta de FLUX 3 Dev, pero no confirma la disponibilidad. No planees una instalación local de FLUX 3 hasta que se publiquen los pesos."
+  },
+  "If you want the smallest local footprint among the open models with stated sizes, HiDream-O1-Image at 8B is the lightest option, though it is a pixel-level Transformer without a VAE. If you want the fastest local generation, Z-Image Turbo is described as the efficient local route, though its parameter count is not stated in the fetched evidence.": {
+    "ar": "إذا أردت أصغر بصمة محلية بين النماذج المفتوحة ذات الأحجام المذكورة، فإن HiDream-O1-Image عند 8B هو الأخف، رغم أنه Transformer على مستوى البكسل بدون VAE. إذا أردت أسرع توليد محلي، يوصف Z-Image Turbo بأنه المسار المحلي الكفء، رغم أن عدد معاملاته غير مذكور في الدليل المجلوب.",
+    "es": "Si quieres la huella local más pequeña entre los modelos abiertos con tamaños indicados, HiDream-O1-Image con 8B es la opción más ligera, aunque es un Transformer a nivel de píxel sin VAE. Si quieres la generación local más rápida, Z-Image Turbo se describe como la ruta local eficiente, aunque su número de parámetros no aparece en la evidencia obtenida."
+  },
+  "Practical installation checklist": {
+    "ar": "قائمة تثبيت عملية",
+    "es": "Lista práctica de instalación"
+  },
+  "Confirm your GPU has enough VRAM for the model class you picked. GLM-Image needs about 23GB with CPU offload; HunyuanImage 3.0 is heavier but no single figure is published.": {
+    "ar": "تأكد من أن GPU لديك تملك VRAM كافية لفئة النموذج التي اخترتها. يحتاج GLM-Image إلى نحو 23GB مع تفريغ CPU؛ وHunyuanImage 3.0 أثقل لكن لا يُنشر رقم واحد.",
+    "es": "Confirma que tu GPU tiene VRAM suficiente para la clase de modelo que elegiste. GLM-Image necesita unos 23GB con descarga a CPU; HunyuanImage 3.0 es más pesado, pero no se publica una cifra única."
+  },
+  "Install PyTorch with the CUDA build matching your driver. The quickstart example uses CUDA 12.8.": {
+    "ar": "ثبّت PyTorch ببناء CUDA المطابق لبرنامج التشغيل. يستخدم مثال البداية السريعة CUDA 12.8.",
+    "es": "Instala PyTorch con la compilación de CUDA que coincida con tu controlador. El ejemplo de inicio rápido usa CUDA 12.8."
+  },
+  "Install Diffusers from the official installation page.": {
+    "ar": "ثبّت Diffusers من صفحة التثبيت الرسمية.",
+    "es": "Instala Diffusers desde la página oficial de instalación."
+  },
+  "Download the model weights from Hugging Face. For HunyuanImage, the example uses a local path": {
+    "ar": "نزّل أوزان النموذج من Hugging Face. وبالنسبة إلى HunyuanImage، يستخدم المثال مسارًا محليًا",
+    "es": "Descarga los pesos del modelo desde Hugging Face. Para HunyuanImage, el ejemplo usa una ruta local"
+  },
+  "Set": {
+    "ar": "اضبط",
+    "es": "Configura"
+  },
+  "and consider": {
+    "ar": "وفكّر في",
+    "es": "y considera"
+  },
+  "if flashinfer is not installed.": {
+    "ar": "إذا لم يكن flashinfer مثبّتًا.",
+    "es": "si flashinfer no está instalado."
+  },
+  "Run a small test prompt at 1024x1024 before scaling up.": {
+    "ar": "شغّل أمر اختبار صغيرًا بدقة 1024x1024 قبل التوسعة.",
+    "es": "Ejecuta una indicación de prueba pequeña a 1024x1024 antes de ampliar."
+  },
+  "If you run out of memory, enable offloading or quantization in Diffusers.": {
+    "ar": "إذا نفدت الذاكرة، فعّل التفريغ أو التكميم في Diffusers.",
+    "es": "Si te quedas sin memoria, activa la descarga o la cuantización en Diffusers."
+  },
+  "When local is the wrong choice": {
+    "ar": "عندما يكون المحلي الخيار الخطأ",
+    "es": "Cuándo la opción local no conviene"
+  },
+  "Local installs are not always the best route. If you do not own a GPU, the quickstart page recommends cloud API routes on CPU. Closed models like Nano Banana 2, ChatGPT Image 2, and Seedream 4.5 cannot run locally at all. For a side-by-side comparison of cloud versus local tradeoffs, see the": {
+    "ar": "التثبيتات المحلية ليست دائمًا أفضل مسار. إذا لم تكن تملك GPU، توصي صفحة البداية السريعة بمسارات API السحابية على CPU. والنماذج المغلقة مثل Nano Banana 2 وChatGPT Image 2 وSeedream 4.5 لا يمكن تشغيلها محليًا أصلًا. لمقارنة جنبًا إلى جنب بين مقايضات السحابة والمحلي، راجع",
+    "es": "Las instalaciones locales no siempre son la mejor ruta. Si no tienes una GPU, la página de inicio rápido recomienda rutas de API en la nube sobre CPU. Los modelos cerrados como Nano Banana 2, ChatGPT Image 2 y Seedream 4.5 no pueden ejecutarse en local en absoluto. Para una comparación lado a lado de las compensaciones entre nube y local, consulta la"
+  },
+  "benchmarks page": {
+    "ar": "صفحة المقارنات",
+    "es": "página de comparativas"
+  },
+  ". And remember: installing a client or API wrapper does not make a hosted model local or offline — only open-weight models with released weights can run on your own hardware.": {
+    "ar": ". وتذكّر: تثبيت عميل أو غلاف API لا يجعل نموذجًا مستضافًا محليًا أو دون اتصال — وحدها النماذج ذات الأوزان المفتوحة والأوزان المنشورة يمكنها العمل على عتادك.",
+    "es": ". Y recuerda: instalar un cliente o un envoltorio de API no hace que un modelo alojado sea local o funcione sin conexión; solo los modelos de pesos abiertos con pesos publicados pueden ejecutarse en tu propio hardware."
+  },
+  "Can I run Qwen Image locally?": {
+    "ar": "هل يمكنني تشغيل Qwen Image محليًا؟",
+    "es": "¿Puedo ejecutar Qwen Image en local?"
+  },
+  "Qwen-Image-Edit-2511 can run locally and has official Diffusers support. Qwen-Image 3.0 is hosted only, with no released weights for local deployment.": {
+    "ar": "يمكن تشغيل Qwen-Image-Edit-2511 محليًا وله دعم Diffusers الرسمي. وQwen-Image 3.0 مستضاف فقط، دون أوزان منشورة للنشر المحلي.",
+    "es": "Qwen-Image-Edit-2511 puede ejecutarse en local y tiene soporte oficial de Diffusers. Qwen-Image 3.0 está solo alojado, sin pesos publicados para un despliegue local."
+  },
+  "How much VRAM does HunyuanImage 3.0 need?": {
+    "ar": "ما مقدار VRAM الذي يحتاجه HunyuanImage 3.0؟",
+    "es": "¿Cuánta VRAM necesita HunyuanImage 3.0?"
+  },
+  "The fetched sources do not state a single minimum VRAM figure for HunyuanImage 3.0. It is described as an 80B MoE that is heavy on VRAM. Check the model card for current requirements.": {
+    "ar": "لا تذكر المصادر المجلوبة رقم VRAM أدنى واحدًا لـ HunyuanImage 3.0. ويوصف كخليط خبراء MoE بحجم 80B ثقيل على VRAM. راجع بطاقة النموذج للمتطلبات الحالية.",
+    "es": "Las fuentes obtenidas no indican una cifra mínima única de VRAM para HunyuanImage 3.0. Se describe como un MoE de 80B que exige mucha VRAM. Consulta la ficha del modelo para los requisitos actuales."
+  },
+  "Is FLUX available for local installation?": {
+    "ar": "هل FLUX متاح للتثبيت المحلي؟",
+    "es": "¿FLUX está disponible para instalación local?"
+  },
+  "FLUX 3 is listed as early access with no public weights or local deployment yet. A FLUX 3 Dev roadmap is mentioned, but availability is not confirmed in the fetched evidence.": {
+    "ar": "يُدرج FLUX 3 كوصول مبكر دون أوزان عامة أو نشر محلي بعد. وتُذكر خارطة طريق FLUX 3 Dev، لكن التوفر غير مؤكد في الدليل المجلوب.",
+    "es": "FLUX 3 figura como acceso anticipado, aún sin pesos públicos ni despliegue local. Se menciona una hoja de ruta de FLUX 3 Dev, pero la disponibilidad no está confirmada en la evidencia obtenida."
+  },
+  "Do I need Diffusers for every local model?": {
+    "ar": "هل أحتاج إلى Diffusers لكل نموذج محلي؟",
+    "es": "¿Necesito Diffusers para cada modelo local?"
+  },
+  "No. HunyuanImage 3.0's quickstart example uses Transformers, not Diffusers. Diffusers is the recommended route for models with official pipeline support, such as Qwen-Image-Edit-2511.": {
+    "ar": "لا. يستخدم مثال البداية السريعة لـ HunyuanImage 3.0 مكتبة Transformers، لا Diffusers. وDiffusers هو المسار الموصى به للنماذج ذات دعم المسار الرسمي، مثل Qwen-Image-Edit-2511.",
+    "es": "No. El ejemplo de inicio rápido de HunyuanImage 3.0 usa Transformers, no Diffusers. Diffusers es la ruta recomendada para modelos con soporte oficial de pipeline, como Qwen-Image-Edit-2511."
+  },
+  "https://huggingface.co/docs/diffusers/index": {
+    "ar": "https://huggingface.co/docs/diffusers/index",
+    "es": "https://huggingface.co/docs/diffusers/index"
+  },
+  "https://www.nano-banana.live/guides/quickstart.html": {
+    "ar": "https://www.nano-banana.live/guides/quickstart.html",
+    "es": "https://www.nano-banana.live/guides/quickstart.html"
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

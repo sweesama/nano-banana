@@ -1,0 +1,254 @@
+{
+  "Cloud API Versus Local AI Image Models: A Practical Guide | Nano Banana": {
+    "ar": "API السحابية مقابل نماذج الصور المحلية بالذكاء الاصطناعي: دليل عملي | Nano Banana",
+    "es": "API en la nube frente a modelos locales de imagen con IA: una guía práctica | Nano Banana"
+  },
+  "Cloud API Versus Local AI Image Models: A Practical Guide": {
+    "ar": "API السحابية مقابل نماذج الصور المحلية بالذكاء الاصطناعي: دليل عملي",
+    "es": "API en la nube frente a modelos locales de imagen con IA: una guía práctica"
+  },
+  "Comparisons • Updated Aug 18, 2026": {
+    "ar": "مقارنات • تم التحديث في 18 أغسطس 2026",
+    "es": "Comparaciones • Actualizado el 18 ago 2026"
+  },
+  "Choose the deployment boundary first; compare model quality second.": {
+    "ar": "اختر حد النشر أولاً، ثم قارن جودة النموذج.",
+    "es": "Elige primero el límite del despliegue; compara la calidad del modelo después."
+  },
+  "Nano Banana 2 is a cloud API model, not a downloadable local model.": {
+    "ar": "Nano Banana 2 نموذج API سحابي، وليس نموذجاً محلياً قابلاً للتنزيل.",
+    "es": "Nano Banana 2 es un modelo de API en la nube, no un modelo local descargable."
+  },
+  "Google documents Nano Banana 2 as": {
+    "ar": "توثّق Google نموذج Nano Banana 2 بوصفه",
+    "es": "Google documenta Nano Banana 2 como"
+  },
+  ", a hosted image generation and editing model. A Python script may run on your laptop, but the image and prompt are still sent to Google's servers. Google's": {
+    "ar": "، نموذجاً مستضافاً لتوليد الصور وتحريرها. قد يعمل سكربت Python على حاسوبك المحمول، لكن الصورة والأمر يُرسلان مع ذلك إلى خوادم Google. إنّ",
+    "es": ", un modelo alojado de generación y edición de imágenes. Un script de Python puede ejecutarse en tu portátil, pero la imagen y la indicación siguen enviándose a los servidores de Google. La"
+  },
+  "official image-generation documentation": {
+    "ar": "وثائق توليد الصور الرسمية",
+    "es": "documentación oficial de generación de imágenes"
+  },
+  "shows the current Interactions API request format.": {
+    "ar": "تعرض تنسيق طلب Interactions API الحالي.",
+    "es": "muestra el formato actual de solicitud de Interactions API."
+  },
+  "A local AI image model is different: its released weights are loaded on hardware you control. Examples on this site include": {
+    "ar": "يختلف نموذج الصور المحلي بالذكاء الاصطناعي: تُحمَّل أوزانه المنشورة على عتاد تتحكم فيه. ومن الأمثلة في هذا الموقع",
+    "es": "Un modelo local de imagen con IA es distinto: sus pesos publicados se cargan en hardware que controlas. Entre los ejemplos de este sitio están"
+  },
+  "HunyuanImage 3.0": {
+    "ar": "HunyuanImage 3.0",
+    "es": "HunyuanImage 3.0"
+  },
+  "and": {
+    "ar": "و",
+    "es": "y"
+  },
+  "Qwen-Image-Edit-2511": {
+    "ar": "Qwen-Image-Edit-2511",
+    "es": "Qwen-Image-Edit-2511"
+  },
+  ". Their official repositories provide weights, licenses, and deployment instructions. They are genuine local routes, but they require much more hardware and maintenance than an API client.": {
+    "ar": ". توفّر مستودعاتها الرسمية الأوزان والتراخيص وتعليمات النشر. وهي مسارات محلية حقيقية، لكنها تتطلب عتاداً وصيانة أكثر بكثير من عميل API.",
+    "es": ". Sus repositorios oficiales ofrecen pesos, licencias e instrucciones de despliegue. Son rutas locales de verdad, pero exigen mucho más hardware y mantenimiento que un cliente de API."
+  },
+  "Choose a cloud API when operations are the bottleneck": {
+    "ar": "اختر API سحابية عندما تكون العمليات هي العائق",
+    "es": "Elige una API en la nube cuando las operaciones son el cuello de botella"
+  },
+  "A hosted API is usually the simpler route when you want to test an editing workflow without buying or configuring GPU hardware. The provider manages model serving, updates, and capacity. Your application handles authentication, uploads, requests, responses, retries, and billing.": {
+    "ar": "عادة ما تكون API المستضافة المسار الأبسط عندما تريد اختبار سير تحرير من دون شراء عتاد GPU أو إعداده. يدير المزوّد تقديم النموذج وتحديثاته وطاقته. ويتولى تطبيقك المصادقة والرفع والطلبات والاستجابات وإعادة المحاولة والفوترة.",
+    "es": "Una API alojada suele ser la ruta más simple cuando quieres probar un flujo de edición sin comprar ni configurar hardware de GPU. El proveedor gestiona el servicio del modelo, las actualizaciones y la capacidad. Tu aplicación se ocupa de la autenticación, las subidas, las solicitudes, las respuestas, los reintentos y la facturación."
+  },
+  "Good fit:": {
+    "ar": "الملاءمة الجيدة:",
+    "es": "Buen encaje:"
+  },
+  "prototypes, occasional edits, variable demand, or teams without GPU operations experience.": {
+    "ar": "النماذج الأولية، والتعديلات المتفرقة، والطلب المتغير، أو الفرق التي بلا خبرة في تشغيل GPU.",
+    "es": "prototipos, ediciones ocasionales, demanda variable o equipos sin experiencia en operaciones de GPU."
+  },
+  "Main trade-offs:": {
+    "ar": "المقايضات الرئيسة:",
+    "es": "Principales contrapartidas:"
+  },
+  "every request needs network access; uploaded content crosses your local boundary; pricing and model behavior can change.": {
+    "ar": "كل طلب يحتاج إلى وصول للشبكة؛ والمحتوى المرفوع يعبر حدك المحلي؛ وقد يتغير التسعير وسلوك النموذج.",
+    "es": "cada solicitud necesita acceso a la red; el contenido subido cruza tu límite local; el precio y el comportamiento del modelo pueden cambiar."
+  },
+  "Cost check:": {
+    "ar": "فحص الكلفة:",
+    "es": "Comprobación del coste:"
+  },
+  "as checked on August 18, 2026, Google's": {
+    "ar": "وفق المراجعة في 18 أغسطس 2026، فإن لدى Google",
+    "es": "según la revisión del 18 de agosto de 2026, la"
+  },
+  "live pricing page": {
+    "ar": "صفحة التسعير الحية",
+    "es": "página de precios en vivo"
+  },
+  "lists no standard free tier for": {
+    "ar": "لا تذكر طبقة مجانية قياسية لـ",
+    "es": "no indica un nivel gratuito estándar para"
+  },
+  ". Do not plan around an old “free tier” claim.": {
+    "ar": ". لا تبنِ خطتك على ادعاء قديم عن «طبقة مجانية».",
+    "es": ". No planifiques en torno a una afirmación antigua de «nivel gratuito»."
+  },
+  "Choose a local model when the data boundary matters": {
+    "ar": "اختر نموذجاً محلياً عندما يهم حد البيانات",
+    "es": "Elige un modelo local cuando importa el límite de los datos"
+  },
+  "Local weights are useful when images must stay on infrastructure you control, internet access is unavailable, or sustained utilization makes self-hosting worth the operational work. “Open-weight” does not automatically mean lightweight: model size, precision, attention implementation, resolution, and concurrency all affect the required GPU memory.": {
+    "ar": "تفيد الأوزان المحلية عندما يجب أن تبقى الصور على بنية تتحكم فيها، أو عندما لا يتوفر الإنترنت، أو عندما يجعل الاستخدام المتواصل الاستضافة الذاتية تستحق العمل التشغيلي. «الأوزان المفتوحة» لا تعني تلقائياً أنها خفيفة: حجم النموذج والدقة وتنفيذ الانتباه والدقة البصرية والتزامن كلها تؤثر في ذاكرة GPU المطلوبة.",
+    "es": "Los pesos locales son útiles cuando las imágenes deben permanecer en infraestructura que controlas, cuando no hay acceso a internet o cuando un uso sostenido hace que merezca la pena el trabajo de autoalojar. «Pesos abiertos» no significa automáticamente que sean ligeros: el tamaño del modelo, la precisión, la implementación de la atención, la resolución y la concurrencia afectan a la memoria de GPU necesaria."
+  },
+  "For example, Tencent's current HunyuanImage 3.0 repository lists an 80B mixture-of-experts architecture and multi-GPU-class recommendations. Qwen's official Image Edit 2511 card describes a 20B BF16 checkpoint and a Diffusers workflow but does not give one universal minimum VRAM figure. Start from the exact official model card, then measure your selected checkpoint and settings. Our": {
+    "ar": "على سبيل المثال، يسرد مستودع HunyuanImage 3.0 الحالي لدى Tencent معمارية مزيج خبراء بحجم 80B وتوصيات من فئة عدة GPU. وتصف بطاقة Image Edit 2511 الرسمية لدى Qwen نقطة أوزان BF16 بحجم 20B وسير Diffusers، لكنها لا تعطي رقماً واحداً عاماً للحد الأدنى من VRAM. ابدأ من بطاقة النموذج الرسمية بعينها، ثم قس نقطة الأوزان والإعدادات التي اخترتها. إنّ",
+    "es": "Por ejemplo, el repositorio actual de HunyuanImage 3.0 de Tencent enumera una arquitectura de mezcla de expertos de 80B y recomendaciones de clase multi-GPU. La ficha oficial Image Edit 2511 de Qwen describe un checkpoint BF16 de 20B y un flujo de Diffusers, pero no da una cifra única y universal de VRAM mínima. Empieza por la ficha oficial exacta del modelo y luego mide el checkpoint y los ajustes que elegiste. Nuestro"
+  },
+  "local-model quickstart": {
+    "ar": "دليل البداية للنموذج المحلي",
+    "es": "inicio rápido de modelos locales"
+  },
+  "keeps the deployment routes separate.": {
+    "ar": "يبقي مسارات النشر منفصلة.",
+    "es": "mantiene separadas las rutas de despliegue."
+  },
+  "A five-question decision test": {
+    "ar": "اختبار قرار من خمسة أسئلة",
+    "es": "Una prueba de decisión de cinco preguntas"
+  },
+  "Can the source image leave your environment?": {
+    "ar": "هل يمكن لصورة المصدر أن تغادر بيئتك؟",
+    "es": "¿Puede la imagen de origen salir de tu entorno?"
+  },
+  "If not, eliminate hosted APIs before comparing quality.": {
+    "ar": "إذا لم يمكن ذلك، استبعد API المستضافة قبل مقارنة الجودة.",
+    "es": "Si no, descarta las API alojadas antes de comparar la calidad."
+  },
+  "How often will the model run?": {
+    "ar": "كم مرة سيعمل النموذج؟",
+    "es": "¿Con qué frecuencia se ejecutará el modelo?"
+  },
+  "An occasional request and a continuously occupied GPU have very different economics.": {
+    "ar": "الطلب المتفرق وGPU المشغولة باستمرار لهما اقتصاد مختلف جداً.",
+    "es": "Una solicitud ocasional y una GPU ocupada de continuo tienen una economía muy distinta."
+  },
+  "Can you operate the documented hardware?": {
+    "ar": "هل تستطيع تشغيل العتاد الموثّق؟",
+    "es": "¿Puedes operar el hardware documentado?"
+  },
+  "Count every required GPU, storage, driver, dependency, and idle hour.": {
+    "ar": "احسب كل GPU مطلوب والتخزين وبرنامج التشغيل والتبعية وساعة الخمول.",
+    "es": "Cuenta cada GPU necesaria, el almacenamiento, el controlador, la dependencia y la hora de inactividad."
+  },
+  "Do you need a fixed model version?": {
+    "ar": "هل تحتاج إلى إصدار نموذج ثابت؟",
+    "es": "¿Necesitas una versión fija del modelo?"
+  },
+  "Local checkpoints are easier to pin; hosted behavior can change behind a stable product name.": {
+    "ar": "نقاط الأوزان المحلية أسهل تثبيتاً؛ وقد يتغير السلوك المستضاف خلف اسم منتج ثابت.",
+    "es": "Los checkpoints locales son más fáciles de fijar; el comportamiento alojado puede cambiar detrás de un nombre de producto estable."
+  },
+  "What evidence matters?": {
+    "ar": "أي دليل يهم؟",
+    "es": "¿Qué evidencia importa?"
+  },
+  "Test your real inputs. A leaderboard snapshot cannot substitute for your editing task, latency, and failure rate.": {
+    "ar": "اختبر مدخلاتك الحقيقية. لقطة لوحة الترتيب لا تغني عن مهمة التحرير وزمن الاستجابة ومعدل الفشل لديك.",
+    "es": "Prueba tus entradas reales. Una instantánea de clasificación no sustituye tu tarea de edición, tu latencia y tu tasa de fallos."
+  },
+  "Use the current Gemini request pattern": {
+    "ar": "استخدم نمط طلب Gemini الحالي",
+    "es": "Usa el patrón actual de solicitud de Gemini"
+  },
+  "If the cloud route is appropriate, this shortened Python pattern follows Google's current Interactions API. It base64-encodes the input and decodes the returned image. The fuller maintained example is in our": {
+    "ar": "إذا كان المسار السحابي مناسباً، يتبع نمط Python المختصر هذا Interactions API الحالية لدى Google. يرمّز الإدخال بـ base64 ويفك ترميز الصورة المعادة. والمثال الأوفى الذي نتعهده موجود في",
+    "es": "Si la ruta en la nube es adecuada, este patrón breve de Python sigue la Interactions API actual de Google. Codifica la entrada en base64 y decodifica la imagen devuelta. El ejemplo más completo que mantenemos está en nuestro"
+  },
+  "Nano Banana 2 Python tutorial": {
+    "ar": "درس Python لـ Nano Banana 2",
+    "es": "tutorial de Python de Nano Banana 2"
+  },
+  "Troubleshoot the boundary before changing models": {
+    "ar": "استكشف الحد قبل تغيير النماذج",
+    "es": "Diagnostica el límite antes de cambiar de modelo"
+  },
+  "Authentication or permission error:": {
+    "ar": "خطأ مصادقة أو إذن:",
+    "es": "Error de autenticación o de permiso:"
+  },
+  "verify the key, project, billing status, model access, and current model ID in Google AI Studio.": {
+    "ar": "تحقق من المفتاح والمشروع وحالة الفوترة والوصول إلى النموذج ومعرّف النموذج الحالي في Google AI Studio.",
+    "es": "comprueba la clave, el proyecto, el estado de facturación, el acceso al modelo y el identificador actual del modelo en Google AI Studio."
+  },
+  "Quota or rate error:": {
+    "ar": "خطأ حصة أو معدل:",
+    "es": "Error de cuota o de tasa:"
+  },
+  "inspect the account's current limits and pricing rather than assuming an unlimited or free allowance.": {
+    "ar": "افحص الحدود والتسعير الحاليين للحساب بدل افتراض سماح غير محدود أو مجاني.",
+    "es": "inspecciona los límites y el precio actuales de la cuenta en lugar de suponer un cupo ilimitado o gratuito."
+  },
+  "Network or proxy error:": {
+    "ar": "خطأ شبكة أو وكيل:",
+    "es": "Error de red o de proxy:"
+  },
+  "test whether the same environment can reach the Gemini API over HTTPS.": {
+    "ar": "اختبر إن كانت البيئة نفسها تستطيع الوصول إلى API من Gemini عبر HTTPS.",
+    "es": "prueba si el mismo entorno puede alcanzar la API de Gemini por HTTPS."
+  },
+  "No image returned:": {
+    "ar": "لم تُعَد صورة:",
+    "es": "No se devolvió imagen:"
+  },
+  "inspect the complete API response and safety outcome; do not assume every request contains": {
+    "ar": "افحص استجابة API كاملة ونتيجة السلامة؛ لا تفترض أن كل طلب يحتوي",
+    "es": "inspecciona la respuesta completa de la API y el resultado de seguridad; no supongas que cada solicitud contiene"
+  },
+  "Privacy mismatch:": {
+    "ar": "عدم تطابق الخصوصية:",
+    "es": "Desajuste de privacidad:"
+  },
+  "stop sending the image to a cloud API and move to a separately licensed open-weight model.": {
+    "ar": "توقّف عن إرسال الصورة إلى API سحابية وانتقل إلى نموذج بأوزان مفتوحة مرخّص على حدة.",
+    "es": "deja de enviar la imagen a una API en la nube y pasa a un modelo de pesos abiertos con una licencia distinta."
+  },
+  "The practical answer is not that one product form is always better. Use Nano Banana 2 when a managed API is the right boundary. Use a released local model when control of data, version, or infrastructure is worth the extra work. Never call an API wrapper “offline” simply because the wrapper runs on your own computer.": {
+    "ar": "الجواب العملي ليس أن شكلاً واحداً من المنتج أفضل دائماً. استخدم Nano Banana 2 عندما تكون API المُدارة هي الحد المناسب. واستخدم نموذجاً محلياً منشوراً عندما تستحق السيطرة على البيانات أو الإصدار أو البنية العمل الإضافي. ولا تسمِّ غلاف API «دون اتصال» لمجرد أن الغلاف يعمل على حاسوبك.",
+    "es": "La respuesta práctica no es que una forma de producto sea siempre mejor. Usa Nano Banana 2 cuando una API gestionada es el límite adecuado. Usa un modelo local publicado cuando el control de los datos, la versión o la infraestructura merezca el trabajo extra. Nunca llames «sin conexión» a un envoltorio de API solo porque el envoltorio se ejecuta en tu propio ordenador."
+  },
+  "Primary sources": {
+    "ar": "المصادر الأساسية",
+    "es": "Fuentes principales"
+  },
+  "Google Gemini image generation and editing documentation": {
+    "ar": "وثائق Google Gemini لتوليد الصور وتحريرها",
+    "es": "Documentación de Google Gemini para generar y editar imágenes"
+  },
+  "Google Gemini Developer API pricing": {
+    "ar": "تسعير API المطوّرين في Google Gemini",
+    "es": "Precios de la API para desarrolladores de Google Gemini"
+  },
+  "Tencent HunyuanImage 3.0 repository": {
+    "ar": "مستودع HunyuanImage 3.0 لدى Tencent",
+    "es": "Repositorio HunyuanImage 3.0 de Tencent"
+  },
+  "Qwen-Image-Edit-2511 model card": {
+    "ar": "بطاقة نموذج Qwen-Image-Edit-2511",
+    "es": "Ficha del modelo Qwen-Image-Edit-2511"
+  },
+  "Choose between Nano Banana 2": {
+    "ar": "اختر بين Nano Banana 2",
+    "es": "Elige entre Nano Banana 2"
+  },
+  "Breadcrumb": {
+    "ar": "مسار التنقل",
+    "es": "Ruta de navegación"
+  }
+}

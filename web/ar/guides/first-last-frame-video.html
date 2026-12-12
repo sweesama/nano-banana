@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758496128431673"
+    crossorigin="anonymous"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0f14">
+  <meta name="color-scheme" content="dark">
+  <title>فيديو الإطار الأول والأخير: استخراج الإطارات في المتصفح</title>
+  <meta name="description" content="استخرج الإطار الأول والأخير من فيديو في متصفحك. دليل لتوليد فيديو الإطار الأول والأخير، من دون رفع ومن دون زر توليد زائف.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/guides/first-last-frame-video.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/guides/first-last-frame-video.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/guides/first-last-frame-video.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/guides/first-last-frame-video.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/guides/first-last-frame-video.html">
+  <link rel="icon" href="../../favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+  <style>
+    .frame-tool { background: var(--glass-bg); border: 1px solid var(--glass-border); border-radius: 16px; padding: 20px; margin: 8px 0 32px; }
+    .frame-tool label { display: block; font-weight: 600; color: #fff; margin-bottom: 8px; }
+    .frame-tool input[type="file"] { color: var(--text-muted); max-width: 100%; }
+    .frame-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .frame-grid figure { margin: 0; }
+    .frame-grid figcaption { color: #fff; font-weight: 600; margin-bottom: 8px; }
+    .frame-grid canvas { width: 100%; height: auto; background: #000; border-radius: 12px; border: 1px solid var(--glass-border); display: block; }
+    .frame-tool video { width: 100%; border-radius: 12px; margin: 16px 0; background: #000; }
+    .frame-tool button.btn { cursor: pointer; font: inherit; margin-top: 10px; }
+    .frame-tool button.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    #frame-status { min-height: 1.5em; }
+    @media (max-width: 700px) { .frame-grid { grid-template-columns: 1fr; } }
+  </style>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="فيديو الإطار الأول والأخير: استخراج الإطارات في المتصفح">
+<meta property="og:description" content="استخرج الإطار الأول والأخير من فيديو في متصفحك. دليل لتوليد فيديو الإطار الأول والأخير، من دون رفع ومن دون زر توليد زائف.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/guides/first-last-frame-video.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="فيديو الإطار الأول والأخير: استخراج الإطارات في المتصفح">
+<meta name="twitter:description" content="استخرج الإطار الأول والأخير من فيديو في متصفحك. دليل لتوليد فيديو الإطار الأول والأخير، من دون رفع ومن دون زر توليد زائف.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"First and Last Frame Video","headline":"فيديو الإطار الأول والأخير","description":"استخرج الإطار الأول والأخير من فيديو في متصفحك. دليل لتوليد فيديو الإطار الأول والأخير، من دون رفع ومن دون زر توليد زائف.","url":"https://www.nano-banana.live/guides/first-last-frame-video.html","dateModified":"2026-10-22","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/guides/first-last-frame-video.html"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does this page generate a first-and-last-frame video?","acceptedAnswer":{"@type":"Answer","text":"No. The tool on this page only reads a video file in your browser and saves the opening frame and the closing frame as PNG images. It does not call a video model, and it does not upload the file to nano-banana.live."}},{"@type":"Question","name":"Are videos uploaded to a server?","acceptedAnswer":{"@type":"Answer","text":"No. The file is opened with a local object URL, drawn to a canvas in this browser tab, and downloaded from that canvas. Closing the tab or choosing another file drops that local copy. This page has no generate request and no video upload endpoint."}},{"@type":"Question","name":"What is first-and-last-frame video generation?","acceptedAnswer":{"@type":"Answer","text":"A generator is given the image a clip should start on, the image it should end on, or both, and it produces the frames in between. MiniMax's H3-Base FL2VA model card describes that input pattern: no image is text-to-video, one image is a first-frame or last-frame condition, and two images are first-and-last-frame generation. Checked October 22, 2026."}},{"@type":"Question","name":"Can nano-banana.live run that generation for me?","acceptedAnswer":{"@type":"Answer","text":"No. This site does not host MiniMax H3 and does not proxy the MiniMax API. The local-run guide links the documented H3-Base paths. MiniMax's own platform is the hosted service. A script on your computer that only calls their API is still cloud inference."}},{"@type":"Question","name":"Why can the saved last frame be slightly before the final timestamp?","acceptedAnswer":{"@type":"Answer","text":"Browsers often cannot seek to the exact duration. This tool seeks a short step before the reported duration and draws the frame the browser decodes there. On a one-frame or very short file, the first and last images can match."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"البداية السريعة","item":"https://www.nano-banana.live/ar/guides/quickstart.html"},{"@type":"ListItem","position":3,"name":"فيديو الإطار الأول والأخير","item":"https://www.nano-banana.live/ar/guides/first-last-frame-video.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../about.html">عن الموقع</a>
+        <a href="../blog.html">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../guides/first-last-frame-video.html" hreflang="en" lang="en">English</a>
+      <a href="first-last-frame-video.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/guides/first-last-frame-video.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="quickstart.html">البداية السريعة</a></li><li><span aria-current="page">فيديو الإطار الأول والأخير</span></li></ol></nav>
+    <article class="article-container">
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">أداة في المتصفح • رُوجعت في 22 أكتوبر 2026</div>
+        <h1>فيديو الإطار الأول والأخير</h1>
+        <p class="lead" style="margin:20px auto;">فيديو الإطار الأول والأخير يبدأ بصورة وينتهي بأخرى. تستخرج هذه الصفحة هذين الإطارين من ملف لديك أصلاً. وهي لا تولّد المقطع الذي بينهما.</p>
+      </header>
+      <div class="article-content">
+        <p>ليس لدى nano-banana.live واجهة API لتوليد الفيديو ولا نقطة رفع لهذه الأداة. يستخدم المستخرج أدناه <code>video</code> كعنصر و <code>canvas</code> في متصفحك. لا يُرسل الملف إلى هذا الموقع. تحويل الصورتين إلى انتقال ما زال يحتاج نموذجاً أو خدمة مستضافة تقبل إطاراً أولاً أو إطاراً أخيراً أو كليهما.</p>
+
+        <h2 id="extract">استخرج الإطار الأول والأخير</h2>
+        <div class="frame-tool">
+          <form id="frame-form">
+            <label for="video-file">اختر فيديو على هذا الجهاز</label>
+            <input id="video-file" name="video" type="file" accept="video/*">
+          </form>
+          <p id="frame-status" role="status">اختر ملف فيديو. لا يُرفع شيء.</p>
+          <video id="frame-video" controls playsinline muted hidden></video>
+          <div class="frame-grid">
+            <figure>
+              <figcaption>الإطار الأول</figcaption>
+              <canvas id="first-canvas" width="16" height="9" aria-label="معاينة الإطار الأول"></canvas>
+              <button type="button" class="btn btn-glass" id="first-download" disabled>تنزيل الإطار الأول</button>
+            </figure>
+            <figure>
+              <figcaption>الإطار الأخير</figcaption>
+              <canvas id="last-canvas" width="16" height="9" aria-label="معاينة الإطار الأخير"></canvas>
+              <button type="button" class="btn btn-glass" id="last-download" disabled>تنزيل الإطار الأخير</button>
+            </figure>
+          </div>
+        </div>
+
+        <h2 id="what-it-means">فيم يُستخدم الإطاران</h2>
+        <p>توليد الإطار الأول والأخير نمط تكييف. تقدّم صورة البداية أو صورة النهاية أو إحداهما فقط، ويملأ نموذج الفيديو الإطارات بين هذين القيدين. الصور مدخلات. ليست الفيديو النهائي، وحفظها لا يبدأ التصيير.</p>
+        <p>أحد التطبيقات المنشورة هو MiniMax H3-Base FL2VA. إن <a href="https://huggingface.co/MiniMaxAI/MiniMax-H3" target="_blank" rel="noopener">بطاقة نموذجه</a>، التي أُعيدت قراءتها في 22 أكتوبر 2026، تقول إن نقطة الحفظ تقبل صفراً من الصور أو صورة واحدة أو صورتين: لا شيء يعني من نص إلى فيديو، وواحدة تعني شرط الإطار الأول أو الأخير، واثنتان تعنيان توليد الإطار الأول والأخير. لدى MiniMax، <a href="https://platform.minimax.io/docs/guides/local-deploy-h3" target="_blank" rel="noopener">دليل النشر المحلي</a>، الذي رُوجع آخر مرة في 26 أغسطس 2026، يقابل ذلك بقالب I2V في ComfyUI وبمهمة SGLang <code>fl2va</code>. وثائق <a href="https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/minimax_h3.md" target="_blank" rel="noopener">Diffusers من Hugging Face</a> تسمّي مدخلات نقطة الحفظ نفسها <code>image</code> و <code>last_image</code>. تلك الصفحات هي مسارات العمل. هذا الموقع لا يستدعيها.</p>
+
+        <h2 id="tutorial">استخدم الإطارين في مسار عمل حقيقي</h2>
+        <ol>
+          <li>اختر فيديو لديك حق استخدامه. ينبغي أن يظل سطر الحالة يقول إن الملف يبقى في هذا التبويب.</li>
+          <li>انتظر حتى يذكر سطر الحالة زمن الإطار الأول وزمن الإطار الأخير، ثم نزّل ملفي PNG. حجم البكسل هو ما فكّه المتصفح، وليس لوحة يشترطها نموذج.</li>
+          <li>عامل ملفي PNG كشروط. ما زال على المولّد أن ينتج الإطارات البينية ومعدل الإطارات، ولـ H3-Base الصوت المجسم.</li>
+          <li>لمسار محلي موثّق، اتبع <a href="minimax-h3-locally.html">كيف تشغّل MiniMax H3 محلياً</a>. يفصل ذلك الدليل أوزان H3-Base عن API المستضافة لدى MiniMax. H3-Context-IR وH3-Regenerate-2K ليستا ضمن الأوزان المفتوحة.</li>
+          <li>إذا أردت أن تنفّذ MiniMax المهمة على خوادمها، استخدم المنصة المربوطة من بطاقة النموذج. سكربت على حاسوبك لا يفعل سوى استدعاء تلك API يظل استدلالاً سحابياً. المسارات المحلية للصور فقط في هذا الموقع، مثل <a href="local-ai-image-generator.html">دليل مولّد الصور بالذكاء الاصطناعي المحلي</a>، لا تؤدّي مهمة الفيديو هذه.</li>
+        </ol>
+
+        <h2 id="faq">الأسئلة</h2>
+        <h3>هل تولّد هذه الصفحة فيديو إطار أول وإطار أخير؟</h3>
+        <p>لا. الأداة في هذه الصفحة تقرأ ملف فيديو في متصفحك فقط، وتحفظ إطار البداية وإطار النهاية كصور PNG. وهي لا تستدعي نموذج فيديو، ولا ترفع الملف إلى nano-banana.live.</p>
+        <h3>هل تُرفع الفيديوهات إلى خادم؟</h3>
+        <p>لا. يُفتح الملف برابط كائن محلي، ويُرسم على لوحة في تبويب المتصفح هذا، ويُنزَّل من تلك اللوحة. إغلاق التبويب أو اختيار ملف آخر يُسقط تلك النسخة المحلية. ليس في هذه الصفحة طلب توليد ولا نقطة لرفع الفيديو.</p>
+        <h3>ما توليد فيديو الإطار الأول والأخير؟</h3>
+        <p>يُعطى المولّد الصورة التي ينبغي أن يبدأ عليها المقطع، أو الصورة التي ينبغي أن ينتهي عليها، أو كلتيهما، فينتج الإطارات بينهما. تصف بطاقة نموذج H3-Base FL2VA لدى MiniMax نمط الإدخال هذا: لا صورة يعني من نص إلى فيديو، وصورة واحدة تعني شرط الإطار الأول أو الأخير، وصورتان تعنيان توليد الإطار الأول والأخير. رُوجع في 22 أكتوبر 2026.</p>
+        <h3>هل يستطيع nano-banana.live تشغيل ذلك التوليد نيابة عني؟</h3>
+        <p>لا. هذا الموقع لا يستضيف MiniMax H3 ولا يمرّر API لدى MiniMax عبر وكيل. دليل التشغيل المحلي يربط مسارات H3-Base الموثقة. منصة MiniMax نفسها هي الخدمة المستضافة. سكربت على حاسوبك لا يفعل سوى استدعاء API لديهم يظل استدلالاً سحابياً.</p>
+        <h3>لماذا قد يقع الإطار الأخير المحفوظ قبل الطابع الزمني النهائي بقليل؟</h3>
+        <p>غالباً لا تستطيع المتصفحات القفز إلى المدة الدقيقة. تطلب هذه الأداة موضعاً قبل المدة المعلنة بخطوة قصيرة، وترسم الإطار الذي يفكّه المتصفح هناك. في ملف من إطار واحد أو ملف قصير جداً، قد تتطابق الصورتان الأولى والأخيرة.</p>
+
+        <h2>المصادر</h2>
+        <ul>
+          <li><a href="https://huggingface.co/MiniMaxAI/MiniMax-H3" target="_blank" rel="noopener">https://huggingface.co/MiniMaxAI/MiniMax-H3</a></li>
+          <li><a href="https://platform.minimax.io/docs/guides/local-deploy-h3" target="_blank" rel="noopener">https://platform.minimax.io/docs/guides/local-deploy-h3</a></li>
+          <li><a href="https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/minimax_h3.md" target="_blank" rel="noopener">https://github.com/huggingface/diffusers/blob/main/docs/source/en/api/pipelines/minimax_h3.md</a></li>
+          <li><a href="minimax-h3-locally.html">كيف تشغّل MiniMax H3 محلياً</a></li>
+        </ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+  <script>
+    (function () {
+      var form = document.getElementById("frame-form");
+      var input = document.getElementById("video-file");
+      var video = document.getElementById("frame-video");
+      var status = document.getElementById("frame-status");
+      var firstCanvas = document.getElementById("first-canvas");
+      var lastCanvas = document.getElementById("last-canvas");
+      var firstButton = document.getElementById("first-download");
+      var lastButton = document.getElementById("last-download");
+      var objectUrl = "";
+      var runId = 0;
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+      });
+
+      function setReady(button, ready) {
+        button.disabled = !ready;
+      }
+
+      function clearCanvas(canvas) {
+        var context = canvas.getContext("2d");
+        canvas.width = 16;
+        canvas.height = 9;
+        context.fillStyle = "#000";
+        context.fillRect(0, 0, canvas.width, canvas.height);
+      }
+
+      function resetOutputs() {
+        setReady(firstButton, false);
+        setReady(lastButton, false);
+        clearCanvas(firstCanvas);
+        clearCanvas(lastCanvas);
+      }
+
+      function waitFor(target, eventName, timeoutMs) {
+        return new Promise(function (resolve, reject) {
+          var timer = setTimeout(function () {
+            cleanup();
+            reject(new Error("This file took too long to decode. Try a shorter clip or another browser."));
+          }, timeoutMs);
+          function onReady() { cleanup(); resolve(); }
+          function onError() { cleanup(); reject(new Error("The browser could not decode this file.")); }
+          function cleanup() {
+            clearTimeout(timer);
+            target.removeEventListener(eventName, onReady);
+            target.removeEventListener("error", onError);
+          }
+          target.addEventListener(eventName, onReady);
+          target.addEventListener("error", onError);
+        });
+      }
+
+      function seekTo(time) {
+        return new Promise(function (resolve, reject) {
+          var settled = false;
+          var finalSeek = false;
+          var timer = setTimeout(function () {
+            fail(new Error("The browser could not seek to the closing frame."));
+          }, 10000);
+          function afterBump() {
+            video.removeEventListener("seeked", afterBump);
+            finalSeek = true;
+            try { video.currentTime = time; } catch (error) { fail(error); }
+          }
+          function cleanup() {
+            clearTimeout(timer);
+            video.removeEventListener("seeked", onSeeked);
+            video.removeEventListener("seeked", afterBump);
+            video.removeEventListener("error", onError);
+          }
+          function succeed() {
+            if (settled) return;
+            settled = true;
+            cleanup();
+            resolve(video.currentTime);
+          }
+          function fail(error) {
+            if (settled) return;
+            settled = true;
+            cleanup();
+            reject(error);
+          }
+          function onError() { fail(new Error("The browser could not decode this file.")); }
+          function onSeeked() {
+            if (finalSeek && Math.abs(video.currentTime - time) <= 0.05) succeed();
+          }
+          video.addEventListener("seeked", onSeeked);
+          video.addEventListener("error", onError);
+          try {
+            if (Math.abs(video.currentTime - time) < 0.001) {
+              var bump = time <= 0 ? Math.min(0.05, (video.duration || 0.05) / 2) : Math.max(0, time - 0.05);
+              if (Math.abs(bump - time) < 0.001) {
+                succeed();
+                return;
+              }
+              video.addEventListener("seeked", afterBump);
+              video.currentTime = bump;
+              return;
+            }
+            finalSeek = true;
+            video.currentTime = time;
+          } catch (error) {
+            fail(error);
+          }
+        });
+      }
+
+      function drawCurrentFrame(canvas) {
+        if (!video.videoWidth || !video.videoHeight) {
+          throw new Error("This file did not produce a video frame. Try another browser or another encode.");
+        }
+        canvas.width = video.videoWidth;
+        canvas.height = video.videoHeight;
+        canvas.style.aspectRatio = video.videoWidth + " / " + video.videoHeight;
+        var ctx = canvas.getContext("2d");
+        ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+        var x = Math.min(canvas.width - 1, Math.floor(canvas.width / 2));
+        var y = Math.min(canvas.height - 1, Math.floor(canvas.height / 2));
+        return ctx.getImageData(x, y, 1, 1).data[3] > 0;
+      }
+
+      function paintFrame(canvas) {
+        return new Promise(function (resolve, reject) {
+          var attempts = 0;
+          function tryDraw() {
+            var painted;
+            attempts += 1;
+            try {
+              painted = drawCurrentFrame(canvas);
+            } catch (error) {
+              reject(error);
+              return;
+            }
+            if (painted) {
+              resolve();
+              return;
+            }
+            if (attempts >= 8) {
+              reject(new Error("This file did not produce a video frame. Try another browser or another encode."));
+              return;
+            }
+            requestAnimationFrame(tryDraw);
+          }
+          tryDraw();
+        });
+      }
+
+      function formatSeconds(time) {
+        return (Math.round(time * 1000) / 1000).toFixed(3) + "s";
+      }
+
+      function downloadCanvas(canvas, filename) {
+        canvas.toBlob(function (blob) {
+          if (!blob) {
+            status.textContent = "The browser could not encode the PNG.";
+            return;
+          }
+          var url = URL.createObjectURL(blob);
+          var link = document.createElement("a");
+          link.href = url;
+          link.download = filename;
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+        }, "image/png");
+      }
+
+      firstButton.addEventListener("click", function () {
+        if (!firstButton.disabled) downloadCanvas(firstCanvas, "first-frame.png");
+      });
+      lastButton.addEventListener("click", function () {
+        if (!lastButton.disabled) downloadCanvas(lastCanvas, "last-frame.png");
+      });
+
+      input.addEventListener("change", function () {
+        var file = input.files && input.files[0];
+        var currentRun = ++runId;
+        resetOutputs();
+        video.pause();
+        video.removeAttribute("src");
+        video.hidden = true;
+        if (objectUrl) {
+          URL.revokeObjectURL(objectUrl);
+          objectUrl = "";
+        }
+        if (!file) {
+          status.textContent = "Choose a video file. Nothing is uploaded.";
+          return;
+        }
+        status.textContent = "Reading the file locally. Nothing is uploaded.";
+        objectUrl = URL.createObjectURL(file);
+        var decoded = waitFor(video, "loadeddata", 15000);
+        video.hidden = false;
+        video.src = objectUrl;
+
+        decoded.then(function () {
+          if (currentRun !== runId) return;
+          if (!Number.isFinite(video.duration) || video.duration < 0) {
+            throw new Error("Could not read a duration for this file.");
+          }
+          return video.play().catch(function () {
+            return undefined;
+          }).then(function () {
+            video.pause();
+            if (currentRun !== runId) return;
+            return seekTo(0);
+          });
+        }).then(function () {
+          if (currentRun !== runId) return;
+          return paintFrame(firstCanvas);
+        }).then(function () {
+          if (currentRun !== runId) return;
+          var step = Math.min(0.05, video.duration / 2);
+          var target = Math.max(0, video.duration - step);
+          return seekTo(target).then(function (actualTime) {
+            if (currentRun !== runId) return;
+            if (target > 0.2 && actualTime < 0.05) {
+              throw new Error("The browser could not seek to the closing frame.");
+            }
+            return paintFrame(lastCanvas).then(function () {
+              if (currentRun !== runId) return;
+              setReady(firstButton, true);
+              setReady(lastButton, true);
+              var note = actualTime < 0.001 ? " The first and last images match." : "";
+              status.textContent = "Decoded the first frame at 0.000s and the last frame at " + formatSeconds(actualTime) + ". Size " + firstCanvas.width + "x" + firstCanvas.height + "." + note;
+            });
+          });
+        }).catch(function (error) {
+          if (currentRun !== runId) return;
+          resetOutputs();
+          status.textContent = error && error.message ? error.message : "Could not read frames from this file.";
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

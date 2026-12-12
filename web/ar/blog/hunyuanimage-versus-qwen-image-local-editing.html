@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>HunyuanImage مقابل Qwen Image: اختيار نموذج صور محلي بالذكاء الاصطناعي | Nano Banana</title>
+  <meta name="description" content="قارن HunyuanImage 3.0 وQwen-Image-Edit-2511 للتحرير المحلي. تعرّف احتياجات VRAM وخطوات التثبيت وأي نموذج ذي أوزان مفتوحة يناسب GPU لديك.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/hunyuanimage-versus-qwen-image-local-editing.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/hunyuanimage-versus-qwen-image-local-editing.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/hunyuanimage-versus-qwen-image-local-editing.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/hunyuanimage-versus-qwen-image-local-editing.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/hunyuanimage-versus-qwen-image-local-editing.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="HunyuanImage مقابل Qwen Image: اختيار نموذج صور محلي بالذكاء الاصطناعي | Nano Banana">
+<meta property="og:description" content="قارن HunyuanImage 3.0 وQwen-Image-Edit-2511 للتحرير المحلي. تعرّف احتياجات VRAM وخطوات التثبيت وأي نموذج ذي أوزان مفتوحة يناسب GPU لديك.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/hunyuanimage-versus-qwen-image-local-editing.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HunyuanImage مقابل Qwen Image: اختيار نموذج صور محلي بالذكاء الاصطناعي | Nano Banana">
+<meta name="twitter:description" content="قارن HunyuanImage 3.0 وQwen-Image-Edit-2511 للتحرير المحلي. تعرّف احتياجات VRAM وخطوات التثبيت وأي نموذج ذي أوزان مفتوحة يناسب GPU لديك.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"HunyuanImage مقابل Qwen Image: اختيار نموذج صور محلي بالذكاء الاصطناعي","description":"قارن HunyuanImage 3.0 وQwen-Image-Edit-2511 للتحرير المحلي. تعرّف احتياجات VRAM وخطوات التثبيت وأي نموذج ذي أوزان مفتوحة يناسب GPU لديك.","datePublished":"2026-09-14","dateModified":"2026-10-09","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/hunyuanimage-versus-qwen-image-local-editing.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"HunyuanImage مقابل Qwen Image: اختيار نموذج صور محلي بالذكاء الاصطناعي","item":"https://www.nano-banana.live/ar/blog/hunyuanimage-versus-qwen-image-local-editing.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/hunyuanimage-versus-qwen-image-local-editing.html" hreflang="en" lang="en">English</a>
+      <a href="hunyuanimage-versus-qwen-image-local-editing.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/hunyuanimage-versus-qwen-image-local-editing.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">HunyuanImage مقابل Qwen Image: اختيار نموذج صور محلي بالذكاء الاصطناعي</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">نماذج محلية • 14 سبتمبر 2026 • محدّث في 9 أكتوبر 2026</div>
+        <h1>HunyuanImage مقابل Qwen Image: اختيار نموذج صور محلي بالذكاء الاصطناعي</h1>
+        <p class="lead" style="margin:20px auto;">قارن HunyuanImage 3.0 وQwen-Image-Edit-2511 للتحرير المحلي. تعرّف احتياجات VRAM وخطوات التثبيت وأي نموذج ذي أوزان مفتوحة يناسب GPU لديك.</p>
+      </header>
+      <div class="article-content">
+        <p>إذا أردت تحرير الصور على عتادك، يهيمن خياران ذوا أوزان مفتوحة على النقاشات الأخيرة: HunyuanImage 3.0 من Tencent وQwen-Image-Edit-2511 من Alibaba. يقارن هذا المقال بينهما للتحرير المحلي، ويشرح ما يفعله كل نموذج فعلًا، ويعطيك خطوات تثبيت ملموسة. ويغطي أيضًا سؤال VRAM الذي يقرر ما إذا كان نموذج صور بالذكاء الاصطناعي المحلي سيعمل على جهازك أصلًا.</p>
+
+<h2>ما الذي بُني كل نموذج من أجله</h2>
+
+<p>HunyuanImage 3.0 نموذج متعدد الوسائط أصيل لتوليد الصور. بحسب <a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">مستودع GitHub الرسمي</a>، يدعم النص إلى الصورة (T2I) والصورة إلى الصورة (TI2I) للتحرير الإبداعي ودمج صور متعددة بما يصل إلى ثلاث صور مرجعية. تضيف نسخة Instruct الاستدلال وتحسين الأمر، وتتوفر نقطة تحقق مقطّرة (HunyuanImage-3.0-Instruct-Distil) للنشر الكفء مع التوصية بأخذ عينات من 8 خطوات. ويذكر المستودع أيضًا دعم تسريع vLLM.</p>
+
+<p>Qwen-Image-Edit-2511 نموذج مخصص لتحرير الصور. وتفيد <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">بطاقة النموذج على Hugging Face</a> بأنه نسخة محسّنة عن Qwen-Image-Edit-2509 باتساق أفضل، وتخفيف لانجراف الصورة، وتحسين لاتساق الشخصية، وقدرات LoRA مدمجة، وتوليد تصميم صناعي محسّن، واستدلال هندسي أقوى. وهو نموذج من صورة إلى صورة، لا مولّد عام من النص إلى الصورة. وتدرجه بطاقة النموذج كـ 20B من المعاملات بصيغة BF16، بترخيص Apache 2.0.</p>
+
+<p>لذا فالقرار الأول ليس «أيها أفضل» بل «ما المهمة التي لديك». إذا كنت تحتاج نموذجًا واحدًا يولّد من النص ويحرّر أيضًا، فإن HunyuanImage 3.0 هو الأداة الأوسع. إذا كان عملك تقريبًا تحرير صور موجودة، فإن Qwen-Image-Edit-2511 مبني لهذا الغرض.</p>
+
+<h2>VRAM ومتطلبات العتاد</h2>
+
+<p>لا ينشر أي من المصدرين رقم VRAM أدنى بسيطًا. وهذا حد مهم: لا يذكر مستودع GitHub ولا بطاقة نموذج Hugging Face متطلبات VRAM رسمية. وأي رقم محدد تراه في مكان آخر ينبغي معاملته كمبلغ عنه من المجتمع، لا كرقم رسمي.</p>
+
+<p>ما تخبرنا به المصادر فعلًا:</p>
+
+<ul>
+  <li>يستخدم HunyuanImage 3.0 بنية خليط خبراء. يذكر المستودع أن لديه 13 مليار معامل مفعّل لكل رمز، وهذا مقياس حوسبة لكل رمز لا حجم النموذج الكلي. ولم يُذكر العدد الكلي للمعاملات في المصدر المجلوب.</li>
+  <li>يُدرج Qwen-Image-Edit-2511 عند 20B من المعاملات بصيغة BF16 في بطاقة نموذجه. ويتطلب تحميل 20B من المعاملات بصيغة BF16 نحو 40 GB للأوزان وحدها، قبل أي ذاكرة تنشيط أو عبء للمسار. وهذا تقدير حسابي تقريبي، لا متطلب رسمي.</li>
+  <li>يتطلب HunyuanImage 3.0 إصدار Python 3.12+ وCUDA 12.8، مع تثبيت PyTorch 2.8.0 وtorchvision 0.23.0 وtorchaudio 2.8.0 من فهرس CUDA 12.8. ويُنصح بـ FlashInfer v0.5.0 لاستدلال MoE المحسّن.</li>
+</ul>
+
+<p>لنقاش أوسع عن كيفية ربط VRAM بحجم النموذج والتكميم، راجع <a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">دليل متطلبات العتاد</a>. إذا كنت تختار بين الخيارات المحلية والمستضافة، فإن <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> يغطي مسار API السحابية، الذي يتجنّب حدود VRAM المحلية تمامًا.</p>
+
+<h2>التثبيت: HunyuanImage 3.0</h2>
+
+<p>يوفّر المستودع مسار تثبيت محلي. وتتبع الخطوات أدناه التعليمات الرسمية.</p>
+
+<ol>
+  <li>استنسخ المستودع:
+    <pre><code>git clone https://github.com/Tencent-Hunyuan/HunyuanImage-3.0.git
+cd HunyuanImage-3.0/</code></pre>
+  </li>
+  <li>ثبّت PyTorch مع CUDA 12.8:
+    <pre><code>pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128</code></pre>
+  </li>
+  <li>ثبّت الاعتماديات الأخرى:
+    <pre><code>pip install -r requirements.txt</code></pre>
+  </li>
+  <li>اختياريًا، ثبّت FlashInfer لاستدلال MoE أسرع:
+    <pre><code>pip install flashinfer-python==0.5.0</code></pre>
+    <p>يذكر المستودع أنه عند تفعيل FlashInfer قد يستغرق الاستدلال الأول نحو 10 دقائق بسبب تجميع النواة. وتكون التشغيلات اللاحقة على الجهاز نفسه أسرع.</p>
+  </li>
+  <li>نزّل أوزان النموذج. لنسخة Instruct:
+    <pre><code>hf download tencent/HunyuanImage-3.0-Instruct --local-dir ./HunyuanImage-3-Instruct</code></pre>
+  </li>
+  <li>شغّل العرض:
+    <pre><code>export MODEL_PATH="./HunyuanImage-3-Instruct"
+bash run_demo_instruct.sh</code></pre>
+  </li>
+</ol>
+
+<p>يوثّق المستودع أيضًا وسائط سطر الأوامر مثل <code>--prompt</code>, <code>--image</code>, <code>--diff-infer-steps</code> (الافتراضي 50)، <code>--image-size</code> (يمكن أن يكون <code>auto</code> أو صريحًا مثل <code>1280x768</code>)، و <code>--bot-task</code> (تشمل الخيارات <code>image</code>, <code>auto</code>, <code>recaption</code>، و <code>think_recaption</code>). لتحرير صورة إلى صورة، يستخدم المثال في المستودع <code>bot_task="think_recaption"</code> و <code>infer_align_image_size=True</code> لمواءمة حجم المخرجات مع صورة الإدخال.</p>
+
+<h2>التثبيت: Qwen-Image-Edit-2511</h2>
+
+<p>توفّر بطاقة النموذج بداية سريعة مبنية على Diffusers. والخطوات أقصر لأن النموذج مصمم للعمل مع مسار Diffusers القياسي.</p>
+
+<ol>
+  <li>ثبّت أحدث Diffusers من المصدر:
+    <pre><code>pip install git+https://github.com/huggingface/diffusers</code></pre>
+  </li>
+  <li>حمّل المسار ونفّذ تحريرًا. تعرض بطاقة النموذج هذا المثال:
+    <pre><code>import os
+import torch
+from PIL import Image
+from diffusers import QwenImageEditPlusPipeline
+
+pipeline = QwenImageEditPlusPipeline.from_pretrained(
+    "Qwen/Qwen-Image-Edit-2511",
+    torch_dtype=torch.bfloat16)
+print("pipeline loaded")
+pipeline.to('cuda')
+pipeline.set_progress_bar_config(disable=None)
+
+image1 = Image.open("input1.png")
+image2 = Image.open("input2.png")
+prompt = "The magician bear is on the left, the alchemist bear is on the right, facing each other in the central park square."
+
+inputs = {
+    "image": [image1, image2],
+    "prompt": prompt,
+    "generator": torch.manual_seed(0),
+    "true_cfg_scale": 4.0,
+    "negative_prompt": " ",
+    "num_inference_steps": 40,
+    "guidance_scale": 1.0,
+    "num_images_per_prompt": 1,
+}
+
+with torch.inference_mode():
+    output = pipeline(**inputs)
+output_image = output.images[0]
+output_image.save("output_image_edit_2511.png")
+print("image saved at", os.path.abspath("output_image_edit_2511.png"))</code></pre>
+  </li>
+</ol>
+
+<p>لاحظ أن بطاقة النموذج تستخدم <code>QwenImageEditPlusPipeline</code>، وليس <code>DiffusionPipeline</code>العام. وتعرض بطاقة النموذج أيضًا مثالًا أبسط عبر <code>DiffusionPipeline</code> للاستخدام الأساسي، لكن مثال التحرير الكامل يستخدم مسار Plus. استخدم اسم المسار كما يظهر في المصدر تمامًا.</p>
+
+<h2>مقارنة قدرات التحرير</h2>
+
+<p>يدعم كلا النموذجين تحرير صورة إلى صورة، لكن التركيز يختلف.</p>
+
+<p><strong>HunyuanImage 3.0</strong> يبرز دمج صور متعددة بما يصل إلى ثلاثة مدخلات، ونقل الأسلوب، والحفاظ على العناصر، واستبدال الخلفية. ويعرض المستودع تحريرًا دقيقًا مع الحفاظ على العناصر وتحويل الأسلوب. ويدعم أيضًا التفاعل متعدد الجولات وفق خطة المصدر المفتوح.</p>
+
+<p><strong>Qwen-Image-Edit-2511</strong> يركّز على الاتساق. وتذكر بطاقة النموذج تحديدًا تحسين اتساق الشخصية، وتحسين اتساق عدة أشخاص (دمج صورتي شخص منفصلتين في لقطة جماعية متماسكة)، وتخفيف انجراف الصورة. كما تدمج LoRA مجتمعية مختارة مباشرة في النموذج الأساسي، فتعمل تأثيرات مثل تحسين الإضاءة وتوليد زاوية رؤية جديدة دون ضبط إضافي. وتُبرز أيضًا تطبيقات التصميم الصناعي مثل تصميم المنتجات على دفعات واستبدال المواد.</p>
+
+<p>إذا كان تحرير عملك يتضمن إبقاء شخصية أو منتج متسقًا عبر تعديلات كثيرة، فإن التحسينات المذكورة لـ Qwen-Image-Edit-2511 تستهدف ذلك بالضبط. إذا كنت تحتاج إلى دمج عدة صور مرجعية أو التوليد من الصفر إلى جانب التحرير، فإن HunyuanImage 3.0 يغطي نطاقًا أوسع.</p>
+
+<h2>قائمة قرار عملية</h2>
+
+<ul>
+  <li><strong>المهمة:</strong> نص إلى صورة مع التحرير؟ HunyuanImage 3.0. التحرير فقط؟ Qwen-Image-Edit-2511.</li>
+  <li><strong>الاتساق:</strong> اتساق الشخصية أو عدة أشخاص حاسم؟ يستهدف Qwen-Image-Edit-2511 ذلك صراحة.</li>
+  <li><strong>دمج صور متعددة:</strong> تحتاج إلى دمج ما يصل إلى ثلاثة مراجع؟ يوثّق HunyuanImage 3.0 ذلك.</li>
+  <li><strong>تعقيد التثبيت:</strong> يستخدم Qwen مسار Diffusers القياسي وإعدادًا أقصر. ويتطلب Hunyuan إصدارات محددة من PyTorch وCUDA بالإضافة إلى تجميع FlashInfer الاختياري.</li>
+  <li><strong>VRAM:</strong> لا يذكر أي من المصدرين حدودًا دنيا رسمية. يُدرج Qwen عند معاملات 20B بصيغة BF16؛ ولا يُذكر الحجم الكلي لـ Hunyuan في المصدر المجلوب. راجع تقارير المجتمع وعتادك قبل الالتزام.</li>
+  <li><strong>الترخيص:</strong> Qwen-Image بترخيص Apache 2.0 وفق بطاقة النموذج. وترخيص HunyuanImage 3.0 في مستودعه؛ راجع ملف LICENSE للشروط.</li>
+</ul>
+
+<h2>ماذا عن FLUX ونماذج الأوزان المفتوحة الأخرى؟</h2>
+
+<p>FLUX عائلة أخرى من نماذج الصور ذات الأوزان المفتوحة تُذكر غالبًا إلى جانب هذين. ولا تغطي المصادر المجلوبة لهذا المقال تثبيت FLUX أو VRAM، لذا لا يمكننا المقارنة هنا. إذا كنت تقيّم عدة نماذج صور ذات أوزان مفتوحة، فاجعل المستودع الرسمي لكل نموذج المرجع لادعاءات التثبيت والعتاد.</p>
+
+<h2>واجهات API السحابية مقابل النماذج المحلية</h2>
+
+<p>تشغيل أي من النموذجين محليًا يعني أنك تدير GPU وإصدار CUDA وأوزان النموذج. وAPI سحابية مثل API صور Gemini لا تجعل نموذجًا محليًا يعمل على جهازك؛ فهي ترسل طلبك إلى خدمة مستضافة. إذا لم يتسع عتادك لنموذج 20B بصيغة BF16، فإن API مستضافة بديل عملي. ولدى Nano Banana <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> يستعرض مسار API، و <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">صفحة المقارنات</a> تشرح كيف تُفسَّر مقارنات النماذج دون المبالغة في قراءة درجة واحدة.</p>
+
+<h2>الخلاصة</h2>
+
+<p>اختر HunyuanImage 3.0 إذا أردت نموذجًا محليًا واحدًا يولّد ويحرّر، ويدعم دمج صور متعددة، ويقدّم نقطة تحقق مقطّرة لأخذ عينات أسرع. واختر Qwen-Image-Edit-2511 إذا كان التحرير عملك الأساسي وكان الاتساق عبر الشخصيات أو المجموعات هو الأهم. في الحالتين، تحقق من VRAM مقابل عتادك، لأن أيًا من المصدرين الرسميين لا ينشر متطلبًا أدنى. ابدأ بخطوات التثبيت أعلاه، وعد إلى API مستضافة إذا لم تستطع GPU لديك تحمّل الأوزان.</p>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">https://github.com/Tencent-Hunyuan/HunyuanImage-3.0</a></li><li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">https://huggingface.co/Qwen/Qwen-Image-Edit-2511</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

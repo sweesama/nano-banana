@@ -1,0 +1,286 @@
+{
+  "Open Weights vs Open Source: Choosing a local AI image model | Nano Banana": {
+    "ar": "الأوزان المفتوحة مقابل المصدر المفتوح: اختيار نموذج صور محلي | Nano Banana",
+    "es": "Pesos abiertos frente a código abierto: elegir un modelo local de imágenes | Nano Banana"
+  },
+  "Open Weights vs Open Source: Choosing a local AI image model": {
+    "ar": "الأوزان المفتوحة مقابل المصدر المفتوح: اختيار نموذج صور محلي",
+    "es": "Pesos abiertos frente a código abierto: elegir un modelo local de imágenes"
+  },
+  "Local Models • Sep 25, 2026": {
+    "ar": "نماذج محلية • 25 سبتمبر 2026",
+    "es": "Modelos locales • 25 de septiembre de 2026"
+  },
+  "Open weights and open source are not the same thing. Learn how the OSI definition applies to image models, then compare HunyuanImage and Qwen Image as local options.": {
+    "ar": "الأوزان المفتوحة والمصدر المفتوح ليسا الشيء نفسه. تعرّف إلى كيف ينطبق تعريف OSI على نماذج الصور، ثم قارن HunyuanImage وQwen Image كخيارين محليين.",
+    "es": "Los pesos abiertos y el código abierto no son lo mismo. Aprende cómo se aplica la definición de la OSI a los modelos de imagen y luego compara HunyuanImage y Qwen Image como opciones locales."
+  },
+  "If you are comparing a local AI image model for offline generation, the first decision is not which checkpoint looks best in a gallery — it is what you actually receive when you download it. \"Open weights\" and \"open source\" are used interchangeably in blog posts, but the Open Source Initiative draws a hard line between them in the": {
+    "ar": "إذا كنت تقارن نموذج صور محلياً للتوليد دون اتصال، فالقرار الأول ليس أي checkpoint يبدو أفضل في معرض — بل ما تستلمه فعلاً عند تنزيله. يُستعمل «أوزان مفتوحة» و«مصدر مفتوح» كأنهما مترادفان في التدوينات، لكن Open Source Initiative ترسم خطاً حاسماً بينهما في",
+    "es": "Si comparas un modelo local de imágenes para generar sin conexión, la primera decisión no es qué checkpoint se ve mejor en una galería, sino qué recibes de verdad al descargarlo. «Pesos abiertos» y «código abierto» se usan como sinónimos en los blogs, pero la Open Source Initiative traza una línea firme entre ellos en la"
+  },
+  "Open Source AI Definition 1.0": {
+    "ar": "تعريف الذكاء الاصطناعي مفتوح المصدر 1.0",
+    "es": "Definición de IA de código abierto 1.0"
+  },
+  ". That distinction determines whether you can inspect training data, retrain the model, or only run the weights someone else published. This article explains the difference, then walks through what it means for HunyuanImage local and Qwen Image local installation.": {
+    "ar": ". هذا التمييز يحدد ما إذا كنت تستطيع فحص بيانات التدريب، أو إعادة تدريب النموذج، أو تشغيل الأوزان التي نشرها غيرك فقط. يشرح هذا المقال الفرق، ثم يمر بما يعنيه لتثبيت HunyuanImage المحلي وتثبيت Qwen Image المحلي.",
+    "es": ". Esa distinción determina si puedes inspeccionar los datos de entrenamiento, reentrenar el modelo o solo ejecutar los pesos que publicó otra persona. Este artículo explica la diferencia y luego recorre qué implica para la instalación local de HunyuanImage y de Qwen Image."
+  },
+  "What \"open source\" requires under OSAID 1.0": {
+    "ar": "ماذا يتطلب «المصدر المفتوح» وفق OSAID 1.0",
+    "es": "Qué exige el «código abierto» según OSAID 1.0"
+  },
+  "The OSI definition grants four freedoms: use the system for any purpose, study how it works and inspect its components, modify it for any purpose (including changing its output), and share it with or without modifications. Those freedoms apply to a full system and to discrete elements such as a model, weights, or parameters.": {
+    "ar": "يمنح تعريف OSI أربع حريات: استخدام النظام لأي غرض، ودراسة كيفية عمله وفحص مكوّناته، وتعديله لأي غرض (بما في ذلك تغيير مخرجاته)، ومشاركته مع تعديلات أو من دونها. تنطبق هذه الحريات على نظام كامل وعلى عناصر منفصلة مثل نموذج أو أوزان أو معاملات.",
+    "es": "La definición de la OSI concede cuatro libertades: usar el sistema para cualquier fin, estudiar cómo funciona e inspeccionar sus componentes, modificarlo para cualquier fin (incluido cambiar su salida) y compartirlo con o sin modificaciones. Esas libertades se aplican a un sistema completo y a elementos discretos como un modelo, unos pesos o unos parámetros."
+  },
+  "The critical part is the \"preferred form to make modifications.\" For a machine-learning system, the OSI says that form must include three things:": {
+    "ar": "الجزء الحاسم هو «الشكل المفضّل لإجراء التعديلات». لنظام تعلّم آلي، تقول OSI إن هذا الشكل يجب أن يتضمن ثلاثة أشياء:",
+    "es": "La parte crítica es la «forma preferida para hacer modificaciones». Para un sistema de aprendizaje automático, la OSI dice que esa forma debe incluir tres cosas:"
+  },
+  "Data information": {
+    "ar": "معلومات البيانات",
+    "es": "Información de los datos"
+  },
+  "— enough detail about the training data that a skilled person can build a substantially equivalent system, including provenance, scope, characteristics, how data was obtained and selected, labeling procedures, and filtering methods.": {
+    "ar": "— تفصيل كافٍ عن بيانات التدريب يمكّن شخصاً ماهراً من بناء نظام مكافئ إلى حد كبير، بما في ذلك الأصل والنطاق والخصائص وكيف جُمعت البيانات واختيرت وإجراءات الوسم وطرق التصفية.",
+    "es": "— detalle suficiente sobre los datos de entrenamiento para que una persona experta pueda construir un sistema sustancialmente equivalente, incluidos el origen, el alcance, las características, cómo se obtuvieron y seleccionaron los datos, los procedimientos de etiquetado y los métodos de filtrado."
+  },
+  "Code": {
+    "ar": "الشفرة",
+    "es": "Código"
+  },
+  "— the complete source code used to train and run the system, covering data processing, training arguments and settings, validation, tokenizers, hyperparameter search, inference code, and model architecture.": {
+    "ar": "— الشفرة المصدرية الكاملة المستخدمة لتدريب النظام وتشغيله، وتشمل معالجة البيانات ووسائط التدريب وإعداداته والتحقق والمُرمِّزات والبحث في المعاملات الفائقة وشفرة الاستدلال وبنية النموذج.",
+    "es": "— el código fuente completo usado para entrenar y ejecutar el sistema, que cubre el procesamiento de datos, los argumentos y ajustes de entrenamiento, la validación, los tokenizadores, la búsqueda de hiperparámetros, el código de inferencia y la arquitectura del modelo."
+  },
+  "Parameters": {
+    "ar": "المعاملات",
+    "es": "Parámetros"
+  },
+  "— the weights and other configuration settings, potentially including intermediate checkpoints and the final optimizer state.": {
+    "ar": "— الأوزان وإعدادات الضبط الأخرى، وقد تشمل نقاط checkpoint الوسيطة وحالة المحسّن النهائية.",
+    "es": "— los pesos y otros ajustes de configuración, que pueden incluir checkpoints intermedios y el estado final del optimizador."
+  },
+  "The definition is explicit that \"Open Source models\" and \"Open Source weights\" must include the data information and code used to derive those parameters. A repository that ships a": {
+    "ar": "التعريف صريح في أن «النماذج مفتوحة المصدر» و«الأوزان مفتوحة المصدر» يجب أن تتضمنا معلومات البيانات والشفرة المستخدمة لاشتقاق تلك المعاملات. مستودع يُرفق",
+    "es": "La definición es explícita: los «modelos de código abierto» y los «pesos de código abierto» deben incluir la información de los datos y el código usados para derivar esos parámetros. Un repositorio que incluye un"
+  },
+  "file and an inference script but no training data disclosure is, by this standard, open weights — not open source.": {
+    "ar": "ملفاً وسكربت استدلال من دون الإفصاح عن بيانات التدريب هو، بهذا المعيار، أوزان مفتوحة — وليس مصدراً مفتوحاً.",
+    "es": "archivo y un script de inferencia, pero sin divulgación de los datos de entrenamiento, es, según este criterio, pesos abiertos — no código abierto."
+  },
+  "\"Open Source models\" and \"Open Source weights\" must include the data information and code used to derive those parameters.": {
+    "ar": "«النماذج مفتوحة المصدر» و«الأوزان مفتوحة المصدر» يجب أن تتضمنا معلومات البيانات والشفرة المستخدمة لاشتقاق تلك المعاملات.",
+    "es": "Los «modelos de código abierto» y los «pesos de código abierto» deben incluir la información de los datos y el código usados para derivar esos parámetros."
+  },
+  "The OSI also notes it does not require a specific legal mechanism for keeping parameters freely available, and expects the legal picture to become clearer over time. In practice, that means you should read the model card and license for each checkpoint rather than assuming a family-wide rule. The": {
+    "ar": "تلاحظ OSI أيضاً أنها لا تشترط آلية قانونية محددة لإبقاء المعاملات متاحة بحرية، وتتوقع أن تتضح الصورة القانونية مع الوقت. عملياً، يعني ذلك أن تقرأ بطاقة النموذج والترخيص لكل checkpoint بدل افتراض قاعدة لكل العائلة. إن",
+    "es": "La OSI también señala que no exige un mecanismo legal concreto para mantener los parámetros libremente disponibles, y espera que el panorama legal se aclare con el tiempo. En la práctica, eso significa leer la ficha y la licencia de cada checkpoint en lugar de suponer una regla para toda la familia. Las"
+  },
+  "Nano Banana FAQ": {
+    "ar": "أسئلة Nano Banana",
+    "es": "preguntas frecuentes de Nano Banana"
+  },
+  "makes the same point about commercial use: do not assume one model family's license applies to every checkpoint, LoRA, demo, or hosted service.": {
+    "ar": "توضح النقطة نفسها عن الاستخدام التجاري: لا تفترض أن ترخيص عائلة نماذج واحدة ينطبق على كل checkpoint أو LoRA أو عرض أو خدمة مستضافة.",
+    "es": "hacen la misma observación sobre el uso comercial: no supongas que la licencia de una familia de modelos se aplica a cada checkpoint, LoRA, demo o servicio alojado."
+  },
+  "Why the distinction matters when you install locally": {
+    "ar": "لماذا يهم التمييز عند التثبيت محلياً",
+    "es": "Por qué importa la distinción cuando instalas en local"
+  },
+  "For most people running a local AI image model, the practical difference shows up in three places.": {
+    "ar": "لمعظم من يشغّل نموذج صور محلياً، يظهر الفرق العملي في ثلاثة مواضع.",
+    "es": "Para la mayoría de quienes ejecutan un modelo local de imágenes, la diferencia práctica aparece en tres sitios."
+  },
+  "1. Reproducibility and provenance": {
+    "ar": "1. قابلية إعادة الإنتاج والأصل",
+    "es": "1. Reproducibilidad y procedencia"
+  },
+  "If the training data description is missing, you cannot verify what the model learned from, and you cannot rebuild it. That is a provenance gap, not just a licensing technicality. When a model card omits data information, treat the model as open weights and label it that way in your own notes.": {
+    "ar": "إذا غاب وصف بيانات التدريب، لا تستطيع التحقق مما تعلّم منه النموذج، ولا تستطيع إعادة بنائه. هذه فجوة في الأصل، لا مجرد تفصيل ترخيص. عندما تغفل بطاقة النموذج معلومات البيانات، عامل النموذج كأوزان مفتوحة وسمّه كذلك في ملاحظاتك.",
+    "es": "Si falta la descripción de los datos de entrenamiento, no puedes verificar de qué aprendió el modelo ni reconstruirlo. Es una laguna de procedencia, no solo un detalle de licencia. Cuando una ficha omite la información de los datos, trata el modelo como pesos abiertos y etiquétalo así en tus notas."
+  },
+  "2. Modification rights": {
+    "ar": "2. حقوق التعديل",
+    "es": "2. Derechos de modificación"
+  },
+  "Fine-tuning, distillation, and architecture changes require the code and the parameters. If only weights are published, you can run inference and often train adapters, but you cannot reproduce the original training run. Whether that matters depends on your goal: inference-only workflows rarely need the full training stack.": {
+    "ar": "الضبط الدقيق والتقطير وتغيير البنية تتطلب الشفرة والمعاملات. إذا نُشرت الأوزان فقط، تستطيع تشغيل الاستدلال وغالباً تدريب المحوّلات، لكنك لا تستطيع إعادة تشغيل التدريب الأصلي. هل يهم ذلك يعتمد على هدفك: مسارات الاستدلال فقط نادراً ما تحتاج حزمة التدريب الكاملة.",
+    "es": "El ajuste fino, la destilación y los cambios de arquitectura requieren el código y los parámetros. Si solo se publican los pesos, puedes ejecutar inferencia y a menudo entrenar adaptadores, pero no puedes reproducir la ejecución de entrenamiento original. Si eso importa depende de tu objetivo: los flujos solo de inferencia rara vez necesitan toda la pila de entrenamiento."
+  },
+  "3. Hardware planning": {
+    "ar": "3. تخطيط العتاد",
+    "es": "3. Planificación del hardware"
+  },
+  "Neither label tells you how much VRAM you need. That depends on the checkpoint, precision, resolution, and your runtime. The": {
+    "ar": "لا يخبرك أي من التسميتين بكمية VRAM التي تحتاجها. ذلك يعتمد على الـ checkpoint والدقة ودرجة الوضوح وبيئة التشغيل. إن",
+    "es": "Ninguna de las dos etiquetas te dice cuánta VRAM necesitas. Eso depende del checkpoint, la precisión, la resolución y tu entorno de ejecución. La"
+  },
+  "hardware requirements guide": {
+    "ar": "دليل متطلبات العتاد",
+    "es": "guía de requisitos de hardware"
+  },
+  "is referenced by the FAQ as the place to look for alternative offline models such as Z-Image, Qwen-Image, and HunyuanImage. The": {
+    "ar": "مذكور في الأسئلة كمكان للبحث عن نماذج بديلة دون اتصال مثل Z-Image وQwen-Image وHunyuanImage. إن",
+    "es": "aparece citada en las preguntas frecuentes como el lugar donde buscar modelos alternativos sin conexión, como Z-Image, Qwen-Image y HunyuanImage. La"
+  },
+  "benchmarks page": {
+    "ar": "صفحة المقارنات",
+    "es": "página de comparativas"
+  },
+  "presents Elo ratings with 95% confidence intervals and notes that unavailable metadata is omitted rather than shown as an empty column.": {
+    "ar": "تعرض درجات Elo مع فواصل ثقة 95% وتلاحظ أن البيانات الوصفية غير المتاحة تُحذف بدل عرضها كعمود فارغ.",
+    "es": "presenta puntuaciones Elo con intervalos de confianza del 95% y señala que los metadatos no disponibles se omiten en lugar de mostrarse como una columna vacía."
+  },
+  "Comparing HunyuanImage and Qwen Image for local use": {
+    "ar": "مقارنة HunyuanImage وQwen Image للاستخدام المحلي",
+    "es": "Comparar HunyuanImage y Qwen Image para uso local"
+  },
+  "The Nano Banana FAQ points readers who need a fully offline solution toward alternatives such as Z-Image, Qwen-Image, and HunyuanImage, and recommends Qwen-Image-Edit-2511 or HunyuanImage 3.0 in the": {
+    "ar": "توجّه أسئلة Nano Banana من يحتاج حلاً دون اتصال بالكامل نحو بدائل مثل Z-Image وQwen-Image وHunyuanImage، وتوصي بـ Qwen-Image-Edit-2511 أو HunyuanImage 3.0 في",
+    "es": "Las preguntas frecuentes de Nano Banana orientan a quien necesita una solución totalmente sin conexión hacia alternativas como Z-Image, Qwen-Image y HunyuanImage, y recomiendan Qwen-Image-Edit-2511 o HunyuanImage 3.0 en la"
+  },
+  "for offline image generation. Here is how to think about the comparison without inventing specs the sources do not confirm.": {
+    "ar": "لتوليد الصور دون اتصال. إليك كيف تفكر في المقارنة من دون اختراع مواصفات لا تؤكدها المصادر.",
+    "es": "para la generación de imágenes sin conexión. Así puedes pensar la comparación sin inventar especificaciones que las fuentes no confirman."
+  },
+  "HunyuanImage local": {
+    "ar": "HunyuanImage المحلي",
+    "es": "HunyuanImage en local"
+  },
+  "— named in the FAQ as an open-weight alternative. Exact specifications depend on the checkpoint, precision, and resolution; check the model card rather than a forum post.": {
+    "ar": "— مذكور في الأسئلة كبديل بأوزان مفتوحة. المواصفات الدقيقة تعتمد على الـ checkpoint والدقة ودرجة الوضوح؛ راجع بطاقة النموذج لا منشوراً في منتدى.",
+    "es": "— citado en las preguntas frecuentes como alternativa de pesos abiertos. Las especificaciones exactas dependen del checkpoint, la precisión y la resolución; consulta la ficha del modelo y no una publicación de un foro."
+  },
+  "Qwen Image local": {
+    "ar": "Qwen Image المحلي",
+    "es": "Qwen Image en local"
+  },
+  "— also named in the FAQ as an open-weight alternative, and includes editing-oriented checkpoints such as Qwen-Image-Edit-2511. Qwen Image requirements likewise vary by checkpoint and quantization.": {
+    "ar": "— مذكور أيضاً في الأسئلة كبديل بأوزان مفتوحة، ويتضمن ملفات checkpoint موجهة للتحرير مثل Qwen-Image-Edit-2511. متطلبات Qwen Image تتفاوت كذلك حسب الـ checkpoint والتكميم.",
+    "es": "— también citado en las preguntas frecuentes como alternativa de pesos abiertos, e incluye checkpoints orientados a la edición, como Qwen-Image-Edit-2511. Los requisitos de Qwen Image también varían según el checkpoint y la cuantización."
+  },
+  "Neither of these should be described as \"open source\" unless the publisher actually provides data information and training code. The honest label for most downloadable image checkpoints today is": {
+    "ar": "لا ينبغي وصف أي منهما بأنه «مصدر مفتوح» إلا إذا قدّم الناشر فعلاً معلومات البيانات وشفرة التدريب. التسمية الصادقة لمعظم ملفات checkpoint الصور القابلة للتنزيل اليوم هي",
+    "es": "Ninguno de los dos debería describirse como «código abierto» salvo que el editor aporte de verdad la información de los datos y el código de entrenamiento. La etiqueta honesta para la mayoría de los checkpoints de imagen descargables hoy es"
+  },
+  "open weights image models": {
+    "ar": "نماذج صور بأوزان مفتوحة",
+    "es": "modelos de imagen de pesos abiertos"
+  },
+  "How to check a checkpoint before you install it": {
+    "ar": "كيف تتحقق من checkpoint قبل تثبيته",
+    "es": "Cómo revisar un checkpoint antes de instalarlo"
+  },
+  "Open the model card.": {
+    "ar": "افتح بطاقة النموذج.",
+    "es": "Abre la ficha del modelo."
+  },
+  "Look for a training data section, not just a usage example.": {
+    "ar": "ابحث عن قسم لبيانات التدريب، لا عن مثال استخدام فقط.",
+    "es": "Busca una sección de datos de entrenamiento, no solo un ejemplo de uso."
+  },
+  "Find the license file.": {
+    "ar": "اعثر على ملف الترخيص.",
+    "es": "Encuentra el archivo de licencia."
+  },
+  "Check whether it is an OSI-approved license or a custom community license.": {
+    "ar": "تحقق مما إذا كان ترخيصاً معتمداً من OSI أو ترخيص مجتمع مخصصاً.",
+    "es": "Comprueba si es una licencia aprobada por la OSI o una licencia comunitaria personalizada."
+  },
+  "Look for training code.": {
+    "ar": "ابحث عن شفرة التدريب.",
+    "es": "Busca código de entrenamiento."
+  },
+  "Inference code alone does not satisfy the OSAID preferred form.": {
+    "ar": "شفرة الاستدلال وحدها لا تفي بالشكل المفضّل في OSAID.",
+    "es": "El código de inferencia por sí solo no satisface la forma preferida de OSAID."
+  },
+  "Note the checkpoint name and date.": {
+    "ar": "دوّن اسم الـ checkpoint وتاريخه.",
+    "es": "Anota el nombre y la fecha del checkpoint."
+  },
+  "Licenses can differ between versions of the same family.": {
+    "ar": "قد تختلف التراخيص بين إصدارات العائلة نفسها.",
+    "es": "Las licencias pueden diferir entre versiones de la misma familia."
+  },
+  "Estimate your VRAM.": {
+    "ar": "قدّر VRAM لديك.",
+    "es": "Estima tu VRAM."
+  },
+  "Test at low resolution first, and check the model card for the checkpoint you plan to run.": {
+    "ar": "اختبر بدرجة وضوح منخفضة أولاً، وراجع بطاقة النموذج للـ checkpoint الذي تنوي تشغيله.",
+    "es": "Prueba primero a baja resolución y consulta la ficha del checkpoint que piensas ejecutar."
+  },
+  "Follow the Quickstart Guide.": {
+    "ar": "اتبع دليل البداية السريعة.",
+    "es": "Sigue la guía de inicio rápido."
+  },
+  "The FAQ links to the": {
+    "ar": "تربط الأسئلة بـ",
+    "es": "Las preguntas frecuentes enlazan a la"
+  },
+  "for offline image generation recommendations such as Qwen-Image-Edit-2511 and HunyuanImage 3.0.": {
+    "ar": "لتوصيات توليد الصور دون اتصال مثل Qwen-Image-Edit-2511 وHunyuanImage 3.0.",
+    "es": "para recomendaciones de generación de imágenes sin conexión, como Qwen-Image-Edit-2511 y HunyuanImage 3.0."
+  },
+  "If a step is missing from the evidence — for example, an exact specification for a specific quantization — say so and link the model card instead of guessing. The Nano Banana FAQ is careful about this: it labels missing inputs or parameters rather than calling an incomplete comparison reproducible. The": {
+    "ar": "إذا غابت خطوة من الدليل — مثلاً مواصفة دقيقة لتكميم محدد — فقل ذلك واربط بطاقة النموذج بدل التخمين. أسئلة Nano Banana حذرة في هذا: توسم المدخلات أو المعاملات الناقصة بدل أن تسمي مقارنة ناقصة قابلة لإعادة الإنتاج. إن",
+    "es": "Si falta un paso en la evidencia — por ejemplo, una especificación exacta de una cuantización concreta — dilo y enlaza la ficha del modelo en lugar de adivinar. Las preguntas frecuentes de Nano Banana son cuidadosas en esto: etiquetan las entradas o los parámetros que faltan en lugar de llamar reproducible a una comparación incompleta. La"
+  },
+  "takes a similar approach by not inferring a model's license, local availability, privacy, or total operating cost when those fields are absent.": {
+    "ar": "تتخذ نهجاً مشابهاً بعدم استنتاج ترخيص النموذج أو توفره محلياً أو خصوصيته أو كلفة تشغيله الإجمالية عندما تغيب تلك الحقول.",
+    "es": "adopta un enfoque parecido al no inferir la licencia de un modelo, su disponibilidad local, su privacidad o su coste operativo total cuando esos campos están ausentes."
+  },
+  "Cloud APIs are not local models": {
+    "ar": "واجهات API السحابية ليست نماذج محلية",
+    "es": "Las API en la nube no son modelos locales"
+  },
+  "One clarification that comes up constantly: running a Python client on your laptop does not make a hosted model local. The Nano Banana FAQ states plainly that Nano Banana 2 cannot be downloaded or run offline, and that a local client still sends the image and prompt to Google's hosted Gemini API. The same logic applies to ChatGPT Image 2 — calling an API from local code is not local inference. If your requirement is a 100% offline, air-gapped workflow, you need open-weight checkpoints, not an API wrapper.": {
+    "ar": "توضيح يتكرر باستمرار: تشغيل عميل Python على حاسوبك المحمول لا يجعل نموذجاً مستضافاً محلياً. تقول أسئلة Nano Banana بوضوح إن Nano Banana 2 لا يمكن تنزيله أو تشغيله دون اتصال، وإن عميلاً محلياً ما زال يرسل الصورة والأمر إلى Gemini API المستضافة لدى Google. المنطق نفسه ينطبق على ChatGPT Image 2 — استدعاء API من شفرة محلية ليس استدلالاً محلياً. إذا كان مطلبك مساراً دون اتصال بنسبة 100% ومعزولاً عن الشبكة، فأنت تحتاج ملفات checkpoint بأوزان مفتوحة، لا غلافاً لـ API.",
+    "es": "Una aclaración que aparece sin cesar: ejecutar un cliente de Python en tu portátil no vuelve local un modelo alojado. Las preguntas frecuentes de Nano Banana dicen con claridad que Nano Banana 2 no se puede descargar ni ejecutar sin conexión, y que un cliente local sigue enviando la imagen y la indicación a la API de Gemini alojada por Google. La misma lógica vale para ChatGPT Image 2: llamar a una API desde código local no es inferencia local. Si tu requisito es un flujo 100% sin conexión y aislado de la red, necesitas checkpoints de pesos abiertos, no un envoltorio de API."
+  },
+  "Reading rankings without over-claiming": {
+    "ar": "قراءة الترتيب من دون مبالغة في الادعاء",
+    "es": "Leer clasificaciones sin exagerar lo que afirman"
+  },
+  "The": {
+    "ar": "إن",
+    "es": "La"
+  },
+  "Nano Banana benchmarks page": {
+    "ar": "صفحة مقارنات Nano Banana",
+    "es": "página de comparativas de Nano Banana"
+  },
+  "sources its leaderboards from Artificial Analysis and refreshes on a scheduled sync. The page shows Elo ratings alongside 95% confidence intervals, and it notes that samples, release dates, and pricing are displayed only when Artificial Analysis returns those fields — unavailable metadata is omitted instead of shown as an empty column. Because snapshots change, treat any single Elo number as a dated observation, not a permanent fact. The Nano Banana FAQ separately warns that hosted models can change and that both hosted and local inference may be nondeterministic across runs or hardware. When you compare a local AI image model against a hosted one, compare the exact workflow you plan to use — same prompt, same resolution, same settings — rather than a headline score.": {
+    "ar": "تستمد لوحات ترتيبها من Artificial Analysis وتُحدَّث بمزامنة مجدولة. تعرض الصفحة درجات Elo إلى جانب فواصل ثقة 95%، وتلاحظ أن العينات وتواريخ الإصدار والأسعار تُعرض فقط عندما تعيد Artificial Analysis تلك الحقول — والبيانات الوصفية غير المتاحة تُحذف بدل عرضها كعمود فارغ. لأن اللقطات تتغير، عامل أي رقم Elo واحد كملاحظة مؤرخة لا كحقيقة دائمة. تحذّر أسئلة Nano Banana على حدة من أن النماذج المستضافة قد تتغير وأن الاستدلال المستضاف والمحلي قد يكون غير حتمي بين التشغيلات أو العتاد. عندما تقارن نموذج صور محلياً بنموذج مستضاف، قارن المسار الذي تنوي استخدامه بالضبط — الأمر نفسه ودرجة الوضوح نفسها والإعدادات نفسها — لا درجة عنوان.",
+    "es": "toma sus clasificaciones de Artificial Analysis y se actualiza con una sincronización programada. La página muestra puntuaciones Elo junto a intervalos de confianza del 95%, y señala que las muestras, las fechas de publicación y los precios se muestran solo cuando Artificial Analysis devuelve esos campos: los metadatos no disponibles se omiten en lugar de aparecer como una columna vacía. Como las instantáneas cambian, trata cualquier cifra Elo aislada como una observación fechada, no como un hecho permanente. Las preguntas frecuentes de Nano Banana advierten por separado que los modelos alojados pueden cambiar y que tanto la inferencia alojada como la local pueden ser no deterministas entre ejecuciones o hardware. Cuando compares un modelo local de imágenes con uno alojado, compara el flujo exacto que piensas usar — la misma indicación, la misma resolución, los mismos ajustes — y no una puntuación de titular."
+  },
+  "The short version": {
+    "ar": "النسخة المختصرة",
+    "es": "La versión breve"
+  },
+  "Open weights give you parameters you can run and often fine-tune. Open source, under OSAID 1.0, additionally requires data information and the code used to derive those parameters. Most downloadable image checkpoints are open weights. Before installing HunyuanImage or Qwen Image locally, read the model card and confirm the license for that exact checkpoint. If you need a fully offline pipeline, choose an open-weight checkpoint and verify its provenance — and never describe an API client as local inference.": {
+    "ar": "تعطيك الأوزان المفتوحة معاملات تستطيع تشغيلها وغالباً ضبطها. المصدر المفتوح، وفق OSAID 1.0، يتطلب إضافة إلى ذلك معلومات البيانات والشفرة المستخدمة لاشتقاق تلك المعاملات. معظم ملفات checkpoint الصور القابلة للتنزيل أوزان مفتوحة. قبل تثبيت HunyuanImage أو Qwen Image محلياً، اقرأ بطاقة النموذج وتأكد من ترخيص ذلك الـ checkpoint بعينه. إذا كنت تحتاج pipeline دون اتصال بالكامل، فاختر checkpoint بأوزان مفتوحة وتحقق من أصله — ولا تصف عميل API أبداً بأنه استدلال محلي.",
+    "es": "Los pesos abiertos te dan parámetros que puedes ejecutar y a menudo ajustar. El código abierto, según OSAID 1.0, exige además la información de los datos y el código usado para derivar esos parámetros. La mayoría de los checkpoints de imagen descargables son pesos abiertos. Antes de instalar HunyuanImage o Qwen Image en local, lee la ficha del modelo y confirma la licencia de ese checkpoint exacto. Si necesitas un pipeline totalmente sin conexión, elige un checkpoint de pesos abiertos y verifica su procedencia, y no describas nunca un cliente de API como inferencia local."
+  },
+  "https://opensource.org/ai/open-source-ai-definition": {
+    "ar": "https://opensource.org/ai/open-source-ai-definition",
+    "es": "https://opensource.org/ai/open-source-ai-definition"
+  },
+  "https://www.nano-banana.live/faq.html": {
+    "ar": "https://www.nano-banana.live/faq.html",
+    "es": "https://www.nano-banana.live/faq.html"
+  },
+  "https://www.nano-banana.live/benchmarks/": {
+    "ar": "https://www.nano-banana.live/benchmarks/",
+    "es": "https://www.nano-banana.live/benchmarks/"
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

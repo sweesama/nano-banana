@@ -1,0 +1,434 @@
+{
+  "Nano Banana Open Source? No — FAQ": {
+    "ar": "هل Nano Banana مفتوح المصدر؟ لا — الأسئلة الشائعة",
+    "es": "¿Nano Banana es de código abierto? No — Preguntas frecuentes"
+  },
+  "Nano Banana FAQ": {
+    "ar": "أسئلة Nano Banana الشائعة",
+    "es": "Preguntas frecuentes de Nano Banana"
+  },
+  "What": {
+    "ar": "ما هو",
+    "es": "Qué"
+  },
+  "How it works": {
+    "ar": "كيف يعمل",
+    "es": "Cómo funciona"
+  },
+  "PC download": {
+    "ar": "تنزيل للحاسوب",
+    "es": "Descarga para PC"
+  },
+  "Offline": {
+    "ar": "دون اتصال",
+    "es": "Sin conexión"
+  },
+  "Model weights": {
+    "ar": "أوزان النموذج",
+    "es": "Pesos del modelo"
+  },
+  "Speed": {
+    "ar": "السرعة",
+    "es": "Velocidad"
+  },
+  "Consistency": {
+    "ar": "الاتساق",
+    "es": "Consistencia"
+  },
+  "Compared": {
+    "ar": "المقارنة",
+    "es": "Comparación"
+  },
+  "Commercial": {
+    "ar": "تجاري",
+    "es": "Comercial"
+  },
+  "API": {
+    "ar": "API",
+    "es": "API"
+  },
+  "ChatGPT Image 2": {
+    "ar": "ChatGPT Image 2",
+    "es": "ChatGPT Image 2"
+  },
+  "Reproduce": {
+    "ar": "إعادة الإنتاج",
+    "es": "Reproducir"
+  },
+  "Short answers about Nano Banana. Nano Banana is not open source. For a Nano Banana 2 local model or how to run the API client on your computer, see the": {
+    "ar": "إجابات قصيرة عن Nano Banana. Nano Banana ليس مفتوح المصدر. للبحث عن نموذج Nano Banana 2 المحلي، أو عن تشغيل عميل API على حاسوبك، راجع",
+    "es": "Respuestas breves sobre Nano Banana. Nano Banana no es de código abierto. Para un modelo local de Nano Banana 2, o para ejecutar el cliente de la API en tu computadora, consulta la"
+  },
+  "local install guide": {
+    "ar": "دليل التثبيت المحلي",
+    "es": "guía de instalación local"
+  },
+  ". Getting-started steps are on the": {
+    "ar": ". خطوات البدء في",
+    "es": ". Los pasos para empezar están en el"
+  },
+  ". Comparisons are in": {
+    "ar": ". انظر صفحة",
+    "es": ". Las comparaciones están en"
+  },
+  "Jump to:": {
+    "ar": "انتقل إلى:",
+    "es": "Ir a:"
+  },
+  "What is it": {
+    "ar": "ما هو",
+    "es": "Qué es"
+  },
+  "Character consistency": {
+    "ar": "اتساق الشخصية",
+    "es": "Consistencia del personaje"
+  },
+  "What to create": {
+    "ar": "ماذا تُنشئ",
+    "es": "Qué crear"
+  },
+  "Compared to others": {
+    "ar": "مقارنة بغيره",
+    "es": "Frente a otros"
+  },
+  "Commercial use": {
+    "ar": "الاستخدام التجاري",
+    "es": "Uso comercial"
+  },
+  "Reproduce benchmarks": {
+    "ar": "إعادة إنتاج المقارنات",
+    "es": "Reproducir comparativas"
+  },
+  "What is Nano Banana 2?": {
+    "ar": "ما هو Nano Banana 2؟",
+    "es": "¿Qué es Nano Banana 2?"
+  },
+  "Nano Banana 2 is Google's name for Gemini 3.1 Flash Image.": {
+    "ar": "Nano Banana 2 هو الاسم الذي تستخدمه Google لـ Gemini 3.1 Flash Image.",
+    "es": "Nano Banana 2 es el nombre que usa Google para Gemini 3.1 Flash Image."
+  },
+  "It is a hosted image generation and editing model that accepts text and image inputs. See Google's": {
+    "ar": "هو نموذج مستضاف لتوليد الصور وتحريرها، ويقبل مدخلات من النص والصورة. اطلع لدى Google على",
+    "es": "Es un modelo alojado para generar y editar imágenes, y acepta entradas de texto y de imagen. Consulta en Google la"
+  },
+  "current model page": {
+    "ar": "صفحة النموذج الحالية",
+    "es": "página actual del modelo"
+  },
+  "for the supported capabilities and model ID.": {
+    "ar": "لمعرفة القدرات المدعومة ومعرّف النموذج.",
+    "es": "para conocer las capacidades admitidas y el ID del modelo."
+  },
+  "Can I run Nano Banana locally?": {
+    "ar": "هل يمكنني تشغيل Nano Banana محلياً؟",
+    "es": "¿Puedo ejecutar Nano Banana en local?"
+  },
+  "No—the Nano Banana 2 model itself cannot be downloaded or run offline.": {
+    "ar": "لا، فنموذج Nano Banana 2 نفسه لا يمكن تنزيله ولا تشغيله دون اتصال.",
+    "es": "No: el propio modelo Nano Banana 2 no se puede descargar ni ejecutar sin conexión."
+  },
+  "You can run a small Python client on your computer, but that client sends the image and prompt to Google's hosted Gemini API. The step-by-step install is the": {
+    "ar": "يمكنك تشغيل عميل Python صغير على حاسوبك، لكن هذا العميل يرسل الصورة والأمر إلى Gemini API المستضافة لدى Google. التثبيت خطوة بخطوة هو",
+    "es": "Puedes ejecutar un pequeño cliente de Python en tu computadora, pero ese cliente envía la imagen y la indicación a la API de Gemini alojada por Google. La instalación paso a paso es la"
+  },
+  "Nano Banana 2 local model guide": {
+    "ar": "دليل النموذج المحلي Nano Banana 2",
+    "es": "guía del modelo local Nano Banana 2"
+  },
+  "If you need a 100% offline solution (e.g., for air-gapped security), start with the": {
+    "ar": "إذا كنت تحتاج حلاً دون اتصال بنسبة 100% (مثلاً لأمان معزول عن الشبكة)، فابدأ من",
+    "es": "Si necesitas una solución 100% sin conexión (por ejemplo, para un entorno aislado de la red), empieza por la"
+  },
+  "local AI image generator guide": {
+    "ar": "دليل مولّد الصور بالذكاء الاصطناعي المحلي",
+    "es": "guía del generador local de imágenes con IA"
+  },
+  "and the": {
+    "ar": "و",
+    "es": "y la"
+  },
+  "Hardware Guide": {
+    "ar": "دليل العتاد",
+    "es": "Guía de hardware"
+  },
+  "for models such as FLUX.1-dev, Qwen-Image, Z-Image, and HunyuanImage.": {
+    "ar": "لنماذج مثل FLUX.1-dev وQwen-Image وZ-Image وHunyuanImage.",
+    "es": "para modelos como FLUX.1-dev, Qwen-Image, Z-Image y HunyuanImage."
+  },
+  "Can I download Nano Banana for PC/Windows?": {
+    "ar": "هل يمكنني تنزيل Nano Banana للحاسوب أو لـ Windows؟",
+    "es": "¿Puedo descargar Nano Banana para PC o Windows?"
+  },
+  "No.": {
+    "ar": "لا.",
+    "es": "No."
+  },
+  "There is no official Nano Banana desktop app, Windows installer, or .exe. Nano Banana is Google's hosted Gemini image model. Use it in the Gemini app or on the web, in": {
+    "ar": "لا يوجد تطبيق سطح مكتب رسمي لـ Nano Banana، ولا مثبّت لـ Windows، ولا ملف ‎.exe. Nano Banana هو نموذج صور Gemini المستضاف لدى Google. استخدمه في تطبيق Gemini أو على الويب، في",
+    "es": "No hay una aplicación de escritorio oficial de Nano Banana, ni un instalador para Windows, ni un archivo .exe. Nano Banana es el modelo de imagen de Gemini alojado por Google. Úsalo en la app de Gemini o en la web, en"
+  },
+  "Google AI Studio": {
+    "ar": "Google AI Studio",
+    "es": "Google AI Studio"
+  },
+  ", or call the Gemini API from a script on your PC. The": {
+    "ar": "، أو استدعِ Gemini API من سكربت على حاسوبك. ",
+    "es": ", o llama a la API de Gemini desde un script en tu PC. El"
+  },
+  "quickstart": {
+    "ar": "البداية السريعة",
+    "es": "inicio rápido"
+  },
+  "is the getting-started path, and the": {
+    "ar": "هي مسار البدء، و",
+    "es": "es la ruta para empezar, y la"
+  },
+  "local guide": {
+    "ar": "الدليل المحلي",
+    "es": "guía local"
+  },
+  "covers that API client only. Unofficial “Nano Banana” .exe or APK downloads are not from Google and can be malware.": {
+    "ar": "يغطي عميل API هذا فقط. تنزيلات ‎.exe أو APK غير الرسمية التي تحمل اسم «Nano Banana» ليست من Google، وقد تكون برمجيات خبيثة.",
+    "es": "cubre solo ese cliente de la API. Las descargas no oficiales de .exe o APK con el nombre «Nano Banana» no proceden de Google y pueden ser malware."
+  },
+  "Does Nano Banana work offline?": {
+    "ar": "هل يعمل Nano Banana دون اتصال؟",
+    "es": "¿Nano Banana funciona sin conexión?"
+  },
+  "Image generation runs on Google's servers and needs an internet connection. A Python script on your computer still sends the prompt and images to the Gemini API. You can download the images you generate, but the model itself does not run offline. For a separate model that can run without a network connection, start with the": {
+    "ar": "يجري توليد الصور على خوادم Google ويحتاج إلى اتصال بالإنترنت. سكربت Python على حاسوبك يظل يرسل الأمر والصور إلى Gemini API. يمكنك تنزيل الصور التي تولّدها، لكن النموذج نفسه لا يعمل دون اتصال. لنموذج منفصل يمكنه العمل دون اتصال بالشبكة، ابدأ من",
+    "es": "La generación de imágenes se ejecuta en los servidores de Google y necesita conexión a internet. Un script de Python en tu computadora sigue enviando la indicación y las imágenes a la API de Gemini. Puedes descargar las imágenes que generes, pero el modelo en sí no funciona sin conexión. Para un modelo distinto que pueda funcionar sin conexión de red, empieza por la"
+  },
+  "Can I download Nano Banana 2 model weights?": {
+    "ar": "هل يمكنني تنزيل أوزان نموذج Nano Banana 2؟",
+    "es": "¿Puedo descargar los pesos del modelo Nano Banana 2?"
+  },
+  "Google has not released Nano Banana 2 (Gemini 3.1 Flash Image) weights or training code. There is no checkpoint to download and run locally. The": {
+    "ar": "لم تنشر Google أوزان Nano Banana 2 (Gemini 3.1 Flash Image) ولا كود التدريب. لا يوجد ملف أوزان لتنزيله وتشغيله محلياً. ",
+    "es": "Google no ha publicado los pesos ni el código de entrenamiento de Nano Banana 2 (Gemini 3.1 Flash Image). No hay un checkpoint para descargar y ejecutar en local. La"
+  },
+  "installs the API client; inference stays in Google's cloud.": {
+    "ar": "يثبّت عميل API، ويبقى الاستدلال في سحابة Google.",
+    "es": "instala el cliente de la API; la inferencia permanece en la nube de Google."
+  },
+  "Is Nano Banana open source?": {
+    "ar": "هل Nano Banana مفتوح المصدر؟",
+    "es": "¿Nano Banana es de código abierto?"
+  },
+  "Nano Banana and Nano Banana 2 are Google's hosted Gemini image models. Google has not released the weights or the training code, so there is nothing to install or self-host. If you need an open-weight model you can run yourself, see": {
+    "ar": "Nano Banana وNano Banana 2 هما نموذجا صور Gemini المستضافان لدى Google. لم تنشر Google الأوزان ولا كود التدريب، فلا يوجد ما يُثبَّت أو يُستضاف ذاتياً. إذا كنت تحتاج نموذجاً بأوزان مفتوحة تشغّله بنفسك، فانظر",
+    "es": "Nano Banana y Nano Banana 2 son los modelos de imagen de Gemini alojados por Google. Google no ha publicado los pesos ni el código de entrenamiento, así que no hay nada que instalar ni autoalojar. Si necesitas un modelo de pesos abiertos que puedas ejecutar tú mismo, consulta"
+  },
+  "Open Weights vs Open Source": {
+    "ar": "الأوزان المفتوحة مقابل المصدر المفتوح",
+    "es": "Pesos abiertos frente a código abierto"
+  },
+  ". The": {
+    "ar": ". أما",
+    "es": ". La"
+  },
+  "covers the API client, and the": {
+    "ar": "فيغطي عميل API، و",
+    "es": "cubre el cliente de la API, y el"
+  },
+  "is the getting-started checklist.": {
+    "ar": "هي قائمة التحقق للبدء.",
+    "es": "es la lista de comprobación para empezar."
+  },
+  "Is it free?": {
+    "ar": "هل هو مجاني؟",
+    "es": "¿Es gratis?"
+  },
+  "The local Python client uses Google's Gemini API. As checked on August 18, 2026, Google's": {
+    "ar": "يستخدم عميل Python المحلي Gemini API من Google. بحسب المراجعة في 18 أغسطس 2026، فإن",
+    "es": "El cliente local de Python usa la API de Gemini de Google. Según la revisión del 18 de agosto de 2026, la"
+  },
+  "pricing page": {
+    "ar": "صفحة التسعير",
+    "es": "página de precios"
+  },
+  "lists no free tier for": {
+    "ar": "لدى Google لا تذكر مستوى مجانياً لـ",
+    "es": "de Google no indica un nivel gratuito para"
+  },
+  ". Pricing, quotas, and account availability can change. Open-weight models avoid that API fee, but hardware, electricity, storage, and cloud rental can still cost money.": {
+    "ar": ". قد تتغير الأسعار والحصص وتوفر الحساب. نماذج الأوزان المفتوحة تتجنب رسوم API هذه، لكن العتاد والكهرباء والتخزين واستئجار السحابة قد تظل لها تكلفة.",
+    "es": ". Los precios, las cuotas y la disponibilidad de la cuenta pueden cambiar. Los modelos de pesos abiertos evitan esa tarifa de la API, pero el hardware, la electricidad, el almacenamiento y el alquiler en la nube pueden seguir costando dinero."
+  },
+  "How fast is it?": {
+    "ar": "ما سرعته؟",
+    "es": "¿Qué tan rápido es?"
+  },
+  "There is no honest universal number. Hosted API latency varies with the input, output size, network, service load, and account limits. Local models vary with checkpoint, precision, resolution, and hardware. Compare the exact workflow you plan to use instead of relying on a single advertised time.": {
+    "ar": "لا يوجد رقم واحد صادق يصلح لكل الحالات. يتغير زمن استجابة API المستضافة حسب المدخل وحجم المخرج والشبكة وحمل الخدمة وحدود الحساب. وتختلف النماذج المحلية حسب ملف الأوزان والدقة والمقاس والعتاد. قارن مسار العمل الذي تنوي استخدامه فعلاً بدلاً من الاعتماد على زمن معلن واحد.",
+    "es": "No hay una cifra única que sea honesta para todos los casos. La latencia de la API alojada varía según la entrada, el tamaño de la salida, la red, la carga del servicio y los límites de la cuenta. Los modelos locales varían según el checkpoint, la precisión, la resolución y el hardware. Compara el flujo exacto que piensas usar en lugar de fiarte de un único tiempo anunciado."
+  },
+  "How do I keep character consistency?": {
+    "ar": "كيف أحافظ على اتساق الشخصية؟",
+    "es": "¿Cómo mantengo la consistencia del personaje?"
+  },
+  "Google documents reference-image workflows and subject consistency, but no model guarantees an identical subject in every result. Keep the same high-quality references, describe which details must remain unchanged, and compare multiple outputs. See our": {
+    "ar": "توثّق Google مسارات صور المرجع واتساق الموضوع، لكن أيّ نموذج لا يضمن موضوعاً مطابقاً في كل نتيجة. أبقِ المراجع العالية الجودة نفسها، وصف التفاصيل التي يجب أن تبقى بلا تغيير، وقارن عدة مخرجات. راجع",
+    "es": "Google documenta flujos con imágenes de referencia y la consistencia del sujeto, pero ningún modelo garantiza un sujeto idéntico en cada resultado. Conserva las mismas referencias de alta calidad, describe qué detalles deben permanecer sin cambios y compara varias salidas. Consulta nuestras"
+  },
+  "for a practical checklist.": {
+    "ar": "لقائمة تحقق عملية.",
+    "es": "para una lista de comprobación práctica."
+  },
+  "Can ChatGPT Image 2 run locally?": {
+    "ar": "هل يمكن تشغيل ChatGPT Image 2 محلياً؟",
+    "es": "¿ChatGPT Image 2 puede ejecutarse en local?"
+  },
+  "No public local weights are available.": {
+    "ar": "لا تتوفر أوزان محلية علنية.",
+    "es": "No hay pesos locales públicos disponibles."
+  },
+  "OpenAI documents the current product as": {
+    "ar": "توثّق OpenAI المنتج الحالي باسم",
+    "es": "OpenAI documenta el producto actual como"
+  },
+  "GPT Image 2": {
+    "ar": "GPT Image 2",
+    "es": "GPT Image 2"
+  },
+  ", an API model for image generation and editing. Calling that API from local code is not local inference.": {
+    "ar": "، وهو نموذج API لتوليد الصور وتحريرها. استدعاء تلك API من كود محلي ليس استدلالاً محلياً.",
+    "es": ", un modelo de API para generar y editar imágenes. Llamar a esa API desde código local no es inferencia local."
+  },
+  "If you want similar image generation quality that runs": {
+    "ar": "إذا أردت جودة مشابهة في توليد الصور تعمل",
+    "es": "Si quieres una calidad similar de generación de imágenes que funcione"
+  },
+  "fully offline": {
+    "ar": "دون اتصال بالكامل",
+    "es": "totalmente sin conexión"
+  },
+  ", we recommend checking out open-weight alternatives like": {
+    "ar": "، فننصح بالاطلاع على بدائل ذات أوزان مفتوحة مثل",
+    "es": ", recomendamos revisar alternativas de pesos abiertos como"
+  },
+  "Qwen-Image-Edit-2511": {
+    "ar": "Qwen-Image-Edit-2511",
+    "es": "Qwen-Image-Edit-2511"
+  },
+  "or": {
+    "ar": "أو",
+    "es": "o"
+  },
+  "HunyuanImage 3.0": {
+    "ar": "HunyuanImage 3.0",
+    "es": "HunyuanImage 3.0"
+  },
+  "in our Quickstart Guide.": {
+    "ar": "في دليل البداية السريعة.",
+    "es": "en nuestra Guía de inicio rápido."
+  },
+  "Where is the API Key?": {
+    "ar": "أين مفتاح API؟",
+    "es": "¿Dónde está la clave de la API?"
+  },
+  "You can get your key from": {
+    "ar": "يمكنك الحصول على مفتاحك من",
+    "es": "Puedes obtener tu clave en"
+  },
+  ". Once you have it, set": {
+    "ar": ". بعد أن تحصل عليه، اضبط",
+    "es": ". Cuando la tengas, define"
+  },
+  "in your terminal. The maintained request format is shown in Google's": {
+    "ar": "في طرفيتك. يعرض Google صيغة الطلب المعتمدة في",
+    "es": "en tu terminal. Google muestra el formato de solicitud vigente en su"
+  },
+  "image-generation documentation": {
+    "ar": "وثائق توليد الصور",
+    "es": "documentación de generación de imágenes"
+  },
+  "Can I use images commercially?": {
+    "ar": "هل يمكنني استخدام الصور تجارياً؟",
+    "es": "¿Puedo usar las imágenes con fines comerciales?"
+  },
+  "It depends on the current service terms and the exact model or checkpoint. Check Google's applicable terms for Gemini API output, or the repository and model-card license for an open-weight model. Do not assume that one model family's license applies to every checkpoint, LoRA, demo, or hosted service.": {
+    "ar": "يعتمد ذلك على شروط الخدمة الحالية وعلى النموذج أو ملف الأوزان المحدد. راجع شروط Google السارية على مخرجات Gemini API، أو ترخيص المستودع وبطاقة النموذج إذا كان النموذج ذا أوزان مفتوحة. لا تفترض أن ترخيص عائلة نماذج واحدة يسري على كل ملف أوزان أو LoRA أو عرض تجريبي أو خدمة مستضافة.",
+    "es": "Depende de las condiciones vigentes del servicio y del modelo o checkpoint exacto. Revisa las condiciones de Google aplicables a la salida de la API de Gemini, o la licencia del repositorio y de la ficha del modelo si se trata de un modelo de pesos abiertos. No des por hecho que la licencia de una familia de modelos se aplica a cada checkpoint, LoRA, demo o servicio alojado."
+  },
+  "How do I reproduce benchmark results?": {
+    "ar": "كيف أعيد إنتاج نتائج المقارنات؟",
+    "es": "¿Cómo reproduzco los resultados de las comparativas?"
+  },
+  "Use the same disclosed input, prompt, model version, and settings where they are available. Hosted models can change, and both hosted and local inference may be nondeterministic across runs or hardware. We label missing inputs or parameters instead of calling an incomplete comparison reproducible.": {
+    "ar": "استخدم المدخل والأمر وإصدار النموذج والإعدادات المكشوفة نفسها حيث تكون متاحة. قد تتغير النماذج المستضافة، وقد يكون الاستدلال المستضاف والمحلي غير حتمي بين التشغيلات أو أجهزة العتاد. نحن نسمّي المدخلات أو المعاملات الناقصة بدلاً من وصف مقارنة ناقصة بأنها قابلة لإعادة الإنتاج.",
+    "es": "Usa la misma entrada, indicación, versión del modelo y ajustes divulgados cuando estén disponibles. Los modelos alojados pueden cambiar, y tanto la inferencia alojada como la local pueden ser no deterministas entre ejecuciones o equipos. Etiquetamos las entradas o los parámetros que faltan en lugar de llamar reproducible a una comparación incompleta."
+  },
+  "Last fact-checked:": {
+    "ar": "آخر تدقيق للحقائق:",
+    "es": "Última comprobación de datos:"
+  },
+  "Batch AI Image Editing Workflow: A Practical Python Guide": {
+    "ar": "مسار تحرير الصور بالذكاء الاصطناعي على دفعات: دليل Python عملي",
+    "es": "Flujo de edición de imágenes con IA por lotes: una guía práctica de Python"
+  },
+  "Gemini image API Privacy and Cloud Processing Explained": {
+    "ar": "شرح خصوصية API صور Gemini والمعالجة السحابية",
+    "es": "Privacidad y procesamiento en la nube de la API de imágenes de Gemini"
+  },
+  "AI image editing workflow: fixing Gemini image API 403 and 429 errors": {
+    "ar": "مسار تحرير الصور بالذكاء الاصطناعي: إصلاح أخطاء 403 و429 في API صور Gemini",
+    "es": "Flujo de edición de imágenes con IA: corregir los errores 403 y 429 de la API de imágenes de Gemini"
+  },
+  "Gemini image API: Aspect Ratio and 4K Resolution": {
+    "ar": "API صور Gemini: نسبة الأبعاد ودقة 4K",
+    "es": "API de imágenes de Gemini: relación de aspecto y resolución 4K"
+  },
+  "Gemini image API: Setting Environment Variables on Windows": {
+    "ar": "API صور Gemini: ضبط متغيرات البيئة على Windows",
+    "es": "API de imágenes de Gemini: configurar variables de entorno en Windows"
+  },
+  "Gemini image API: Input Image Workflow for Image Editing": {
+    "ar": "API صور Gemini: مسار صورة المدخل لتحرير الصور",
+    "es": "API de imágenes de Gemini: flujo de imagen de entrada para editar imágenes"
+  },
+  "Editing prompts and recipes": {
+    "ar": "أوامر التحرير والوصفات",
+    "es": "Indicaciones de edición y recetas"
+  },
+  "AI image editing prompts: Fix misspelled text and logos": {
+    "ar": "أوامر تحرير الصور بالذكاء الاصطناعي: تصحيح النص ذي الأخطاء الإملائية والشعارات",
+    "es": "Indicaciones de edición de imágenes con IA: corregir texto mal escrito y logotipos"
+  },
+  "AI Image Editing Prompts for Text and Logo Changes": {
+    "ar": "أوامر تحرير الصور بالذكاء الاصطناعي لتغيير النص والشعارات",
+    "es": "Indicaciones de edición de imágenes con IA para cambiar texto y logotipos"
+  },
+  "AI image editing prompts for background replacement": {
+    "ar": "أوامر تحرير الصور بالذكاء الاصطناعي لاستبدال الخلفية",
+    "es": "Indicaciones de edición de imágenes con IA para sustituir el fondo"
+  },
+  "AI image editing prompts: Preserve identity and lighting": {
+    "ar": "أوامر تحرير الصور بالذكاء الاصطناعي: الحفاظ على الهوية والإضاءة",
+    "es": "Indicaciones de edición de imágenes con IA: conservar la identidad y la iluminación"
+  },
+  "AI image editing prompts: a four-clause structure": {
+    "ar": "أوامر تحرير الصور بالذكاء الاصطناعي: بنية من أربعة بنود",
+    "es": "Indicaciones de edición de imágenes con IA: una estructura de cuatro cláusulas"
+  },
+  "Top 5 Nano Banana Recipes": {
+    "ar": "أفضل 5 وصفات لـ Nano Banana",
+    "es": "Las 5 mejores recetas de Nano Banana"
+  },
+  "Nano Banana — English‑first, static‑first.": {
+    "ar": "Nano Banana — الإنجليزية أولاً، والصفحات الثابتة أولاً.",
+    "es": "Nano Banana — primero en inglés, primero estático."
+  },
+  "nano-banana.live": {
+    "ar": "nano-banana.live",
+    "es": "nano-banana.live"
+  },
+  "Nano Banana is not open source. Google has not released weights or training code. Short answers on the API, pricing, and commercial use, with a link to the local client guide. No official PC download or offline mode.": {
+    "ar": "Nano Banana ليس مفتوح المصدر. لم تنشر Google الأوزان ولا كود التدريب. إجابات قصيرة عن API والتسعير والاستخدام التجاري، مع رابط إلى دليل العميل المحلي. لا يوجد تنزيل رسمي للحاسوب ولا وضع دون اتصال.",
+    "es": "Nano Banana no es de código abierto. Google no ha publicado los pesos ni el código de entrenamiento. Respuestas breves sobre la API, el precio y el uso comercial, con un enlace a la guía del cliente local. No hay descarga oficial para PC ni modo sin conexión."
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

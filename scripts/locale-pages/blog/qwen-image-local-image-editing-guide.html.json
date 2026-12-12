@@ -1,0 +1,126 @@
+{
+  "Run Qwen-Image-Edit-2511 Locally with Diffusers": {
+    "ar": "تشغيل Qwen-Image-Edit-2511 محلياً باستخدام Diffusers",
+    "es": "Ejecutar Qwen-Image-Edit-2511 en local con Diffusers"
+  },
+  "Local Models • Updated Aug 13, 2026": {
+    "ar": "نماذج محلية • محدَّث في 13 أغسطس 2026",
+    "es": "Modelos locales • Actualizado el 13 de agosto de 2026"
+  },
+  "A released Qwen editing model with official weights, an Apache-2.0 license, and a documented pipeline.": {
+    "ar": "نموذج تحرير من Qwen منشور، بأوزان رسمية وترخيص Apache-2.0 وpipeline موثّق.",
+    "es": "Un modelo de edición de Qwen ya publicado, con pesos oficiales, licencia Apache-2.0 y un pipeline documentado."
+  },
+  "What is actually available?": {
+    "ar": "ما المتاح فعلاً؟",
+    "es": "¿Qué hay realmente disponible?"
+  },
+  "Qwen-Image-Edit-2511": {
+    "ar": "Qwen-Image-Edit-2511",
+    "es": "Qwen-Image-Edit-2511"
+  },
+  "is an open-weight image-to-image model. The official model card lists a 20B-parameter BF16 checkpoint under the Apache-2.0 license. It highlights reduced image drift, stronger single- and multi-person consistency, integrated community LoRAs, industrial-design workflows, and geometric reasoning.": {
+    "ar": "هو نموذج صورة-إلى-صورة بأوزان مفتوحة. تدرج بطاقة النموذج الرسمية checkpoint بمعاملات 20B بصيغة BF16 تحت ترخيص Apache-2.0. وتبرز انحرافاً أقل في الصورة، وثباتاً أقوى لشخص واحد ولعدة أشخاص، وLoRAs مدمجة من المجتمع، ومسارات للتصميم الصناعي، واستدلالاً هندسياً.",
+    "es": "es un modelo de imagen a imagen con pesos abiertos. La ficha oficial indica un checkpoint BF16 de 20B parámetros bajo la licencia Apache-2.0. Destaca menos deriva de la imagen, mayor consistencia con una persona y con varias, LoRAs de la comunidad integradas, flujos de diseño industrial y razonamiento geométrico."
+  },
+  "This is a different product from the hosted Qwen-Image 3.0 release. Use the exact model ID and model card instead of treating every “Qwen Image” version as interchangeable.": {
+    "ar": "هذا منتج مختلف عن إصدار Qwen-Image 3.0 المستضاف. استخدم معرّف النموذج الدقيق وبطاقة النموذج بدل اعتبار كل إصدار “Qwen Image” قابلاً للتبديل مع غيره.",
+    "es": "Es un producto distinto del lanzamiento alojado de Qwen-Image 3.0. Usa el ID exacto del modelo y su ficha, en lugar de tratar cada versión “Qwen Image” como intercambiable."
+  },
+  "Hardware planning without an invented minimum": {
+    "ar": "تخطيط العتاد من دون حد أدنى مخترع",
+    "es": "Planificar el hardware sin un mínimo inventado"
+  },
+  "The official model card identifies the model size and BF16 tensor type but does not publish one universal minimum VRAM figure. Memory use depends on the pipeline version, number and size of input images, output resolution, precision, attention implementation, and whether components are offloaded or quantized.": {
+    "ar": "تحدد بطاقة النموذج الرسمية حجم النموذج ونوع موتر BF16، لكنها لا تنشر رقماً واحداً عاماً للحد الأدنى من VRAM. يعتمد استهلاك الذاكرة على إصدار الـ pipeline، وعدد صور الإدخال وحجمها، ودقة الإخراج، والدقة العددية، وتنفيذ الانتباه، وما إذا كانت المكونات مفرّغة أو مكمّمة.",
+    "es": "La ficha oficial identifica el tamaño del modelo y el tipo de tensor BF16, pero no publica una cifra mínima universal de VRAM. El uso de memoria depende de la versión del pipeline, del número y el tamaño de las imágenes de entrada, de la resolución de salida, de la precisión, de la implementación de atención y de si los componentes se descargan o se cuantizan."
+  },
+  "Start on a CUDA machine intended for large diffusion pipelines.": {
+    "ar": "ابدأ على جهاز CUDA مخصص لخطوط الانتشار الكبيرة.",
+    "es": "Empieza en una máquina CUDA pensada para pipelines de difusión grandes."
+  },
+  "Use the official BF16 example as the baseline.": {
+    "ar": "استخدم مثال BF16 الرسمي كخط أساس.",
+    "es": "Usa el ejemplo oficial en BF16 como línea de base."
+  },
+  "Measure peak memory before promising a consumer-GPU requirement.": {
+    "ar": "قس ذروة الذاكرة قبل أن تَعِد بمتطلب لبطاقة رسوم استهلاكية.",
+    "es": "Mide el pico de memoria antes de prometer un requisito de GPU de consumo."
+  },
+  "Treat third-party quantizations as separate artifacts with their own quality and compatibility tradeoffs.": {
+    "ar": "عامل تكميمات الأطراف الأخرى كملفات منفصلة، لكل منها مقايضته في الجودة والتوافق.",
+    "es": "Trata las cuantizaciones de terceros como artefactos aparte, con sus propias concesiones de calidad y compatibilidad."
+  },
+  "Install the current Diffusers implementation": {
+    "ar": "ثبّت تنفيذ Diffusers الحالي",
+    "es": "Instala la implementación actual de Diffusers"
+  },
+  "The full model card currently asks for the latest Diffusers source. Use a clean virtual environment so the install does not disturb another project.": {
+    "ar": "تطلب بطاقة النموذج الكاملة حالياً أحدث مصدر لـ Diffusers. استخدم بيئة افتراضية نظيفة حتى لا يمس التثبيت مشروعاً آخر.",
+    "es": "La ficha completa pide actualmente el código más reciente de Diffusers. Usa un entorno virtual limpio para que la instalación no afecte a otro proyecto."
+  },
+  "Single-image editing example": {
+    "ar": "مثال التحرير بصورة واحدة",
+    "es": "Ejemplo de edición con una sola imagen"
+  },
+  "The following keeps the official specialized pipeline and parameter structure, while reducing the example to one local input image.": {
+    "ar": "يبقي ما يلي الـ pipeline المتخصص الرسمي وبنية المعاملات، ويختصر المثال إلى صورة إدخال محلية واحدة.",
+    "es": "Lo siguiente conserva el pipeline especializado oficial y la estructura de parámetros, y reduce el ejemplo a una sola imagen de entrada local."
+  },
+  "Multi-image editing": {
+    "ar": "التحرير بعدة صور",
+    "es": "Edición con varias imágenes"
+  },
+  "The official example accepts multiple PIL images in the": {
+    "ar": "يقبل المثال الرسمي عدة صور PIL في",
+    "es": "El ejemplo oficial acepta varias imágenes PIL en la"
+  },
+  "list. That supports tasks such as combining subjects or borrowing visual attributes from more than one reference. Begin with two inputs, keep the instruction explicit about which image supplies each element, and inspect identity drift before increasing complexity.": {
+    "ar": "القائمة. يدعم ذلك مهاماً مثل دمج العناصر أو استعارة سمات بصرية من أكثر من مرجع. ابدأ بمدخلين، واجعل التعليمات صريحة عن الصورة التي تقدّم كل عنصر، وافحص انحراف الهوية قبل زيادة التعقيد.",
+    "es": "lista. Eso permite tareas como combinar sujetos o tomar atributos visuales de más de una referencia. Empieza con dos entradas, deja claro qué imagen aporta cada elemento y revisa la deriva de identidad antes de aumentar la complejidad."
+  },
+  "When to use this route": {
+    "ar": "متى يُستخدم هذا المسار",
+    "es": "Cuándo usar esta ruta"
+  },
+  "Choose Qwen-Image-Edit-2511 when you need local weights, an Apache-2.0 license, and image-editing workflows.": {
+    "ar": "اختر Qwen-Image-Edit-2511 عندما تحتاج أوزاناً محلية، وترخيص Apache-2.0، ومسارات لتحرير الصور.",
+    "es": "Elige Qwen-Image-Edit-2511 cuando necesites pesos locales, una licencia Apache-2.0 y flujos de edición de imágenes."
+  },
+  "Choose Nano Banana 2 when a hosted API and minimal local infrastructure matter more than offline control.": {
+    "ar": "اختر Nano Banana 2 عندما تكون API المستضافة وأقل قدر من البنية المحلية أهم من التحكم دون اتصال.",
+    "es": "Elige Nano Banana 2 cuando una API alojada y una infraestructura local mínima importen más que el control sin conexión."
+  },
+  "Do not choose HunyuanImage 3.0 merely because it is open-weight; its official multi-GPU requirement is in a very different class. Compare it in the": {
+    "ar": "لا تختر HunyuanImage 3.0 لمجرد أن أوزانه مفتوحة؛ فمتطلبه الرسمي لعدة بطاقات رسوم ينتمي إلى فئة مختلفة جداً. قارنه في",
+    "es": "No elijas HunyuanImage 3.0 solo porque tiene pesos abiertos; su requisito oficial de varias GPU pertenece a una clase muy distinta. Compáralo en la"
+  },
+  "Hunyuan hardware guide": {
+    "ar": "دليل عتاد Hunyuan",
+    "es": "guía de hardware de Hunyuan"
+  },
+  "Primary sources": {
+    "ar": "المصادر الأساسية",
+    "es": "Fuentes principales"
+  },
+  "Official Qwen-Image-Edit-2511 model card and code": {
+    "ar": "بطاقة نموذج Qwen-Image-Edit-2511 الرسمية وشفرته",
+    "es": "Ficha oficial del modelo Qwen-Image-Edit-2511 y su código"
+  },
+  "Official Qwen-Image repository": {
+    "ar": "مستودع Qwen-Image الرسمي",
+    "es": "Repositorio oficial de Qwen-Image"
+  },
+  "Nano Banana route chooser and local-model comparison": {
+    "ar": "مختار مسار Nano Banana ومقارنة النماذج المحلية",
+    "es": "Selector de ruta de Nano Banana y comparación de modelos locales"
+  },
+  "Install and run Qwen-Image-Edit-2511 with its official Diffusers pipeline, understand its Apache-2.0 license, and plan GPU memory honestly.": {
+    "ar": "ثبّت Qwen-Image-Edit-2511 وشغّله باستخدام pipeline الرسمي في Diffusers، وافهم ترخيص Apache-2.0، وخطّط لذاكرة بطاقة الرسوم بصراحة.",
+    "es": "Instala y ejecuta Qwen-Image-Edit-2511 con su pipeline oficial de Diffusers, entiende su licencia Apache-2.0 y planifica con honestidad la memoria de la GPU."
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

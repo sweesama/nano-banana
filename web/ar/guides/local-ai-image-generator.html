@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758496128431673"
+    crossorigin="anonymous"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0f14">
+  <meta name="color-scheme" content="dark">
+  <title>دليل مولّد الصور بالذكاء الاصطناعي المحلي | FLUX وComfyUI</title>
+  <meta name="description" content="ما هو مولّد الصور المحلي بالذكاء الاصطناعي فعلاً. FLUX.1-dev في ComfyUI وDiffusers، وحد 8GB لفئة SDXL، وأي مسارات Mac موثّقة.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/guides/local-ai-image-generator.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/guides/local-ai-image-generator.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/guides/local-ai-image-generator.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/guides/local-ai-image-generator.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/guides/local-ai-image-generator.html">
+  <link rel="icon" href="../../favicon.png" type="image/png">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="دليل مولّد الصور بالذكاء الاصطناعي المحلي | FLUX وComfyUI">
+<meta property="og:description" content="ما هو مولّد الصور المحلي بالذكاء الاصطناعي فعلاً. FLUX.1-dev في ComfyUI وDiffusers، وحد 8GB لفئة SDXL، وأي مسارات Mac موثّقة.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/guides/local-ai-image-generator.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="دليل مولّد الصور بالذكاء الاصطناعي المحلي | FLUX وComfyUI">
+<meta name="twitter:description" content="ما هو مولّد الصور المحلي بالذكاء الاصطناعي فعلاً. FLUX.1-dev في ComfyUI وDiffusers، وحد 8GB لفئة SDXL، وأي مسارات Mac موثّقة.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"Local AI Image Generator: FLUX, ComfyUI, and Offline Routes","description":"ما هو مولّد الصور المحلي بالذكاء الاصطناعي فعلاً. FLUX.1-dev في ComfyUI وDiffusers، وحد 8GB لفئة SDXL، وأي مسارات Mac موثّقة.","url":"https://www.nano-banana.live/guides/local-ai-image-generator.html","headline":"مولّد صور بالذكاء الاصطناعي المحلي: FLUX وComfyUI والمسارات دون اتصال","dateModified":"2026-10-22","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/guides/local-ai-image-generator.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"البداية السريعة","item":"https://www.nano-banana.live/ar/guides/quickstart.html"},{"@type":"ListItem","position":3,"name":"مولّد صور بالذكاء الاصطناعي المحلي: FLUX وComfyUI والمسارات دون اتصال","item":"https://www.nano-banana.live/ar/guides/local-ai-image-generator.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../about.html">عن الموقع</a>
+        <a href="../blog.html">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../guides/local-ai-image-generator.html" hreflang="en" lang="en">English</a>
+      <a href="local-ai-image-generator.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/guides/local-ai-image-generator.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="quickstart.html">البداية السريعة</a></li><li><span aria-current="page">مولّد صور بالذكاء الاصطناعي المحلي: FLUX وComfyUI والمسارات دون اتصال</span></li></ol></nav>
+    <article class="article-container">
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">نماذج محلية • 22 أكتوبر 2026</div>
+        <h1>مولّد صور بالذكاء الاصطناعي المحلي: FLUX وComfyUI والمسارات دون اتصال</h1>
+        <p class="lead" style="margin:20px auto;">مولّد الصور المحلي بالذكاء الاصطناعي يحمّل أوزاناً مفتوحة على عتاد تتحكم فيه. Nano Banana 2.1 لا يفعل ذلك. تفصل هذه الصفحة مسار FLUX.1-dev الموثّق عن حالتي 8GB وMac اللتين يغطيها هذا الموقع أصلاً.</p>
+      </header>
+      <div class="article-content">
+        <p>من يبحث عن مولّد صور محلي بالذكاء الاصطناعي يريد عادة أحد ثلاثة: نموذجاً تعمل أوزانه على GPU لديه، أو مسار عمل في ComfyUI، أو طريقة لتوليد الصور على Mac أو بطاقة 8GB. تلك قيود مختلفة. يستخدم هذا الدليل الفروقات المنشورة هنا وعلى بطاقات النماذج المربوطة فقط.</p>
+
+        <h2>الأوزان المحلية ليست عميلاً محلياً لـ API</h2>
+        <p>Nano Banana 2.1 هو نموذج الصور المستضاف من Google <code>gemini-nano-banana-2.1</code>. لدى Google، <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">وثائق توليد الصور</a> توصي به للمشاريع الجديدة وتصف إخراج 1K و2K و4K. يبقى Nano Banana 2 <code>gemini-3.1-flash-image</code>. في الحالتين يمكن أن يكون برنامج Python على حاسوبك، بما فيه Mac، بينما يعمل النموذج على خوادم Google. ذلك العميل ليس مولّداً دون اتصال، ولا توجد أوزان Nano Banana لتثبيتها.</p>
+        <p>المسار دون اتصال مشروع منفصل بأوزان مفتوحة. يوثّق هذا الموقع عدة مشاريع، بتراخيص وملاحظات عتاد مختلفة: <a href="https://huggingface.co/black-forest-labs/FLUX.1-dev" target="_blank" rel="noopener">FLUX.1-dev</a>, <a href="../blog/qwen-image-local-image-editing-guide.html">Qwen-Image-Edit-2511</a>, <a href="hidream-o1-image.html">HiDream-O1-Image</a>, <a href="z-image.html">Z-Image</a>، و <a href="../blog/hunyuanimage-local-deployment-requirements.html">HunyuanImage 3.0</a>. FLUX 3 ليس واحداً منها. تعرض <a href="quickstart.html#flux-3">البداية السريعة</a> FLUX 3 كوصول مبكر من دون أوزان عامة أو مسار نشر محلي.</p>
+
+        <h2>FLUX.1-dev في ComfyUI وDiffusers</h2>
+        <p>إنّ <a href="https://huggingface.co/black-forest-labs/FLUX.1-dev" target="_blank" rel="noopener">بطاقة نموذج FLUX.1-dev</a> تصف محوّل تدفق مصححاً من 12 مليار معامل من Black Forest Labs. يولّد صوراً من النص. تقول البطاقة إن جودة الإخراج لا يسبقها إلا FLUX.1 [pro]، وإن النموذج دُرّب بتقطير التوجيه. مستودع Hugging Face مقيّد: تقبل الترخيص قبل تنزيل الملفات.</p>
+        <p>تسمّي تلك البطاقة مسارين محليين:</p>
+        <ul>
+          <li><strong>ComfyUI.</strong> تقول البطاقة إن FLUX.1-dev متاح في ComfyUI للاستدلال المحلي بمسار عمل قائم على العُقد. وهي لا تنشر مخطط عُقد، ولا بناءً لـ Mac، ولا رقم VRAM أدنى لذلك المسار.</li>
+          <li><strong>Diffusers.</strong> المثال الموثّق يثبّت Diffusers، ويحمّل <code>FluxPipeline</code> بـ <code>bfloat16</code>، ويستدعي <code>enable_model_cpu_offload()</code> لنقل الأوزان إلى CPU حين تضيق ذاكرة GPU. يستخدم المثال إخراجاً 1024×1024 و50 خطوة.</li>
+        </ul>
+        <pre><code>pip install -U diffusers</code></pre>
+        <pre><code>import torch
+from diffusers import FluxPipeline
+
+pipe = FluxPipeline.from_pretrained("black-forest-labs/FLUX.1-dev", torch_dtype=torch.bfloat16)
+pipe.enable_model_cpu_offload()  # save some VRAM by offloading the model to CPU
+
+image = pipe(
+    "A cat holding a sign that says hello world",
+    height=1024,
+    width=1024,
+    guidance_scale=3.5,
+    num_inference_steps=50,
+    max_sequence_length=512,
+    generator=torch.Generator("cpu").manual_seed(0)
+).images[0]
+image.save("flux-dev.png")</code></pre>
+        <p>التحرير ليس ميزة في نقطة الحفظ هذه. إنّ <a href="../blog/flux-hunyuanimage-qwen-image-comparison.html">مقارنة النماذج المحلية</a> تعامل FLUX.1-Fill-dev وFLUX.1-Redux-dev وFLUX.1-canny-dev وFLUX.1-Depth-dev كنقاط حفظ FLUX.1 منفصلة، لا كميزات مدمجة في FLUX.1-dev. وصفات الأوامر لاستبدال الخلفية ولقطات المنتج موجودة في <a href="../prompts/index.html">صفحة الأوامر</a>؛ وأي نموذج يستطيع تشغيلها يعتمد على نقطة الحفظ التي تحمّلها فعلاً.</p>
+        <p>تضع بطاقة النموذج FLUX.1-dev تحت ترخيص FLUX.1 [dev] Non-Commercial License. وتقول أيضاً إن المخرجات المولّدة يمكن استخدامها لأغراض شخصية وعلمية وتجارية كما يصف ذلك الترخيص. اقرأ الترخيص قبل نشر تجاري. إنّ <a href="../blog/flux-hunyuanimage-qwen-image-comparison.html">مقارنة النماذج المحلية</a> تضع هذا إلى جانب HunyuanImage وQwen-Image-Edit-2511.</p>
+
+        <h2>ماذا تغطي 8GB من VRAM حسب التوثيق</h2>
+        <p>إنّ <a href="../blog/hardware-requirements.html">دليل العتاد</a> يعطي NVIDIA RTX 3060 بذاكرة VRAM قدرها 8GB وذاكرة نظام 16GB كحد أدنى لتوليد فئة SDXL والترميم الأساسي. ذلك الرقم ليس حداً أدنى لـ FLUX.1-dev. بطاقة FLUX.1-dev لا تذكر واحداً. تفريغ المعالج في مثال Diffusers طريقة لتقليل ذاكرة GPU، وليس وعداً بأن بطاقة 8GB تكفي.</p>
+        <p>ملاحظات العتاد الأخرى المنشورة في هذا الموقع أوسع من 8GB:</p>
+        <ul>
+          <li><strong>Qwen-Image-Edit-2511</strong> هو نموذج 20B BF16. بطاقة نموذجه لا تنشر حد VRAM أدنى عاماً واحداً. مثال Diffusers في البطاقة هو ما ينبغي قياسه.</li>
+          <li><strong>HunyuanImage 3.0</strong> في فئة مختلفة. دليل العتاد، نقلاً عن جدول نماذج Tencent، يذكر 3 × 80GB على الأقل لنقطة الحفظ الأساسية و8 × 80GB على الأقل لـ Instruct وDistil.</li>
+        </ul>
+        <p>إذا غاب رقم من بطاقة النموذج، تتركه هذه الصفحة. يشرح <a href="../blog/local-ai-image-model-vram-requirements.html">دليل VRAM</a> لماذا يغيّر عدد المعاملات والدقة والتفريغ النتيجة.</p>
+
+        <h2>Mac: ما هو موثّق، وما ليس كذلك</h2>
+        <p>يستطيع Mac تشغيل عميل API لدى Nano Banana. حكم دليل العتاد لعميل السحابة يشمل MacBook Air، لأن ذلك المسار لا يحتاج GPU. الصورة ما زالت تُولَّد في سحابة Google.</p>
+        <p>بالنسبة إلى الأوزان على الجهاز نفسه، تتفرّق المصادر:</p>
+        <ul>
+          <li>تذكر بطاقة Qwen-Image-Edit-2511 تبديل الجهاز إلى <code>"mps"</code> لأجهزة Apple. تلك سلسلة جهاز في المثال، وليست ميزانية ذاكرة مقيسة.</li>
+          <li>يوثّق مستودع HunyuanImage 3.0 إصدار CUDA 12.8 ولا يصف مساراً لـ macOS.</li>
+          <li>توثّق بطاقة FLUX.1-dev كلاً من ComfyUI وDiffusers. وهي لا توثّق متطلب Mac ولا تثبيتاً على Mac.</li>
+        </ul>
+
+        <h2>اختر الصفحة التالية</h2>
+        <ul>
+          <li><a href="../blog/flux-hunyuanimage-qwen-image-comparison.html">قارن FLUX.1-dev وHunyuanImage 3.0 وQwen</a> حسب ملاحظات VRAM المنشورة وملاحظات السرعة والتراخيص.</li>
+          <li><a href="../blog/install-local-ai-image-model-diffusers.html">ثبّت نموذجاً محلياً باستخدام Diffusers</a> حين تعرف أصلاً أي نقطة حفظ تريد.</li>
+          <li><a href="quickstart.html#installation-guides">افتح البداية السريعة</a> لقائمة النماذج الكاملة، ومنها HiDream-O1-Image وZ-Image.</li>
+          <li><a href="../guides/cloud-deployment.html">خطّط لـ GPU مستأجرة</a> حين لا يناسب جدول العتاد الخاص بنقطة الحفظ الحاسوب الذي تملكه. الاستئجار يظل عتاداً بعيداً.</li>
+          <li><a href="minimax-h3-locally.html">تشغيل MiniMax H3 محلياً</a> حين تكون المهمة فيديو 768p مع صوت، بما فيه <a href="first-last-frame-video.html">الإطار الأول والأخير</a>. H3-Base ليس محرّر صور، وهذا الموقع لا يستضيفه.</li>
+        </ul>
+
+        <h2>المصادر</h2>
+        <ul>
+          <li><a href="https://huggingface.co/black-forest-labs/FLUX.1-dev" target="_blank" rel="noopener">https://huggingface.co/black-forest-labs/FLUX.1-dev</a></li>
+          <li><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/image-generation</a></li>
+          <li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">https://huggingface.co/Qwen/Qwen-Image-Edit-2511</a></li>
+          <li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">https://github.com/Tencent-Hunyuan/HunyuanImage-3.0</a></li>
+        </ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

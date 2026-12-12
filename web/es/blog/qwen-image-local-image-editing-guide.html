@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Ejecutar Qwen-Image-Edit-2511 en local con Diffusers</title>
+  <meta name="description" content="Instala y ejecuta Qwen-Image-Edit-2511 con su pipeline oficial de Diffusers, entiende su licencia Apache-2.0 y planifica con honestidad la memoria de la GPU.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/blog/qwen-image-local-image-editing-guide.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/qwen-image-local-image-editing-guide.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/qwen-image-local-image-editing-guide.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/qwen-image-local-image-editing-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/qwen-image-local-image-editing-guide.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="Ejecutar Qwen-Image-Edit-2511 en local con Diffusers">
+<meta property="og:description" content="Instala y ejecuta Qwen-Image-Edit-2511 con su pipeline oficial de Diffusers, entiende su licencia Apache-2.0 y planifica con honestidad la memoria de la GPU.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/qwen-image-local-image-editing-guide.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ejecutar Qwen-Image-Edit-2511 en local con Diffusers">
+<meta name="twitter:description" content="Instala y ejecuta Qwen-Image-Edit-2511 con su pipeline oficial de Diffusers, entiende su licencia Apache-2.0 y planifica con honestidad la memoria de la GPU.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","headline":"Ejecutar Qwen-Image-Edit-2511 en local con Diffusers","description":"Instala y ejecuta Qwen-Image-Edit-2511 con su pipeline oficial de Diffusers, entiende su licencia Apache-2.0 y planifica con honestidad la memoria de la GPU.","datePublished":"2026-08-05","dateModified":"2026-08-13","author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/qwen-image-local-image-editing-guide.html"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"Ejecutar Qwen-Image-Edit-2511 en local con Diffusers","item":"https://www.nano-banana.live/es/blog/qwen-image-local-image-editing-guide.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="../guides/quickstart.html">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../blog.html" class="active">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/qwen-image-local-image-editing-guide.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/qwen-image-local-image-editing-guide.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="qwen-image-local-image-editing-guide.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">Ejecutar Qwen-Image-Edit-2511 en local con Diffusers</span></li></ol></nav>
+
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">← Volver al blog</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Modelos locales • Actualizado el 13 de agosto de 2026</div>
+        <h1>Ejecutar Qwen-Image-Edit-2511 en local con Diffusers</h1>
+        <p class="lead" style="margin:20px auto;">Un modelo de edición de Qwen ya publicado, con pesos oficiales, licencia Apache-2.0 y un pipeline documentado.</p>
+      </header>
+
+      <div class="article-content">
+        <h2>¿Qué hay realmente disponible?</h2>
+        <p><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">Qwen-Image-Edit-2511</a> es un modelo de imagen a imagen con pesos abiertos. La ficha oficial indica un checkpoint BF16 de 20B parámetros bajo la licencia Apache-2.0. Destaca menos deriva de la imagen, mayor consistencia con una persona y con varias, LoRAs de la comunidad integradas, flujos de diseño industrial y razonamiento geométrico.</p>
+
+        <p>Es un producto distinto del lanzamiento alojado de Qwen-Image 3.0. Usa el ID exacto del modelo y su ficha, en lugar de tratar cada versión “Qwen Image” como intercambiable.</p>
+
+        <h2>Planificar el hardware sin un mínimo inventado</h2>
+        <p>La ficha oficial identifica el tamaño del modelo y el tipo de tensor BF16, pero no publica una cifra mínima universal de VRAM. El uso de memoria depende de la versión del pipeline, del número y el tamaño de las imágenes de entrada, de la resolución de salida, de la precisión, de la implementación de atención y de si los componentes se descargan o se cuantizan.</p>
+
+        <ul>
+          <li>Empieza en una máquina CUDA pensada para pipelines de difusión grandes.</li>
+          <li>Usa el ejemplo oficial en BF16 como línea de base.</li>
+          <li>Mide el pico de memoria antes de prometer un requisito de GPU de consumo.</li>
+          <li>Trata las cuantizaciones de terceros como artefactos aparte, con sus propias concesiones de calidad y compatibilidad.</li>
+        </ul>
+
+        <h2>Instala la implementación actual de Diffusers</h2>
+        <p>La ficha completa pide actualmente el código más reciente de Diffusers. Usa un entorno virtual limpio para que la instalación no afecte a otro proyecto.</p>
+
+        <pre><code>python -m venv .venv
+
+# PowerShell
+.venv\Scripts\Activate.ps1
+
+# macOS or Linux
+source .venv/bin/activate
+
+pip install git+https://github.com/huggingface/diffusers
+pip install -U transformers accelerate pillow</code></pre>
+
+        <h2>Ejemplo de edición con una sola imagen</h2>
+        <p>Lo siguiente conserva el pipeline especializado oficial y la estructura de parámetros, y reduce el ejemplo a una sola imagen de entrada local.</p>
+
+        <pre><code>import os
+import torch
+from PIL import Image
+from diffusers import QwenImageEditPlusPipeline
+
+pipeline = QwenImageEditPlusPipeline.from_pretrained(
+    "Qwen/Qwen-Image-Edit-2511",
+    torch_dtype=torch.bfloat16,
+)
+pipeline.to("cuda")
+pipeline.set_progress_bar_config(disable=None)
+
+source = Image.open("input.png").convert("RGB")
+prompt = (
+    "Replace the background with a quiet library. "
+    "Preserve the subject's identity, pose, clothing, and lighting direction."
+)
+
+with torch.inference_mode():
+    result = pipeline(
+        image=[source],
+        prompt=prompt,
+        generator=torch.manual_seed(0),
+        true_cfg_scale=4.0,
+        negative_prompt=" ",
+        num_inference_steps=40,
+        guidance_scale=1.0,
+        num_images_per_prompt=1,
+    ).images[0]
+
+result.save("qwen_edit_2511.png")
+print("Saved", os.path.abspath("qwen_edit_2511.png"))</code></pre>
+
+        <h2>Edición con varias imágenes</h2>
+        <p>El ejemplo oficial acepta varias imágenes PIL en la <code>image</code> lista. Eso permite tareas como combinar sujetos o tomar atributos visuales de más de una referencia. Empieza con dos entradas, deja claro qué imagen aporta cada elemento y revisa la deriva de identidad antes de aumentar la complejidad.</p>
+
+        <pre><code>image_a = Image.open("person.png").convert("RGB")
+image_b = Image.open("material.png").convert("RGB")
+
+result = pipeline(
+    image=[image_a, image_b],
+    prompt="Keep the person from image one; apply the material from image two to the jacket.",
+    generator=torch.manual_seed(0),
+    true_cfg_scale=4.0,
+    negative_prompt=" ",
+    num_inference_steps=40,
+    guidance_scale=1.0,
+).images[0]</code></pre>
+
+        <h2>Cuándo usar esta ruta</h2>
+        <ul>
+          <li>Elige Qwen-Image-Edit-2511 cuando necesites pesos locales, una licencia Apache-2.0 y flujos de edición de imágenes.</li>
+          <li>Elige Nano Banana 2 cuando una API alojada y una infraestructura local mínima importen más que el control sin conexión.</li>
+          <li>No elijas HunyuanImage 3.0 solo porque tiene pesos abiertos; su requisito oficial de varias GPU pertenece a una clase muy distinta. Compáralo en la <a href="hunyuanimage-local-deployment-requirements.html">guía de hardware de Hunyuan</a>.</li>
+        </ul>
+
+        <h2>Fuentes principales</h2>
+        <ul>
+          <li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">Ficha oficial del modelo Qwen-Image-Edit-2511 y su código</a></li>
+          <li><a href="https://github.com/QwenLM/Qwen-Image" target="_blank" rel="noopener">Repositorio oficial de Qwen-Image</a></li>
+          <li><a href="../guides/quickstart.html">Selector de ruta de Nano Banana y comparación de modelos locales</a></li>
+        </ul>
+      </div>
+    </article>
+
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

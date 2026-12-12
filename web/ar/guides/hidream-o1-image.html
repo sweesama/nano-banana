@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758496128431673"
+    crossorigin="anonymous"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P0QMF67972"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-P0QMF67972');
+  </script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#0b0f14" />
+  <meta name="color-scheme" content="dark" />
+
+  <title>دليل التثبيت المحلي لـ HiDream-O1-Image | نموذج صور مفتوح المصدر بالذكاء الاصطناعي</title>
+  <meta name="description" content="دليل التثبيت المحلي لـ HiDream-O1-Image. تعرّف إلى الفرق بين نموذج 8B مفتوح المصدر بترخيص MIT ونموذج HiDream-O1-Image-1.5 التجاري، مع متطلبات العتاد والأمثلة وروابط الإعداد." />
+  <meta name="keywords" content="HiDream-O1-Image, HiDream-O1-Image local install, HiDream open source, HiDream.ai, open source AI image model, MIT image generation model, Nano Banana local alternative" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.nano-banana.live/ar/guides/hidream-o1-image.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/guides/hidream-o1-image.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/guides/hidream-o1-image.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/guides/hidream-o1-image.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/guides/hidream-o1-image.html">
+
+  <link rel="icon" href="../../favicon.png" type="image/png" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <style>
+    .hero-section {
+      text-align: center;
+      padding: 72px 0 44px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, rgba(34, 197, 94, 0.12) 0%, transparent 55%);
+      margin-bottom: 34px;
+    }
+
+    .hero-title {
+      font-size: clamp(42px, 5vw, 68px);
+      line-height: 1.05;
+      margin-bottom: 18px;
+      background: linear-gradient(135deg, #fff 0%, #86efac 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-subtitle {
+      max-width: 850px;
+      margin: 0 auto 26px;
+      color: var(--text-muted);
+      font-size: 1.12rem;
+      line-height: 1.8;
+    }
+
+    .badge-row {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+    }
+
+    .content-card {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: 22px;
+      padding: 30px;
+      margin: 26px 0;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .three-col {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .mini-card {
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .mini-card h3 {
+      margin-bottom: 8px;
+    }
+
+    .mini-card p,
+    .content-card li {
+      color: var(--text-muted);
+      line-height: 1.75;
+    }
+
+    .gallery-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      margin-top: 22px;
+    }
+
+    .gallery-stack img {
+      width: 100%;
+      height: auto;
+      border-radius: 18px;
+      border: 1px solid var(--glass-border);
+      background: #000;
+      display: block;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      margin-top: 18px;
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 720px;
+    }
+
+    .data-table th,
+    .data-table td {
+      padding: 15px;
+      border-bottom: 1px solid var(--glass-border);
+      text-align: left;
+      color: var(--text-muted);
+      vertical-align: top;
+    }
+
+    .data-table th {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.035);
+    }
+
+    pre {
+      overflow-x: auto;
+      background: rgba(0, 0, 0, 0.55);
+      border: 1px solid var(--glass-border);
+      border-radius: 14px;
+      padding: 18px;
+      color: #dbeafe;
+    }
+
+    @media (max-width: 820px) {
+      .two-col,
+      .three-col {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="دليل التثبيت المحلي لـ HiDream-O1-Image | نموذج صور مفتوح المصدر بالذكاء الاصطناعي">
+<meta property="og:description" content="دليل التثبيت المحلي لـ HiDream-O1-Image. تعرّف إلى الفرق بين نموذج 8B مفتوح المصدر بترخيص MIT ونموذج HiDream-O1-Image-1.5 التجاري، مع متطلبات العتاد والأمثلة وروابط الإعداد.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/guides/hidream-o1-image.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="دليل التثبيت المحلي لـ HiDream-O1-Image | نموذج صور مفتوح المصدر بالذكاء الاصطناعي">
+<meta name="twitter:description" content="دليل التثبيت المحلي لـ HiDream-O1-Image. تعرّف إلى الفرق بين نموذج 8B مفتوح المصدر بترخيص MIT ونموذج HiDream-O1-Image-1.5 التجاري، مع متطلبات العتاد والأمثلة وروابط الإعداد.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"HiDream-O1-Image Local Install Guide","description":"دليل التثبيت المحلي لـ HiDream-O1-Image. تعرّف إلى الفرق بين نموذج 8B مفتوح المصدر بترخيص MIT ونموذج HiDream-O1-Image-1.5 التجاري، مع متطلبات العتاد والأمثلة وروابط الإعداد.","url":"https://www.nano-banana.live/guides/hidream-o1-image.html","headline":"دليل التثبيت المحلي لـ HiDream-O1-Image","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/guides/hidream-o1-image.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"البداية السريعة","item":"https://www.nano-banana.live/ar/guides/quickstart.html"},{"@type":"ListItem","position":3,"name":"دليل التثبيت المحلي لـ HiDream-O1-Image","item":"https://www.nano-banana.live/ar/guides/hidream-o1-image.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html" class="logo"><img src="../../favicon.png" alt="Nano Banana" width="24" height="24">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="quickstart.html" class="active">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../about.html">عن الموقع</a>
+        <a href="../blog.html">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../guides/hidream-o1-image.html" hreflang="en" lang="en">English</a>
+      <a href="hidream-o1-image.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/guides/hidream-o1-image.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="quickstart.html">البداية السريعة</a></li><li><span aria-current="page">دليل التثبيت المحلي لـ HiDream-O1-Image</span></li></ol></nav>
+
+    <section class="hero-section">
+      <h1 class="hero-title">دليل التثبيت المحلي لـ HiDream-O1-Image</h1>
+      <p class="hero-subtitle">HiDream-O1-Image نموذج أساس للصور مفتوح المصدر من 8B، من HiDream.ai. تشرح هذه الصفحة ما يمكن تشغيله محلياً، وما هو تجاري فقط، وأي عتاد تحتاجه، ومتى يكون بديلاً محلياً أنسب من Nano Banana.</p>
+      <div class="badge-row">
+        <span class="badge badge-primary">أوزان مفتوحة برخصة MIT</span>
+        <span class="badge badge-gray">نموذج موحّد من 8B</span>
+        <span class="badge badge-gray">بلا VAE</span>
+        <span class="badge badge-gray">أصلي 2048×2048</span>
+      </div>
+      <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+        <a href="#local-install" class="btn btn-primary">ابدأ التثبيت المحلي</a>
+        <a href="quickstart.html#hidream-o1-image" class="btn btn-glass">اعرضه في البداية السريعة</a>
+      </div>
+    </section>
+
+    <section class="content-card">
+      <h2>HiDream المفتوح المصدر مقابل التجاري</h2>
+      <div class="two-col">
+        <div class="mini-card">
+          <h3 style="color:#4ade80;">HiDream-O1-Image مفتوح المصدر</h3>
+          <p>هذه نسخة 8B بترخيص MIT يمكنك استضافتها بنفسك. هي النموذج الذي تغطيه خطوات التثبيت وروابط المستودع في هذه الصفحة.</p>
+          <ul>
+            <li>ترخيص MIT</li>
+            <li>أوزان مفتوحة على Hugging Face</li>
+            <li>مسار مناسب لبحث النص إلى صورة محلياً</li>
+            <li>يحتاج GPU تدعم CUDA للاستخدام العملي</li>
+          </ul>
+        </div>
+        <div class="mini-card">
+          <h3 style="color:#fbbf24;">HiDream-O1-Image-1.5 التجاري</h3>
+          <p>هذا مسار تجاري منفصل مغلق المصدر. هو سحابي فقط، ولا ينبغي وصفه بأنه قابل للتشغيل محلياً.</p>
+          <ul>
+            <li>نموذج تجاري مغلق المصدر</li>
+            <li>قد يتغيّر الترتيب والتوفر؛ تحقق منهما لدى المزود قبل الشراء</li>
+            <li>متاح عبر مسارات منتجات على الإنترنت مثل vivago.ai</li>
+            <li>ليس هدفاً لتثبيت محلي تستضيفه بنفسك</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-card">
+      <h2>لماذا يهم HiDream-O1-Image</h2>
+      <div class="three-col">
+        <div class="mini-card">
+          <h3>UiT على مستوى البكسل</h3>
+          <p>بُني النموذج كـ Transformer موحّد أصلاً فوق البكسلات الخام، بدلاً من جمع VAE منفصل مع خط مرمّز النص.</p>
+        </div>
+        <div class="mini-card">
+          <h3>أوزان مفتوحة من 8B</h3>
+          <p>يوفّر المستودع الرسمي نقاط حفظ Dev كاملة ومقطّرة تحت ترخيص MIT.</p>
+        </div>
+        <div class="mini-card">
+          <h3>إخراج 2K أصلي</h3>
+          <p>يستهدف HiDream توليداً عالي الدقة حتى 2,048 × 2,048، ما يجعله مفيداً للملصقات والمشاهد والتراكيب المفصّلة.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-card">
+      <h2>أمثلة بصرية</h2>
+      <p>تُظهر هذه الأمثلة نوع فئات الإخراج التي ينبغي تقييمها قبل تخصيص وقت GPU لإعداد محلي.</p>
+      <div class="gallery-stack">
+        <img src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/HiDream/general.webp" alt="أمثلة التوليد العام في HiDream-O1-Image" loading="lazy" />
+        <img src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/HiDream/text-layout.webp" alt="أمثلة النص والتوزيع في HiDream-O1-Image" loading="lazy" />
+        <img src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/HiDream/IP_2.jpg" alt="أمثلة IP وثبات الشخصية في HiDream-O1-Image" loading="lazy" />
+      </div>
+    </section>
+
+    <section class="content-card" id="local-install">
+      <h2>مسار التثبيت المحلي</h2>
+      <p>استخدم المستودعات الرسمية أولاً. عامل هذا كنقطة بداية آمنة قبل بناء تطبيقك حول النموذج.</p>
+      <div class="table-wrapper">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>الخطوة</th>
+              <th>ماذا تفعل</th>
+              <th>لماذا يهم</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>افتح صفحة النموذج الرسمية على Hugging Face واقرأ المتطلبات الحالية.</td>
+              <td>مستودعات النماذج قد تتغيّر أسرع من تدوينات المدونة، خصوصاً حول تحسين الذاكرة.</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>جهّز جهازاً بـ CUDA وقس نقطة الحفظ والدقة بعينهما؛ المستودع الرسمي لا ينشر حداً أدنى ثابتاً واحداً.</td>
+              <td>النموذج مفتوح، لكنه ليس خفيفاً كتطبيق سطح مكتب عادي.</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>استخدم أمثلة GitHub الرسمية قبل دمج أوامر مخصصة أو تقديم API.</td>
+              <td>هذا يقلل ضجيج التنقيح ويساعد على فصل مشكلات البيئة عن مشكلات الأمر.</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>أضف Prompt Agent الاختياري فقط بعد أن يعمل التوليد الأساسي.</td>
+              <td>يحسّن Prompt Agent الاستدلال وتخطيط التوزيع، لكنه يضيف تعقيداً إضافياً أثناء التشغيل.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:20px;">
+        <a href="https://huggingface.co/HiDream-ai/HiDream-O1-Image" target="_blank" rel="noopener" class="btn btn-primary">Hugging Face</a>
+        <a href="https://github.com/HiDream-ai/HiDream-O1-Image" target="_blank" rel="noopener" class="btn btn-glass">GitHub</a>
+        <a href="https://huggingface.co/spaces/HiDream-ai/HiDream-O1-Image" target="_blank" rel="noopener" class="btn btn-glass">عرض على الإنترنت</a>
+      </div>
+    </section>
+
+    <section class="content-card">
+      <h2>مخطط إعداد أدنى</h2>
+      <p>هذا مخطط للتخطيط، وليس بديلاً عن README الرسمي. راجع المستودع الرسمي قبل تشغيل الأوامر.</p>
+      <pre><code>git clone https://github.com/HiDream-ai/HiDream-O1-Image.git
+cd HiDream-O1-Image
+
+# Create an isolated Python environment, then install the repository requirements.
+# Use the official README for the latest CUDA, torch, flash-attn, and model download notes.
+
+python app.py</code></pre>
+    </section>
+
+    <section class="content-card">
+      <h2>متى تختار HiDream بدل النماذج المحلية الأخرى</h2>
+      <div class="table-wrapper">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>حالة الاستخدام</th>
+              <th>المسار الأنسب</th>
+              <th>سبب موجز</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>استكشاف النص إلى صورة بمصدر مفتوح</td>
+              <td>HiDream-O1-Image</td>
+              <td>موقع قوي للنص إلى صورة بأوزان مفتوحة، مع معمارية موحّدة حديثة.</td>
+            </tr>
+            <tr>
+              <td>تحرير صور ثقيل واستدلال متعدد الصور</td>
+              <td>HunyuanImage 3.0</td>
+              <td>أنسب حين تكون المهمة مركّزة على التحرير ولديك ذاكرة GPU كافية.</td>
+            </tr>
+            <tr>
+              <td>ملصق أو صور واجهة يكثر فيها الخط</td>
+              <td>Qwen-Image</td>
+              <td>يبقى Qwen مساراً قوياً لعرض النص والتوزيعات المنظمة.</td>
+            </tr>
+            <tr>
+              <td>بلا GPU، وأتمتة بسيطة</td>
+              <td>عميل Nano Banana السحابي</td>
+              <td>يمكن لعميل Python أن يعمل على CPU لأن نموذج الصور يعمل في السحابة.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="content-card">
+      <h2>الأسئلة</h2>
+      <h3>هل HiDream-O1-Image مفتوح المصدر؟</h3>
+      <p>نعم، يُنشر نموذج HiDream-O1-Image من 8B كأوزان مفتوحة تحت ترخيص MIT. نموذج HiDream-O1-Image-1.5 التجاري مختلف وينبغي معاملته كمغلق المصدر.</p>
+      <h3>هل يعمل على حاسوب محمول عادي؟</h3>
+      <p>ليس بصورة واقعية. يتطلب التنفيذ الرسمي GPU تدعم CUDA، لكنه لا ينشر رقم VRAM أدنى عاماً واحداً. قس نقطة الحفظ الكاملة أو Dev، والدقة، وإعداد الانتباه بعينها قبل استئجار العتاد.</p>
+      <h3>هل هذا هو Nano Banana نفسه؟</h3>
+      <p>لا. يشير Nano Banana في هذا الموقع إلى مسار الصور لدى Google/Gemini. يُدرج HiDream-O1-Image كبديل محلي مفتوح المصدر.</p>
+    </section>
+
+    <footer>
+      <p>تحتاج المقارنة الكاملة؟ ابدأ من <a href="quickstart.html">البداية السريعة المحلية لـ Nano Banana</a> أو راجع <a href="../benchmarks/index.html">صفحة المقارنات</a>.</p>
+    </footer>
+  </div>
+</body>
+
+</html>

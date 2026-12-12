@@ -1,0 +1,270 @@
+{
+  "AI Image Editing Prompts for Text and Logo Changes | Nano Banana": {
+    "ar": "أوامر تحرير الصور بالذكاء الاصطناعي لتغيير النص والشعارات | Nano Banana",
+    "es": "Indicaciones de edición de imágenes con IA para cambios de texto y logotipos | Nano Banana"
+  },
+  "AI Image Editing Prompts for Text and Logo Changes": {
+    "ar": "أوامر تحرير الصور بالذكاء الاصطناعي لتغيير النص والشعارات",
+    "es": "Indicaciones de edición de imágenes con IA para cambios de texto y logotipos"
+  },
+  "Prompting • Oct 26, 2026": {
+    "ar": "صياغة الأوامر • 26 أكتوبر 2026",
+    "es": "Indicaciones • 26 oct 2026"
+  },
+  "Practical AI image editing prompts for changing signs, packaging, and logos while preserving product geometry, lighting, and subject identity.": {
+    "ar": "أوامر عملية لتحرير الصور بالذكاء الاصطناعي لتغيير اللافتات والتغليف والشعارات مع الحفاظ على هندسة المنتج والإضاءة وهوية العنصر.",
+    "es": "Indicaciones prácticas de edición de imágenes con IA para cambiar rótulos, envases y logotipos conservando la geometría del producto, la iluminación y la identidad del sujeto."
+  },
+  "When the visual problem is to change words on a sign, package, label, or logo without rebuilding the rest of the image, use a delta prompt: identify the one region to edit, quote the exact replacement copy, list what must remain fixed, and describe how the result should fit the existing light and perspective. A generic “replace the logo” instruction leaves too many decisions undefined. For image typography, Google’s": {
+    "ar": "عندما تكون المشكلة البصرية تغيير الكلمات على لافتة أو عبوة أو ملصق أو شعار من دون إعادة بناء بقية الصورة، استخدم أمر فرق: حدّد المنطقة الوحيدة المراد تحريرها، وانقل نص الاستبدال بحرفه، واذكر ما يجب أن يبقى ثابتاً، وصف كيف تنسجم النتيجة مع الضوء والمنظور القائمين. تعليمة عامة مثل «استبدل الشعار» تترك قرارات كثيرة غير محددة. في خطوط الصورة، فإن Google، في",
+    "es": "Cuando el problema visual es cambiar las palabras de un rótulo, un envase, una etiqueta o un logotipo sin reconstruir el resto de la imagen, usa una indicación de diferencia: identifica la única zona que hay que editar, cita el texto de sustitución exacto, enumera lo que debe permanecer fijo y describe cómo debe encajar el resultado con la luz y la perspectiva existentes. Una instrucción genérica como «sustituye el logotipo» deja demasiadas decisiones sin definir. Para la tipografía de la imagen, Google, en su"
+  },
+  "official Gemini image-generation guidance": {
+    "ar": "توجيهه الرسمي لتوليد الصور عبر Gemini",
+    "es": "guía oficial de generación de imágenes de Gemini"
+  },
+  "says it works best to generate the text first and then request an image using it, so treat exact wording as a separate step.": {
+    "ar": "يرى أن الأفضل توليد النص أولاً ثم طلب صورة تستخدمه، لذا عالج الصياغة الدقيقة كخطوة مستقلة.",
+    "es": "indica que funciona mejor generar el texto primero y después pedir una imagen que lo use, así que trata la redacción exacta como un paso aparte."
+  },
+  "Build a prompt that isolates one change": {
+    "ar": "ابنِ أمراً يعزل تغييراً واحداً",
+    "es": "Construye una indicación que aísle un solo cambio"
+  },
+  "A useful AI image editing prompt contains four functional parts, not necessarily four sentences:": {
+    "ar": "يتكوّن أمر تحرير الصور المفيد من أربعة أجزاء وظيفية، وليس بالضرورة أربع جمل:",
+    "es": "Una indicación útil de edición de imágenes con IA contiene cuatro partes funcionales, no necesariamente cuatro frases:"
+  },
+  "Name the edit and location.": {
+    "ar": "سمِّ التعديل وموقعه.",
+    "es": "Nombra la edición y su ubicación."
+  },
+  "Identify the exact sign, label, logo, object, or region that should change.": {
+    "ar": "حدّد اللافتة أو الملصق أو الشعار أو العنصر أو المنطقة التي يجب أن تتغير، بالتحديد.",
+    "es": "Identifica el rótulo, la etiqueta, el logotipo, el objeto o la zona exactos que deben cambiar."
+  },
+  "Quote the replacement copy.": {
+    "ar": "انقل نص الاستبدال بحرفه.",
+    "es": "Cita el texto de sustitución."
+  },
+  "Preserve capitalization, punctuation, spacing, and spelling exactly.": {
+    "ar": "حافظ على حالة الأحرف وعلامات الترقيم والمسافات والإملاء كما هي تماماً.",
+    "es": "Conserva exactamente las mayúsculas, la puntuación, el espaciado y la ortografía."
+  },
+  "List protected details.": {
+    "ar": "اسرد التفاصيل المحمية.",
+    "es": "Enumera los detalles protegidos."
+  },
+  "State which geometry, identity, pose, composition, and surrounding objects must remain unchanged.": {
+    "ar": "اذكر أي هندسة وهوية ووضعية وتكوين وعناصر محيطة يجب أن تبقى من دون تغيير.",
+    "es": "Indica qué geometría, identidad, pose, composición y objetos circundantes deben permanecer sin cambios."
+  },
+  "Describe integration.": {
+    "ar": "صف الاندماج.",
+    "es": "Describe la integración."
+  },
+  "Match the scene’s perspective, illumination, shadows, material, and scale.": {
+    "ar": "طابق منظور المشهد وإضاءته وظلاله ومادته ومقياسه.",
+    "es": "Iguala la perspectiva, la iluminación, las sombras, el material y la escala de la escena."
+  },
+  "This structure is intentionally specific. It gives the editor a bounded change instead of inviting it to redesign the whole image.": {
+    "ar": "هذه البنية محددة عن قصد. فهي تعطي المحرّر تغييراً محصوراً بدل أن تدعوه إلى إعادة تصميم الصورة كلها.",
+    "es": "Esta estructura es específica a propósito. Le da al editor un cambio acotado en lugar de invitarlo a rediseñar toda la imagen."
+  },
+  "Edit text and logos without rebuilding the scene": {
+    "ar": "حرّر النص والشعارات من دون إعادة بناء المشهد",
+    "es": "Edita texto y logotipos sin reconstruir la escena"
+  },
+  "An AI image prompt for text and logos should separate content from integration. Put the desired wording in quotation marks, identify whether it is a wordmark, icon, sign, label, or package panel, and name the attributes that must remain attached to that surface. If the original typeface, color, or geometry matters, describe those visible properties rather than asking for a generic redesign.": {
+    "ar": "ينبغي لأمر الصور الخاص بالنص والشعارات أن يفصل المحتوى عن الاندماج. ضع الصياغة المطلوبة بين علامتي اقتباس، وحدّد إن كانت اسماً مكتوباً للشعار أو أيقونة أو لافتة أو ملصقاً أو لوحة عبوة، وسمِّ الصفات التي يجب أن تبقى ملازمة لذلك السطح. إذا كان الخط أو اللون أو الشكل الأصلي مهماً، صف تلك الخصائص المرئية بدل طلب إعادة تصميم عامة.",
+    "es": "Una indicación de imagen para texto y logotipos debe separar el contenido de la integración. Pon la redacción deseada entre comillas, indica si es un logotipo textual, un icono, un rótulo, una etiqueta o un panel del envase, y nombra los atributos que deben seguir unidos a esa superficie. Si importan la tipografía, el color o la geometría originales, describe esas propiedades visibles en lugar de pedir un rediseño genérico."
+  },
+  "For a logo edit, name the components separately: replace the icon, replace the wordmark, or replace both while retaining their spacing and alignment. If the logo appears on packaging, also protect the container shape and all other printed copy. These instructions constrain the edit; they do not ask the model to reconstruct the product.": {
+    "ar": "في تعديل الشعار، سمِّ المكوّنات منفصلة: استبدل الأيقونة، أو استبدل الاسم المكتوب، أو استبدل الاثنين مع الإبقاء على التباعد والمحاذاة. إذا ظهر الشعار على التغليف، احمِ أيضاً شكل العبوة وبقية النص المطبوع. هذه التعليمات تقيّد التعديل، ولا تطلب من النموذج إعادة بناء المنتج.",
+    "es": "En una edición de logotipo, nombra los componentes por separado: sustituye el icono, sustituye el logotipo textual o sustituye ambos conservando su espaciado y alineación. Si el logotipo aparece en el envase, protege también la forma del recipiente y el resto del texto impreso. Estas instrucciones limitan la edición; no piden al modelo que reconstruya el producto."
+  },
+  "The": {
+    "ar": "إنّ",
+    "es": "La"
+  },
+  "Nano Banana prompt recipe library": {
+    "ar": "مكتبة وصفات الأوامر في Nano Banana",
+    "es": "biblioteca de recetas de indicaciones de Nano Banana"
+  },
+  "provides a useful starting structure for adding a sign:": {
+    "ar": "توفّر بنية انطلاق مفيدة لإضافة لافتة:",
+    "es": "ofrece una estructura de partida útil para añadir un rótulo:"
+  },
+  "The library presents that recipe for Qwen-Image-Edit-2511 as a local-model example with a strong text-rendering focus. Treat it as model-specific rather than evidence that every cloud or local model renders typography equally well.": {
+    "ar": "تعرض المكتبة تلك الوصفة لـ Qwen-Image-Edit-2511 كمثال لنموذج محلي يركّز بقوة على رسم النص. عاملها على أنها خاصة بهذا النموذج، لا دليلاً على أن كل نموذج سحابي أو محلي يرسم الخطوط بالجودة نفسها.",
+    "es": "La biblioteca presenta esa receta para Qwen-Image-Edit-2511 como ejemplo de modelo local centrado en dibujar el texto. Trátala como específica de ese modelo, no como prueba de que todo modelo en la nube o local dibuja la tipografía igual de bien."
+  },
+  "Background replacement prompt and identity lock": {
+    "ar": "أمر استبدال الخلفية وتثبيت الهوية",
+    "es": "Indicación de sustitución del fondo y bloqueo de identidad"
+  },
+  "A product image editing prompt should protect geometry and label artwork as explicitly as it specifies the new setting.": {
+    "ar": "ينبغي لأمر تحرير صورة منتج أن يحمي الهندسة ورسم الملصق بالوضوح نفسه الذي يحدد به المكان الجديد.",
+    "es": "Una indicación para editar la imagen de un producto debe proteger la geometría y el arte de la etiqueta con la misma claridad con la que indica el entorno nuevo."
+  },
+  "Preserve identity AI image edit:": {
+    "ar": "تحرير صورة بالذكاء الاصطناعي مع حفظ الهوية:",
+    "es": "Edición de imagen con IA que conserva la identidad:"
+  },
+  "list identity-bearing features and scene features separately. The recipe library’s identity-consistency example changes a background to a sunny beach while retaining character identity and matching the new lighting and shadows.": {
+    "ar": "اسرد سمات الهوية وسمات المشهد كلّاً على حدة. مثال اتساق الهوية في مكتبة الوصفات يغيّر الخلفية إلى شاطئ مشمس مع الإبقاء على هوية الشخصية ومطابقة الإضاءة والظلال الجديدتين.",
+    "es": "enumera por separado los rasgos que identifican al sujeto y los rasgos de la escena. El ejemplo de consistencia de identidad de la biblioteca de recetas cambia el fondo a una playa soleada, conserva la identidad del personaje y ajusta la iluminación y las sombras nuevas."
+  },
+  "For a keep face unchanged AI edit, repeat facial identity, hairstyle, expression, pose, clothing, and framing as protected elements. The background and illumination may change; the person should not. These examples are available in the": {
+    "ar": "لإبقاء الوجه من دون تغيير في تحرير بالذكاء الاصطناعي، أعد ذكر هوية الوجه وتسريحة الشعر والتعبير والوضعية والملابس والإطار كعناصر محمية. قد تتغير الخلفية والإضاءة، أما الشخص فلا. هذه الأمثلة متاحة في",
+    "es": "Para una edición con IA que deje el rostro sin cambios, repite la identidad facial, el peinado, la expresión, la pose, la ropa y el encuadre como elementos protegidos. El fondo y la iluminación pueden cambiar; la persona no. Estos ejemplos están en la"
+  },
+  "background and identity prompt collection": {
+    "ar": "مجموعة أوامر الخلفية والهوية",
+    "es": "colección de indicaciones de fondo e identidad"
+  },
+  "Run the edit as a controlled sequence": {
+    "ar": "شغّل التعديل كتسلسل مضبوط",
+    "es": "Ejecuta la edición como una secuencia controlada"
+  },
+  "Use this order for repeatable image-editing recipes:": {
+    "ar": "استخدم هذا الترتيب لوصفات تحرير الصور القابلة للتكرار:",
+    "es": "Usa este orden para recetas de edición de imagen repetibles:"
+  },
+  "Supply the source image": {
+    "ar": "قدّم صورة المصدر",
+    "es": "Aporta la imagen de origen"
+  },
+  "and state the intended difference in one sentence.": {
+    "ar": "واذكر الفرق المقصود في جملة واحدة.",
+    "es": "e indica la diferencia prevista en una frase."
+  },
+  "Quote the exact copy": {
+    "ar": "انقل النص الحرفي",
+    "es": "Cita el texto exacto"
+  },
+  "and identify its surface and location.": {
+    "ar": "وحدّد سطحه وموقعه.",
+    "es": "e identifica su superficie y su ubicación."
+  },
+  "Separate the must-keep list": {
+    "ar": "افصل قائمة ما يجب إبقاؤه",
+    "es": "Separa la lista de lo que debe conservarse"
+  },
+  "from the elements that may change.": {
+    "ar": "عن العناصر التي يجوز أن تتغير.",
+    "es": "de los elementos que pueden cambiar."
+  },
+  "Describe integration": {
+    "ar": "صف الاندماج",
+    "es": "Describe la integración"
+  },
+  "with perspective, illumination, shadows, texture, and scale.": {
+    "ar": "من حيث المنظور والإضاءة والظلال والملمس والمقياس.",
+    "es": "con la perspectiva, la iluminación, las sombras, la textura y la escala."
+  },
+  "Inspect the result": {
+    "ar": "افحص النتيجة",
+    "es": "Revisa el resultado"
+  },
+  "by checking the text character by character and comparing every protected element.": {
+    "ar": "بالتحقق من النص حرفاً حرفاً ومقارنة كل عنصر محمي.",
+    "es": "comprobando el texto carácter por carácter y comparando cada elemento protegido."
+  },
+  "Make a narrow correction": {
+    "ar": "أدخل تصحيحاً ضيقاً",
+    "es": "Haz una corrección estrecha"
+  },
+  "when one element fails instead of rewriting the entire edit.": {
+    "ar": "عندما يفشل عنصر واحد، بدل إعادة كتابة التعديل كله.",
+    "es": "cuando falle un solo elemento, en lugar de reescribir toda la edición."
+  },
+  "Google’s documentation demonstrates iterative editing with": {
+    "ar": "توضّح وثائق Google التحرير التكراري عبر",
+    "es": "La documentación de Google muestra la edición iterativa con"
+  },
+  ": a follow-up asks the model to change an infographic into Spanish while leaving every other element unchanged. The same pattern works for a sign: correct only the lettering and explicitly protect the rest of the image. Prompt wording is not a correctness guarantee, so verification remains part of the workflow.": {
+    "ar": ": يطلب المتابعة من النموذج تحويل مخطط معلومات إلى الإسبانية مع ترك كل عنصر آخر من دون تغيير. النمط نفسه يصلح للافتة: صحّح الحروف فقط واحمِ بقية الصورة صراحة. صياغة الأمر ليست ضماناً للصحة، لذا يبقى التحقق جزءاً من سير العمل.",
+    "es": ": una continuación pide al modelo pasar una infografía al español y dejar igual cada otro elemento. El mismo patrón sirve para un rótulo: corrige solo las letras y protege de forma explícita el resto de la imagen. La redacción de la indicación no garantiza un resultado correcto, así que la verificación sigue formando parte del flujo."
+  },
+  "Google also states that generated images include a SynthID watermark. Plan for that provenance mark in the output rather than promising an unmarked deliverable. See the": {
+    "ar": "تذكر Google أيضاً أن الصور المولَّدة تتضمن علامة SynthID المائية. خطّط لوجود علامة المصدر هذه في الناتج بدل الوعد بتسليم بلا علامة. راجع",
+    "es": "Google también indica que las imágenes generadas incluyen una marca de agua SynthID. Cuenta con esa marca de procedencia en el resultado en lugar de prometer una entrega sin marca. Consulta la"
+  },
+  "official image-generation documentation": {
+    "ar": "وثائق توليد الصور الرسمية",
+    "es": "documentación oficial de generación de imágenes"
+  },
+  "for the current behavior.": {
+    "ar": "لمعرفة السلوك الحالي.",
+    "es": "para conocer el comportamiento actual."
+  },
+  "Match the workflow to a cloud or local model": {
+    "ar": "طابق سير العمل مع نموذج سحابي أو محلي",
+    "es": "Ajusta el flujo a un modelo en la nube o local"
+  },
+  "Gemini cloud API:": {
+    "ar": "API السحابية من Gemini:",
+    "es": "API de Gemini en la nube:"
+  },
+  "The documented workflow accepts text instructions and input images. It is the appropriate choice when you want to send an image and a natural-language edit without configuring a local sampler.": {
+    "ar": "يقبل سير العمل الموثّق تعليمات نصية وصوراً مدخلة. وهو الخيار المناسب عندما تريد إرسال صورة وتعديل بلغة طبيعية من دون إعداد عيّان محلي.",
+    "es": "El flujo documentado acepta instrucciones de texto e imágenes de entrada. Es la opción adecuada cuando quieres enviar una imagen y una edición en lenguaje natural sin configurar un muestreador local."
+  },
+  "Local open-weight workflow:": {
+    "ar": "سير عمل محلي بأوزان مفتوحة:",
+    "es": "Flujo local de pesos abiertos:"
+  },
+  "Compatible local pipelines may expose settings such as": {
+    "ar": "قد تعرض المسارات المحلية المتوافقة إعدادات مثل",
+    "es": "Los flujos locales compatibles pueden exponer ajustes como"
+  },
+  ", and": {
+    "ar": "، و",
+    "es": ", y"
+  },
+  ". The recipe library explicitly labels these as open-model starting points, not Gemini API parameters, so do not paste them into a Gemini request.": {
+    "ar": ". تصنّف مكتبة الوصفات هذه صراحة كنقاط انطلاق لنماذج مفتوحة، لا كمعاملات API من Gemini، لذا لا تلصقها في طلب إلى Gemini.",
+    "es": ". La biblioteca de recetas las etiqueta de forma explícita como puntos de partida de modelos abiertos, no como parámetros de la API de Gemini, así que no las pegues en una solicitud a Gemini."
+  },
+  "Model-specific choices:": {
+    "ar": "خيارات خاصة بالنموذج:",
+    "es": "Decisiones específicas del modelo:"
+  },
+  "Start with a recipe written for the local model you actually run. The same natural-language prompt does not make a local model part of the Gemini API, and a recipe for one local model should not be treated as a capability guarantee for another.": {
+    "ar": "ابدأ بوصفة مكتوبة للنموذج المحلي الذي تشغّله فعلاً. الأمر نفسه باللغة الطبيعية لا يجعل النموذج المحلي جزءاً من API Gemini، ولا ينبغي معاملة وصفة لنموذج محلي واحد كضمان لقدرة نموذج آخر.",
+    "es": "Empieza con una receta escrita para el modelo local que de verdad ejecutas. La misma indicación en lenguaje natural no convierte un modelo local en parte de la API de Gemini, y una receta para un modelo local no debe tratarse como garantía de capacidad de otro."
+  },
+  "For additional patterns, compare the": {
+    "ar": "للمزيد من الأنماط، قارن",
+    "es": "Para más patrones, compara las"
+  },
+  "AI image prompt recipes": {
+    "ar": "وصفات أوامر صور الذكاء الاصطناعي",
+    "es": "recetas de indicaciones para imágenes con IA"
+  },
+  "and check the": {
+    "ar": "وراجع",
+    "es": "y consulta las"
+  },
+  "Nano Banana FAQ": {
+    "ar": "أسئلة Nano Banana الشائعة",
+    "es": "preguntas frecuentes de Nano Banana"
+  },
+  "for cloud-versus-local workflow details. The strongest editing prompt is not simply the longest one: it makes one measurable change, quotes the required content, and explicitly states what the model must preserve.": {
+    "ar": "لتفاصيل سير العمل بين السحابة والمحلي. أقوى أمر تحرير ليس ببساطة الأطول: فهو يجري تغييراً واحداً يمكن قياسه، وينقل المحتوى المطلوب بحرفه، ويذكر صراحة ما يجب أن يحافظ عليه النموذج.",
+    "es": "para los detalles del flujo entre la nube y lo local. La indicación de edición más sólida no es simplemente la más larga: hace un cambio medible, cita el contenido exigido y declara de forma explícita qué debe conservar el modelo."
+  },
+  "https://ai.google.dev/gemini-api/docs/image-generation": {
+    "ar": "https://ai.google.dev/gemini-api/docs/image-generation",
+    "es": "https://ai.google.dev/gemini-api/docs/image-generation"
+  },
+  "https://www.nano-banana.live/prompts/": {
+    "ar": "https://www.nano-banana.live/prompts/",
+    "es": "https://www.nano-banana.live/prompts/"
+  },
+  "Breadcrumb": {
+    "ar": "مسار التنقل",
+    "es": "Ruta de navegación"
+  }
+}

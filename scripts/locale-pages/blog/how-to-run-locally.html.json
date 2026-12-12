@@ -1,0 +1,354 @@
+{
+  "Nano Banana 2 Local Model: API Client Install Guide": {
+    "ar": "نموذج Nano Banana 2 المحلي: دليل تثبيت عميل API",
+    "es": "Modelo local de Nano Banana 2: guía de instalación del cliente de API"
+  },
+  "Integration • Jan 20, 2026 • Updated Nov 2, 2026": {
+    "ar": "التكامل • 20 يناير 2026 • محدّث في 2 نوفمبر 2026",
+    "es": "Integración • 20 ene 2026 • Actualizado el 2 nov 2026"
+  },
+  "No: there is no Nano Banana 2 local model, and Nano Banana 2 does not perform inference on your PC.": {
+    "ar": "لا: لا يوجد نموذج Nano Banana 2 محلي، وNano Banana 2 لا يجري الاستدلال على حاسوبك.",
+    "es": "No: no existe un modelo local de Nano Banana 2, y Nano Banana 2 no realiza la inferencia en tu PC."
+  },
+  "You can install its Python API client locally without a local GPU, but generation runs in Google's cloud and requires a connection. A different open-weight model is needed for offline inference.": {
+    "ar": "يمكنك تثبيت عميل API لـ Python الخاص به محليًا دون GPU محلية، لكن التوليد يجري في سحابة Google ويتطلب اتصالًا. يلزم نموذج آخر ذو أوزان مفتوحة للاستدلال دون اتصال.",
+    "es": "Puedes instalar su cliente de API de Python en local sin una GPU local, pero la generación se ejecuta en la nube de Google y requiere conexión. Para la inferencia sin conexión hace falta otro modelo de pesos abiertos."
+  },
+  "Model selection checked": {
+    "ar": "تم التحقق من اختيار النموذج",
+    "es": "Selección de modelo comprobada"
+  },
+  "October 9, 2026": {
+    "ar": "9 أكتوبر 2026",
+    "es": "9 de octubre de 2026"
+  },
+  ": Google recommends": {
+    "ar": ": توصي Google",
+    "es": ": Google recomienda"
+  },
+  "Nano Banana 2.1 for new projects": {
+    "ar": "Nano Banana 2.1 للمشاريع الجديدة",
+    "es": "Nano Banana 2.1 para proyectos nuevos"
+  },
+  ". The linked Nano Banana 2 tutorial remains pinned to": {
+    "ar": ". ويبقى درس Nano Banana 2 المرتبط مثبتًا على",
+    "es": ". El tutorial enlazado de Nano Banana 2 sigue fijado a"
+  },
+  ". This page explains client setup, not a conversion of Google's model into local weights.": {
+    "ar": ". تشرح هذه الصفحة إعداد العميل، لا تحويل نموذج Google إلى أوزان محلية.",
+    "es": ". Esta página explica la configuración del cliente, no una conversión del modelo de Google en pesos locales."
+  },
+  "The \"Closed Source\" Reality": {
+    "ar": "واقع «مغلق المصدر»",
+    "es": "La realidad del «código cerrado»"
+  },
+  "Before we begin, a crucial clarification:": {
+    "ar": "قبل أن نبدأ، توضيح حاسم:",
+    "es": "Antes de empezar, una aclaración crucial:"
+  },
+  "Nano Banana 2 cannot truly run offline.": {
+    "ar": "لا يمكن لـ Nano Banana 2 أن يعمل دون اتصال فعلًا.",
+    "es": "Nano Banana 2 no puede ejecutarse realmente sin conexión."
+  },
+  "Why? Because the core model is": {
+    "ar": "لماذا؟ لأن النموذج الأساسي",
+    "es": "¿Por qué? Porque el modelo central es"
+  },
+  "closed source": {
+    "ar": "مغلق المصدر",
+    "es": "de código cerrado"
+  },
+  ". It runs on Google's current Gemini image infrastructure, while your machine only acts as the local controller. When you \"run it locally,\" you are actually running a": {
+    "ar": ". يعمل على بنية صور Gemini الحالية من Google، بينما يعمل جهازك كمتحكم محلي فقط. عندما «تشغّله محليًا»، فأنت في الواقع تشغّل",
+    "es": ". Se ejecuta en la infraestructura actual de imágenes Gemini de Google, mientras que tu equipo solo actúa como controlador local. Cuando «lo ejecutas localmente», en realidad ejecutas un"
+  },
+  "local client": {
+    "ar": "عميلًا محليًا",
+    "es": "cliente local"
+  },
+  "that sends instructions to the cloud model.": {
+    "ar": "يرسل التعليمات إلى النموذج السحابي.",
+    "es": "que envía instrucciones al modelo en la nube."
+  },
+  "Step 1: Get Your API Key": {
+    "ar": "الخطوة 1: احصل على مفتاح API",
+    "es": "Paso 1: obtén tu clave de API"
+  },
+  "Because inference happens in Google's cloud, the Python client needs a Gemini API key.": {
+    "ar": "لأن الاستدلال يحدث في سحابة Google، يحتاج عميل Python إلى مفتاح API لـ Gemini.",
+    "es": "Como la inferencia ocurre en la nube de Google, el cliente de Python necesita una clave de API de Gemini."
+  },
+  "Visit": {
+    "ar": "زر",
+    "es": "Visita"
+  },
+  "Google AI Studio": {
+    "ar": "Google AI Studio",
+    "es": "Google AI Studio"
+  },
+  "Click \"Get API Key\".": {
+    "ar": "انقر «Get API Key».",
+    "es": "Haz clic en «Get API Key»."
+  },
+  "Copy it to a safe place.": {
+    "ar": "انسخه إلى مكان آمن.",
+    "es": "Cópiala en un lugar seguro."
+  },
+  "Before sending images, check": {
+    "ar": "قبل إرسال الصور، راجع",
+    "es": "Antes de enviar imágenes, consulta"
+  },
+  "current pricing": {
+    "ar": "التسعير الحالي",
+    "es": "los precios actuales"
+  },
+  "for the exact model and account. This setup guide does not promise a free tier or a fixed generation cost.": {
+    "ar": "للنموذج والحساب الدقيقين. لا يعد دليل الإعداد هذا بفئة مجانية أو بتكلفة توليد ثابتة.",
+    "es": "del modelo y de la cuenta exactos. Esta guía de configuración no promete un nivel gratuito ni un coste fijo de generación."
+  },
+  "Step 2: Prepare Your Environment": {
+    "ar": "الخطوة 2: جهّز بيئتك",
+    "es": "Paso 2: prepara tu entorno"
+  },
+  "You don't need a GPU, but you do need Python.": {
+    "ar": "لا تحتاج إلى GPU، لكنك تحتاج إلى Python.",
+    "es": "No necesitas una GPU, pero sí necesitas Python."
+  },
+  "Step 3: Install the Client SDK": {
+    "ar": "الخطوة 3: ثبّت SDK العميل",
+    "es": "Paso 3: instala el SDK del cliente"
+  },
+  "We use the official Google GenAI SDK to communicate with the Nano Banana 2 model.": {
+    "ar": "نستخدم Google GenAI SDK الرسمي للتواصل مع نموذج Nano Banana 2.",
+    "es": "Usamos el SDK oficial Google GenAI para comunicarnos con el modelo Nano Banana 2."
+  },
+  "The import check does not call Google or test model access. If it fails, confirm that the activated environment and": {
+    "ar": "لا يستدعي فحص الاستيراد Google ولا يختبر الوصول إلى النموذج. إذا فشل، تأكد من أن البيئة المفعّلة و",
+    "es": "La comprobación de importación no llama a Google ni prueba el acceso al modelo. Si falla, confirma que el entorno activado y"
+  },
+  "refer to the same Python installation.": {
+    "ar": "تشيران إلى تثبيت Python نفسه.",
+    "es": "se refieren a la misma instalación de Python."
+  },
+  "Step 4: Configure the API Key": {
+    "ar": "الخطوة 4: اضبط مفتاح API",
+    "es": "Paso 4: configura la clave de API"
+  },
+  "Google's": {
+    "ar": "توثيق Google",
+    "es": "De Google, la"
+  },
+  "API-key documentation": {
+    "ar": "لمفتاح API",
+    "es": "documentación de la clave de API"
+  },
+  "supports": {
+    "ar": "يدعم",
+    "es": "admite"
+  },
+  "or": {
+    "ar": "أو",
+    "es": "o"
+  },
+  "; when both exist,": {
+    "ar": "؛ وعندما يوجد كلاهما،",
+    "es": "; cuando existen ambas,"
+  },
+  "takes precedence. Keep keys out of public repositories and browser-side code.": {
+    "ar": "تكون لها الأولوية. أبقِ المفاتيح خارج المستودعات العامة والشيفرة من جهة المتصفح.",
+    "es": "tiene prioridad. Mantén las claves fuera de los repositorios públicos y del código del lado del navegador."
+  },
+  "For the current PowerShell session:": {
+    "ar": "لجلسة PowerShell الحالية:",
+    "es": "Para la sesión actual de PowerShell:"
+  },
+  "For the current Bash or Zsh session:": {
+    "ar": "لجلسة Bash أو Zsh الحالية:",
+    "es": "Para la sesión actual de Bash o Zsh:"
+  },
+  "Check that a key is present without printing its value:": {
+    "ar": "تحقق من وجود مفتاح دون طباعة قيمته:",
+    "es": "Comprueba que hay una clave sin imprimir su valor:"
+  },
+  "For persistent Windows configuration and terminal refresh behavior, see": {
+    "ar": "لإعداد Windows الدائم وسلوك تحديث الطرفية، راجع",
+    "es": "Para la configuración persistente de Windows y el comportamiento al actualizar la terminal, consulta"
+  },
+  "the Windows environment-variable guide": {
+    "ar": "دليل متغيرات البيئة في Windows",
+    "es": "la guía de variables de entorno de Windows"
+  },
+  "Step 5: Send One Image with a Versioned Example": {
+    "ar": "الخطوة 5: أرسل صورة واحدة بمثال ذي إصدار",
+    "es": "Paso 5: envía una imagen con un ejemplo versionado"
+  },
+  "The API surface changes over time, so use the maintained": {
+    "ar": "تتغير واجهة API مع الوقت، لذا استخدم",
+    "es": "La superficie de la API cambia con el tiempo, así que usa el"
+  },
+  "Nano Banana 2 Python tutorial": {
+    "ar": "درس Python المُصان لـ Nano Banana 2",
+    "es": "tutorial de Python mantenido de Nano Banana 2"
+  },
+  ". It follows Google's current": {
+    "ar": ". ويتبع الحالي لدى Google،",
+    "es": ". Sigue el actual de Google,"
+  },
+  "Interactions API, keeps the key in an environment variable, uploads the input with its MIME type, and decodes the returned image.": {
+    "ar": "Interactions API، ويبقي المفتاح في متغير بيئة، ويرفع الإدخال مع نوع MIME الخاص به، ويفك ترميز الصورة المُعادة.",
+    "es": "Interactions API, mantiene la clave en una variable de entorno, sube la entrada con su tipo MIME y decodifica la imagen devuelta."
+  },
+  "For the underlying source of truth, compare the example against": {
+    "ar": "وللمصدر الأساسي، قارن المثال مع",
+    "es": "Para la fuente de verdad subyacente, compara el ejemplo con"
+  },
+  "Google's image-generation documentation": {
+    "ar": "توثيق توليد الصور لدى Google",
+    "es": "la documentación de generación de imágenes de Google"
+  },
+  "Start with one input and save the model ID, SDK version, prompt, output and any error. Then continue with": {
+    "ar": "ابدأ بمدخل واحد واحفظ معرّف النموذج وإصدار SDK والأمر والمخرج وأي خطأ. ثم تابع مع",
+    "es": "Empieza con una entrada y guarda el ID del modelo, la versión del SDK, la indicación, la salida y cualquier error. Luego continúa con"
+  },
+  "the image input workflow": {
+    "ar": "سير عمل إدخال الصورة",
+    "es": "el flujo de entrada de imagen"
+  },
+  "aspect-ratio and resolution settings": {
+    "ar": "إعدادات نسبة العرض والدقة",
+    "es": "los ajustes de relación de aspecto y resolución"
+  },
+  "If Setup Fails": {
+    "ar": "إذا فشل الإعداد",
+    "es": "Si falla la configuración"
+  },
+  "Import or interpreter errors:": {
+    "ar": "أخطاء الاستيراد أو المفسّر:",
+    "es": "Errores de importación o del intérprete:"
+  },
+  "revisit the virtual environment and the": {
+    "ar": "راجع البيئة الافتراضية و",
+    "es": "vuelve al entorno virtual y a la"
+  },
+  "installation troubleshooting guide": {
+    "ar": "دليل استكشاف أخطاء التثبيت",
+    "es": "guía de solución de problemas de instalación"
+  },
+  "Authentication, quota or model-access errors:": {
+    "ar": "أخطاء المصادقة أو الحصة أو الوصول إلى النموذج:",
+    "es": "Errores de autenticación, de cuota o de acceso al modelo:"
+  },
+  "use the exact error response and the": {
+    "ar": "استخدم استجابة الخطأ الدقيقة و",
+    "es": "usa la respuesta de error exacta y la"
+  },
+  "403/429 troubleshooting guide": {
+    "ar": "دليل استكشاف أخطاء 403/429",
+    "es": "guía de solución de problemas 403/429"
+  },
+  "; successful SDK installation does not establish account access.": {
+    "ar": "؛ فتثبيت SDK بنجاح لا يثبت الوصول إلى الحساب.",
+    "es": "; una instalación correcta del SDK no establece el acceso a la cuenta."
+  },
+  "Data-handling questions:": {
+    "ar": "أسئلة التعامل مع البيانات:",
+    "es": "Preguntas sobre el tratamiento de datos:"
+  },
+  "review": {
+    "ar": "راجع",
+    "es": "revisa"
+  },
+  "cloud processing and API privacy": {
+    "ar": "المعالجة السحابية وخصوصية API",
+    "es": "el procesamiento en la nube y la privacidad de la API"
+  },
+  "before uploading private images.": {
+    "ar": "قبل رفع الصور الخاصة.",
+    "es": "antes de subir imágenes privadas."
+  },
+  "What About ChatGPT Image 2?": {
+    "ar": "ماذا عن ChatGPT Image 2؟",
+    "es": "¿Y ChatGPT Image 2?"
+  },
+  "Same boundary:": {
+    "ar": "الحد نفسه:",
+    "es": "El mismo límite:"
+  },
+  "OpenAI documents": {
+    "ar": "توثّق OpenAI",
+    "es": "OpenAI documenta"
+  },
+  "GPT Image 2": {
+    "ar": "GPT Image 2",
+    "es": "GPT Image 2"
+  },
+  "as an API image generation and editing model. No public GPT Image 2 weights are listed for self-hosted inference.": {
+    "ar": "كنموذج API لتوليد الصور وتحريرها. ولا تُدرج أوزان عامة لـ GPT Image 2 للاستدلال المستضاف ذاتيًا.",
+    "es": "como un modelo de API para generar y editar imágenes. No hay pesos públicos de GPT Image 2 listados para inferencia autoalojada."
+  },
+  "A tutorial can run an API client on your computer, but that does not make the underlying model local.": {
+    "ar": "يمكن لدرس أن يشغّل عميل API على حاسوبك، لكن ذلك لا يجعل النموذج الأساسي محليًا.",
+    "es": "Un tutorial puede ejecutar un cliente de API en tu equipo, pero eso no hace local el modelo subyacente."
+  },
+  "Want True Offline?": {
+    "ar": "هل تريد العمل دون اتصال فعلًا؟",
+    "es": "¿Quieres estar realmente sin conexión?"
+  },
+  "Choose a separate model from the": {
+    "ar": "اختر نموذجًا منفصلًا من",
+    "es": "Elige un modelo distinto en el"
+  },
+  "offline-model route chooser": {
+    "ar": "منتقي مسار النموذج دون اتصال",
+    "es": "selector de rutas de modelos sin conexión"
+  },
+  ". Begin with": {
+    "ar": ". ابدأ بـ",
+    "es": ". Empieza por"
+  },
+  "Qwen image editing": {
+    "ar": "تحرير صور Qwen",
+    "es": "la edición de imágenes Qwen"
+  },
+  "HunyuanImage hardware requirements": {
+    "ar": "متطلبات عتاد HunyuanImage",
+    "es": "los requisitos de hardware de HunyuanImage"
+  },
+  ", or": {
+    "ar": "، أو",
+    "es": ", o"
+  },
+  "Z-Image generation": {
+    "ar": "توليد Z-Image",
+    "es": "la generación con Z-Image"
+  },
+  ", depending on the task.": {
+    "ar": "، حسب المهمة.",
+    "es": ", según la tarea."
+  },
+  "Prepare the checkpoint and dependencies before disconnecting, check the exact license, and validate the pipeline without network access. Different precision, resolution and inputs can change memory use; consult": {
+    "ar": "جهّز نقطة التحقق والاعتماديات قبل قطع الاتصال، وتحقق من الترخيص الدقيق، واختبر المسار دون وصول إلى الشبكة. يمكن أن تغيّر الدقة والاستبانة والمدخلات استخدام الذاكرة؛ راجع",
+    "es": "Prepara el punto de control y las dependencias antes de desconectarte, comprueba la licencia exacta y valida el pipeline sin acceso a la red. Una precisión, resolución y entradas distintas pueden cambiar el uso de memoria; consulta"
+  },
+  "the VRAM planning guide": {
+    "ar": "دليل تخطيط VRAM",
+    "es": "la guía de planificación de VRAM"
+  },
+  "rather than assuming one GPU minimum fits every model.": {
+    "ar": "بدل افتراض أن حد GPU أدنى واحد يناسب كل نموذج.",
+    "es": "en lugar de suponer que un mínimo de GPU vale para todos los modelos."
+  },
+  "There is no Nano Banana 2 local model to download. This guide installs the Python API client on your computer; image generation still runs in Google": {
+    "ar": "لا يوجد نموذج Nano Banana 2 محلي للتنزيل. يثبّت هذا الدليل عميل API لـ Python على حاسوبك؛ ويظل توليد الصور يعمل في Google",
+    "es": "No hay un modelo local de Nano Banana 2 para descargar. Esta guía instala el cliente de API de Python en tu equipo; la generación de imágenes sigue ejecutándose en Google"
+  },
+  "Nano": {
+    "ar": "Nano",
+    "es": "Nano"
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

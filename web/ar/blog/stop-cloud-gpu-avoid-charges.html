@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي وتتجنّب الرسوم | Nano Banana</title>
+  <meta name="description" content="تعرّف كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي على RunPod، وما الذي يظل يُفوتر بعد الإيقاف، وكيف تُنهي بأمان لتتجنّب رسوماً مفاجئة.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/stop-cloud-gpu-avoid-charges.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/stop-cloud-gpu-avoid-charges.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/stop-cloud-gpu-avoid-charges.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/stop-cloud-gpu-avoid-charges.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/stop-cloud-gpu-avoid-charges.html">
+  <!-- PAGE-METADATA:START -->
+<meta property="og:title" content="كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي وتتجنّب الرسوم | Nano Banana">
+<meta property="og:description" content="تعرّف كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي على RunPod، وما الذي يظل يُفوتر بعد الإيقاف، وكيف تُنهي بأمان لتتجنّب رسوماً مفاجئة.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/stop-cloud-gpu-avoid-charges.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي وتتجنّب الرسوم | Nano Banana">
+<meta name="twitter:description" content="تعرّف كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي على RunPod، وما الذي يظل يُفوتر بعد الإيقاف، وكيف تُنهي بأمان لتتجنّب رسوماً مفاجئة.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي وتتجنّب الرسوم","description":"تعرّف كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي على RunPod، وما الذي يظل يُفوتر بعد الإيقاف، وكيف تُنهي بأمان لتتجنّب رسوماً مفاجئة.","datePublished":"2026-10-16","dateModified":"2026-10-16","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/stop-cloud-gpu-avoid-charges.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي وتتجنّب الرسوم","item":"https://www.nano-banana.live/ar/blog/stop-cloud-gpu-avoid-charges.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/stop-cloud-gpu-avoid-charges.html" hreflang="en" lang="en">English</a>
+      <a href="stop-cloud-gpu-avoid-charges.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/stop-cloud-gpu-avoid-charges.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار التنقل"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي وتتجنّب الرسوم</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">GPU سحابية • 16 أكتوبر 2026</div>
+        <h1>كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي وتتجنّب الرسوم</h1>
+        <p class="lead" style="margin:20px auto;">تعرّف كيف توقف GPU سحابية لتوليد الصور بالذكاء الاصطناعي على RunPod، وما الذي يظل يُفوتر بعد الإيقاف، وكيف تُنهي بأمان لتتجنّب رسوماً مفاجئة.</p>
+      </header>
+      <div class="article-content">
+        <p>إيقاف GPU سحابية لتوليد الصور بالذكاء الاصطناعي يعني تحرير GPU حتى تنتهي فوترة الحوسبة، مع الإبقاء على بيانات <code>/workspace</code> على قرص الحجم. وفي RunPod، يفعل إجراء Stop ذلك بالضبط، لكنه ليس إغلاقاً كاملاً. وبحسب <a href="https://docs.runpod.io/pods/manage-pods" target="_blank" rel="noopener">وثائق إدارة Pod من RunPod</a>، فإن إيقاف Pod يحرر GPU ويحفظ البيانات في <code>/workspace</code>، وتُمسح بيانات قرص الحاوية، و <strong>تبقى رسوم تخزين قرص الحجم مفروضة ما دام Pod متوقفاً</strong>. إذا لم تكن بحاجة إلى الإبقاء على البيئة، فأنهِ Pod بدلاً من ذلك.</p>
+
+<h2>الإيقاف مقابل الإنهاء: ماذا يفعل كل إجراء</h2>
+<p>الإجراءان ليسا قابلين للتبادل، واختيار الخطأ منهما هو أكثر مصادر الرسوم غير المتوقعة شيوعاً.</p>
+<ul>
+  <li><strong>إيقاف</strong> — يحرر GPU، ويبقي <code>/workspace</code> على قرص الحجم، ويمسح بيانات قرص الحاوية. ويستمر تخزين قرص الحجم في الفوترة.</li>
+  <li><strong>إنهاء</strong> — يحذف نهائياً كل البيانات غير المخزَّنة على حجم شبكي. صدّر البيانات المهمة أولاً.</li>
+  <li><strong>حجم شبكي</strong> — إذا أرفقت واحداً، فإن بيانات <code>/workspace</code> تُحفظ سواء أوقفت Pod أم أنهايته.</li>
+</ul>
+<p>تلك النقطة الأخيرة مهمة لمسارات توليد الصور: أوزان النماذج كبيرة، وإعادة تنزيلها بعد كل جلسة تُضيع الوقت. يتيح لك الحجم الشبكي إنهاء GPU من دون فقدان نقطة الحفظ، فتدفع مقابل التخزين فقط بين المهام.</p>
+
+<h2>كيف توقف Pod على RunPod</h2>
+<p>إنّ <a href="https://docs.runpod.io/pods/manage-pods" target="_blank" rel="noopener">صفحة إدارة Pod الرسمية</a> توثّق ثلاثة مسارات متكافئة. اختر ما يناسب سير عملك.</p>
+
+<h3>واجهة الويب</h3>
+<ol>
+  <li>افتح صفحة Pods.</li>
+  <li>وسّع Pod الخاص بك.</li>
+  <li>انقر زر Stop (أيقونة المربع) وأكّد.</li>
+</ol>
+
+<h3>CLI</h3>
+<p>ثبّت واجهة RunPod CLI واضبطها أولاً، ثم أوقف بواسطة معرّف Pod:</p>
+<pre><code>runpodctl config --apiKey RUNPOD_API_KEY
+runpodctl pod stop $RUNPOD_POD_ID</code></pre>
+<p>يمكنك أيضاً جدولة إيقاف، وهذا مفيد عندما تعرف أن مهمة دفعة ستنتهي قريباً:</p>
+<pre><code>sleep 2h ; runpodctl pod stop $RUNPOD_POD_ID &amp;</code></pre>
+
+<h3>REST API</h3>
+<pre><code>curl --request POST \
+  --url "https://rest.runpod.io/v1/pods/$RUNPOD_POD_ID/stop" \
+  --header 'Authorization: Bearer RUNPOD_API_KEY'</code></pre>
+<p>لإزالة Pod وبياناته غير الموجودة على حجم شبكي بشكل دائم، استخدم <code>runpodctl pod delete $RUNPOD_POD_ID</code> أو طلب DELETE المقابل المبيَّن في الوثائق نفسها.</p>
+
+<h2>ما الذي يظل يُفوتر بعد الإيقاف</h2>
+<p>يُنهي الإيقاف فوترة حوسبة GPU، لكن الوثائق صريحة بأن تخزين قرص الحجم يستمر في الفوترة ما دام Pod متوقفاً. وتُمسح بيانات قرص الحاوية عند الإيقاف، فأي شيء كتبته خارج <code>/workspace</code> يزول. قبل أن تغادر، تأكد من أمرين: أن مخرجاتك ونقاط الحفظ موجودة في <code>/workspace</code> أو في حجم شبكي، وأن التخزين الذي تبقيه هو تخزين تحتاجه فعلاً.</p>
+<blockquote>إذا لم تكن بحاجة إلى الإبقاء على البيئة، فأنهِ Pod بدل تركه متوقفاً.</blockquote>
+<p>هذا فحص حالة الفوترة نفسه الموصى به في <a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">دليل التخطيط للنشر السحابي</a>: تأكد مما يستمر في الفوترة بينما النسخة متوقفة، وعامل شاشة الدفع كمصدر الحقيقة للأسعار الحالية. ولا يدّعي ذلك الدليل سعراً ثابتاً للساعة لأي مزود، ولا ينبغي أن تفترض أنت سعراً — المخزون والأسعار تتغير.</p>
+
+<h2>إعادة التشغيل لاحقاً: تحفّظ واحد</h2>
+<p>تشغيل Pod متوقف يستأنفه، لكن الوثائق تشير إلى أن <strong>قد تُخصَّص لك صفر GPU إذا تغيّرت السعة</strong>. عملياً، Pod المتوقف ليس حجزاً. إذا كان مسار توليد الصور لديك يعتمد على نوع GPU بعينه، فخطّط لاحتمال ألا يكون متاحاً عند عودتك. وإذا كنت تحتاج استدلالاً عارضاً فقط ولا تريد إدارة السعة أصلاً، فإن <a href="https://www.nano-banana.live/blog/run-without-gpu.html" target="_blank" rel="noopener">مسار العمل دون GPU</a> يستحق القراءة قبل أن تستأجر أي شيء.</p>
+
+<h2>قائمة إيقاف عملية</h2>
+<ol>
+  <li>احفظ المخرجات ونقاط الحفظ في <code>/workspace</code> أو في حجم شبكي.</li>
+  <li>أزل الأسرار من الدفاتر ومتغيرات البيئة.</li>
+  <li>قرّر: أوقف (أبقِ قرص الحجم، واستمر في دفع التخزين) أو أنهِ (احذف البيانات غير الموجودة على حجم شبكي).</li>
+  <li>نفّذ أمر الإيقاف أو الحذف، أو استخدم واجهة الويب.</li>
+  <li>تحقق من حالة Pod في صفحة Pods.</li>
+</ol>
+<p>إذا كنت ما زلت تختار آلة، فابدأ من المتطلبات الرسمية للنموذج لا من مزود أو سعر — <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">البداية السريعة</a> تربط المستودعات وبطاقات النماذج بدقة. لاحظ أن النماذج المستضافة مثل Nano Banana 2 هي API سحابية من Google ولا تتطلب GPU مستأجرة إطلاقاً؛ ونماذج الأوزان المفتوحة مثل HunyuanImage 3.0 لها متطلبات من فئة عدة GPU مذكورة في جدول Tencent الرسمي. والفرق مهم لأن مسار الأوزان المفتوحة وحده يتضمن Pod عليك إيقافه.</p>
+
+<h2>RunPod مقابل Vast.ai في هذا السؤال تحديداً</h2>
+<p>لمقارنات الكلفة والإعداد والموثوقية، <a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">دليل النشر السحابي</a> الخاص بالموقع يغطي ما يُقارَن في السوق: إجمالي GPU وVRAM، والربط والطوبولوجيا، وتوافق صورة البرمجيات، والتخزين، وحالة الفوترة، والسعر الحالي. وفي السؤال الضيق عن إيقاف الرسوم، وثائق RunPod واضحة بشأن الفرق بين الإيقاف والإنهاء وفوترة التخزين التي تستمر بعد الإيقاف. والسلوك المكافئ في الأسواق الأخرى غير مثبت في المصادر المقدَّمة، فتحقق من وثائق كل مزود قبل افتراض أن النسخة المتوقفة مجانية.</p>
+<p>النسخة القصيرة: أوقف لتُوقف الحوسبة مؤقتاً وتُبقي مساحة العمل، وأنهِ لتنهي كل شيء إلا بيانات الحجم الشبكي، ولا تفترض أبداً أن النسخة المتوقفة لا تكلف شيئاً.</p>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://docs.runpod.io/pods/manage-pods" target="_blank" rel="noopener">https://docs.runpod.io/pods/manage-pods</a></li><li><a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">https://www.nano-banana.live/guides/cloud-deployment.html</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

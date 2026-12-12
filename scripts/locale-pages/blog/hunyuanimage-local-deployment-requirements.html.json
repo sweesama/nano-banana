@@ -1,0 +1,194 @@
+{
+  "HunyuanImage 3.0 Hardware Requirements | Official VRAM": {
+    "ar": "متطلبات عتاد HunyuanImage 3.0 | VRAM الرسمية",
+    "es": "Requisitos de hardware de HunyuanImage 3.0 | VRAM oficial"
+  },
+  "HunyuanImage 3.0 Hardware Requirements": {
+    "ar": "متطلبات عتاد HunyuanImage 3.0",
+    "es": "Requisitos de hardware de HunyuanImage 3.0"
+  },
+  "Local Models • Updated Aug 13, 2026": {
+    "ar": "نماذج محلية • محدّث في 13 أغسطس 2026",
+    "es": "Modelos locales • Actualizado el 13 ago 2026"
+  },
+  "The official numbers are much larger than a single 48GB or 80GB GPU.": {
+    "ar": "الأرقام الرسمية أكبر بكثير من GPU واحدة بسعة 48GB أو 80GB.",
+    "es": "Las cifras oficiales son mucho mayores que una sola GPU de 48GB o 80GB."
+  },
+  "Official recommendation:": {
+    "ar": "التوصية الرسمية:",
+    "es": "Recomendación oficial:"
+  },
+  "Tencent's current repository lists at least": {
+    "ar": "يذكر مستودع Tencent الحالي ما لا يقل عن",
+    "es": "El repositorio actual de Tencent indica al menos"
+  },
+  "3 × 80GB VRAM": {
+    "ar": "3 × 80GB VRAM",
+    "es": "3 × 80GB VRAM"
+  },
+  "for HunyuanImage-3.0 base and": {
+    "ar": "لنموذج HunyuanImage-3.0 الأساسي و",
+    "es": "para la base de HunyuanImage-3.0 y"
+  },
+  "8 × 80GB VRAM": {
+    "ar": "8 × 80GB VRAM",
+    "es": "8 × 80GB VRAM"
+  },
+  "for both Instruct variants. A one-A100 tutorial is not an accurate default deployment plan.": {
+    "ar": "لكلا نسختي Instruct. درس يعتمد على A100 واحدة ليس خطة نشر افتراضية دقيقة.",
+    "es": "para ambas variantes Instruct. Un tutorial de una sola A100 no es un plan de despliegue predeterminado preciso."
+  },
+  "Model variants and published VRAM": {
+    "ar": "نسخ النموذج وVRAM المنشورة",
+    "es": "Variantes del modelo y VRAM publicada"
+  },
+  "Variant": {
+    "ar": "النسخة",
+    "es": "Variante"
+  },
+  "Use": {
+    "ar": "الاستخدام",
+    "es": "Uso"
+  },
+  "Official recommended VRAM": {
+    "ar": "VRAM الموصى بها رسميًا",
+    "es": "VRAM recomendada oficialmente"
+  },
+  "HunyuanImage-3.0": {
+    "ar": "HunyuanImage-3.0",
+    "es": "HunyuanImage-3.0"
+  },
+  "Text-to-image": {
+    "ar": "من النص إلى الصورة",
+    "es": "Texto a imagen"
+  },
+  "≥ 3 × 80GB": {
+    "ar": "≥ 3 × 80GB",
+    "es": "≥ 3 × 80GB"
+  },
+  "HunyuanImage-3.0-Instruct": {
+    "ar": "HunyuanImage-3.0-Instruct",
+    "es": "HunyuanImage-3.0-Instruct"
+  },
+  "Generation, editing, reasoning, multi-image input": {
+    "ar": "توليد وتحرير واستدلال وإدخال صور متعددة",
+    "es": "Generación, edición, razonamiento, entrada de varias imágenes"
+  },
+  "≥ 8 × 80GB": {
+    "ar": "≥ 8 × 80GB",
+    "es": "≥ 8 × 80GB"
+  },
+  "HunyuanImage-3.0-Instruct-Distil": {
+    "ar": "HunyuanImage-3.0-Instruct-Distil",
+    "es": "HunyuanImage-3.0-Instruct-Distil"
+  },
+  "Instruct features with 8-step sampling": {
+    "ar": "ميزات Instruct مع أخذ عينات من 8 خطوات",
+    "es": "Funciones Instruct con muestreo de 8 pasos"
+  },
+  "The family uses an 80B-total mixture-of-experts architecture with 13B parameters active per token. “13B active” does not mean only 13B parameters must be stored. The official table should remain the planning baseline unless you have measured a specific community quantization or offloading setup.": {
+    "ar": "تستخدم العائلة بنية خليط خبراء بإجمالي 80B مع 13B من المعاملات النشطة لكل رمز. لا يعني «13B نشط» أن ما يجب تخزينه هو 13B من المعاملات فقط. ينبغي أن يبقى الجدول الرسمي خط الأساس للتخطيط ما لم تكن قد قست تكميمًا مجتمعيًا محددًا أو إعداد تفريغ.",
+    "es": "La familia usa una arquitectura de mezcla de expertos con 80B en total y 13B parámetros activos por token. «13B activo» no significa que solo deban almacenarse 13B parámetros. La tabla oficial debe seguir siendo la base de planificación salvo que hayas medido una cuantización comunitaria concreta o una configuración de descarga."
+  },
+  "Software environment": {
+    "ar": "بيئة البرمجيات",
+    "es": "Entorno de software"
+  },
+  "Tencent's repository currently recommends Python 3.12 and CUDA 12.8, with matching PyTorch packages. FlashInfer and FlashAttention are optional performance components and add compatibility requirements of their own.": {
+    "ar": "يوصي مستودع Tencent حاليًا بـ Python 3.12 وCUDA 12.8، مع حزم PyTorch المطابقة. FlashInfer وFlashAttention مكوّنان اختياريان للأداء ويضيفان متطلبات توافق خاصة بهما.",
+    "es": "El repositorio de Tencent recomienda actualmente Python 3.12 y CUDA 12.8, con paquetes de PyTorch equivalentes. FlashInfer y FlashAttention son componentes opcionales de rendimiento y añaden requisitos de compatibilidad propios."
+  },
+  "Do not copy those pinned versions blindly into an existing environment. First confirm the host's NVIDIA driver and CUDA compatibility, then follow the current commands in the official repository.": {
+    "ar": "لا تنسخ تلك الإصدارات المثبتة إلى بيئة قائمة دون تمييز. تأكد أولًا من توافق برنامج تشغيل NVIDIA وCUDA على المضيف، ثم اتبع الأوامر الحالية في المستودع الرسمي.",
+    "es": "No copies a ciegas esas versiones fijadas en un entorno ya existente. Primero confirma el controlador NVIDIA del host y la compatibilidad con CUDA, y luego sigue los comandos actuales del repositorio oficial."
+  },
+  "Official Instruct setup outline": {
+    "ar": "مخطط إعداد Instruct الرسمي",
+    "es": "Esquema oficial de configuración de Instruct"
+  },
+  "Clone the official repository.": {
+    "ar": "استنسخ المستودع الرسمي.",
+    "es": "Clona el repositorio oficial."
+  },
+  "Install the documented dependencies in a dedicated environment.": {
+    "ar": "ثبّت الاعتماديات الموثّقة في بيئة مخصصة.",
+    "es": "Instala las dependencias documentadas en un entorno dedicado."
+  },
+  "Download the checkpoint to a local directory whose name does not contain dots.": {
+    "ar": "نزّل نقطة التحقق إلى مجلد محلي لا يحتوي اسمه على نقاط.",
+    "es": "Descarga el punto de control en un directorio local cuyo nombre no contenga puntos."
+  },
+  "Point": {
+    "ar": "وجّه",
+    "es": "Apunta"
+  },
+  "to that directory and run the provided script.": {
+    "ar": "إلى ذلك المجلد وشغّل السكربت المرفق.",
+    "es": "a ese directorio y ejecuta el script incluido."
+  },
+  "What the distilled checkpoint changes": {
+    "ar": "ما الذي تغيّره نقطة التحقق المقطّرة",
+    "es": "Qué cambia el punto de control destilado"
+  },
+  "The Instruct-Distil checkpoint is designed for fewer sampling steps; Tencent recommends 8. That can reduce inference time. The official model table still lists ≥8 × 80GB VRAM, so “distilled” should not be translated into “fits on one gaming GPU” without measured evidence.": {
+    "ar": "صُممت نقطة التحقق Instruct-Distil لخطوات أخذ عينات أقل؛ وتوصي Tencent بـ 8. وقد يقلل ذلك زمن الاستدلال. وما زال جدول النموذج الرسمي يذكر ≥8 × 80GB VRAM، لذا لا ينبغي فهم «مقطّر» على أنه «يناسب GPU ألعاب واحدة» دون دليل مقيس.",
+    "es": "El punto de control Instruct-Distil está pensado para menos pasos de muestreo; Tencent recomienda 8. Eso puede reducir el tiempo de inferencia. La tabla oficial del modelo sigue indicando ≥8 × 80GB VRAM, así que «destilado» no debe entenderse como «cabe en una GPU de juegos» sin evidencia medida."
+  },
+  "Cloud deployment checklist": {
+    "ar": "قائمة تحقق للنشر السحابي",
+    "es": "Lista de comprobación del despliegue en la nube"
+  },
+  "Choose a provider that can supply the required number of 80GB GPUs in one compatible instance or cluster.": {
+    "ar": "اختر مزوّدًا يستطيع توفير العدد المطلوب من GPU بسعة 80GB في نسخة متوافقة واحدة أو عنقود.",
+    "es": "Elige un proveedor que pueda suministrar el número necesario de GPU de 80GB en una instancia o un clúster compatibles."
+  },
+  "Verify interconnect, disk capacity, container image, CUDA version, and total hourly cost.": {
+    "ar": "تحقق من الربط البيني وسعة القرص وصورة الحاوية وإصدار CUDA والتكلفة الإجمالية بالساعة.",
+    "es": "Verifica la interconexión, la capacidad de disco, la imagen del contenedor, la versión de CUDA y el coste horario total."
+  },
+  "Use provider pricing shown at purchase time; do not rely on a fixed price copied from an old article.": {
+    "ar": "استخدم تسعير المزوّد الظاهر وقت الشراء؛ ولا تعتمد على سعر ثابت منسوخ من مقال قديم.",
+    "es": "Usa el precio del proveedor que se muestra en el momento de la compra; no te fíes de un precio fijo copiado de un artículo antiguo."
+  },
+  "Set a spending limit and stop or terminate the instance after the test.": {
+    "ar": "ضع حدًا للإنفاق وأوقف النسخة أو أنهِها بعد الاختبار.",
+    "es": "Fija un límite de gasto y detén o termina la instancia después de la prueba."
+  },
+  "Start with the official demo before adding quantization, offloading, or a web UI.": {
+    "ar": "ابدأ بالعرض الرسمي قبل إضافة التكميم أو التفريغ أو واجهة ويب.",
+    "es": "Empieza por la demo oficial antes de añadir cuantización, descarga de memoria o una interfaz web."
+  },
+  "If that setup is disproportionate to your use case, compare smaller routes in the": {
+    "ar": "إذا كان هذا الإعداد غير متناسب مع حالة استخدامك، قارن المسارات الأصغر في",
+    "es": "Si esa configuración es desproporcionada para tu caso de uso, compara rutas más pequeñas en la"
+  },
+  "model quickstart": {
+    "ar": "البداية السريعة للنموذج",
+    "es": "guía rápida del modelo"
+  },
+  "or use the hosted Nano Banana 2 API. They solve different infrastructure problems.": {
+    "ar": "أو استخدم API المستضافة لـ Nano Banana 2. وهما يحلان مشكلتي بنية مختلفتين.",
+    "es": "o usa la API alojada de Nano Banana 2. Resuelven problemas de infraestructura distintos."
+  },
+  "Primary sources": {
+    "ar": "المصادر الأساسية",
+    "es": "Fuentes primarias"
+  },
+  "Tencent HunyuanImage-3.0 repository: environment, commands, and VRAM table": {
+    "ar": "مستودع Tencent HunyuanImage-3.0: البيئة والأوامر وجدول VRAM",
+    "es": "Repositorio Tencent HunyuanImage-3.0: entorno, comandos y tabla de VRAM"
+  },
+  "HunyuanImage-3.0-Instruct model page": {
+    "ar": "صفحة نموذج HunyuanImage-3.0-Instruct",
+    "es": "Página del modelo HunyuanImage-3.0-Instruct"
+  },
+  "Read Tencent": {
+    "ar": "اقرأ Tencent",
+    "es": "Lee Tencent"
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

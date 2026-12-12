@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>مقارنة نماذج الصور المحلية: VRAM والسرعة والترخيص</title>
+  <meta name="description" content="قارن FLUX.1-dev وHunyuanImage 3.0 وQwen-Image-Edit-2511 باستخدام إرشاد VRAM المنشور وملاحظات السرعة الموثّقة وشروط الترخيص. والأرقام الناقصة محذوفة.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/flux-hunyuanimage-qwen-image-comparison.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/flux-hunyuanimage-qwen-image-comparison.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/flux-hunyuanimage-qwen-image-comparison.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/flux-hunyuanimage-qwen-image-comparison.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/flux-hunyuanimage-qwen-image-comparison.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="مقارنة نماذج الصور المحلية: VRAM والسرعة والترخيص">
+<meta property="og:description" content="قارن FLUX.1-dev وHunyuanImage 3.0 وQwen-Image-Edit-2511 باستخدام إرشاد VRAM المنشور وملاحظات السرعة الموثّقة وشروط الترخيص. والأرقام الناقصة محذوفة.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/flux-hunyuanimage-qwen-image-comparison.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="مقارنة نماذج الصور المحلية: VRAM والسرعة والترخيص">
+<meta name="twitter:description" content="قارن FLUX.1-dev وHunyuanImage 3.0 وQwen-Image-Edit-2511 باستخدام إرشاد VRAM المنشور وملاحظات السرعة الموثّقة وشروط الترخيص. والأرقام الناقصة محذوفة.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"مقارنة نماذج الصور المحلية: VRAM والسرعة والترخيص","description":"قارن FLUX.1-dev وHunyuanImage 3.0 وQwen-Image-Edit-2511 باستخدام إرشاد VRAM المنشور وملاحظات السرعة الموثّقة وشروط الترخيص. والأرقام الناقصة محذوفة.","datePublished":"2026-09-21","dateModified":"2026-10-20","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/flux-hunyuanimage-qwen-image-comparison.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"مقارنة نماذج الصور المحلية: VRAM والسرعة والترخيص","item":"https://www.nano-banana.live/ar/blog/flux-hunyuanimage-qwen-image-comparison.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/flux-hunyuanimage-qwen-image-comparison.html" hreflang="en" lang="en">English</a>
+      <a href="flux-hunyuanimage-qwen-image-comparison.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/flux-hunyuanimage-qwen-image-comparison.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">مقارنة نماذج الصور المحلية: VRAM والسرعة والترخيص</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">النماذج المحلية • 21 سبتمبر 2026 • محدَّث 20 أكتوبر 2026</div>
+        <h1>مقارنة نماذج الصور المحلية: VRAM والسرعة والترخيص</h1>
+        <p class="lead" style="margin:20px auto;">تُقارَن FLUX.1-dev وHunyuanImage 3.0 وQwen-Image-Edit-2511 فقط حيث تذكر بطاقة النموذج أو المستودع الحقيقة. ولا تضيف هذه الصفحة معيار سرعة.</p>
+      </header>
+      <div class="article-content">
+        <p>إذا أردت تشغيل نموذج صور محلي بالذكاء الاصطناعي، فالقرار العملي يقوم على ثلاثة أمور: ما الذي تتسع له GPU، وأي ترخيص يمكنك قبوله، وهل تحتاج إلى نص إلى صورة فقط أم إلى تحرير الصور أيضاً. وتغطي هذه المقارنة FLUX.1-dev وHunyuanImage 3.0 وQwen-Image-Edit-2511 باستخدام بطاقات النماذج الرسمية ووثائق المستودعات. وللطريق الأقصر إلى ComfyUI و8GB وMac، استخدم <a href="https://www.nano-banana.live/guides/local-ai-image-generator.html">دليل مولّد الصور المحلي بالذكاء الاصطناعي</a>.</p>
+
+<h2>VRAM والسرعة والاستخدام التجاري</h2>
+<p>يبقي الجدول خلية فقط عندما يذكرها المصدر المُستشهَد. ولا يوجد عمود للصور في الثانية لأن أياً من هذه المصادر الثلاثة لا ينشر واحداً في الصفحات المستخدمة هنا.</p>
+<div class="route-table-wrap">
+<table class="route-table">
+  <thead>
+    <tr><th scope="col">النموذج</th><th scope="col">VRAM</th><th scope="col">ملاحظات السرعة</th><th scope="col">الاستخدام التجاري</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">FLUX.1-dev</th>
+      <td>12B معاملاً بتنسيق BF16. ولا تذكر بطاقة النموذج حداً أدنى. ويستدعي مثال Diffusers فيها <code>enable_model_cpu_offload()</code>.</td>
+      <td>تقول البطاقة إن تقطير التوجيه يجعل النموذج أكفأ. ويستخدم مثال Diffusers 50 خطوة. ولم يُنشر رقم لزمن الاستجابة.</td>
+      <td>ترخيص FLUX.1 [dev] غير التجاري. وتقول البطاقة إن المخرجات المولَّدة يمكن استخدامها لأغراض شخصية وعلمية وتجارية كما يصف ذلك الترخيص.</td>
+    </tr>
+    <tr>
+      <th scope="row">HunyuanImage 3.0</th>
+      <td>يسرد دليل العتاد، نقلاً عن جدول نماذج Tencent، ما لا يقل عن 3 × 80GB لنقطة التحقق الأساسية وما لا يقل عن 8 × 80GB لكل من Instruct وDistil. ولا يخفض التقطير توصية VRAM تلك.</td>
+      <td>Distil هو متغير الاستدلال الأسرع، مع أخذ عيّنات من 8 خطوات موصى به في دليل VRAM على هذا الموقع. ويصف المستودع FlashInfer بأنه يتيح استدلالاً أسرع حتى 3×. ولم يُنشر هنا رقم للصور في الثانية.</td>
+      <td>ترخيص مجتمع Tencent Hunyuan. راجع الشروط الحالية قبل النشر التجاري.</td>
+    </tr>
+    <tr>
+      <th scope="row">Qwen-Image-Edit-2511</th>
+      <td>20B معاملاً بتنسيق BF16. ولا تنشر بطاقة النموذج حداً أدنى عاماً واحداً.</td>
+      <td>يستخدم مثال بطاقة النموذج 40 خطوة. ولم يُنشر رقم لزمن الاستجابة.</td>
+      <td>Apache 2.0 في <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">بطاقة نموذج Qwen-Image-Edit-2511</a>.</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+<p>رقم 8GB في موضع آخر من هذا الموقع هو الحد الأدنى في دليل العتاد لتوليد من فئة SDXL، لا حداً أدنى للنماذج الثلاثة أعلاه.</p>
+
+<h2>ما هو كل نموذج فعلاً</h2>
+
+<h3>FLUX.1-dev</h3>
+<p>FLUX.1-dev محوّل تدفق مصحَّح من 12 مليار معامل من Black Forest Labs. وتصف بطاقة النموذج قدرته على توليد صور من أوصاف نصية، بجودة إخراج لا يسبقها إلا FLUX.1 [pro] واتباع تنافسي للأوامر. ويصدر بموجب ترخيص FLUX.1 [dev] غير التجاري، ومستودع Hugging Face مقيّد: يجب أن تقبل شروط الترخيص قبل تنزيل الملفات. وتسرد البطاقة أيضاً ComfyUI وDiffusers كمسارين محليين مدعومين. وتسرد شجرة نماذج Black Forest Labs نفسها متغيرات FLUX.1 إضافية تركّز على التحرير والتحكم، منها FLUX.1-Fill-dev وFLUX.1-Redux-dev وFLUX.1-canny-dev وFLUX.1-Depth-dev، وهي نماذج شقيقة في عائلة FLUX.1 لا قدرات مدمجة في FLUX.1-dev نفسه. انظر <a href="https://huggingface.co/black-forest-labs/FLUX.1-dev" target="_blank" rel="noopener">بطاقة نموذج FLUX.1-dev</a> للاطلاع على الترخيص الكامل وتفاصيل الاستخدام.</p>
+
+<h3>HunyuanImage 3.0</h3>
+<p>HunyuanImage 3.0 هو نموذج توليد الصور متعدد الوسائط الأصلي من Tencent. ويصفه مستودع GitHub بأنه نموذج مزيج خبراء مع 13 مليار معامل مفعَّل لكل رمز، بينما تدرجه صفحة البداية السريعة في Nano Banana كـ MoE مفتوح الأوزان من 80 مليار معامل. ويأتي الرقمان من مصدرين مختلفين ويصفان شيئين مختلفين: 80B هو إجمالي عدد معاملات النموذج كما هو مدرج في صفحة البداية السريعة، ورقم 13B المفعَّل هو عدد المعاملات النشطة لكل رمز من مستودع GitHub. ويدعم HunyuanImage 3.0 النص إلى صورة وتحرير صورة إلى صورة ودمج عدة صور حتى ثلاث صور مرجعية وإعادة كتابة الأمر ذاتياً. ويقدّم المستودع ثلاثة متغيرات: HunyuanImage-3.0 للنص إلى صورة، وHunyuanImage-3.0-Instruct للتحرير والاستدلال، وHunyuanImage-3.0-Instruct-Distil لاستدلال أسرع. وهو مرخّص بموجب ترخيص مجتمع Tencent Hunyuan. انظر <a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">مستودع HunyuanImage 3.0</a> للتثبيت والاستخدام.</p>
+
+<h3>Qwen Image</h3>
+<p>Qwen Image في صفحة البداية السريعة مسار مستضاف للتخطيط الكثيف للأوامر الطويلة والصور الغنية بالمعلومات، بسياق من 4.5K رمز. ولا تذكر تلك الصفحة عدد معاملات أو رقم VRAM للمنتج المستضاف. ونقطة التحقق المفتوحة في الجدول أعلاه هي Qwen-Image-Edit-2511، وتدرجها بطاقة نموذجها عند 20B معاملاً بتنسيق BF16 ولها خط أنابيب Diffusers رسمي. للمسار المستضاف والمتغيرات المحلية الأخرى، استخدم <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a>.</p>
+
+<h2>متطلبات VRAM لنموذج الصور بالذكاء الاصطناعي</h2>
+
+<p>VRAM هو المرشّح الأول. وتعطي المصادر المقدَّمة أرقاماً ملموسة لبعض النماذج وتترك أخرى غير محددة.</p>
+
+<ul>
+  <li><strong>FLUX.1-dev:</strong> يستخدم مثال Diffusers في بطاقة النموذج <code>torch.bfloat16</code> ويستدعي <code>pipe.enable_model_cpu_offload()</code> مع التعليق "وفّر بعض VRAM بإزاحة النموذج إلى CPU. أزل هذا إذا كانت لديك قدرة GPU كافية." ولا تذكر البطاقة رقماً أدنى لذاكرة VRAM. والنموذج 12B معاملاً بتنسيق BF16، فيمكنك تقدير بصمة الأوزان، لكن الحد الأدنى الرسمي غير منشور في المصدر.</li>
+  <li><strong>HunyuanImage 3.0:</strong> تدرجه صفحة البداية السريعة كـ MoE مفتوح الأوزان بحجم 80B. و <a href="https://www.nano-banana.live/blog/hardware-requirements.html">دليل العتاد</a>، نقلاً عن جدول نماذج Tencent، يوصي بما لا يقل عن 3 × 80GB لنقطة التحقق الأساسية وبما لا يقل عن 8 × 80GB لكل من Instruct وDistil. ويوصي المستودع أيضاً بـ CUDA 12.8 وPyTorch 2.8.0 وFlashInfer 0.5.0 لتسريع الاستدلال حتى 3×.</li>
+  <li><strong>Qwen-Image-Edit-2511:</strong> إن <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">بطاقة النموذج</a> تسرد 20B معاملاً بتنسيق BF16 وخط أنابيب Diffusers رسمياً. ولا تذكر رقماً واحداً عاماً لذاكرة VRAM. منتج Qwen Image المستضاف الموصوف في صفحة البداية السريعة مسار منفصل، وهذه الصفحة لا تنسخ رقم VRAM له.</li>
+</ul>
+
+<p>ولإطار أوسع لتقدير VRAM من عدد المعاملات والتكميم والإزاحة، انظر <a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">دليل متطلبات العتاد</a>. FLUX.1-dev موثّق عند 12B معاملاً بلا حد أدنى رسمي، وHunyuanImage 3.0 موثّق عند 80B إجمالاً مع 13B مفعَّلة لكل رمز وتوصية بعدة GPU، وQwen-Image-Edit-2511 موثّق عند 20B بتنسيق BF16 بلا حد أدنى عام واحد. وهذه الحقائق لا تدعم ترتيباً واحداً من الخفيف إلى الثقيل يخترع الحدود الدنيا الناقصة.</p>
+
+<h2>التثبيت: خطوات ملموسة</h2>
+
+<h3>FLUX.1-dev مع Diffusers</h3>
+<p>تقدّم بطاقة النموذج مثال Diffusers مرجعياً. ثبّت Diffusers أو رقِّه أولاً:</p>
+<pre><code>pip install -U diffusers</code></pre>
+<p>ثم شغّل خط الأنابيب. ويستخدم مثال البطاقة <code>FluxPipeline</code> و <code>enable_model_cpu_offload()</code>:</p>
+<pre><code>import torch
+from diffusers import FluxPipeline
+
+pipe = FluxPipeline.from_pretrained(
+    "black-forest-labs/FLUX.1-dev",
+    torch_dtype=torch.bfloat16
+)
+pipe.enable_model_cpu_offload()  # save some VRAM by offloading the model to CPU
+
+prompt = "A cat holding a sign that says hello world"
+image = pipe(
+    prompt,
+    height=1024,
+    width=1024,
+    guidance_scale=3.5,
+    num_inference_steps=50,
+    max_sequence_length=512,
+    generator=torch.Generator("cpu").manual_seed(0)
+).images[0]
+image.save("flux-dev.png")</code></pre>
+<p>لاحظ أن المستودع مقيّد، لذا يجب أن تقبل الترخيص على Hugging Face قبل أن يعمل التنزيل. وتسرد البطاقة أيضاً ComfyUI كخيار استدلال محلي.</p>
+
+<h3>التثبيت المحلي لـ HunyuanImage 3.0</h3>
+<p>يعطي المستودع تثبيتاً محلياً خطوة بخطوة. وتتطلب البيئة Python 3.12+ وCUDA 12.8. ثبّت PyTorch أولاً:</p>
+<pre><code>pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128</code></pre>
+<p>ثم ثبّت التبعيات المتبقية:</p>
+<pre><code>pip install -r requirements.txt</code></pre>
+<p>لاستدلال أسرع حتى 3x، يوصي المستودع بـ FlashInfer 0.5.0:</p>
+<pre><code>pip install flashinfer-python==0.5.0</code></pre>
+<p>انسخ المستودع ونزّل الأوزان:</p>
+<pre><code>git clone https://github.com/Tencent-Hunyuan/HunyuanImage-3.0.git
+cd HunyuanImage-3.0/
+hf download tencent/HunyuanImage-3.0-Instruct --local-dir ./HunyuanImage-3-Instruct</code></pre>
+<p>شغّل العرض:</p>
+<pre><code>export MODEL_PATH="./HunyuanImage-3-Instruct"
+bash run_demo_instruct.sh</code></pre>
+<p>يحذّر المستودع من أن أول استدلال قد يستغرق نحو 10 دقائق عند تفعيل FlashInfer بسبب تجميع النواة، وأن التشغيلات اللاحقة على الجهاز نفسه ستكون أسرع بكثير. ويلاحظ أيضاً أن إصدار CUDA الذي يستخدمه PyTorch يجب أن يطابق إصدار CUDA في النظام، ويُوصى بـ GCC 9 أو أعلى.</p>
+
+<h3>التثبيت المحلي لـ Qwen Image</h3>
+<p>توثّق بطاقة نموذج Qwen-Image-Edit-2511 خط أنابيب Diffusers رسمياً، <code>QwenImageEditPlusPipeline</code>، وتطلب منك تثبيت Diffusers من المصدر. والمثال المشروح موجود في <a href="https://www.nano-banana.live/blog/qwen-image-local-image-editing-guide.html">دليل التحرير المحلي لـ Qwen</a> و <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">بطاقة النموذج</a>. ولا تخترع هذه الصفحة سكربت تثبيت ثانياً.</p>
+
+<h2>أي واحد ينبغي أن تختار؟</h2>
+
+<p>استخدم قائمة القرار هذه:</p>
+
+<ol>
+  <li><strong>لديك GPU متوسطة وتريد النص إلى صورة فقط.</strong> ابدأ بـ FLUX.1-dev. إنه 12B معاملاً، وله مثال Diffusers موثّق مع إزاحة إلى CPU، وتصف بطاقة النموذج جودة إخراج متقدمة. تحقق من الترخيص غير التجاري أولاً.</li>
+  <li><strong>تحتاج إلى تحرير الصور أو دمج عدة صور أو الاستدلال على الأوامر.</strong> قدرة التحرير ليست حصراً على نموذج واحد في هذه المقارنة. وتوثّق المصادر المقدَّمة التحرير لـ HunyuanImage 3.0 (متغير Instruct)، ولعائلة FLUX.1 (تظهر FLUX.1-Fill-dev وFLUX.1-Redux-dev وFLUX.1-canny-dev وFLUX.1-Depth-dev في شجرة النماذج نفسها مع FLUX.1-dev)، ولـ Qwen-Image-Edit-2511، الذي تدرجه صفحة البداية السريعة كنموذج تحرير صور محلي مفتوح مع خط أنابيب Diffusers رسمي. وHunyuanImage 3.0 هو أيضاً الأثقل الموثّق هنا، لذا أكّد VRAM قبل الالتزام.</li>
+  <li><strong>تحتاج إلى أوامر طويلة وتخطيطات غنية بالمعلومات.</strong> تضع صفحة البداية السريعة Qwen Image كمسار التخطيط الكثيف بسياق من 4.5K رمز. وللاستخدام المحلي، انظر إلى Qwen-Image-Edit-2511 وخط أنابيب Diffusers الرسمي.</li>
+  <li><strong>لا تملك GPU.</strong> لا شيء من هذه واجهات API سحابية. إذا أردت تشغيل نموذج مستضاف، فاستخدم مساراً سحابياً بدلاً من ذلك. وتفصل صفحة البداية السريعة واجهات API المستضافة عن النماذج المحلية المفتوحة، و <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة</a> يغطي الاثنين.</li>
+</ol>
+
+<h2>الترخيص والقيود العملية</h2>
+
+<p>يستخدم FLUX.1-dev ترخيص FLUX.1 [dev] غير التجاري. وتنص بطاقة النموذج على أن المخرجات المولَّدة يمكن استخدامها لأغراض شخصية وعلمية وتجارية كما يصف ذلك الترخيص، لذا اقرأ الترخيص قبل النشر التجاري. ويستخدم HunyuanImage 3.0 ترخيص مجتمع Tencent Hunyuan؛ وتنصح صفحة البداية السريعة بمراجعة شروط الترخيص الحالية في المستودع وقيوده قبل النشر التجاري. وQwen-Image-Edit-2511 هو Apache 2.0 في بطاقة نموذجه. وبيان الترخيص هذا عن نقطة تحقق Edit-2511، لا ادّعاء عن كل منتج Qwen مستضاف.</p>
+
+<p>حد آخر: لا تقدّم المصادر المقدَّمة درجات معيار أو ترتيبات Elo لهذه النماذج الثلاثة. إذا أردت مقارنتها على جودة مقاسة، فإن <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">صفحة مقارنات Nano Banana</a> هي المكان الذي يُنظر فيه، لكن عامل أي درجة واحدة كلقطة لا كحكم دائم.</p>
+
+<h2>الخلاصة</h2>
+<p>FLUX.1-dev هو نقطة البداية المحلية الأكثر توثيقاً للنص إلى صورة، بنموذج من 12B معاملاً ومثال Diffusers يتضمّن إزاحة إلى CPU؛ وتوجد نماذج شقيقة تركّز على التحرير في عائلة FLUX.1 نفسها لكنها نقاط تحقق منفصلة. وHunyuanImage 3.0 موثّق كـ MoE بإجمالي 80B معاملاً و13B مفعَّلة لكل رمز وكمسار VRAM ثقيل، ويغطي متغير Instruct التحرير ودمج عدة صور. وQwen-Image-Edit-2511 هو نقطة تحقق التحرير المفتوحة في هذه المقارنة: 20B بتنسيق BF16، وApache 2.0، وخط أنابيب Diffusers رسمي، وبلا حد أدنى واحد منشور لذاكرة VRAM. والتحرير موثّق لأكثر من واحد من هذه النماذج. اختر بناءً على GPU واحتياج الترخيص وما إذا كنت تحتاج إلى التحرير. ثم اتبع خطوات التثبيت الرسمية بدل الارتجال.</p>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://huggingface.co/black-forest-labs/FLUX.1-dev" target="_blank" rel="noopener">https://huggingface.co/black-forest-labs/FLUX.1-dev</a></li><li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">https://github.com/Tencent-Hunyuan/HunyuanImage-3.0</a></li><li><a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">https://www.nano-banana.live/guides/quickstart.html</a></li><li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">https://huggingface.co/Qwen/Qwen-Image-Edit-2511</a></li><li><a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">https://www.nano-banana.live/blog/hardware-requirements.html</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

@@ -195,10 +195,31 @@ function translateTopic(topic, messages, locale) {
   return html;
 }
 
+const ASSET_EXT = /\.(css|js|mjs|png|jpe?g|webp|svg|gif|ico|woff2?|txt|xml|map|json)$/i;
+
+function adjustAssetUrl(url, englishRelative) {
+  if (!url || url.startsWith('#') || url.startsWith('/') || url.startsWith('//') || /^[a-z][a-z0-9+.-]*:/i.test(url)) return url;
+  const hashAt = url.indexOf('#');
+  const before = hashAt >= 0 ? url.slice(0, hashAt) : url;
+  const hash = hashAt >= 0 ? url.slice(hashAt) : '';
+  if (!before) return url;
+  const dir = path.posix.dirname(englishRelative);
+  const resolved = path.posix.normalize(path.posix.join(dir === '.' ? '' : dir, before));
+  if (resolved.startsWith('..') || !ASSET_EXT.test(resolved)) return url;
+  const fromDir = path.posix.dirname(path.posix.join('locale', englishRelative));
+  const rel = path.posix.relative(fromDir === '.' ? '' : fromDir, resolved);
+  if (!rel || rel.startsWith('/')) return url;
+  return rel + hash;
+}
+
 function rewriteRelativeUrls(html) {
-  html = html.replace(/\bsrcset="([^"]*)"/gi, (_, value) => `srcset="${value.replace(/(^|,\s*)\.\//g, '$1../')}"`);
-  html = html.replace(/\b(href|src)="\.\/([^"]*)"/gi, '$1="../$2"');
-  return html.replace(/\b(href|src)="(?!(?:[a-z]+:|\/\/|#|\.\.\/))([^"]+)"/gi, '$1="../$2"');
+  const rewrite = (url) => adjustAssetUrl(url, 'index.html');
+  html = html.replace(/\b(href|src)="([^"]*)"/gi, (full, attr, url) => attr + '="' + rewrite(url) + '"');
+  return html.replace(/\bsrcset="([^"]*)"/gi, (_, value) => 'srcset="' + value.split(',').map(part => {
+    const bits = part.trim().split(/\s+/);
+    if (bits[0]) bits[0] = rewrite(bits[0]);
+    return bits.join(' ');
+  }).join(', ') + '"');
 }
 
 function languageSwitch(locale) {
@@ -337,6 +358,7 @@ if (require.main === module) {
 module.exports = {
   LOCALES,
   LOCALE_FILES,
+  adjustAssetUrl,
   homepageMessageKeys,
   renderLocaleHomepage,
   syncLocaleHomepages,

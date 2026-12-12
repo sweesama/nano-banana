@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>خصوصية API صور Gemini والمعالجة السحابية | Nano Banana</title>
+  <meta name="description" content="افهم كيف يتعامل Google مع بياناتك عند استخدام API صور Gemini، بما في ذلك الفرق بين الخدمات المدفوعة والخدمات غير المدفوعة بموجب شروط Gemini API.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/gemini-image-api-privacy-cloud-processing.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/gemini-image-api-privacy-cloud-processing.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/gemini-image-api-privacy-cloud-processing.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/gemini-image-api-privacy-cloud-processing.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/gemini-image-api-privacy-cloud-processing.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="خصوصية API صور Gemini والمعالجة السحابية | Nano Banana">
+<meta property="og:description" content="افهم كيف يتعامل Google مع بياناتك عند استخدام API صور Gemini، بما في ذلك الفرق بين الخدمات المدفوعة والخدمات غير المدفوعة بموجب شروط Gemini API.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/gemini-image-api-privacy-cloud-processing.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="خصوصية API صور Gemini والمعالجة السحابية | Nano Banana">
+<meta name="twitter:description" content="افهم كيف يتعامل Google مع بياناتك عند استخدام API صور Gemini، بما في ذلك الفرق بين الخدمات المدفوعة والخدمات غير المدفوعة بموجب شروط Gemini API.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"خصوصية API صور Gemini والمعالجة السحابية","description":"افهم كيف يتعامل Google مع بياناتك عند استخدام API صور Gemini، بما في ذلك الفرق بين الخدمات المدفوعة والخدمات غير المدفوعة بموجب شروط Gemini API.","datePublished":"2026-09-09","dateModified":"2026-09-09","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/gemini-image-api-privacy-cloud-processing.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"خصوصية API صور Gemini والمعالجة السحابية","item":"https://www.nano-banana.live/ar/blog/gemini-image-api-privacy-cloud-processing.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/gemini-image-api-privacy-cloud-processing.html" hreflang="en" lang="en">English</a>
+      <a href="gemini-image-api-privacy-cloud-processing.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/gemini-image-api-privacy-cloud-processing.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">خصوصية API صور Gemini والمعالجة السحابية</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">دليل API • 9 سبتمبر 2026</div>
+        <h1>خصوصية API صور Gemini والمعالجة السحابية</h1>
+        <p class="lead" style="margin:20px auto;">افهم كيف يتعامل Google مع بياناتك عند استخدام API صور Gemini، بما في ذلك الفرق بين الخدمات المدفوعة والخدمات غير المدفوعة بموجب شروط Gemini API.</p>
+      </header>
+      <div class="article-content">
+        <p>عندما ترسل صورة إلى API صور Gemini، تغادر هذه الصورة جهازك وتُعالَج على بنية Google السحابية. وفهم ما يفعله Google تماماً بأوامرك وصورك ضروري لأي مطوّر يبني باستخدام <strong>API صور Gemini</strong>، خصوصاً عند التعامل مع بيانات بصرية حساسة أو مملوكة. يشرح هذا الدليل شروط الخصوصية، والتمييز بين الخدمات المدفوعة والخدمات غير المدفوعة، وكيف تُبقي ممارسات بياناتك متوافقة مع سياسات Google.</p>
+
+<h2>ماذا يفعل Google ببياناتك: الخدمات غير المدفوعة مقابل الخدمات المدفوعة</h2>
+<p>شروط Google، وهي <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">الشروط الإضافية لخدمة Gemini API</a> ، ترسم خطاً واضحاً بين <strong>الخدمات غير المدفوعة</strong> و <strong>الخدمات المدفوعة</strong>. ويؤثر هذا التمييز مباشرةً في كيفية استخدام صورك وأوامرك.</p>
+
+<h3>الخدمات غير المدفوعة: استخدام البيانات لتحسين المنتج</h3>
+<p>تعرّف شروط Gemini API <strong>الخدمات غير المدفوعة</strong> بأنها أي خدمات تُقدَّم دون مقابل، بما في ذلك التفاعل المباشر مع Google AI Studio والحصة غير المدفوعة في Gemini API. وعند استخدام الخدمات غير المدفوعة، يستخدم Google المحتوى الذي ترسله—بما في ذلك الصور والأوامر—وأي ردود مولَّدة لتقديم منتجات Google وخدماته وتقنيات تعلّم الآلة وتحسينها وتطويرها، بما يتسق مع سياسة خصوصية Google. وقد يقرأ مراجعون بشريون مدخلات API ومخرجاتها ويعلّقون عليها ويعالجونها للمساعدة في الجودة. ويذكر Google أنه يتخذ خطوات لحماية خصوصيتك في هذه العملية، بما في ذلك فصل هذه البيانات عن حساب Google ومفتاح API ومشروع Cloud قبل أن يراها المراجعون. وتحذّر الشروط صراحةً: <em>"لا ترسل معلومات حساسة أو سرية أو شخصية إلى الخدمات غير المدفوعة."</em></p>
+
+<h3>الخدمات المدفوعة: لا تدريب على بياناتك</h3>
+<p>تُعد الخدمة <strong>خدمة مدفوعة</strong> عندما تُقدَّم مقابل رسم. ولا يكون وصولك إلى Gemini API خدمة مدفوعة إلا عندما تصل إلى API عبر مشروع Cloud مرتبط بحساب فوترة نشط. وفي هذه الحالة، Google <em>لا يستخدم أوامرك (بما في ذلك تعليمات النظام المرتبطة والمحتوى المخزّن مؤقتاً والملفات مثل الصور أو الفيديو أو المستندات) ولا الردود لتحسين منتجاتنا</em>، ويعالجها وفقاً لملحق معالجة البيانات للمنتجات التي يكون فيها Google معالج بيانات. ويجوز لـ Google أن يسجّل الأوامر والردود لمدة محدودة، فقط لاكتشاف انتهاكات سياسة الاستخدام المحظور ومنعها من أجل الحفاظ على سلامة الخدمات وأمنها، ولأي إفصاحات قانونية أو تنظيمية مطلوبة. وهذا التسجيل ليس لتحسين المنتج.</p>
+
+<blockquote>
+<p><strong>الخلاصة:</strong> إذا كنت تبني تطبيقاً إنتاجياً باستخدام API صور Gemini وتهتم بخصوصية البيانات، فينبغي أن تستخدم خدمة مدفوعة. ومستوى الخدمات غير المدفوعة غير مناسب للصور الحساسة أو السرية.</p>
+</blockquote>
+
+<h2>آثار عملية لتحرير الصور باستخدام Gemini</h2>
+<p>عندما <strong>تحرّر الصور باستخدام Gemini</strong> عبر API، تُعالَج صورتك الأصلية والمخرجات المحرَّرة في السحابة. ولهذا عدة آثار عملية:</p>
+<ul>
+<li><strong>مكان حفظ السجلات:</strong> بالنسبة إلى الخدمات المدفوعة، قد تُخزَّن الأوامر والردود المسجّلة مؤقتاً أو تُخزَّن في ذاكرة مخبأة في أي بلد تحتفظ فيه Google أو وكلاؤها بمنشآت. ولا تضمن الشروط إقامة البيانات في منطقة محددة.</li>
+<li><strong>الاحتفاظ في الخدمات المدفوعة:</strong> تُحفظ السجلات لمدة محدودة فقط، لاكتشاف انتهاكات سياسة الاستخدام المحظور ومنعها والحفاظ على سلامة الخدمة وأمنها. وقد تُستخدم بيانات الخدمات غير المدفوعة لمدة أطول لتحسين المنتج.</li>
+<li><strong>التأريض باستخدام Google Search:</strong> عند استخدام هذه الميزة، يخزّن Google الأوامر والمعلومات السياقية والمخرجات لمدة ثلاثين (30) يوماً لأغراض إنشاء النتائج المؤرَّضة واقتراحات البحث، ويمكن استخدام المعلومات المخزّنة لتصحيح الأنظمة التي تدعم التأريض باستخدام Google Search واختبارها. وينطبق هذا حتى على الخدمات المدفوعة، حيث تُعالَج هذه المعالجة وفقاً لملحق معالجة البيانات.</li>
+</ul>
+
+<p>قبل إرسال صور مملوكة إلى API صور Gemini، راجع سياسات التعامل مع البيانات في مؤسستك وتأكد مما إذا كانت شروط الخدمة المدفوعة تلبي متطلباتك.</p>
+
+<h2>إعداد API صور Gemini: متغيرات البيئة والمصادقة</h2>
+<p>لاستدعاء API صور Gemini، تحتاج إلى مفتاح API تحصل عليه من Google AI Studio. وتوصي وثائق Google و <a href="https://www.nano-banana.live/faq.html" target="_blank" rel="noopener">أسئلة Nano Banana الشائعة</a> بضبط المفتاح كمتغير بيئة، إما <code>GOOGLE_API_KEY</code> أو <code>GEMINI_API_KEY</code>، في طرفيتك. وهذا يُبقي المفتاح خارج شفرتك المصدر.</p>
+
+<p>وتشير أسئلة Nano Banana الشائعة أيضاً إلى أن <em>صيغة الطلب المعتمدة معروضة في وثائق توليد الصور لدى Google</em>، والتي ينبغي أن تراجعها لأحدث بنية للطلب ومعرّفات النماذج والمعاملات المدعومة بدل الاعتماد على أمثلة طرف ثالث. وللشرح الكامل، انظر <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">دليل البداية السريعة لـ Nano Banana</a>.</p>
+
+<h2>الأخطاء الشائعة وكيفية التعامل معها</h2>
+<p>عند العمل مع API صور Gemini، قد تواجه أخطاء تنشأ من مصادقة غير صحيحة أو إعداد الحساب أو تطبيق السياسة. ولا تسرد <a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">شروط Gemini API</a> رموز أخطاء محددة، لكن وثائق API لدى Google تقدّم إرشادات للمعالجة. وللنصيحة العملية عن مسارات بديلة عندما يكون الوصول إلى API السحابية مقيّداً، راجع مقالنا عن <a href="https://www.nano-banana.live/blog/how-to-run-locally.html" target="_blank" rel="noopener">تشغيل نماذج الذكاء الاصطناعي محلياً</a>.</p>
+
+<h2>API السحابية مقابل النماذج المحلية مفتوحة الأوزان</h2>
+<p>من المهم التمييز بين API صور Gemini المستضافة والنماذج المحلية مفتوحة الأوزان. فـ API صور Gemini خدمة سحابية: تُعالَج صورك على خوادم Google، ولا يمكنك تشغيل النموذج دون اتصال. وتشير <a href="https://www.nano-banana.live/faq.html" target="_blank" rel="noopener">أسئلة Nano Banana الشائعة</a> صراحةً إلى أن نموذج Nano Banana 2 (Gemini 3.1 Flash Image من Google) لا يمكن تنزيله ولا تشغيله دون اتصال؛ ولا يعمل على جهازك إلا عميل يرسل الطلبات إلى API لدى Google.</p>
+
+<p>في المقابل، يمكن تشغيل النماذج مفتوحة الأوزان بالكامل على عتادك، وقد يكون ذلك أفضل للبيئات المعزولة أو الحساسة للخصوصية. وتشير أسئلة Nano Banana الشائعة إلى دليل العتاد لنماذج بديلة تشمل Z-Image وQwen-Image وHunyuanImage. وإذا كانت أولويتك خصوصية البيانات ولا يمكنك استخدام مستوى خدمة مدفوعة، ففكّر في استخدام نموذج محلي مفتوح الأوزان. وللإرشاد عن العتاد والإعداد، انظر <a href="https://www.nano-banana.live/blog/how-to-run-locally.html" target="_blank" rel="noopener">دليل تشغيل النماذج محلياً</a>.</p>
+
+<h2>الخلاصة</h2>
+<p>عند استخدام API صور Gemini، تحقق دائماً من الشروط الإضافية الحالية لـ Gemini API واختر مستوى الخدمة المناسب لحساسية بياناتك. وللاستخدام الإنتاجي، يقدّم مستوى الخدمة المدفوعة ضمانات خصوصية أقوى لأن Google لا يستخدم أوامرك أو ردودك لتحسين منتجاته. وللتحكم المطلق في البيانات، تبقى النماذج المحلية مفتوحة الأوزان الخيار الوحيد. وبفهم هذه الحدود، يمكنك أن تقرّر بوعي ما إذا كانت API صور Gemini مناسبة لمشروعك.</p>
+        <h2>المصادر</h2>
+        <ul><li><a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/terms</a></li><li><a href="https://www.nano-banana.live/faq.html" target="_blank" rel="noopener">https://www.nano-banana.live/faq.html</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

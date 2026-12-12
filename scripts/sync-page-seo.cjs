@@ -2,6 +2,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { HUBS, applyPageSeo, updateTopicHub } = require('./page-seo.cjs');
 const { LOCALE_FILES, renderLocaleHomepage } = require('./home-locale.cjs');
+const { syncLocaleSite } = require('./locale-site.cjs');
 const { updateArticleSummary, updateSitemapDates } = require('./content-metadata.cjs');
 
 function walk(dir) {
@@ -47,6 +48,7 @@ function syncPageSeo({ webDir = path.resolve(__dirname, '..', 'web'), date, modi
       }
     }
   }
+  syncLocaleSite({ webDir, write, date: date || '2026-12-12' });
   for (const name of ['llms.txt', 'llms-full.txt']) {
     const file = path.join(webDir, name);
     const original = fs.readFileSync(file, 'utf8');

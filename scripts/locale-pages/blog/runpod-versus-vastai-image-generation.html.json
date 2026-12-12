@@ -1,0 +1,298 @@
+{
+  "RunPod vs Vast.ai: Choosing a cloud GPU for AI image generation | Nano Banana": {
+    "ar": "RunPod مقابل Vast.ai: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي | Nano Banana",
+    "es": "RunPod frente a Vast.ai: elegir una GPU en la nube para la generación de imágenes con IA | Nano Banana"
+  },
+  "RunPod vs Vast.ai: Choosing a cloud GPU for AI image generation": {
+    "ar": "RunPod مقابل Vast.ai: اختيار GPU سحابية لتوليد الصور بالذكاء الاصطناعي",
+    "es": "RunPod frente a Vast.ai: elegir una GPU en la nube para la generación de imágenes con IA"
+  },
+  "Cloud GPU • Oct 8, 2026": {
+    "ar": "GPU سحابية • 8 أكتوبر 2026",
+    "es": "GPU en la nube • 8 oct 2026"
+  },
+  "Compare RunPod and Vast.ai for AI image generation: pricing models, setup, reliability, and how to stop cloud GPU charges when you are done.": {
+    "ar": "قارن RunPod وVast.ai لتوليد الصور بالذكاء الاصطناعي: نماذج التسعير والإعداد والموثوقية، وكيف توقف رسوم GPU السحابية عند الانتهاء.",
+    "es": "Compara RunPod y Vast.ai para la generación de imágenes con IA: modelos de precio, configuración, fiabilidad y cómo detener los cargos de la GPU en la nube cuando termines."
+  },
+  "If you want to rent a GPU for AI image generation, the practical answer is that RunPod and Vast.ai solve the same problem in different ways. RunPod sells fixed per-hour and per-second rates on named GPU types, with separate Pods, Serverless, and Clusters products. Vast.ai runs a marketplace where prices are set by supply and demand across 40+ data centers, with on-demand, interruptible, and reserved tiers. Neither is automatically cheaper for every workload: the right pick depends on whether you need the uptime commitments Vast.ai documents for its On-Demand tier, a specific GPU, or the lowest possible rate for a job that can be interrupted.": {
+    "ar": "إذا أردت استئجار GPU لتوليد الصور بالذكاء الاصطناعي، فالجواب العملي هو أن RunPod وVast.ai يحلان المشكلة نفسها بطريقتين مختلفتين. يبيع RunPod أسعاراً ثابتة بالساعة وبالثانية على أنواع GPU مسماة، مع منتجات منفصلة هي Pods وServerless وClusters. ويدير Vast.ai سوقاً تُحدَّد فيه الأسعار بالعرض والطلب عبر 40+ مركز بيانات، مع فئات عند الطلب وقابلة للمقاطعة ومحجوزة. ولا يكون أي منهما أرخص تلقائياً لكل عبء عمل: الاختيار المناسب يعتمد على ما إذا كنت تحتاج التزامات وقت التشغيل التي يوثّقها Vast.ai لفئة عند الطلب، أو GPU بعينها، أو أقل سعر ممكن لمهمة يمكن مقاطعتها.",
+    "es": "Si quieres alquilar una GPU para la generación de imágenes con IA, la respuesta práctica es que RunPod y Vast.ai resuelven el mismo problema de formas distintas. RunPod vende tarifas fijas por hora y por segundo en tipos de GPU con nombre, con productos separados de Pods, Serverless y Clusters. Vast.ai gestiona un mercado donde los precios los fija la oferta y la demanda en 40+ centros de datos, con niveles bajo demanda, interrumpibles y reservados. Ninguno es automáticamente más barato para cada carga de trabajo: la elección adecuada depende de si necesitas los compromisos de tiempo de actividad que Vast.ai documenta para su nivel Bajo demanda, una GPU concreta o la tarifa más baja posible para un trabajo que puede interrumpirse."
+  },
+  "This comparison sticks to what each provider publishes on its own pricing pages, so you can map the numbers to your own image pipeline instead of guessing.": {
+    "ar": "تلتزم هذه المقارنة بما ينشره كل مزود في صفحات أسعاره، حتى تربط الأرقام بمسار الصور لديك بدل التخمين.",
+    "es": "Esta comparación se ciñe a lo que cada proveedor publica en sus propias páginas de precios, para que puedas trasladar los números a tu propio canal de imágenes en lugar de adivinar."
+  },
+  "How RunPod prices GPU instances": {
+    "ar": "كيف يسعّر RunPod نسخ GPU",
+    "es": "Cómo pone precio RunPod a las instancias de GPU"
+  },
+  "RunPod splits pricing by workload type.": {
+    "ar": "يقسّم RunPod التسعير حسب نوع عبء العمل.",
+    "es": "RunPod divide el precio según el tipo de carga de trabajo."
+  },
+  "RunPod GPU pricing": {
+    "ar": "تسعير GPU لدى RunPod",
+    "es": "tarificación de GPU de RunPod"
+  },
+  "lists Pods as dedicated GPU instances, Serverless as API-based inference billed by workers, and Clusters for multi-node jobs. The Pods table shows per-hour and per-second billing, and the page was updated September 27, 2026.": {
+    "ar": "يسرد Pods كنسخ GPU مخصصة، وServerless كاستدلال قائم على API يُحاسب حسب العمال، وClusters لمهام متعددة العقد. ويعرض جدول Pods الفوترة بالساعة وبالثانية، وحُدّثت الصفحة في 27 سبتمبر 2026.",
+    "es": "enumera los Pods como instancias de GPU dedicadas, Serverless como inferencia basada en API facturada por workers y Clusters para trabajos de varios nodos. La tabla de Pods muestra facturación por hora y por segundo, y la página se actualizó el 27 de septiembre de 2026."
+  },
+  "Representative Pod rates from that table include:": {
+    "ar": "من أسعار Pod التمثيلية في ذلك الجدول:",
+    "es": "Entre las tarifas representativas de Pod de esa tabla:"
+  },
+  "RTX A5000, 24 GB VRAM — $0.27/hr": {
+    "ar": "RTX A5000، 24 GB VRAM — $0.27/ساعة",
+    "es": "RTX A5000, 24 GB VRAM — $0.27/h"
+  },
+  "A40, 48 GB VRAM — $0.49/hr": {
+    "ar": "A40، 48 GB VRAM — $0.49/ساعة",
+    "es": "A40, 48 GB VRAM — $0.49/h"
+  },
+  "L4, 24 GB VRAM — $0.49/hr": {
+    "ar": "L4، 24 GB VRAM — $0.49/ساعة",
+    "es": "L4, 24 GB VRAM — $0.49/h"
+  },
+  "RTX 3090, 24 GB VRAM — $0.50/hr": {
+    "ar": "RTX 3090، 24 GB VRAM — $0.50/ساعة",
+    "es": "RTX 3090, 24 GB VRAM — $0.50/h"
+  },
+  "RTX 4090, 24 GB VRAM — $0.74/hr": {
+    "ar": "RTX 4090، 24 GB VRAM — $0.74/ساعة",
+    "es": "RTX 4090, 24 GB VRAM — $0.74/h"
+  },
+  "RTX 5090, 32 GB VRAM — $0.99/hr": {
+    "ar": "RTX 5090، 32 GB VRAM — $0.99/ساعة",
+    "es": "RTX 5090, 32 GB VRAM — $0.99/h"
+  },
+  "A100 PCIe or SXM, 80 GB VRAM — $1.59/hr": {
+    "ar": "A100 PCIe أو SXM، 80 GB VRAM — $1.59/ساعة",
+    "es": "A100 PCIe o SXM, 80 GB VRAM — $1.59/h"
+  },
+  "H100 PCIe, 80 GB VRAM — $2.89/hr": {
+    "ar": "H100 PCIe، 80 GB VRAM — $2.89/ساعة",
+    "es": "H100 PCIe, 80 GB VRAM — $2.89/h"
+  },
+  "H100 SXM, 80 GB VRAM — $3.49/hr": {
+    "ar": "H100 SXM، 80 GB VRAM — $3.49/ساعة",
+    "es": "H100 SXM, 80 GB VRAM — $3.49/h"
+  },
+  "RunPod also lists Serverless worker rates, which are a different billing model from Pods. For image work, the relevant Serverless entries include 24 GB 4090 PRO at $1.10/hr, 48 GB L40/L40S/6000 Ada/MIG 48GB PRO at $1.75/hr, and 80 GB H100 PRO at $4.79/hr. Storage is billed separately: container disk at $0.10/GB/mo, volume disk at $0.10/GB/mo running and $0.20/GB/mo idle, and network storage from $0.07/GB/mo under 1 TB down to $0.05/GB/mo over 1 TB.": {
+    "ar": "يسرد RunPod أيضاً أسعار عمال Serverless، وهي نموذج فوترة مختلف عن Pods. وللعمل على الصور، تشمل مدخلات Serverless ذات الصلة 24 GB 4090 PRO بسعر $1.10/hr، و48 GB L40/L40S/6000 Ada/MIG 48GB PRO بسعر $1.75/hr، و80 GB H100 PRO بسعر $4.79/hr. ويُفوتر التخزين بشكل منفصل: قرص الحاوية بسعر $0.10/GB/mo، وقرص الحجم بسعر $0.10/GB/mo أثناء التشغيل و$0.20/GB/mo في الخمول، والتخزين الشبكي من $0.07/GB/mo تحت 1 TB نزولاً إلى $0.05/GB/mo فوق 1 TB.",
+    "es": "RunPod también lista tarifas de workers de Serverless, que son un modelo de facturación distinto del de Pods. Para el trabajo de imagen, las entradas de Serverless pertinentes incluyen 24 GB 4090 PRO a $1.10/hr, 48 GB L40/L40S/6000 Ada/MIG 48GB PRO a $1.75/hr y 80 GB H100 PRO a $4.79/hr. El almacenamiento se factura aparte: disco del contenedor a $0.10/GB/mo, disco de volumen a $0.10/GB/mo en ejecución y $0.20/GB/mo en inactividad, y almacenamiento de red desde $0.07/GB/mo por debajo de 1 TB hasta $0.05/GB/mo por encima de 1 TB."
+  },
+  "RunPod also publishes public endpoints with per-request pricing for image models, including google / Nano Banana Edit at $0.0380 per request and google / Nano Banana Pro Edit at $0.14 per request. Those are API endpoints, not local installs — if you want to understand that distinction, see our guide on": {
+    "ar": "ينشر RunPod أيضاً نقاط نهاية عامة بتسعير لكل طلب لنماذج الصور، ومنها google / Nano Banana Edit بسعر $0.0380 لكل طلب وgoogle / Nano Banana Pro Edit بسعر $0.14 لكل طلب. تلك نقاط نهاية API، وليست تثبيتات محلية — إذا أردت فهم هذا الفرق، راجع دليلنا عن",
+    "es": "RunPod también publica puntos de conexión públicos con precio por solicitud para modelos de imagen, incluidos google / Nano Banana Edit a $0.0380 por solicitud y google / Nano Banana Pro Edit a $0.14 por solicitud. Esos son puntos de conexión de API, no instalaciones locales; si quieres entender esa distinción, consulta nuestra guía sobre"
+  },
+  "running AI image models without owning a GPU": {
+    "ar": "تشغيل نماذج الصور بالذكاء الاصطناعي من دون امتلاك GPU",
+    "es": "ejecutar modelos de imagen con IA sin poseer una GPU"
+  },
+  "How Vast.ai prices GPU instances": {
+    "ar": "كيف يسعّر Vast.ai نسخ GPU",
+    "es": "Cómo pone precio Vast.ai a las instancias de GPU"
+  },
+  "Vast.ai GPU pricing": {
+    "ar": "تسعير GPU لدى Vast.ai",
+    "es": "tarificación de GPU de Vast.ai"
+  },
+  "is explicitly market-driven: \"Prices are set by supply and demand across 40+ data centers.\" The page describes three instance types:": {
+    "ar": "مدفوع بالسوق صراحة: «تُحدَّد الأسعار بالعرض والطلب عبر 40+ مركز بيانات.» وتصف الصفحة ثلاثة أنواع من النسخ:",
+    "es": "es explícitamente de mercado: «Los precios los fija la oferta y la demanda en 40+ centros de datos». La página describe tres tipos de instancia:"
+  },
+  "On-Demand": {
+    "ar": "عند الطلب",
+    "es": "Bajo demanda"
+  },
+  "— described as offering uptime commitments, per-second billing, and no interruptions, positioned as best for production.": {
+    "ar": "— يُوصَف بأنه يقدّم التزامات لوقت التشغيل، وفوترة بالثانية، وبلا مقاطعات، ويُوضع كالأنسب للإنتاج.",
+    "es": "— se describe como algo que ofrece compromisos de tiempo de actividad, facturación por segundo y sin interrupciones, y se sitúa como lo mejor para producción."
+  },
+  "Interruptible": {
+    "ar": "قابل للمقاطعة",
+    "es": "Interrumpible"
+  },
+  "— \"50%+ cheaper,\" preemptible, may be reclaimed, described as best for batch training and fault-tolerant workloads.": {
+    "ar": "— «أرخص بنسبة 50%+»، قابل للإيقاف المسبق، وقد يُسترد، ويُوصَف كالأنسب للتدريب بالدفعات وأعباء العمل المتحملة للأعطال.",
+    "es": "— «un 50%+ más barato», preemptible, puede reclamarse, y se describe como lo mejor para el entrenamiento por lotes y las cargas tolerantes a fallos."
+  },
+  "Reserved": {
+    "ar": "محجوز",
+    "es": "Reservado"
+  },
+  "— up to 50% off with 1, 3, or 6 month terms, described as offering capacity guarantees, volume discounts.": {
+    "ar": "— حتى 50% خصماً بمدد 1 أو 3 أو 6 أشهر، ويُوصَف بأنه يقدّم ضمانات سعة وخصومات حجم.",
+    "es": "— hasta un 50% de descuento con plazos de 1, 3 o 6 meses, y se describe como algo que ofrece garantías de capacidad y descuentos por volumen."
+  },
+  "Vast.ai states it supports 68+ GPU types from RTX 3060 to B200, with no long-term contracts required and no minimum hours. Because the platform is a marketplace, the live rate for a given GPU changes over time; the pricing page shows real-time cards rather than a fixed rate table, so any specific number you see today is a snapshot, not a commitment.": {
+    "ar": "يذكر Vast.ai أنه يدعم 68+ نوع GPU من RTX 3060 إلى B200، بلا عقود طويلة الأجل مطلوبة وبلا حد أدنى للساعات. ولأن المنصة سوق، يتغير السعر الحي لـ GPU معينة مع الوقت؛ وتعرض صفحة التسعير بطاقات آنية لا جدول أسعار ثابتاً، فأي رقم بعينه تراه اليوم لقطة لا التزام.",
+    "es": "Vast.ai afirma que admite 68+ tipos de GPU, de la RTX 3060 a la B200, sin contratos a largo plazo obligatorios y sin horas mínimas. Como la plataforma es un mercado, la tarifa en vivo de una GPU concreta cambia con el tiempo; la página de precios muestra tarjetas en tiempo real y no una tabla de tarifas fija, así que cualquier número concreto que veas hoy es una instantánea, no un compromiso."
+  },
+  "Cost comparison for image generation workloads": {
+    "ar": "مقارنة الكلفة لأعباء توليد الصور",
+    "es": "Comparación de coste para cargas de generación de imágenes"
+  },
+  "The honest comparison is not \"which provider is cheaper\" but \"which billing model matches your job.\"": {
+    "ar": "المقارنة الصادقة ليست «أي مزود أرخص» بل «أي نموذج فوترة يطابق مهمتك».",
+    "es": "La comparación honesta no es «qué proveedor es más barato», sino «qué modelo de facturación encaja con tu trabajo»."
+  },
+  "Short, interactive sessions.": {
+    "ar": "الجلسات القصيرة التفاعلية.",
+    "es": "Sesiones cortas e interactivas."
+  },
+  "Both providers bill per second. RunPod publishes per-second Pod billing alongside per-hour rates; Vast.ai advertises per-second billing with no minimum hours and no rounding up. For a short image-generation test, the difference between the two is usually small relative to the GPU tier you pick.": {
+    "ar": "يحاسب المزودان بالثانية. ينشر RunPod فوترة Pod بالثانية إلى جانب أسعار الساعة؛ ويعلن Vast.ai عن فوترة بالثانية بلا حد أدنى للساعات وبلا تقريب إلى الأعلى. ولاختبار قصير لتوليد الصور، يكون الفرق بينهما عادة صغيراً نسبة إلى فئة GPU التي تختارها.",
+    "es": "Ambos proveedores facturan por segundo. RunPod publica facturación de Pod por segundo junto a las tarifas por hora; Vast.ai anuncia facturación por segundo sin horas mínimas y sin redondear al alza. Para una prueba corta de generación de imágenes, la diferencia entre los dos suele ser pequeña respecto al nivel de GPU que elijas."
+  },
+  "Long batch runs that can restart.": {
+    "ar": "التشغيلات الدفعية الطويلة التي يمكن إعادة بدئها.",
+    "es": "Ejecuciones largas por lotes que pueden reiniciarse."
+  },
+  "Vast.ai's Interruptible tier is the structurally cheaper option because it is preemptible and advertised as 50%+ cheaper. If your pipeline can checkpoint and resume, that discount is the main reason to choose Vast.ai.": {
+    "ar": "فئة Vast.ai القابلة للمقاطعة هي الخيار الأرخص بنيوياً لأنها قابلة للإيقاف المسبق ومُعلَن أنها أرخص بنسبة 50%+. إذا كان مسارك يستطيع حفظ نقطة متابعة واستئنافها، فهذا الخصم هو السبب الرئيسي لاختيار Vast.ai.",
+    "es": "El nivel interrumpible de Vast.ai es la opción estructuralmente más barata porque es preemptible y se anuncia como un 50%+ más barato. Si tu canal puede guardar un punto de control y reanudarlo, ese descuento es la razón principal para elegir Vast.ai."
+  },
+  "Production endpoints.": {
+    "ar": "نقاط نهاية الإنتاج.",
+    "es": "Puntos de conexión de producción."
+  },
+  "RunPod Serverless bills workers rather than a persistent instance, which fits request-driven image APIs. Vast.ai's On-Demand tier is positioned around its documented uptime commitments and no interruptions, which fits a persistent worker you control.": {
+    "ar": "يحاسب RunPod Serverless العمال لا نسخة دائمة، وهذا يناسب API الصور المدفوعة بالطلبات. وتُوضع فئة Vast.ai عند الطلب حول التزامات وقت التشغيل الموثَّقة وبلا مقاطعات، وهذا يناسب عاملاً دائماً تتحكم فيه.",
+    "es": "RunPod Serverless factura workers y no una instancia persistente, lo que encaja con las API de imagen impulsadas por solicitudes. El nivel Bajo demanda de Vast.ai se sitúa en torno a sus compromisos documentados de tiempo de actividad y a la ausencia de interrupciones, lo que encaja con un worker persistente que tú controlas."
+  },
+  "Storage.": {
+    "ar": "التخزين.",
+    "es": "Almacenamiento."
+  },
+  "RunPod publishes explicit storage rates starting at $0.05/GB/mo. Vast.ai's pricing page does not list storage rates in the supplied text, so treat storage cost as unknown from that page and check the console.": {
+    "ar": "ينشر RunPod أسعار تخزين صريحة تبدأ من $0.05/GB/mo. ولا تسرد صفحة تسعير Vast.ai أسعار التخزين في النص المقدَّم، فتعامل كلفة التخزين كمجهولة من تلك الصفحة وتحقق من اللوحة.",
+    "es": "RunPod publica tarifas de almacenamiento explícitas que empiezan en $0.05/GB/mo. La página de precios de Vast.ai no lista tarifas de almacenamiento en el texto aportado, así que trata el coste de almacenamiento como desconocido a partir de esa página y comprueba la consola."
+  },
+  "One caveat: because Vast.ai prices float with supply and demand, a RunPod rate and a Vast.ai rate for the \"same\" GPU are not directly comparable unless you check both on the same day. RunPod's table is dated September 27, 2026; Vast.ai's is live.": {
+    "ar": "تحفّظ واحد: لأن أسعار Vast.ai تطفو مع العرض والطلب، فإن سعر RunPod وسعر Vast.ai لـ GPU «نفسها» لا يُقارنان مباشرة إلا إذا راجعت الاثنين في اليوم نفسه. جدول RunPod مؤرخ في 27 سبتمبر 2026؛ وجدول Vast.ai مباشر.",
+    "es": "Una salvedad: como los precios de Vast.ai flotan con la oferta y la demanda, una tarifa de RunPod y una tarifa de Vast.ai para la «misma» GPU no son directamente comparables salvo que compruebes ambas el mismo día. La tabla de RunPod está fechada el 27 de septiembre de 2026; la de Vast.ai está en vivo."
+  },
+  "Setup and reliability differences": {
+    "ar": "فروق الإعداد والموثوقية",
+    "es": "Diferencias de configuración y fiabilidad"
+  },
+  "RunPod's pricing page describes Pods as \"dedicated GPU instances, deployed across 31 global regions\" and notes thousands of GPUs across 30+ regions. That framing implies a managed, fixed catalog: you pick a GPU type, you get that GPU type. For image generation, that predictability matters when a workflow depends on a specific VRAM size — for example, a 24 GB card versus a 48 GB card changes which models and resolutions fit.": {
+    "ar": "تصف صفحة تسعير RunPod الـ Pods بأنها «نسخ GPU مخصصة، تُنشر عبر 31 منطقة عالمية» وتشير إلى آلاف GPU عبر 30+ منطقة. ويوحي هذا الإطار بكتالوج مُدار وثابت: تختار نوع GPU فتحصل على ذلك النوع. ولتوليد الصور، تهم هذه القابلية للتوقع عندما يعتمد سير العمل على حجم VRAM بعينه — مثلاً، بطاقة 24 GB مقابل بطاقة 48 GB تغيّر أي النماذج والاستبانات تتسع.",
+    "es": "La página de precios de RunPod describe los Pods como «instancias de GPU dedicadas, desplegadas en 31 regiones globales» y señala miles de GPU en 30+ regiones. Ese marco implica un catálogo gestionado y fijo: eliges un tipo de GPU y obtienes ese tipo de GPU. Para la generación de imágenes, esa previsibilidad importa cuando un flujo depende de un tamaño de VRAM concreto: por ejemplo, una tarjeta de 24 GB frente a una de 48 GB cambia qué modelos y resoluciones caben."
+  },
+  "Vast.ai's framing is the opposite: a competitive marketplace where \"more supply means lower prices.\" The trade-off is variance. Interruptible instances may be reclaimed, which the page explicitly labels as suitable for fault-tolerant workloads. On-Demand instances are described with documented uptime commitments and no interruptions.": {
+    "ar": "إطار Vast.ai هو العكس: سوق تنافسي حيث «مزيد من العرض يعني أسعاراً أدنى». والمقايضة هي التباين. قد تُسترد النسخ القابلة للمقاطعة، وهو ما تصفه الصفحة صراحة بأنه مناسب لأعباء العمل المتحملة للأعطال. وتُوصَف نسخ عند الطلب بالتزامات موثَّقة لوقت التشغيل وبلا مقاطعات.",
+    "es": "El marco de Vast.ai es el contrario: un mercado competitivo donde «más oferta significa precios más bajos». La contrapartida es la variación. Las instancias interrumpibles pueden reclamarse, y la página lo etiqueta explícitamente como adecuado para cargas tolerantes a fallos. Las instancias bajo demanda se describen con compromisos documentados de tiempo de actividad y sin interrupciones."
+  },
+  "Neither page makes a blanket reliability guarantee. RunPod mentions reserved clusters with \"SLA-backed uptime\" for enterprise contracts, and Vast.ai mentions documented capacity terms on Reserved instances. If you need an SLA, that is a sales conversation on both platforms, not a self-serve default.": {
+    "ar": "لا تقدّم أي صفحة ضمان موثوقية مطلقاً. يذكر RunPod تجمعات محجوزة بـ«وقت تشغيل مدعوم بـ SLA» لعقود المؤسسات، ويذكر Vast.ai شروط سعة موثَّقة على النسخ المحجوزة. إذا كنت تحتاج SLA، فذلك حوار مبيعات على المنصتين، لا وضعاً افتراضياً للخدمة الذاتية.",
+    "es": "Ninguna de las dos páginas da una garantía general de fiabilidad. RunPod menciona clústeres reservados con «tiempo de actividad respaldado por un SLA» para contratos de empresa, y Vast.ai menciona condiciones de capacidad documentadas en las instancias reservadas. Si necesitas un SLA, eso es una conversación comercial en las dos plataformas, no un valor predeterminado de autoservicio."
+  },
+  "Security considerations for cloud GPU work": {
+    "ar": "اعتبارات الأمن لعمل GPU السحابية",
+    "es": "Consideraciones de seguridad para el trabajo con GPU en la nube"
+  },
+  "Cloud GPU security is a real concern for image generation because you are often uploading reference images, LoRAs, or client assets to a machine you do not own. Neither pricing page in the supplied evidence describes encryption, data retention, or tenant isolation policies. That means you should not assume a specific security posture from the pricing pages alone — check each provider's compliance and privacy documentation before sending sensitive images.": {
+    "ar": "أمن GPU السحابية شاغل حقيقي لتوليد الصور لأنك كثيراً ما ترفع صور مرجع أو LoRA أو أصول عميل إلى آلة لا تملكها. ولا تصف أي من صفحتي التسعير في الأدلة المقدَّمة التشفير أو الاحتفاظ بالبيانات أو سياسات عزل المستأجرين. وهذا يعني ألا تفترض وضعاً أمنياً بعينه من صفحات التسعير وحدها — راجع وثائق الامتثال والخصوصية لدى كل مزود قبل إرسال صور حساسة.",
+    "es": "La seguridad de la GPU en la nube es una preocupación real para la generación de imágenes porque a menudo subes imágenes de referencia, LoRA o activos de clientes a una máquina que no te pertenece. Ninguna de las dos páginas de precios de la evidencia aportada describe el cifrado, la retención de datos o las políticas de aislamiento de inquilinos. Eso significa que no debes suponer una postura de seguridad concreta solo a partir de las páginas de precios: consulta la documentación de cumplimiento y privacidad de cada proveedor antes de enviar imágenes sensibles."
+  },
+  "For a broader discussion of what leaves your machine when you use a hosted image model, see our guide on": {
+    "ar": "لنقاش أوسع عما يغادر جهازك عندما تستخدم نموذج صور مستضافاً، راجع دليلنا حول",
+    "es": "Para una explicación más amplia de qué sale de tu máquina cuando usas un modelo de imagen alojado, consulta nuestra guía sobre"
+  },
+  "cloud deployment for AI image models": {
+    "ar": "النشر السحابي لنماذج الصور بالذكاء الاصطناعي",
+    "es": "el despliegue en la nube para modelos de imagen con IA"
+  },
+  ". The key distinction: a cloud GPU runs a model on rented hardware, while a hosted image API runs a model you do not control. A client library does not make a hosted model local or offline.": {
+    "ar": ". الفرق الجوهري: GPU سحابية تشغّل نموذجاً على عتاد مستأجر، بينما API صور مستضافة تشغّل نموذجاً لا تتحكم فيه. ومكتبة العميل لا تجعل النموذج المستضاف محلياً أو بلا اتصال.",
+    "es": ". La distinción clave: una GPU en la nube ejecuta un modelo en hardware alquilado, mientras que una API de imágenes alojada ejecuta un modelo que no controlas. Una biblioteca cliente no vuelve local ni sin conexión un modelo alojado."
+  },
+  "How to stop cloud GPU charges": {
+    "ar": "كيف توقف رسوم GPU السحابية",
+    "es": "Cómo detener los cargos de la GPU en la nube"
+  },
+  "This is where most beginners lose money. Both providers bill for time, and an idle instance still costs money.": {
+    "ar": "هنا يخسر معظم المبتدئين المال. يحاسب المزودان على الوقت، والنسخة الخاملة ما زالت تكلف مالاً.",
+    "es": "Aquí es donde la mayoría de los principiantes pierde dinero. Los dos proveedores facturan por tiempo, y una instancia inactiva sigue costando dinero."
+  },
+  "Stop the instance, do not just disconnect.": {
+    "ar": "أوقف النسخة، ولا تكتفِ بقطع الاتصال.",
+    "es": "Detén la instancia; no te limites a desconectarte."
+  },
+  "Closing your SSH session or browser tab does not stop billing. Use the provider's stop or terminate control in the console.": {
+    "ar": "إغلاق جلسة SSH أو لسان المتصفح لا يوقف الفوترة. استخدم عنصر الإيقاف أو الإنهاء لدى المزود في اللوحة.",
+    "es": "Cerrar la sesión SSH o la pestaña del navegador no detiene la facturación. Usa el control de detener o terminar del proveedor en la consola."
+  },
+  "Terminate, do not stop, when you are done for the day.": {
+    "ar": "أنهِ ولا تكتفِ بالإيقاف عندما تنتهي لهذا اليوم.",
+    "es": "Termina, no te limites a detener, cuando hayas acabado por hoy."
+  },
+  "RunPod's storage table shows volume disk at $0.10/GB/mo while running and $0.20/GB/mo while idle — idle volume disk is billed at a higher rate than running volume disk. If you are not coming back soon, terminating removes the instance.": {
+    "ar": "يُظهر جدول تخزين RunPod قرص الحجم بسعر $0.10/GB/mo أثناء التشغيل و$0.20/GB/mo أثناء الخمول — ويُفوتر قرص الحجم الخامل بسعر أعلى من قرص الحجم أثناء التشغيل. إذا لم تكن ستعود قريباً، فالإنهاء يزيل النسخة.",
+    "es": "La tabla de almacenamiento de RunPod muestra el disco de volumen a $0.10/GB/mo en ejecución y a $0.20/GB/mo en inactividad: el disco de volumen inactivo se factura a una tarifa más alta que el disco de volumen en ejecución. Si no vas a volver pronto, terminar elimina la instancia."
+  },
+  "Watch storage separately from compute.": {
+    "ar": "راقب التخزين بمعزل عن الحوسبة.",
+    "es": "Vigila el almacenamiento aparte del cómputo."
+  },
+  "RunPod bills container disk, volume disk, and network storage independently of GPU time. A stopped Pod can still incur storage charges.": {
+    "ar": "يُفوتر RunPod قرص الحاوية وقرص الحجم والتخزين الشبكي بمعزل عن وقت GPU. وقد يظل Pod المتوقف يُحدث رسوم تخزين.",
+    "es": "RunPod factura el disco del contenedor, el disco de volumen y el almacenamiento de red con independencia del tiempo de GPU. Un Pod detenido aún puede generar cargos de almacenamiento."
+  },
+  "Prefer per-second billing for short jobs.": {
+    "ar": "فضّل الفوترة بالثانية للمهام القصيرة.",
+    "es": "Prefiere la facturación por segundo para los trabajos cortos."
+  },
+  "Both platforms advertise per-second billing, so a 15-minute render should not round up to an hour — but confirm the billing unit on the instance type you choose.": {
+    "ar": "تعلن المنصتان عن فوترة بالثانية، لذا لا ينبغي أن يُقرَّب تصيير مدته 15 دقيقة إلى ساعة — لكن تأكد من وحدة الفوترة في نوع النسخة الذي تختاره.",
+    "es": "Las dos plataformas anuncian facturación por segundo, así que un render de 15 minutos no debería redondearse a una hora, pero confirma la unidad de facturación del tipo de instancia que elijas."
+  },
+  "Use interruptible or serverless for bursty work.": {
+    "ar": "استخدم القابل للمقاطعة أو serverless للعمل المتقطع.",
+    "es": "Usa lo interrumpible o serverless para el trabajo a ráfagas."
+  },
+  "Vast.ai's Interruptible tier and RunPod's Serverless workers both avoid paying for a persistent idle GPU, at the cost of preemption or cold starts respectively.": {
+    "ar": "تتجنّب فئة Vast.ai القابلة للمقاطعة وعمال Serverless لدى RunPod الدفع مقابل GPU خاملة دائمة، مقابل الإيقاف المسبق أو البدايات الباردة على التوالي.",
+    "es": "El nivel interrumpible de Vast.ai y los workers Serverless de RunPod evitan pagar por una GPU inactiva persistente, a costa de la preempción o de los arranques en frío, respectivamente."
+  },
+  "If you are still deciding whether you need a cloud GPU at all, our": {
+    "ar": "إذا كنت ما زلت تقرر هل تحتاج GPU سحابية أصلاً، فإن",
+    "es": "Si todavía decides si necesitas una GPU en la nube, nuestra"
+  },
+  "quickstart guide": {
+    "ar": "دليل البداية السريعة",
+    "es": "guía de inicio rápido"
+  },
+  "covers the baseline setup before you rent hardware.": {
+    "ar": "الخاص بنا يغطي الإعداد الأساسي قبل أن تستأجر العتاد.",
+    "es": "cubre la configuración de base antes de que alquiles hardware."
+  },
+  "Which should you pick?": {
+    "ar": "أيّهما تختار؟",
+    "es": "¿Cuál deberías elegir?"
+  },
+  "Choose RunPod if you want a fixed catalog with published per-hour and per-second rates, a clear split between Pods, Serverless, and Clusters, and predictable GPU types for image workflows that depend on specific VRAM. Choose Vast.ai if you want market-driven pricing, are comfortable with variable rates, and can use Interruptible instances for batch image jobs that checkpoint and resume.": {
+    "ar": "اختر RunPod إذا أردت كتالوجاً ثابتاً بأسعار منشورة بالساعة وبالثانية، وتقسيماً واضحاً بين Pods وServerless وClusters، وأنواع GPU متوقعة لمسارات الصور التي تعتمد على VRAM بعينها. واختر Vast.ai إذا أردت تسعيراً يحركه السوق، وترتاح للأسعار المتغيرة، وتستطيع استخدام النسخ القابلة للمقاطعة لمهام الصور الدفعية التي تحفظ نقطة متابعة وتستأنف.",
+    "es": "Elige RunPod si quieres un catálogo fijo con tarifas publicadas por hora y por segundo, una separación clara entre Pods, Serverless y Clusters, y tipos de GPU previsibles para flujos de imagen que dependen de una VRAM concreta. Elige Vast.ai si quieres precios movidos por el mercado, te sientes cómodo con tarifas variables y puedes usar instancias interrumpibles para trabajos de imagen por lotes que guardan un punto de control y se reanudan."
+  },
+  "For most beginners running a first image generation experiment, the deciding factor is not the provider — it is whether you remember to stop the instance. Pick the cheaper tier for your job shape, set a reminder, and terminate when the render finishes.": {
+    "ar": "لأغلب المبتدئين الذين يشغّلون أول تجربة لتوليد الصور، العامل الحاسم ليس المزود — بل هل تتذكر إيقاف النسخة. اختر الفئة الأرخص لشكل مهمتك، واضبط تذكيراً، وأنهِ عندما ينتهي التصيير.",
+    "es": "Para la mayoría de los principiantes que ejecutan un primer experimento de generación de imágenes, el factor decisivo no es el proveedor: es si recuerdas detener la instancia. Elige el nivel más barato para la forma de tu trabajo, pon un recordatorio y termina cuando acabe el render."
+  },
+  "https://www.runpod.io/gpu-instance/pricing": {
+    "ar": "https://www.runpod.io/gpu-instance/pricing",
+    "es": "https://www.runpod.io/gpu-instance/pricing"
+  },
+  "https://vast.ai/pricing": {
+    "ar": "https://vast.ai/pricing",
+    "es": "https://vast.ai/pricing"
+  },
+  "Breadcrumb": {
+    "ar": "مسار التنقل",
+    "es": "Ruta de navegación"
+  }
+}

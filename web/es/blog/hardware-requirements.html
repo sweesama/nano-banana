@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758496128431673"
+    crossorigin="anonymous"></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>¿Puedo ejecutarlo? Requisitos de hardware | Nano Banana</title>
+    <meta name="description"
+        content="Guía de hardware que separa el cliente ligero de API en la nube de Nano Banana 2 de los modelos de imagen de pesos abiertos cuyos requisitos de GPU documentados varían según el punto de control." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.nano-banana.live/es/blog/hardware-requirements.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/hardware-requirements.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/hardware-requirements.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/hardware-requirements.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/hardware-requirements.html">
+    <link rel="stylesheet" href="../../styles.css" />
+    <script src="../../analytics.js" defer></script>
+    <style>
+        body {
+            background-image: radial-gradient(circle at 50% 0%, rgba(77, 171, 247, 0.05) 0%, transparent 50%);
+        }
+    </style>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="¿Puedo ejecutarlo? Requisitos de hardware | Nano Banana">
+<meta property="og:description" content="Guía de hardware que separa el cliente ligero de API en la nube de Nano Banana 2 de los modelos de imagen de pesos abiertos cuyos requisitos de GPU documentados varían según el punto de control.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/hardware-requirements.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="¿Puedo ejecutarlo? Requisitos de hardware | Nano Banana">
+<meta name="twitter:description" content="Guía de hardware que separa el cliente ligero de API en la nube de Nano Banana 2 de los modelos de imagen de pesos abiertos cuyos requisitos de GPU documentados varían según el punto de control.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","name":"Can My PC Run It? The Hardware Truth","description":"Guía de hardware que separa el cliente ligero de API en la nube de Nano Banana 2 de los modelos de imagen de pesos abiertos cuyos requisitos de GPU documentados varían según el punto de control.","url":"https://www.nano-banana.live/blog/hardware-requirements.html","headline":"¿Puede mi PC ejecutarlo? La verdad del hardware","datePublished":"2026-01-18","dateModified":"2026-10-20","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/hardware-requirements.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"¿Puede mi PC ejecutarlo? La verdad del hardware","item":"https://www.nano-banana.live/es/blog/hardware-requirements.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+
+<body>
+    <div class="container">
+        <nav class="nav">
+            <a href="../index.html" class="logo"><img src="../../favicon.png" alt="Nano" width="24" height="24">Nano Banana</a>
+            <div class="nav-links">
+                <a href="../benchmarks/index.html">Comparativas</a>
+                <a href="../prompts/index.html">Indicaciones</a>
+                <a href="../guides/quickstart.html">Inicio rápido</a>
+                <a href="../blog.html" class="active">Blog</a>
+            </div>
+        </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/hardware-requirements.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/hardware-requirements.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="hardware-requirements.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">¿Puede mi PC ejecutarlo? La verdad del hardware</span></li></ol></nav>
+
+        <article class="article-container">
+            <a href="../blog.html" class="article-back">← Volver al blog</a>
+            <header class="article-header">
+                <div class="meta" style="justify-content: center; display: flex;">Hardware • 18 ene 2026</div>
+                <h1>¿Puede mi PC ejecutarlo? La verdad del hardware</h1>
+                <p class="lead" style="margin: 20px auto;">¿Te confunden las especificaciones de VRAM? Esto es exactamente lo que necesitas.</p>
+                <div class="article-image bg-gradient-2"
+                    style="height: 400px; margin-top: 40px; display: flex; align-items: center; justify-content: center;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 4em; margin-bottom: 0px;">⚙️</div>
+                        <div style="font-family: monospace; color: rgba(255,255,255,0.7);">Especificaciones del sistema</div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="article-content">
+                <p>Una de las preguntas que más nos llegan es: <em>«¿Necesito una RTX 5090 para ejecutar Nano Banana?»</em></p>
+                <p>La respuesta depende por completo de <strong>qué versión</strong> estés ejecutando.</p>
+
+                <h2>Escenario A: Nano Banana 2 (el cliente)</h2>
+                <p><strong>Estado: código cerrado / backend en la nube</strong></p>
+                <p>Como el cliente de Nano Banana 2 se conecta a una API en la nube, tu equipo solo envía texto e imágenes y recibe resultados.</p>
+                <ul>
+                    <li><strong>CPU:</strong> Cualquier CPU moderna (Intel i3 / AMD Ryzen 3 o superior).</li>
+                    <li><strong>RAM:</strong> 4GB son suficientes.</li>
+                    <li><strong>GPU:</strong> No se requiere.</li>
+                    <li><strong>Almacenamiento:</strong> Unos 100MB para las bibliotecas de Python.</li>
+                </ul>
+                <p class="quote">✅ <strong>Conclusión:</strong> Funciona en cualquier portátil, incluido el MacBook Air.</p>
+
+                <h2>Escenario B: ChatGPT Image 2 (OpenAI)</h2>
+                <p><strong>Estado: código cerrado / solo en la nube</strong></p>
+                <p>Al igual que Nano Banana 2, <a href="https://developers.openai.com/api/docs/models/gpt-image-2"
+                    target="_blank" rel="noopener">GPT Image 2</a> está documentado como un modelo de imagen por API. OpenAI no publica pesos públicos de GPT Image 2 para inferencia local.</p>
+                <ul>
+                    <li><strong>Requisitos:</strong> Conexión a internet + suscripción a ChatGPT Plus.</li>
+                    <li><strong>Pesos locales:</strong> ❌ No disponibles.</li>
+                    <li><strong>Capacidad sin conexión:</strong> ❌ Ninguna.</li>
+                </ul>
+                <p class="quote">⚠️ <strong>Conclusión:</strong> Si necesitas privacidad o acceso sin conexión, debes usar alternativas de código abierto.</p>
+
+                <h2>Escenario C: alternativas de pesos abiertos</h2>
+                <p><strong>Estado: proyectos distintos con pesos locales y licencias específicas de cada modelo</strong></p>
+                <p>Los requisitos de hardware difieren en órdenes de magnitud. Consulta la ficha exacta del modelo y la implementación en lugar de suponer que todo modelo de imagen abierto cabe en una GPU de juegos.</p>
+
+                <h3>Especificaciones mínimas (SDXL / inpainting básico)</h3>
+                <ul>
+                    <li><strong>GPU:</strong> NVIDIA RTX 3060 (8GB VRAM).</li>
+                    <li><strong>RAM:</strong> 16GB de RAM del sistema.</li>
+                </ul>
+                <p>Ese suelo de 8GB es para trabajo de clase SDXL. No es un mínimo publicado para FLUX.1-dev. La <a href="../guides/local-ai-image-generator.html">guía del generador local de imágenes con IA</a> separa ese caso de ComfyUI y de lo documentado en un Mac.</p>
+
+                <h3>Ejemplos de modelos grandes</h3>
+                <ul>
+                    <li><strong>Qwen-Image-Edit-2511:</strong> un modelo 20B en BF16. Su ficha oficial no publica una cifra mínima universal de VRAM; usa el ejemplo oficial de Diffusers y mide la optimización que elijas.</li>
+                    <li><strong>HunyuanImage 3.0 base:</strong> el repositorio oficial recomienda al menos 3 × 80GB VRAM.</li>
+                    <li><strong>HunyuanImage 3.0 Instruct/Distil:</strong> el repositorio oficial recomienda al menos 8 × 80GB VRAM. La destilación reduce los pasos de muestreo, no la recomendación de VRAM publicada.</li>
+                </ul>
+                <p>Esas cifras de Hunyuan proceden de <a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">la tabla actual de modelos de Tencent</a>. Las cuantizaciones de la comunidad pueden cambiar el requisito práctico, pero deben evaluarse como artefactos aparte y no presentarse como especificaciones oficiales.</p>
+
+                <div style="background: rgba(43, 116, 255, 0.1); border-left: 4px solid #3b82f6; padding: 20px; border-radius: 0 8px 8px 0; margin: 20px 0;">
+                    <h4 style="margin-top: 0; color: #60a5fa;">💡 El atajo de la GPU en la nube</h4>
+                    <p style="margin-bottom: 12px; font-size: 0.95em;">El alquiler en la nube evita comprar hardware, pero HunyuanImage 3.0 puede exigir una configuración de varias GPU. Confirma el inventario actual, la VRAM total, el almacenamiento y el precio por hora antes de lanzar una instancia.</p>
+                    <a href="../guides/cloud-deployment.html" class="btn-glass-subtle" style="font-size: 0.85em; padding: 8px 16px;">Lee la guía del entorno de pruebas de despliegue en la nube &rarr;</a>
+                </div>
+
+                <div
+                    style="background: rgba(255, 255, 255, 0.05); padding: 20px; border-radius: 12px; margin-top: 30px;">
+                    <h3>¿Por qué hay una diferencia tan grande?</h3>
+                    <p>Nano Banana 2 y ChatGPT Image 2 ocultan el hardware del servidor detrás de servicios en la nube. Los modelos de pesos abiertos te exponen esa decisión de infraestructura, así que la ficha del modelo—no el nombre del producto—debe guiar la planificación del hardware.</p>
+                </div>
+            </div>
+        </article>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Producto</h4>
+                    <ul>
+                        <li><a href="../benchmarks/index.html">Comparativas</a></li>
+                        <li><a href="../prompts/index.html">Recetas de indicaciones</a></li>
+                        <li><a href="../guides/quickstart.html">Guía de inicio rápido</a></li>
+                        <li><a href="../faq.html">Preguntas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><a href="../blog.html">Blog</a></li>
+                        <li><a href="../about.html">Acerca de</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="../privacy.html">Política de privacidad</a></li>
+                        <li><a href="../terms.html">Condiciones del servicio</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>©
+                    <script>document.write(new Date().getFullYear())</script> Nano Banana
+                </p>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

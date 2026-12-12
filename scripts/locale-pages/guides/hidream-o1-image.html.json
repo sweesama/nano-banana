@@ -1,0 +1,322 @@
+{
+  "HiDream-O1-Image Local Install Guide | Open Source AI Image Model": {
+    "ar": "دليل التثبيت المحلي لـ HiDream-O1-Image | نموذج صور مفتوح المصدر بالذكاء الاصطناعي",
+    "es": "Guía de instalación local de HiDream-O1-Image | Modelo de imagen de IA de código abierto"
+  },
+  "HiDream-O1-Image Local Install Guide": {
+    "ar": "دليل التثبيت المحلي لـ HiDream-O1-Image",
+    "es": "Guía de instalación local de HiDream-O1-Image"
+  },
+  "HiDream-O1-Image is an 8B open-source image foundation model from HiDream.ai. This page explains what can run locally, what is commercial-only, which hardware you need, and when it is a better Nano Banana local alternative.": {
+    "ar": "HiDream-O1-Image نموذج أساس للصور مفتوح المصدر من 8B، من HiDream.ai. تشرح هذه الصفحة ما يمكن تشغيله محلياً، وما هو تجاري فقط، وأي عتاد تحتاجه، ومتى يكون بديلاً محلياً أنسب من Nano Banana.",
+    "es": "HiDream-O1-Image es un modelo fundacional de imagen de código abierto de 8B, de HiDream.ai. Esta página explica qué puede ejecutarse en local, qué es solo comercial, qué hardware necesitas y cuándo es una mejor alternativa local a Nano Banana."
+  },
+  "MIT Open Weights": {
+    "ar": "أوزان مفتوحة برخصة MIT",
+    "es": "Pesos abiertos con MIT"
+  },
+  "8B Unified Model": {
+    "ar": "نموذج موحّد من 8B",
+    "es": "Modelo unificado de 8B"
+  },
+  "No VAE": {
+    "ar": "بلا VAE",
+    "es": "Sin VAE"
+  },
+  "Native 2048×2048": {
+    "ar": "أصلي 2048×2048",
+    "es": "Nativo 2048×2048"
+  },
+  "Start Local Install": {
+    "ar": "ابدأ التثبيت المحلي",
+    "es": "Empezar la instalación local"
+  },
+  "View in Quick Start": {
+    "ar": "اعرضه في البداية السريعة",
+    "es": "Ver en el inicio rápido"
+  },
+  "Open Source vs Commercial HiDream": {
+    "ar": "HiDream المفتوح المصدر مقابل التجاري",
+    "es": "HiDream de código abierto frente al comercial"
+  },
+  "Open-source HiDream-O1-Image": {
+    "ar": "HiDream-O1-Image مفتوح المصدر",
+    "es": "HiDream-O1-Image de código abierto"
+  },
+  "This is the 8B MIT-licensed version you can self-host. It is the model covered by the install steps and repository links on this page.": {
+    "ar": "هذه نسخة 8B بترخيص MIT يمكنك استضافتها بنفسك. هي النموذج الذي تغطيه خطوات التثبيت وروابط المستودع في هذه الصفحة.",
+    "es": "Esta es la versión de 8B con licencia MIT que puedes autoalojar. Es el modelo que cubren los pasos de instalación y los enlaces al repositorio de esta página."
+  },
+  "MIT license": {
+    "ar": "ترخيص MIT",
+    "es": "Licencia MIT"
+  },
+  "Open weights on Hugging Face": {
+    "ar": "أوزان مفتوحة على Hugging Face",
+    "es": "Pesos abiertos en Hugging Face"
+  },
+  "Good route for local text-to-image research": {
+    "ar": "مسار مناسب لبحث النص إلى صورة محلياً",
+    "es": "Buena ruta para investigar texto a imagen en local"
+  },
+  "Requires a CUDA GPU for practical use": {
+    "ar": "يحتاج GPU تدعم CUDA للاستخدام العملي",
+    "es": "Exige una GPU con CUDA para un uso práctico"
+  },
+  "Commercial HiDream-O1-Image-1.5": {
+    "ar": "HiDream-O1-Image-1.5 التجاري",
+    "es": "HiDream-O1-Image-1.5 comercial"
+  },
+  "This is a separate closed-source commercial route. It is cloud-only and should not be described as locally runnable.": {
+    "ar": "هذا مسار تجاري منفصل مغلق المصدر. هو سحابي فقط، ولا ينبغي وصفه بأنه قابل للتشغيل محلياً.",
+    "es": "Esta es una ruta comercial distinta y de código cerrado. Es solo en la nube y no debe describirse como ejecutable en local."
+  },
+  "Closed-source commercial model": {
+    "ar": "نموذج تجاري مغلق المصدر",
+    "es": "Modelo comercial de código cerrado"
+  },
+  "Ranking and availability may change; verify them on the provider before purchase": {
+    "ar": "قد يتغيّر الترتيب والتوفر؛ تحقق منهما لدى المزود قبل الشراء",
+    "es": "El ranking y la disponibilidad pueden cambiar; verifícalos en el proveedor antes de comprar"
+  },
+  "Available through online product routes such as vivago.ai": {
+    "ar": "متاح عبر مسارات منتجات على الإنترنت مثل vivago.ai",
+    "es": "Disponible por rutas de producto en línea como vivago.ai"
+  },
+  "Not a self-hosted local install target": {
+    "ar": "ليس هدفاً لتثبيت محلي تستضيفه بنفسك",
+    "es": "No es un objetivo de instalación local autoalojada"
+  },
+  "Why HiDream-O1-Image Matters": {
+    "ar": "لماذا يهم HiDream-O1-Image",
+    "es": "Por qué importa HiDream-O1-Image"
+  },
+  "Pixel-level UiT": {
+    "ar": "UiT على مستوى البكسل",
+    "es": "UiT a nivel de píxel"
+  },
+  "The model is built as a natively unified Transformer over raw pixels, instead of stitching together a separate VAE and text encoder pipeline.": {
+    "ar": "بُني النموذج كـ Transformer موحّد أصلاً فوق البكسلات الخام، بدلاً من جمع VAE منفصل مع خط مرمّز النص.",
+    "es": "El modelo está construido como un Transformer unificado de forma nativa sobre píxeles en bruto, en lugar de coser un VAE aparte con un canal de codificador de texto."
+  },
+  "8B Open Weights": {
+    "ar": "أوزان مفتوحة من 8B",
+    "es": "Pesos abiertos de 8B"
+  },
+  "The official repository provides full and distilled Dev checkpoints under the MIT license.": {
+    "ar": "يوفّر المستودع الرسمي نقاط حفظ Dev كاملة ومقطّرة تحت ترخيص MIT.",
+    "es": "El repositorio oficial ofrece checkpoints Dev completos y destilados bajo la licencia MIT."
+  },
+  "Native 2K Output": {
+    "ar": "إخراج 2K أصلي",
+    "es": "Salida 2K nativa"
+  },
+  "HiDream targets high-resolution synthesis up to 2,048 × 2,048, which makes it useful for posters, scenes, and detailed compositions.": {
+    "ar": "يستهدف HiDream توليداً عالي الدقة حتى 2,048 × 2,048، ما يجعله مفيداً للملصقات والمشاهد والتراكيب المفصّلة.",
+    "es": "HiDream apunta a una síntesis de alta resolución de hasta 2,048 × 2,048, lo que lo hace útil para carteles, escenas y composiciones detalladas."
+  },
+  "Visual Examples": {
+    "ar": "أمثلة بصرية",
+    "es": "Ejemplos visuales"
+  },
+  "These examples show the type of output categories users should evaluate before committing GPU time to a local setup.": {
+    "ar": "تُظهر هذه الأمثلة نوع فئات الإخراج التي ينبغي تقييمها قبل تخصيص وقت GPU لإعداد محلي.",
+    "es": "Estos ejemplos muestran el tipo de categorías de salida que conviene evaluar antes de dedicar tiempo de GPU a una instalación local."
+  },
+  "Local Install Path": {
+    "ar": "مسار التثبيت المحلي",
+    "es": "Ruta de instalación local"
+  },
+  "Use the official repositories first. Treat this as the safe starting point before building your own app around the model.": {
+    "ar": "استخدم المستودعات الرسمية أولاً. عامل هذا كنقطة بداية آمنة قبل بناء تطبيقك حول النموذج.",
+    "es": "Usa primero los repositorios oficiales. Tómalo como el punto de partida seguro antes de construir tu propia aplicación alrededor del modelo."
+  },
+  "Step": {
+    "ar": "الخطوة",
+    "es": "Paso"
+  },
+  "What to Do": {
+    "ar": "ماذا تفعل",
+    "es": "Qué hacer"
+  },
+  "Why It Matters": {
+    "ar": "لماذا يهم",
+    "es": "Por qué importa"
+  },
+  "Open the official Hugging Face model page and read the current requirements.": {
+    "ar": "افتح صفحة النموذج الرسمية على Hugging Face واقرأ المتطلبات الحالية.",
+    "es": "Abre la página oficial del modelo en Hugging Face y lee los requisitos actuales."
+  },
+  "Model repos can change faster than blog posts, especially around memory optimization.": {
+    "ar": "مستودعات النماذج قد تتغيّر أسرع من تدوينات المدونة، خصوصاً حول تحسين الذاكرة.",
+    "es": "Los repositorios de modelos pueden cambiar más rápido que las entradas de un blog, sobre todo en la optimización de memoria."
+  },
+  "Prepare a CUDA machine and measure the exact checkpoint and resolution; the official repository does not publish one fixed minimum.": {
+    "ar": "جهّز جهازاً بـ CUDA وقس نقطة الحفظ والدقة بعينهما؛ المستودع الرسمي لا ينشر حداً أدنى ثابتاً واحداً.",
+    "es": "Prepara una máquina con CUDA y mide el checkpoint y la resolución exactos; el repositorio oficial no publica un mínimo fijo único."
+  },
+  "The model is open, but it is not lightweight like a normal desktop app.": {
+    "ar": "النموذج مفتوح، لكنه ليس خفيفاً كتطبيق سطح مكتب عادي.",
+    "es": "El modelo es abierto, pero no es ligero como una aplicación de escritorio normal."
+  },
+  "Use the official GitHub examples before integrating custom prompts or serving APIs.": {
+    "ar": "استخدم أمثلة GitHub الرسمية قبل دمج أوامر مخصصة أو تقديم API.",
+    "es": "Usa los ejemplos oficiales de GitHub antes de integrar indicaciones propias o servir APIs."
+  },
+  "This reduces debugging noise and helps separate environment problems from prompt problems.": {
+    "ar": "هذا يقلل ضجيج التنقيح ويساعد على فصل مشكلات البيئة عن مشكلات الأمر.",
+    "es": "Esto reduce el ruido al depurar y ayuda a separar los problemas del entorno de los problemas de la indicación."
+  },
+  "Only add the optional Prompt Agent after base generation works.": {
+    "ar": "أضف Prompt Agent الاختياري فقط بعد أن يعمل التوليد الأساسي.",
+    "es": "Añade el Prompt Agent opcional solo después de que la generación base funcione."
+  },
+  "The Prompt Agent improves reasoning and layout planning, but adds extra runtime complexity.": {
+    "ar": "يحسّن Prompt Agent الاستدلال وتخطيط التوزيع، لكنه يضيف تعقيداً إضافياً أثناء التشغيل.",
+    "es": "El Prompt Agent mejora el razonamiento y la planificación del diseño, pero añade complejidad extra en tiempo de ejecución."
+  },
+  "Hugging Face": {
+    "ar": "Hugging Face",
+    "es": "Hugging Face"
+  },
+  "GitHub": {
+    "ar": "GitHub",
+    "es": "GitHub"
+  },
+  "Online Demo": {
+    "ar": "عرض على الإنترنت",
+    "es": "Demostración en línea"
+  },
+  "Minimal Setup Outline": {
+    "ar": "مخطط إعداد أدنى",
+    "es": "Esquema mínimo de preparación"
+  },
+  "This is a planning outline, not a replacement for the official README. Check the official repository before running commands.": {
+    "ar": "هذا مخطط للتخطيط، وليس بديلاً عن README الرسمي. راجع المستودع الرسمي قبل تشغيل الأوامر.",
+    "es": "Esto es un esquema de planificación, no un sustituto del README oficial. Consulta el repositorio oficial antes de ejecutar comandos."
+  },
+  "When to Choose HiDream Instead of Other Local Models": {
+    "ar": "متى تختار HiDream بدل النماذج المحلية الأخرى",
+    "es": "Cuándo elegir HiDream en lugar de otros modelos locales"
+  },
+  "Use Case": {
+    "ar": "حالة الاستخدام",
+    "es": "Caso de uso"
+  },
+  "Better Route": {
+    "ar": "المسار الأنسب",
+    "es": "Mejor ruta"
+  },
+  "Simple Reason": {
+    "ar": "سبب موجز",
+    "es": "Razón breve"
+  },
+  "Open-source text-to-image exploration": {
+    "ar": "استكشاف النص إلى صورة بمصدر مفتوح",
+    "es": "Exploración de texto a imagen con código abierto"
+  },
+  "HiDream-O1-Image": {
+    "ar": "HiDream-O1-Image",
+    "es": "HiDream-O1-Image"
+  },
+  "Strong open-weight T2I position with a modern unified architecture.": {
+    "ar": "موقع قوي للنص إلى صورة بأوزان مفتوحة، مع معمارية موحّدة حديثة.",
+    "es": "Una posición sólida de texto a imagen con pesos abiertos y una arquitectura unificada moderna."
+  },
+  "Heavy image editing and multi-image reasoning": {
+    "ar": "تحرير صور ثقيل واستدلال متعدد الصور",
+    "es": "Edición de imagen exigente y razonamiento con varias imágenes"
+  },
+  "HunyuanImage 3.0": {
+    "ar": "HunyuanImage 3.0",
+    "es": "HunyuanImage 3.0"
+  },
+  "Better fit when the task is editing-focused and you have enough GPU memory.": {
+    "ar": "أنسب حين تكون المهمة مركّزة على التحرير ولديك ذاكرة GPU كافية.",
+    "es": "Encaja mejor cuando la tarea se centra en la edición y tienes bastante memoria de GPU."
+  },
+  "Typography-heavy poster or UI images": {
+    "ar": "ملصق أو صور واجهة يكثر فيها الخط",
+    "es": "Póster o imágenes de interfaz con mucha tipografía"
+  },
+  "Qwen-Image": {
+    "ar": "Qwen-Image",
+    "es": "Qwen-Image"
+  },
+  "Qwen remains a strong route for text rendering and structured layouts.": {
+    "ar": "يبقى Qwen مساراً قوياً لعرض النص والتوزيعات المنظمة.",
+    "es": "Qwen sigue siendo una ruta sólida para renderizar texto y diseños estructurados."
+  },
+  "No GPU, simple automation": {
+    "ar": "بلا GPU، وأتمتة بسيطة",
+    "es": "Sin GPU, automatización sencilla"
+  },
+  "Nano Banana cloud client": {
+    "ar": "عميل Nano Banana السحابي",
+    "es": "Cliente en la nube de Nano Banana"
+  },
+  "The Python client can run on CPU because the image model runs in the cloud.": {
+    "ar": "يمكن لعميل Python أن يعمل على CPU لأن نموذج الصور يعمل في السحابة.",
+    "es": "El cliente de Python puede ejecutarse en CPU porque el modelo de imagen corre en la nube."
+  },
+  "Is HiDream-O1-Image open source?": {
+    "ar": "هل HiDream-O1-Image مفتوح المصدر؟",
+    "es": "¿HiDream-O1-Image es de código abierto?"
+  },
+  "Yes, the 8B HiDream-O1-Image model is released as open weights under the MIT license. The commercial HiDream-O1-Image-1.5 model is different and should be treated as closed-source.": {
+    "ar": "نعم، يُنشر نموذج HiDream-O1-Image من 8B كأوزان مفتوحة تحت ترخيص MIT. نموذج HiDream-O1-Image-1.5 التجاري مختلف وينبغي معاملته كمغلق المصدر.",
+    "es": "Sí, el modelo HiDream-O1-Image de 8B se publica como pesos abiertos bajo la licencia MIT. El modelo comercial HiDream-O1-Image-1.5 es distinto y debe tratarse como de código cerrado."
+  },
+  "Can it run on a normal laptop?": {
+    "ar": "هل يعمل على حاسوب محمول عادي؟",
+    "es": "¿Puede ejecutarse en un portátil normal?"
+  },
+  "Not realistically. The official implementation requires a CUDA-capable GPU, but it does not publish one universal minimum VRAM figure. Measure the exact full or Dev checkpoint, resolution, and attention setup before renting hardware.": {
+    "ar": "ليس بصورة واقعية. يتطلب التنفيذ الرسمي GPU تدعم CUDA، لكنه لا ينشر رقم VRAM أدنى عاماً واحداً. قس نقطة الحفظ الكاملة أو Dev، والدقة، وإعداد الانتباه بعينها قبل استئجار العتاد.",
+    "es": "No de forma realista. La implementación oficial exige una GPU compatible con CUDA, pero no publica una cifra mínima universal de VRAM. Mide el checkpoint completo o Dev exacto, la resolución y la configuración de atención antes de alquilar hardware."
+  },
+  "Is this the same as Nano Banana?": {
+    "ar": "هل هذا هو Nano Banana نفسه؟",
+    "es": "¿Es lo mismo que Nano Banana?"
+  },
+  "No. Nano Banana refers to the Google/Gemini image route in this site. HiDream-O1-Image is listed as a local open-source alternative.": {
+    "ar": "لا. يشير Nano Banana في هذا الموقع إلى مسار الصور لدى Google/Gemini. يُدرج HiDream-O1-Image كبديل محلي مفتوح المصدر.",
+    "es": "No. En este sitio, Nano Banana se refiere a la ruta de imagen de Google/Gemini. HiDream-O1-Image figura como una alternativa local de código abierto."
+  },
+  "Need the full comparison? Start from the": {
+    "ar": "تحتاج المقارنة الكاملة؟ ابدأ من",
+    "es": "¿Necesitas la comparación completa? Empieza por el"
+  },
+  "Nano Banana local quickstart": {
+    "ar": "البداية السريعة المحلية لـ Nano Banana",
+    "es": "inicio rápido local de Nano Banana"
+  },
+  "or check the": {
+    "ar": "أو راجع",
+    "es": "o consulta la"
+  },
+  "benchmarks page": {
+    "ar": "صفحة المقارنات",
+    "es": "página de comparativas"
+  },
+  "HiDream-O1-Image local install guide. Learn the difference between the MIT open-source 8B model and commercial HiDream-O1-Image-1.5, with hardware requirements, examples, and setup links.": {
+    "ar": "دليل التثبيت المحلي لـ HiDream-O1-Image. تعرّف إلى الفرق بين نموذج 8B مفتوح المصدر بترخيص MIT ونموذج HiDream-O1-Image-1.5 التجاري، مع متطلبات العتاد والأمثلة وروابط الإعداد.",
+    "es": "Guía de instalación local de HiDream-O1-Image. Conoce la diferencia entre el modelo de 8B de código abierto con MIT y el comercial HiDream-O1-Image-1.5, con requisitos de hardware, ejemplos y enlaces de preparación."
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  },
+  "HiDream-O1-Image general generation examples": {
+    "ar": "أمثلة التوليد العام في HiDream-O1-Image",
+    "es": "Ejemplos de generación general de HiDream-O1-Image"
+  },
+  "HiDream-O1-Image text and layout examples": {
+    "ar": "أمثلة النص والتوزيع في HiDream-O1-Image",
+    "es": "Ejemplos de texto y diseño de HiDream-O1-Image"
+  },
+  "HiDream-O1-Image IP and character consistency examples": {
+    "ar": "أمثلة IP وثبات الشخصية في HiDream-O1-Image",
+    "es": "Ejemplos de IP y de consistencia del personaje en HiDream-O1-Image"
+  }
+}

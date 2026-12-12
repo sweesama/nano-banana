@@ -1,0 +1,262 @@
+{
+  "How an AI image model benchmark works: Elo and confidence | Nano Banana": {
+    "ar": "كيف يعمل معيار نموذج صور بالذكاء الاصطناعي: Elo والثقة | Nano Banana",
+    "es": "Cómo funciona una comparativa de modelos de imagen con IA: Elo y confianza | Nano Banana"
+  },
+  "How an AI image model benchmark works: Elo and confidence": {
+    "ar": "كيف يعمل معيار نموذج صور بالذكاء الاصطناعي: Elo والثقة",
+    "es": "Cómo funciona una comparativa de modelos de imagen con IA: Elo y confianza"
+  },
+  "Benchmarks • Nov 4, 2026": {
+    "ar": "المقارنات • 4 نوفمبر 2026",
+    "es": "Comparativas • 4 nov 2026"
+  },
+  "Learn how Artificial Analysis image rankings use blind pairwise votes, Elo scores, 95% intervals, and API data to compare text-to-image models.": {
+    "ar": "تعرّف كيف تستخدم تصنيفات صور Artificial Analysis التصويتات العمياء الثنائية ودرجات Elo وفواصل 95% وبيانات API لمقارنة نماذج النص إلى الصورة.",
+    "es": "Aprende cómo los rankings de imagen de Artificial Analysis usan votos ciegos por pares, puntuaciones Elo, intervalos del 95% y datos de API para comparar modelos de texto a imagen."
+  },
+  "Artificial Analysis ranks text-to-image models by Elo, a preference score derived from blind pairwise human votes. Voters compare two images generated from the same prompt without knowing which model produced each image; higher Elo indicates that a model was preferred more often. That is the core of the": {
+    "ar": "ترتّب Artificial Analysis نماذج النص إلى الصورة حسب Elo، وهي درجة تفضيل مستمدة من تصويتات بشرية عمياء ثنائية. يقارن المصوّتون صورتين وُلّدتا من الأمر نفسه دون معرفة أي نموذج أنتج كل صورة؛ وارتفاع Elo يعني أن النموذج فُضّل في مرات أكثر. هذا هو جوهر",
+    "es": "Artificial Analysis ordena los modelos de texto a imagen por Elo, una puntuación de preferencia derivada de votos humanos ciegos por pares. Quienes votan comparan dos imágenes generadas con la misma indicación sin saber qué modelo produjo cada imagen; un Elo más alto indica que un modelo fue preferido con más frecuencia. Ese es el núcleo de la"
+  },
+  "Artificial Analysis image leaderboard": {
+    "ar": "لوحة ترتيب صور Artificial Analysis",
+    "es": "tabla de clasificación de imágenes de Artificial Analysis"
+  },
+  ". Understanding the method is more useful than memorizing a live order because the roster, scores, and intervals can change.": {
+    "ar": ". وفهم المنهج أنفع من حفظ ترتيب مباشر، لأن القائمة والدرجات والفواصل قد تتغير.",
+    "es": ". Entender el método es más útil que memorizar un orden en vivo, porque la lista, las puntuaciones y los intervalos pueden cambiar."
+  },
+  "What the leaderboard actually measures": {
+    "ar": "ما الذي تقيسه لوحة الترتيب فعلًا",
+    "es": "Qué mide realmente la tabla de clasificación"
+  },
+  "The page identifies the board as AA-Image-T2I v2.1 and says it ranks models on generating an image from a text prompt. Its rankings use blind comparisons judged by validated private evaluators. The board is scoped to text-to-image generation rather than image editing.": {
+    "ar": "تعرّف الصفحة اللوحة بأنها AA-Image-T2I v2.1 وتقول إنها ترتّب النماذج حسب توليد صورة من أمر نصي. وتستخدم تصنيفاتها مقارنات عمياء يحكمها مقيّمون خاصون معتمدون. ونطاق اللوحة هو توليد النص إلى الصورة لا تحرير الصور.",
+    "es": "La página identifica la tabla como AA-Image-T2I v2.1 y dice que ordena los modelos según la generación de una imagen a partir de una indicación de texto. Sus rankings usan comparaciones ciegas juzgadas por evaluadores privados validados. La tabla se limita a la generación de texto a imagen y no a la edición de imágenes."
+  },
+  "Elo is a relative preference measure within the benchmark. It describes what evaluators preferred on the prompts tested; it does not guarantee a particular result on a different prompt. If your work depends on precise text rendering or identity preservation, use the overall ranking as a starting filter and test candidates on your own inputs.": {
+    "ar": "Elo مقياس تفضيل نسبي داخل المقارنة. وهو يصف ما فضّله المقيّمون في الأوامر المختبرة؛ ولا يضمن نتيجة معيّنة لأمر مختلف. إذا كان عملك يعتمد على رسم النص بدقة أو حفظ الهوية، فاستخدم الترتيب العام كمرشّح أولي واختبر المرشحين على مدخلاتك.",
+    "es": "Elo es una medida de preferencia relativa dentro de la comparativa. Describe lo que los evaluadores prefirieron en las indicaciones probadas; no garantiza un resultado concreto con una indicación distinta. Si tu trabajo depende de un texto preciso o de conservar la identidad, usa el ranking general como filtro inicial y prueba los candidatos con tus propias entradas."
+  },
+  "The page provides Overall and Open weights views, along with controls to hide research previews and derived models. Those controls affect which entries you see, so apply the same settings to every candidate in a comparison.": {
+    "ar": "توفّر الصفحة عرضي الإجمالي والأوزان المفتوحة، مع عناصر تحكم لإخفاء معاينات البحث والنماذج المشتقة. وتؤثر هذه العناصر في المدخلات التي تراها، لذا طبّق الإعدادات نفسها على كل مرشح في المقارنة.",
+    "es": "La página ofrece las vistas General y Pesos abiertos, junto con controles para ocultar vistas previas de investigación y modelos derivados. Esos controles cambian las entradas que ves, así que aplica los mismos ajustes a cada candidato de una comparación."
+  },
+  "Reading the Elo score and its confidence interval": {
+    "ar": "قراءة درجة Elo وفاصل الثقة",
+    "es": "Cómo leer la puntuación Elo y su intervalo de confianza"
+  },
+  "Each leaderboard row pairs Elo with a margin, a 95% interval, and a comparison count. The interval provides context for uncertainty around the point score, while a rank may be displayed as a range when its position is not precise.": {
+    "ar": "يقرن كل صف في لوحة الترتيب Elo بهامش وفاصل 95% وعدد مقارنات. ويوفّر الفاصل سياقًا لعدم اليقين حول الدرجة النقطية، وقد يُعرض الترتيب كنطاق عندما لا يكون موضعه دقيقًا.",
+    "es": "Cada fila de la tabla empareja Elo con un margen, un intervalo del 95% y un recuento de comparaciones. El intervalo da contexto a la incertidumbre alrededor de la puntuación puntual, y un puesto puede mostrarse como un rango cuando su posición no es precisa."
+  },
+  "Use intervals as a conservative separation check. If two 95% intervals overlap, treat the ordering as inconclusive rather than declaring a winner. A wide rank range likewise calls attention to positional uncertainty. Interval overlap is a reading aid, not a formal statistical significance test.": {
+    "ar": "استخدم الفواصل كفحص متحفّظ للفصل. إذا تداخل فاصلان من 95%، فعامل الترتيب على أنه غير حاسم بدل إعلان فائز. وكذلك ينبّه نطاق الترتيب الواسع إلى عدم يقين الموضع. وتداخل الفواصل أداة قراءة، لا اختبار دلالة إحصائية رسمي.",
+    "es": "Usa los intervalos como una comprobación conservadora de separación. Si dos intervalos del 95% se solapan, trata el orden como no concluyente en lugar de declarar un ganador. Un rango de puesto amplio también señala incertidumbre de posición. El solapamiento de intervalos es una ayuda de lectura, no una prueba formal de significación estadística."
+  },
+  "Compare intervals, not just point scores.": {
+    "ar": "قارن الفواصل، لا الدرجات النقطية فقط.",
+    "es": "Compara los intervalos, no solo las puntuaciones puntuales."
+  },
+  "A higher Elo does not by itself establish a decisive difference.": {
+    "ar": "لا يثبت ارتفاع Elo وحده فرقًا حاسمًا.",
+    "es": "Un Elo más alto no establece por sí solo una diferencia decisiva."
+  },
+  "Check the comparison count.": {
+    "ar": "تحقق من عدد المقارنات.",
+    "es": "Revisa el recuento de comparaciones."
+  },
+  "Treat it as context alongside the interval; the page does not specify a fixed cutoff for a meaningful sample.": {
+    "ar": "عامله كسياق إلى جانب الفاصل؛ ولا تحدد الصفحة حدًا ثابتًا لعينة ذات معنى.",
+    "es": "Tómalo como contexto junto al intervalo; la página no fija un umbral para una muestra significativa."
+  },
+  "Record the board version.": {
+    "ar": "سجّل إصدار اللوحة.",
+    "es": "Anota la versión de la tabla."
+  },
+  "Values from a live, versioned leaderboard can drift, so note the version and date used for any comparison.": {
+    "ar": "قد تنحرف القيم في لوحة ترتيب مباشرة وذات إصدار، لذا دوّن الإصدار والتاريخ المستخدمين في أي مقارنة.",
+    "es": "Los valores de una tabla en vivo y versionada pueden variar, así que anota la versión y la fecha usadas en cualquier comparación."
+  },
+  "Keep filters consistent.": {
+    "ar": "أبقِ المرشحات متسقة.",
+    "es": "Mantén los filtros coherentes."
+  },
+  "Do not mix filtered and unfiltered views without clearly identifying the difference.": {
+    "ar": "لا تخلط العروض المرشّحة وغير المرشّحة دون توضيح الفرق.",
+    "es": "No mezcles vistas filtradas y sin filtrar sin identificar claramente la diferencia."
+  },
+  "To avoid presenting stale information, this article does not reproduce current leaderboard values. Read the live": {
+    "ar": "لتجنّب عرض معلومات قديمة، لا يعيد هذا المقال إنتاج قيم لوحة الترتيب الحالية. اقرأ النسخة المباشرة من",
+    "es": "Para evitar presentar información desactualizada, este artículo no reproduce los valores actuales de la tabla. Consulta en vivo la"
+  },
+  "text-to-image leaderboard": {
+    "ar": "لوحة ترتيب النص إلى الصورة",
+    "es": "tabla de clasificación de texto a imagen"
+  },
+  "for the current entries, scores, intervals, comparison counts, and filters.": {
+    "ar": "للاطلاع على المدخلات والدرجات والفواصل وأعداد المقارنات والمرشحات الحالية.",
+    "es": "para ver las entradas, puntuaciones, intervalos, recuentos de comparaciones y filtros actuales."
+  },
+  "Why blind pairwise voting is used": {
+    "ar": "لماذا يُستخدم التصويت الثنائي الأعمى",
+    "es": "Por qué se usa el voto ciego por pares"
+  },
+  "The methodology is explicitly pairwise: voters see two images generated from the same prompt and do not know which model created each one. Those outcomes are aggregated into an Elo rating, with the comparison count and 95% interval published alongside the score. The result should therefore be read as comparative preference within the benchmark's evaluator pool and tested prompt set, rather than as a guarantee for every prompt.": {
+    "ar": "المنهج ثنائي صراحة: يرى المصوّتون صورتين وُلّدتا من الأمر نفسه ولا يعرفون أي نموذج أنشأ كل واحدة. وتُجمع هذه النتائج في تقييم Elo، مع نشر عدد المقارنات وفاصل 95% إلى جانب الدرجة. لذا ينبغي قراءة النتيجة كتفضيل مقارن داخل مجموعة مقيّمي المقارنة ومجموعة الأوامر المختبرة، لا كضمان لكل أمر.",
+    "es": "La metodología es explícitamente por pares: quienes votan ven dos imágenes generadas con la misma indicación y no saben qué modelo creó cada una. Esos resultados se agregan en una puntuación Elo, y el recuento de comparaciones y el intervalo del 95% se publican junto a la puntuación. El resultado debe leerse como preferencia comparativa dentro del grupo de evaluadores de la comparativa y del conjunto de indicaciones probadas, no como una garantía para cada indicación."
+  },
+  "Creator-API pricing is a separate axis": {
+    "ar": "تسعير API المنشئ محور منفصل",
+    "es": "El precio de la API del creador es un eje aparte"
+  },
+  "The leaderboard includes an API Pricing column. Its note defines that figure as the cost of generating 1,000 images on the model creator's API at 1024x1024 with the model's default settings. Use the figure only within that scope; it is not a price quote for another provider or a nondefault configuration. See the leaderboard's pricing note alongside its": {
+    "ar": "تتضمن لوحة الترتيب عمود تسعير API. وتعرّف الملاحظة هذا الرقم بأنه تكلفة توليد 1,000 صورة على API منشئ النموذج بدقة 1024x1024 مع الإعدادات الافتراضية للنموذج. استخدم الرقم داخل هذا النطاق فقط؛ فهو ليس عرض سعر لمزوّد آخر أو لإعداد غير افتراضي. راجع ملاحظة التسعير في لوحة الترتيب إلى جانب",
+    "es": "La tabla incluye una columna de precio de API. Su nota define esa cifra como el coste de generar 1,000 imágenes en la API del creador del modelo a 1024x1024 con la configuración predeterminada del modelo. Usa la cifra solo dentro de ese alcance; no es una cotización para otro proveedor ni para una configuración no predeterminada. Consulta la nota de precios de la tabla junto a sus"
+  },
+  "current model listings": {
+    "ar": "قوائم النماذج الحالية",
+    "es": "listados actuales de modelos"
+  },
+  "For a quality-versus-budget comparison, read Elo and the creator-API pricing figure together. A model with a slightly lower score but a substantially lower listed price may fit some constraints better, while a higher-scoring model may suit others. This is a comparison framework rather than a recommendation, and the displayed values can change.": {
+    "ar": "لمقارنة الجودة بالميزانية، اقرأ Elo ورقم تسعير API المنشئ معًا. قد يناسب نموذج بدرجة أقل قليلًا وسعر مدرج أقل بكثير بعض القيود أكثر، بينما قد يناسب نموذج أعلى درجة قيودًا أخرى. هذا إطار مقارنة لا توصية، والقيم المعروضة قد تتغير.",
+    "es": "Para una comparación de calidad frente a presupuesto, lee juntos Elo y la cifra de precio de la API del creador. Un modelo con una puntuación algo menor pero un precio listado mucho más bajo puede encajar mejor en algunas restricciones, y un modelo de mayor puntuación puede convenir a otras. Esto es un marco de comparación y no una recomendación, y los valores mostrados pueden cambiar."
+  },
+  "Pulling the data through the API": {
+    "ar": "سحب البيانات عبر API",
+    "es": "Obtener los datos por la API"
+  },
+  "Artificial Analysis publishes a Data API with a documented text-to-image endpoint. The": {
+    "ar": "تنشر Artificial Analysis واجهة Data API بنقطة نهاية موثّقة للنص إلى الصورة. إن",
+    "es": "Artificial Analysis publica una Data API con un punto de conexión documentado de texto a imagen. La"
+  },
+  "Data API documentation": {
+    "ar": "توثيق Data API",
+    "es": "documentación de la Data API"
+  },
+  "lists the path as": {
+    "ar": "يذكر المسار على أنه",
+    "es": "indica la ruta como"
+  },
+  "and states that endpoint access depends on the subscription. Consult the documentation's Tiers section for the current route-access rules.": {
+    "ar": "ويذكر أن الوصول إلى نقطة النهاية يعتمد على الاشتراك. راجع قسم Tiers في التوثيق لقواعد الوصول الحالية إلى المسار.",
+    "es": "y afirma que el acceso al punto de conexión depende de la suscripción. Consulta la sección Tiers de la documentación para las reglas actuales de acceso a la ruta."
+  },
+  "The supplied documentation excerpt does not show a complete response schema for this route, so the exact field names for Elo, intervals, and pricing are not confirmed here. Fetch the endpoint and inspect the response, or use the OpenAPI specification linked from the documentation; do not guess the field names.": {
+    "ar": "لا يُظهر المقتطف المرفق من التوثيق مخطط استجابة كاملًا لهذا المسار، لذا فأسماء الحقول الدقيقة لـ Elo والفواصل والتسعير غير مؤكدة هنا. اجلب نقطة النهاية وافحص الاستجابة، أو استخدم مواصفة OpenAPI المرتبطة من التوثيق؛ ولا تخمّن أسماء الحقول.",
+    "es": "El fragmento de documentación suministrado no muestra un esquema de respuesta completo para esta ruta, así que los nombres exactos de los campos de Elo, los intervalos y el precio no se confirman aquí. Obtén el punto de conexión e inspecciona la respuesta, o usa la especificación OpenAPI enlazada desde la documentación; no adivines los nombres de los campos."
+  },
+  "The documentation says responses share one envelope containing": {
+    "ar": "تقول الوثائق إن الاستجابات تشترك في غلاف واحد يحتوي على",
+    "es": "La documentación dice que las respuestas comparten un sobre que contiene"
+  },
+  ", pagination on lists, and": {
+    "ar": "، وترقيم الصفحات في القوائم، و",
+    "es": ", paginación en las listas, y"
+  },
+  ". Requests authenticate with the": {
+    "ar": ". تتم المصادقة على الطلبات باستخدام",
+    "es": ". Las solicitudes se autentican con"
+  },
+  "header. Keys belong to organizations, regenerating a key revokes the old one immediately, and the documentation advises keeping keys server-side and out of source control.": {
+    "ar": "كترويسة. تنتمي المفاتيح إلى مؤسسات، وإعادة توليد مفتاح تلغي القديم فورًا، وتنصح الوثائق بإبقاء المفاتيح على جانب الخادم وخارج التحكم في المصدر.",
+    "es": "como cabecera. Las claves pertenecen a organizaciones, regenerar una clave revoca la anterior de inmediato, y la documentación aconseja mantener las claves en el servidor y fuera del control del código fuente."
+  },
+  "For attribution, the": {
+    "ar": "وللإسناد، تشترط",
+    "es": "Para la atribución, la"
+  },
+  "API documentation": {
+    "ar": "وثائق API",
+    "es": "documentación de la API"
+  },
+  "requires Artificial Analysis to be credited when API data is displayed or shared; a visible byline or footer link is described as sufficient. Include that credit if you publish a comparison table built from the API.": {
+    "ar": "ذكر Artificial Analysis عند عرض بيانات API أو مشاركتها؛ ويُوصف سطر توقيع ظاهر أو رابط في التذييل بأنه كافٍ. أدرج هذا الإسناد إذا نشرت جدول مقارنة مبنيًا من API.",
+    "es": "exige que se acredite a Artificial Analysis cuando se muestran o comparten datos de la API; una firma visible o un enlace en el pie se describen como suficientes. Incluye ese crédito si publicas una tabla de comparación construida desde la API."
+  },
+  "The API's data conventions state that nulls mean not measured or not applicable and never mean zero. Filter null scores out of a comparison rather than treating them as the lowest result. Field names use": {
+    "ar": "تنص أعراف بيانات API على أن القيم الفارغة تعني غير مقيس أو غير منطبق ولا تعني صفرًا أبدًا. استبعد الدرجات الفارغة من المقارنة بدل معاملتها كأدنى نتيجة. تستخدم أسماء الحقول",
+    "es": "Las convenciones de datos de la API indican que los nulos significan no medido o no aplicable y nunca significan cero. Filtra las puntuaciones nulas de una comparación en lugar de tratarlas como el resultado más bajo. Los nombres de campo usan"
+  },
+  ", and deprecated fields are deprecated rather than renamed. When storing responses, follow the current OpenAPI schema instead of assuming that a replacement field has a new name.": {
+    "ar": "، والحقول المهملة تبقى مهملة ولا يُعاد تسميتها. عند تخزين الاستجابات، اتبع مخطط OpenAPI الحالي بدل افتراض أن الحقل البديل يحمل اسمًا جديدًا.",
+    "es": ", y los campos obsoletos quedan obsoletos en lugar de renombrarse. Al guardar las respuestas, sigue el esquema OpenAPI actual en lugar de suponer que un campo de reemplazo tiene un nombre nuevo."
+  },
+  "A practical workflow for comparing models": {
+    "ar": "سير عمل عملي لمقارنة النماذج",
+    "es": "Un flujo práctico para comparar modelos"
+  },
+  "Open the": {
+    "ar": "افتح",
+    "es": "Abre la"
+  },
+  "and select the category and filters that match your use case.": {
+    "ar": "واختر الفئة والمرشحات التي تطابق حالة استخدامك.",
+    "es": "y selecciona la categoría y los filtros que coincidan con tu caso de uso."
+  },
+  "Record each candidate's Elo, 95% interval, rank range, and comparison count rather than relying on rank alone.": {
+    "ar": "سجّل Elo لكل مرشح وفاصل 95% ونطاق الترتيب وعدد المقارنات بدل الاعتماد على الترتيب وحده.",
+    "es": "Anota el Elo de cada candidato, el intervalo del 95%, el rango de puesto y el recuento de comparaciones en lugar de fiarte solo del puesto."
+  },
+  "Treat overlapping intervals as inconclusive, not as proof that the models are equivalent.": {
+    "ar": "عامل الفواصل المتداخلة على أنها غير حاسمة، لا على أنها دليل على تكافؤ النماذج.",
+    "es": "Trata los intervalos solapados como no concluyentes, no como prueba de que los modelos son equivalentes."
+  },
+  "Review the creator-API pricing note alongside the preference score.": {
+    "ar": "راجع ملاحظة تسعير API المنشئ إلى جانب درجة التفضيل.",
+    "es": "Revisa la nota de precio de la API del creador junto a la puntuación de preferencia."
+  },
+  "Test the remaining candidates on your own prompts, because the benchmark reflects preferences on its tested prompt set.": {
+    "ar": "اختبر المرشحين المتبقين على أوامرك، لأن المقارنة تعكس التفضيلات في مجموعة الأوامر التي اختبرتها.",
+    "es": "Prueba los candidatos restantes con tus propias indicaciones, porque la comparativa refleja preferencias en su conjunto de indicaciones probadas."
+  },
+  "Related reading includes the": {
+    "ar": "تشمل القراءات ذات الصلة",
+    "es": "La lectura relacionada incluye la"
+  },
+  "quickstart guide": {
+    "ar": "دليل البداية السريعة",
+    "es": "guía de inicio rápido"
+  },
+  "and the": {
+    "ar": "و",
+    "es": "y la"
+  },
+  "benchmarks section": {
+    "ar": "قسم المقارنات",
+    "es": "sección de comparativas"
+  },
+  ". A leaderboard result should remain one input to model selection rather than a substitute for testing your own workloads.": {
+    "ar": ". وينبغي أن تبقى نتيجة لوحة الترتيب أحد مدخلات اختيار النموذج لا بديلًا عن اختبار أحمال عملك.",
+    "es": ". Un resultado de la tabla debe seguir siendo un dato para elegir el modelo, no un sustituto de probar tus propias cargas de trabajo."
+  },
+  "Limits to keep in mind": {
+    "ar": "حدود ينبغي تذكّرها",
+    "es": "Límites que conviene tener presentes"
+  },
+  "The supplied leaderboard measures preference on the prompts tested. It does not establish correctness, complex instruction-following, text rendering, identity preservation, latency, or throughput; evaluate those concerns separately.": {
+    "ar": "تقيس لوحة الترتيب المرفقة التفضيل في الأوامر المختبرة. وهي لا تثبت الصحة ولا اتباع التعليمات المعقدة ولا رسم النص ولا حفظ الهوية ولا زمن الاستجابة ولا الإنتاجية؛ فقيّم هذه الجوانب على حدة.",
+    "es": "La tabla suministrada mide la preferencia en las indicaciones probadas. No establece la corrección, el seguimiento de instrucciones complejas, el renderizado de texto, la conservación de la identidad, la latencia ni el rendimiento; evalúa esas cuestiones por separado."
+  },
+  "The evaluator pool is described as validated and private, but the supplied material does not state its size or composition. Keep that limitation explicit and treat Elo as the benchmark's comparative preference result rather than a guarantee for a particular use case.": {
+    "ar": "توصف مجموعة المقيّمين بأنها معتمدة وخاصة، لكن المادة المرفقة لا تذكر حجمها ولا تكوينها. أبقِ هذا القيد صريحًا وعامل Elo كنتيجة التفضيل المقارن لهذه المقارنة لا كضمان لحالة استخدام معيّنة.",
+    "es": "El grupo de evaluadores se describe como validado y privado, pero el material suministrado no indica su tamaño ni su composición. Mantén explícita esa limitación y trata Elo como el resultado de preferencia comparativa de la comparativa, no como una garantía para un caso de uso concreto."
+  },
+  "Because the page is live and versioned, any published comparison should record its date, board version, filters, and source link. Values from different snapshots should not be assumed to be interchangeable.": {
+    "ar": "ولأن الصفحة مباشرة وذات إصدار، ينبغي لأي مقارنة منشورة أن تسجّل تاريخها وإصدار اللوحة والمرشحات ورابط المصدر. ولا ينبغي افتراض أن القيم من لقطات مختلفة قابلة للتبادل.",
+    "es": "Como la página está en vivo y versionada, cualquier comparación publicada debe registrar su fecha, la versión de la tabla, los filtros y el enlace de la fuente. No debe suponerse que los valores de instantáneas distintas son intercambiables."
+  },
+  "https://artificialanalysis.ai/image/leaderboard/text-to-image": {
+    "ar": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "es": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+  },
+  "https://artificialanalysis.ai/data-api/docs": {
+    "ar": "https://artificialanalysis.ai/data-api/docs",
+    "es": "https://artificialanalysis.ai/data-api/docs"
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}

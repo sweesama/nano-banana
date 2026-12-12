@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>El Elo de las comparativas de modelos de imagen con IA, explicado | Nano Banana</title>
+  <meta name="description" content="Aprende cómo funcionan las puntuaciones Elo en la clasificación de imágenes de Artificial Analysis, qué significan los intervalos de confianza y cómo usar las comparativas de Nano Banana para comparar modelos.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/es/blog/ai-image-model-benchmark-elo-explained.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/ai-image-model-benchmark-elo-explained.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/ai-image-model-benchmark-elo-explained.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/ai-image-model-benchmark-elo-explained.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/ai-image-model-benchmark-elo-explained.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="El Elo de las comparativas de modelos de imagen con IA, explicado | Nano Banana">
+<meta property="og:description" content="Aprende cómo funcionan las puntuaciones Elo en la clasificación de imágenes de Artificial Analysis, qué significan los intervalos de confianza y cómo usar las comparativas de Nano Banana para comparar modelos.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/es/blog/ai-image-model-benchmark-elo-explained.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="El Elo de las comparativas de modelos de imagen con IA, explicado | Nano Banana">
+<meta name="twitter:description" content="Aprende cómo funcionan las puntuaciones Elo en la clasificación de imágenes de Artificial Analysis, qué significan los intervalos de confianza y cómo usar las comparativas de Nano Banana para comparar modelos.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"El Elo de las comparativas de modelos de imagen con IA, explicado","description":"Aprende cómo funcionan las puntuaciones Elo en la clasificación de imágenes de Artificial Analysis, qué significan los intervalos de confianza y cómo usar las comparativas de Nano Banana para comparar modelos.","datePublished":"2026-08-21","dateModified":"2026-08-21","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/ai-image-model-benchmark-elo-explained.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"El Elo de las comparativas de modelos de imagen con IA, explicado","item":"https://www.nano-banana.live/es/blog/ai-image-model-benchmark-elo-explained.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Comparativas</a>
+        <a href="../prompts/index.html">Indicaciones</a>
+        <a href="../guides/quickstart.html">Inicio rápido</a>
+        <a href="../faq.html">Preguntas</a>
+        <a href="../blog.html" class="active">Blog</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/ai-image-model-benchmark-elo-explained.html" hreflang="en" lang="en">English</a>
+      <a href="../../ar/blog/ai-image-model-benchmark-elo-explained.html" hreflang="ar" lang="ar">العربية</a>
+      <a href="ai-image-model-benchmark-elo-explained.html" hreflang="es" lang="es" aria-current="page">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">El Elo de las comparativas de modelos de imagen con IA, explicado</span></li></ol></nav>
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">← Volver al blog</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Comparativas • 21 ago 2026</div>
+        <h1>El Elo de las comparativas de modelos de imagen con IA, explicado</h1>
+        <p class="lead" style="margin:20px auto;">Aprende cómo funcionan las puntuaciones Elo en la clasificación de imágenes de Artificial Analysis, qué significan los intervalos de confianza y cómo usar las comparativas de Nano Banana para comparar modelos.</p>
+      </header>
+      <div class="article-content">
+        <p>Cuando miras una clasificación de modelos de texto a imagen, los números que ves suelen ser puntuaciones Elo. Elo convierte las preferencias por pares en una valoración relativa: una puntuación más alta significa que un modelo ha sido preferido más veces bajo el sistema de votos de esa comparativa, no que sea mejor en todos los casos. Entender la puntuación, su incertidumbre y la antigüedad de la instantánea te ayuda a comparar modelos sin leer de más un solo puesto.</p>
+
+<h2>Qué representa una puntuación Elo en las comparativas de modelos de imagen</h2>
+<p>En la clasificación de imágenes de Artificial Analysis cada modelo recibe una valoración Elo que refleja su rendimiento esperado en duelos por pares en los que jueces humanos eligen la imagen que prefieren <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">[fuente]</a>. La puntuación no es una medida absoluta de calidad; es un orden relativo. Se espera que un modelo con un Elo más alto gane más a menudo frente a un rival de valoración menor. La diferencia entre dos puntuaciones puede convertirse en una probabilidad de victoria esperada con la fórmula Elo habitual.</p>
+<p>Como los duelos se basan en muestras limitadas, cada Elo incluye un intervalo de confianza del 95 % (mostrado como valor ±). Los intervalos que se solapan avisan de no exagerar el orden, pero el solapamiento por sí solo no es una prueba de significación completa entre dos valoraciones. Un intervalo estrecho suele indicar una estimación más precisa bajo los supuestos de la comparativa.</p>
+<p>La página de Nano Banana es una instantánea fechada de datos sincronizados desde Artificial Analysis <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">[fuente]</a>. Sus valores pueden ir por detrás o diferir un poco de la clasificación en vivo, así que usa la fuente en vivo para un número actual y anota la fecha siempre que cites uno.</p>
+
+<h2>Cómo leer la instantánea de comparativas de Nano Banana</h2>
+<p>La página de comparativas de Nano Banana presenta una instantánea compacta con Elo, intervalos de confianza, recuentos de muestras, fechas de publicación y precios de API cuando esos campos están disponibles. Un campo en blanco no demuestra que un modelo no tenga precio, fecha de publicación o API; solo significa que ese valor no estaba en los datos sincronizados.</p>
+<p>Al recorrer la tabla, céntrate en tres columnas:</p>
+<ul>
+  <li><strong>Elo</strong> – la estimación central de la fuerza del modelo.</li>
+  <li><strong>intervalo de confianza del 95 %</strong> – la banda de incertidumbre indicada para esa valoración; los intervalos más estrechos señalan una estimación más precisa según el método declarado.</li>
+  <li><strong>Muestras</strong> – el número de comparaciones por pares que contribuyeron a la puntuación; el recuento de muestras es un contexto útil, pero no sustituye comprobar cómo se recogieron los votos.</li>
+</ul>
+<p>Si quieres comparar el valor, mira el precio de API fechado junto al Elo en lugar de tratar el precio como parte de la valoración. Los precios del proveedor y las posiciones de la comparativa pueden cambiar, y el precio de API por sí solo no incluye cada coste del flujo ni del despliegue local.</p>
+
+<h2>Pasos prácticos para comparar modelos con las comparativas</h2>
+<ol>
+  <li><strong>Identifica tu caso de uso</strong> – decide si necesitas resultados fotorrealistas, estilos artísticos o una generación rápida.</li>
+  <li><strong>Filtra la clasificación</strong> – en la página de comparativas de Nano Banana puedes activar «Solo actuales», «Pesos abiertos» o proveedores concretos para acotar la lista.</li>
+  <li><strong>Compara el Elo y la incertidumbre</strong> – trata una diferencia pequeña con intervalos solapados como un orden incierto. Para una comparación formal, usa el método estadístico que declara la comparativa en lugar de inferir significación solo por el solapamiento de intervalos.</li>
+  <li><strong>Comprueba el tamaño de la muestra y lo reciente que es</strong> – un modelo con un Elo alto pero muy pocas muestras puede ser menos fiable que un modelo de Elo algo menor con muchos duelos.</li>
+  <li><strong>Revisa el precio fechado</strong> – estima el coste al volumen que esperas con el precio actual del proveedor y compáralo con la calidad, la latencia, la licencia y las necesidades de despliegue.</li>
+  <li><strong>Consulta las guías de despliegue</strong> – si piensas ejecutar el modelo en local, sigue la guía de inicio rápido de Nano Banana <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">[enlace interno]</a> para comprobar los requisitos de hardware y los pasos de preparación.</li>
+</ol>
+
+<p>Siguiendo estos pasos conviertes los números Elo brutos en una lectura accionable. Recuerda que la puntuación Elo es una medida relativa derivada de preferencias humanas; no recoge cada aspecto, como la seguridad, el sesgo o el ajuste a una indicación concreta. Usa la comparativa como punto de partida y luego ejecuta tus propias pruebas con las indicaciones que más importan a tu aplicación.</p>
+
+        <h2>Fuentes</h2>
+        <ul><li><a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener">https://artificialanalysis.ai/image/leaderboard/text-to-image</a></li><li><a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">https://www.nano-banana.live/benchmarks/</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

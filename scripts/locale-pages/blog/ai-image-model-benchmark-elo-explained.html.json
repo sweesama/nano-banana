@@ -1,0 +1,166 @@
+{
+  "AI image model benchmark Elo explained | Nano Banana": {
+    "ar": "شرح درجة Elo في مقارنة نماذج الصور بالذكاء الاصطناعي | Nano Banana",
+    "es": "El Elo de las comparativas de modelos de imagen con IA, explicado | Nano Banana"
+  },
+  "AI image model benchmark Elo explained": {
+    "ar": "شرح درجة Elo في مقارنة نماذج الصور بالذكاء الاصطناعي",
+    "es": "El Elo de las comparativas de modelos de imagen con IA, explicado"
+  },
+  "Benchmarks • Aug 21, 2026": {
+    "ar": "المقارنات • 21 أغسطس 2026",
+    "es": "Comparativas • 21 ago 2026"
+  },
+  "Learn how Elo scores work on the Artificial Analysis image leaderboard, what confidence intervals mean, and how to use Nano Banana benchmarks to compare models.": {
+    "ar": "تعرّف كيف تعمل درجات Elo في لوحة صور Artificial Analysis، وماذا تعني فترات الثقة، وكيف تستخدم مقارنات Nano Banana للمقارنة بين النماذج.",
+    "es": "Aprende cómo funcionan las puntuaciones Elo en la clasificación de imágenes de Artificial Analysis, qué significan los intervalos de confianza y cómo usar las comparativas de Nano Banana para comparar modelos."
+  },
+  "When you look at a leaderboard that ranks text‑to‑image models, the numbers you see are often Elo scores. Elo converts pairwise preferences into a relative rating: a higher score means a model has been preferred more often under that benchmark's voting setup, not that it is universally better. Understanding the score, its uncertainty, and the age of the snapshot helps you compare models without overreading a single rank.": {
+    "ar": "عندما تنظر إلى لوحة ترتيب لنماذج النص إلى الصورة، كثيراً ما تكون الأرقام التي تراها درجات Elo. يحوّل Elo التفضيلات الزوجية إلى تقييم نسبي: الدرجة الأعلى تعني أن النموذج فُضّل مرات أكثر ضمن إعداد التصويت في تلك المقارنة، لا أنه أفضل على نحو مطلق. فهم الدرجة وعدم يقينها وعمر اللقطة يساعدك على مقارنة النماذج من دون المبالغة في قراءة ترتيب واحد.",
+    "es": "Cuando miras una clasificación de modelos de texto a imagen, los números que ves suelen ser puntuaciones Elo. Elo convierte las preferencias por pares en una valoración relativa: una puntuación más alta significa que un modelo ha sido preferido más veces bajo el sistema de votos de esa comparativa, no que sea mejor en todos los casos. Entender la puntuación, su incertidumbre y la antigüedad de la instantánea te ayuda a comparar modelos sin leer de más un solo puesto."
+  },
+  "What an Elo score represents in image model benchmarks": {
+    "ar": "ماذا تمثّل درجة Elo في مقارنات نماذج الصور",
+    "es": "Qué representa una puntuación Elo en las comparativas de modelos de imagen"
+  },
+  "On the Artificial Analysis image leaderboard each model receives an Elo rating that reflects its expected performance in pairwise duels where human judges pick the image they prefer": {
+    "ar": "في لوحة صور Artificial Analysis يحصل كل نموذج على تقييم Elo يعكس أداءه المتوقع في مبارزات زوجية يختار فيها حكّام بشريون الصورة التي يفضّلونها",
+    "es": "En la clasificación de imágenes de Artificial Analysis cada modelo recibe una valoración Elo que refleja su rendimiento esperado en duelos por pares en los que jueces humanos eligen la imagen que prefieren"
+  },
+  "[source]": {
+    "ar": "[المصدر]",
+    "es": "[fuente]"
+  },
+  ". The score is not an absolute measure of quality; it is a relative ranking. A model with a higher Elo is expected to win more often against a lower‑rated opponent. The difference between two scores can be turned into an expected win probability using the standard Elo formula.": {
+    "ar": ". الدرجة ليست مقياساً مطلقاً للجودة، بل ترتيباً نسبياً. يُتوقَّع أن يفوز نموذج ذو Elo أعلى مرات أكثر أمام خصم ذي تقييم أقل. ويمكن تحويل الفرق بين درجتين إلى احتمال فوز متوقع باستخدام صيغة Elo المعتادة.",
+    "es": ". La puntuación no es una medida absoluta de calidad; es un orden relativo. Se espera que un modelo con un Elo más alto gane más a menudo frente a un rival de valoración menor. La diferencia entre dos puntuaciones puede convertirse en una probabilidad de victoria esperada con la fórmula Elo habitual."
+  },
+  "Because the duels are based on limited samples, each Elo comes with a 95 % confidence interval (shown as ± value). Overlapping intervals are a useful warning not to overstate the order, but overlap alone is not a complete significance test between two ratings. A narrow interval generally indicates a more precise estimate under the benchmark's assumptions.": {
+    "ar": "ولأن المباريات مبنية على عيّنات محدودة، تأتي كل درجة Elo مع فترة ثقة 95 % (تظهر كقيمة ±). تداخل الفترات تحذير مفيد من المبالغة في ترتيب النماذج، لكن التداخل وحده ليس اختبار دلالة كاملاً بين تقييمين. والفترة الضيقة تشير عموماً إلى تقدير أدق ضمن افتراضات المقارنة.",
+    "es": "Como los duelos se basan en muestras limitadas, cada Elo incluye un intervalo de confianza del 95 % (mostrado como valor ±). Los intervalos que se solapan avisan de no exagerar el orden, pero el solapamiento por sí solo no es una prueba de significación completa entre dos valoraciones. Un intervalo estrecho suele indicar una estimación más precisa bajo los supuestos de la comparativa."
+  },
+  "The Nano Banana page is a dated snapshot of data synced from Artificial Analysis": {
+    "ar": "صفحة Nano Banana لقطة مؤرخة لبيانات متزامنة من Artificial Analysis",
+    "es": "La página de Nano Banana es una instantánea fechada de datos sincronizados desde Artificial Analysis"
+  },
+  ". Its values can lag behind or differ slightly from the live leaderboard, so use the live source for a current number and record the date whenever you cite one.": {
+    "ar": ". قد تتأخر قيمها أو تختلف قليلاً عن اللوحة الحية، لذا استخدم المصدر الحي للرقم الحالي وسجّل التاريخ كلما استشهدت برقم.",
+    "es": ". Sus valores pueden ir por detrás o diferir un poco de la clasificación en vivo, así que usa la fuente en vivo para un número actual y anota la fecha siempre que cites uno."
+  },
+  "How to read the Nano Banana benchmark snapshot": {
+    "ar": "كيف تقرأ لقطة مقارنات Nano Banana",
+    "es": "Cómo leer la instantánea de comparativas de Nano Banana"
+  },
+  "The Nano Banana benchmarks page presents a compact snapshot with Elo, confidence intervals, sample counts, release dates, and API pricing when those fields are available. A blank field is not evidence that a model has no price, release date, or API; it only means that value was not present in the synced data.": {
+    "ar": "تعرض صفحة مقارنات Nano Banana لقطة موجزة فيها Elo وفترات الثقة وعدد العيّنات وتواريخ الإصدار وتسعير API عندما تتوفر تلك الحقول. الحقل الفارغ ليس دليلاً على أن النموذج بلا سعر أو تاريخ إصدار أو API، بل يعني فقط أن تلك القيمة لم تكن موجودة في البيانات المتزامنة.",
+    "es": "La página de comparativas de Nano Banana presenta una instantánea compacta con Elo, intervalos de confianza, recuentos de muestras, fechas de publicación y precios de API cuando esos campos están disponibles. Un campo en blanco no demuestra que un modelo no tenga precio, fecha de publicación o API; solo significa que ese valor no estaba en los datos sincronizados."
+  },
+  "When you scan the table, focus on three columns:": {
+    "ar": "عندما تتفحص الجدول، ركّز على ثلاثة أعمدة:",
+    "es": "Al recorrer la tabla, céntrate en tres columnas:"
+  },
+  "Elo": {
+    "ar": "Elo",
+    "es": "Elo"
+  },
+  "– the central estimate of model strength.": {
+    "ar": "– التقدير المركزي لقوة النموذج.",
+    "es": "– la estimación central de la fuerza del modelo."
+  },
+  "95 % CI": {
+    "ar": "فترة الثقة 95 %",
+    "es": "intervalo de confianza del 95 %"
+  },
+  "– the uncertainty band reported for that rating; narrower intervals indicate a more precise estimate under the stated method.": {
+    "ar": "– نطاق عدم اليقين المُبلَّغ عنه لذلك التقييم؛ الفترات الأضيق تشير إلى تقدير أدق وفق المنهج المذكور.",
+    "es": "– la banda de incertidumbre indicada para esa valoración; los intervalos más estrechos señalan una estimación más precisa según el método declarado."
+  },
+  "Samples": {
+    "ar": "العيّنات",
+    "es": "Muestras"
+  },
+  "– the number of pairwise comparisons that contributed to the score; sample count is useful context, but it does not replace checking how votes were collected.": {
+    "ar": "– عدد المقارنات الزوجية التي أسهمت في الدرجة؛ عدد العيّنات سياق مفيد، لكنه لا يغني عن التحقق من طريقة جمع الأصوات.",
+    "es": "– el número de comparaciones por pares que contribuyeron a la puntuación; el recuento de muestras es un contexto útil, pero no sustituye comprobar cómo se recogieron los votos."
+  },
+  "If you want to compare value, look at the dated API price beside Elo rather than treating price as part of the rating. Provider prices and benchmark positions can both change, and API price alone does not include every workflow or local-deployment cost.": {
+    "ar": "إذا أردت مقارنة القيمة، انظر إلى سعر API المؤرخ بجانب Elo بدل معاملة السعر كجزء من التقييم. أسعار المزوّدين ومواقع المقارنة يمكن أن تتغير معاً، وسعر API وحده لا يشمل كل كلفة سير العمل أو النشر المحلي.",
+    "es": "Si quieres comparar el valor, mira el precio de API fechado junto al Elo en lugar de tratar el precio como parte de la valoración. Los precios del proveedor y las posiciones de la comparativa pueden cambiar, y el precio de API por sí solo no incluye cada coste del flujo ni del despliegue local."
+  },
+  "Practical steps for comparing models using the benchmarks": {
+    "ar": "خطوات عملية لمقارنة النماذج باستخدام المقارنات",
+    "es": "Pasos prácticos para comparar modelos con las comparativas"
+  },
+  "Identify your use case": {
+    "ar": "حدّد حالة استخدامك",
+    "es": "Identifica tu caso de uso"
+  },
+  "– decide whether you need photorealistic outputs, artistic styles, or fast generation.": {
+    "ar": "– قرّر إن كنت تحتاج نواتج واقعية أو أساليب فنية أو توليداً سريعاً.",
+    "es": "– decide si necesitas resultados fotorrealistas, estilos artísticos o una generación rápida."
+  },
+  "Filter the leaderboard": {
+    "ar": "صفِّ لوحة الترتيب",
+    "es": "Filtra la clasificación"
+  },
+  "– on the Nano Banana benchmarks page you can toggle “Current only”, “Open weights”, or specific providers to narrow the list.": {
+    "ar": "– في صفحة مقارنات Nano Banana يمكنك تبديل «الحالي فقط» أو «الأوزان المفتوحة» أو مزوّدين محددين لتضييق القائمة.",
+    "es": "– en la página de comparativas de Nano Banana puedes activar «Solo actuales», «Pesos abiertos» o proveedores concretos para acotar la lista."
+  },
+  "Compare Elo and uncertainty": {
+    "ar": "قارن Elo وعدم اليقين",
+    "es": "Compara el Elo y la incertidumbre"
+  },
+  "– treat a small gap with overlapping intervals as an uncertain ordering. For a formal comparison, use the benchmark's stated statistical method rather than inferring significance from interval overlap alone.": {
+    "ar": "– عامل الفجوة الصغيرة ذات الفترات المتداخلة كترتيب غير مؤكد. للمقارنة الرسمية، استخدم المنهج الإحصائي الذي تذكره المقارنة بدل استنتاج الدلالة من تداخل الفترات وحده.",
+    "es": "– trata una diferencia pequeña con intervalos solapados como un orden incierto. Para una comparación formal, usa el método estadístico que declara la comparativa en lugar de inferir significación solo por el solapamiento de intervalos."
+  },
+  "Check sample size and recency": {
+    "ar": "تحقق من حجم العيّنة والحداثة",
+    "es": "Comprueba el tamaño de la muestra y lo reciente que es"
+  },
+  "– a model with a high Elo but very few samples may be less reliable than a slightly lower‑Elo model with many duels.": {
+    "ar": "– قد يكون نموذج ذو Elo مرتفع وعيّنات قليلة جداً أقل موثوقية من نموذج ذي Elo أقل قليلاً ومباريات كثيرة.",
+    "es": "– un modelo con un Elo alto pero muy pocas muestras puede ser menos fiable que un modelo de Elo algo menor con muchos duelos."
+  },
+  "Check dated pricing": {
+    "ar": "راجع التسعير المؤرخ",
+    "es": "Revisa el precio fechado"
+  },
+  "– estimate cost at your expected volume using the provider's current price, then compare it with quality, latency, license, and deployment needs.": {
+    "ar": "– قدّر الكلفة عند الحجم الذي تتوقعه باستخدام السعر الحالي للمزوّد، ثم قارنها بالجودة وزمن الاستجابة والترخيص واحتياجات النشر.",
+    "es": "– estima el coste al volumen que esperas con el precio actual del proveedor y compáralo con la calidad, la latencia, la licencia y las necesidades de despliegue."
+  },
+  "Consult deployment guides": {
+    "ar": "راجع أدلة النشر",
+    "es": "Consulta las guías de despliegue"
+  },
+  "– if you plan to run the model locally, follow the quickstart guide for Nano Banana": {
+    "ar": "– إذا كنت تخطط لتشغيل النموذج محلياً، اتبع دليل البداية السريعة لـ Nano Banana",
+    "es": "– si piensas ejecutar el modelo en local, sigue la guía de inicio rápido de Nano Banana"
+  },
+  "[internal link]": {
+    "ar": "[رابط داخلي]",
+    "es": "[enlace interno]"
+  },
+  "to verify hardware requirements and setup steps.": {
+    "ar": "للتحقق من متطلبات العتاد وخطوات الإعداد.",
+    "es": "para comprobar los requisitos de hardware y los pasos de preparación."
+  },
+  "By following these steps you turn the raw Elo numbers into actionable insight. Remember that the Elo score is a relative measure derived from human preferences; it does not capture every aspect such as safety, bias, or specific prompt adherence. Use the benchmark as a starting point, then run your own tests on the prompts that matter most to your application.": {
+    "ar": "باتباع هذه الخطوات تحوّل أرقام Elo الخام إلى رؤية يمكن العمل بها. تذكّر أن درجة Elo مقياس نسبي مشتق من تفضيلات البشر، ولا يلتقط كل جانب مثل السلامة أو التحيز أو الالتزام بأمر محدد. استخدم المقارنة كنقطة بداية، ثم أجرِ اختباراتك على الأوامر التي تهم تطبيقك أكثر.",
+    "es": "Siguiendo estos pasos conviertes los números Elo brutos en una lectura accionable. Recuerda que la puntuación Elo es una medida relativa derivada de preferencias humanas; no recoge cada aspecto, como la seguridad, el sesgo o el ajuste a una indicación concreta. Usa la comparativa como punto de partida y luego ejecuta tus propias pruebas con las indicaciones que más importan a tu aplicación."
+  },
+  "https://artificialanalysis.ai/image/leaderboard/text-to-image": {
+    "ar": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+    "es": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+  },
+  "https://www.nano-banana.live/benchmarks/": {
+    "ar": "https://www.nano-banana.live/benchmarks/",
+    "es": "https://www.nano-banana.live/benchmarks/"
+  },
+  "Breadcrumb": {
+    "ar": "مسار التنقل",
+    "es": "Ruta de navegación"
+  }
+}

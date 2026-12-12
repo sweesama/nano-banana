@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758496128431673"
+    crossorigin="anonymous"></script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>استكشاف أخطاء التثبيت المحلي | دعم Nano Banana</title>
+    <meta name="description"
+        content="أصلح الأخطاء الشائعة عند تشغيل عميل Nano Banana. حلول لـ ModuleNotFoundError وأخطاء مفتاح API ومشكلات 403 Forbidden." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.nano-banana.live/ar/blog/troubleshooting-install.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/troubleshooting-install.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/troubleshooting-install.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/troubleshooting-install.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/troubleshooting-install.html">
+    <link rel="stylesheet" href="../../styles.css" />
+    <script src="../../analytics.js" defer></script>
+    <style>
+        body {
+            background-image: radial-gradient(circle at 50% 0%, rgba(214, 51, 108, 0.05) 0%, transparent 50%);
+        }
+    </style>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="استكشاف أخطاء التثبيت المحلي | دعم Nano Banana">
+<meta property="og:description" content="أصلح الأخطاء الشائعة عند تشغيل عميل Nano Banana. حلول لـ ModuleNotFoundError وأخطاء مفتاح API ومشكلات 403 Forbidden.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/troubleshooting-install.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="استكشاف أخطاء التثبيت المحلي | دعم Nano Banana">
+<meta name="twitter:description" content="أصلح الأخطاء الشائعة عند تشغيل عميل Nano Banana. حلول لـ ModuleNotFoundError وأخطاء مفتاح API ومشكلات 403 Forbidden.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","name":"Troubleshooting Your Local Install","description":"أصلح الأخطاء الشائعة عند تشغيل عميل Nano Banana. حلول لـ ModuleNotFoundError وأخطاء مفتاح API ومشكلات 403 Forbidden.","url":"https://www.nano-banana.live/blog/troubleshooting-install.html","headline":"استكشاف أخطاء تثبيتك المحلي","datePublished":"2026-01-12","dateModified":"2026-01-12","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/troubleshooting-install.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"استكشاف أخطاء تثبيتك المحلي","item":"https://www.nano-banana.live/ar/blog/troubleshooting-install.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+
+<body>
+    <div class="container">
+        <nav class="nav">
+            <a href="../index.html" class="logo"><img src="../../favicon.png" alt="Nano" width="24" height="24">Nano Banana</a>
+            <div class="nav-links">
+                <a href="../benchmarks/index.html">المقارنات</a>
+                <a href="../prompts/index.html">الأوامر</a>
+                <a href="../guides/quickstart.html">البداية السريعة</a>
+                <a href="../blog.html" class="active">المدونة</a>
+            </div>
+        </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/troubleshooting-install.html" hreflang="en" lang="en">English</a>
+      <a href="troubleshooting-install.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/troubleshooting-install.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار التنقل"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">استكشاف أخطاء تثبيتك المحلي</span></li></ol></nav>
+
+        <article class="article-container">
+            <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+            <header class="article-header">
+                <div class="meta" style="justify-content: center; display: flex;">الدعم • 12 يناير 2026</div>
+                <h1>استكشاف أخطاء تثبيتك المحلي</h1>
+                <p class="lead" style="margin: 20px auto;">علقت عند «pip install»؟ هذه الحلول.</p>
+                <div class="article-image bg-gradient-3"
+                    style="height: 400px; margin-top: 40px; display: flex; align-items: center; justify-content: center;">
+                    <div style="text-align: center;">
+                        <div style="font-size: 4em; margin-bottom: 0px;">🔧</div>
+                        <div style="font-family: monospace; color: rgba(255,255,255,0.7);">خطأ: 403</div>
+                    </div>
+                </div>
+            </header>
+
+            <div class="article-content">
+                <h2>1. «ModuleNotFoundError: لا توجد وحدة باسم 'google'»</h2>
+                <p><strong>السبب:</strong> الأرجح أنك تخطيت إعداد البيئة، أو ثبّت الحزم بشكل عام ثم شغّلت داخل venv (أو العكس).</p>
+                <p><strong>الإصلاح:</strong> أعد تثبيت الحزمة فرضاً في طرفيتك الحالية:</p>
+                <pre><code>pip install --upgrade google-genai</code></pre>
+
+                <h2>2. أخطاء مفتاح API (403 / 401)</h2>
+                <p><strong>السبب:</strong> لا يستطيع العميل المصادقة مع الواجهة الخلفية مغلقة المصدر.</p>
+                <p><strong>قائمة التحقق:</strong></p>
+                <ul>
+                    <li>هل أنشأت مفتاحاً فعلاً في Google AI Studio؟</li>
+                    <li>هل فعّلت الفوترة إذا كان مسار صور Gemini الحالي يتطلبها؟ قد يتغير توفر الفئة المجانية وحدودها مع الوقت.</li>
+                    <li><strong>التوفر:</strong> تحقق من توفر Google الحالي حسب المنطقة والحساب. لا تحاول الالتفاف على قيود الخدمة.</li>
+                </ul>
+
+                <h3>ضبط وكيل في Python</h3>
+                <p>إذا كنت تواجه انتهاء مهلة الاتصال:</p>
+                <pre><code class="language-python">import os
+# Set this BEFORE importing google.genai
+os.environ["http_proxy"] = "http://127.0.0.1:7890"
+os.environ["https_proxy"] = "http://127.0.0.1:7890"
+
+from google import genai</code></pre>
+
+                <h2>3. «RuntimeError: نفاد ذاكرة CUDA»</h2>
+                <p><strong>السبب:</strong> مهلاً، لماذا ترى هذا؟ عميل Nano Banana 2 لا يستخدم CUDA إطلاقاً!
+                </p>
+                <div style="background: rgba(43, 116, 255, 0.1); border-left: 4px solid #3b82f6; padding: 20px; margin-bottom: 24px; border-radius: 0 8px 8px 0;">
+                    <h4 style="margin-top: 0; color: #60a5fa;">💡 هل تنقصك VRAM بسعة 24GB للنماذج بلا اتصال؟</h4>
+                    <p style="margin-bottom: 12px; font-size: 0.95em;">إذا كنت تشغّل نموذجاً بأوزان مفتوحة، طابق الاستئجار مع عدد GPU وVRAM الرسميين لذلك النموذج. HunyuanImage 3.0، على سبيل المثال، موثَّق كنشر من فئة عدة GPU، لا كإعداد عام قائم على A100 واحدة.</p>
+                    <a href="../guides/cloud-deployment.html" class="btn btn-primary" style="font-size: 0.85em; padding: 8px 16px;">اقرأ دليل بيئة النشر السحابي &rarr;</a>
+                </div>
+                <p>إذا رأيت هذا، فالأرجح أنك تحاول تشغيل <strong>نموذج بلا اتصال</strong> مثل Hunyuan 3.0 أو Qwen-Image أو Z-Image أو SDXL أو FLUX على GPU الخاصة بك. كما ذُكر في دليل العتاد، لهذه المسارات المحلية متطلبات خاصة بالنموذج والتنفيذ. إذا كان عتادك محدوداً، فاستخدم <code>nano_api.py</code> كعميل سحابي، أو اتبع دليل التخطيط السحابي المبني على الأدلة أعلاه.</p>
+            </div>
+        </article>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>المنتج</h4>
+                    <ul>
+                        <li><a href="../benchmarks/index.html">المقارنات</a></li>
+                        <li><a href="../prompts/index.html">وصفات الأوامر</a></li>
+                        <li><a href="../guides/quickstart.html">دليل البداية السريعة</a></li>
+                        <li><a href="../faq.html">الأسئلة</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>مصادر</h4>
+                    <ul>
+                        <li><a href="../blog.html">المدونة</a></li>
+                        <li><a href="../about.html">عن الموقع</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>قانوني</h4>
+                    <ul>
+                        <li><a href="../privacy.html">سياسة الخصوصية</a></li>
+                        <li><a href="../terms.html">شروط الخدمة</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>©
+                    <script>document.write(new Date().getFullYear())</script> Nano Banana
+                </p>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>

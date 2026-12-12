@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>API السحابية مقابل نماذج الصور المحلية بالذكاء الاصطناعي: دليل عملي | Nano Banana</title>
+  <meta name="description" content="اختر بين Nano Banana 2's hosted Gemini API and open-weight local image models using privacy, hardware, cost, and maintenance criteria.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/ar/blog/cloud-api-versus-local-ai-image-models.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/cloud-api-versus-local-ai-image-models.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/blog/cloud-api-versus-local-ai-image-models.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/blog/cloud-api-versus-local-ai-image-models.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/blog/cloud-api-versus-local-ai-image-models.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../analytics.js" defer></script>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="API السحابية مقابل نماذج الصور المحلية بالذكاء الاصطناعي: دليل عملي | Nano Banana">
+<meta property="og:description" content="اختر بين Nano Banana 2&#39;s hosted Gemini API and open-weight local image models using privacy, hardware, cost, and maintenance criteria.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/blog/cloud-api-versus-local-ai-image-models.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="API السحابية مقابل نماذج الصور المحلية بالذكاء الاصطناعي: دليل عملي | Nano Banana">
+<meta name="twitter:description" content="اختر بين Nano Banana 2&#39;s hosted Gemini API and open-weight local image models using privacy, hardware, cost, and maintenance criteria.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"API السحابية مقابل نماذج الصور المحلية بالذكاء الاصطناعي: دليل عملي","description":"اختر بين Nano Banana 2's hosted Gemini API and open-weight local image models using privacy, hardware, cost, and maintenance criteria.","datePublished":"2026-08-17","dateModified":"2026-08-18","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/blog/cloud-api-versus-local-ai-image-models.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"المدونة","item":"https://www.nano-banana.live/ar/blog.html"},{"@type":"ListItem","position":3,"name":"API السحابية مقابل نماذج الصور المحلية بالذكاء الاصطناعي: دليل عملي","item":"https://www.nano-banana.live/ar/blog/cloud-api-versus-local-ai-image-models.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../blog.html" class="active">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../blog/cloud-api-versus-local-ai-image-models.html" hreflang="en" lang="en">English</a>
+      <a href="cloud-api-versus-local-ai-image-models.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/blog/cloud-api-versus-local-ai-image-models.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار التنقل"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="../blog.html">المدونة</a></li><li><span aria-current="page">API السحابية مقابل نماذج الصور المحلية بالذكاء الاصطناعي: دليل عملي</span></li></ol></nav>
+
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">→ العودة إلى المدونة</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">مقارنات • تم التحديث في 18 أغسطس 2026</div>
+        <h1>API السحابية مقابل نماذج الصور المحلية بالذكاء الاصطناعي: دليل عملي</h1>
+        <p class="lead" style="margin:20px auto;">اختر حد النشر أولاً، ثم قارن جودة النموذج.</p>
+      </header>
+
+      <div class="article-content">
+        <p><strong>Nano Banana 2 نموذج API سحابي، وليس نموذجاً محلياً قابلاً للتنزيل.</strong> توثّق Google نموذج Nano Banana 2 بوصفه <code>gemini-3.1-flash-image</code>، نموذجاً مستضافاً لتوليد الصور وتحريرها. قد يعمل سكربت Python على حاسوبك المحمول، لكن الصورة والأمر يُرسلان مع ذلك إلى خوادم Google. إنّ
+          <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">وثائق توليد الصور الرسمية</a> تعرض تنسيق طلب Interactions API الحالي.</p>
+
+        <p>يختلف نموذج الصور المحلي بالذكاء الاصطناعي: تُحمَّل أوزانه المنشورة على عتاد تتحكم فيه. ومن الأمثلة في هذا الموقع <a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank"
+            rel="noopener">HunyuanImage 3.0</a> و
+          <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">Qwen-Image-Edit-2511</a>. توفّر مستودعاتها الرسمية الأوزان والتراخيص وتعليمات النشر. وهي مسارات محلية حقيقية، لكنها تتطلب عتاداً وصيانة أكثر بكثير من عميل API.</p>
+
+        <h2>اختر API سحابية عندما تكون العمليات هي العائق</h2>
+        <p>عادة ما تكون API المستضافة المسار الأبسط عندما تريد اختبار سير تحرير من دون شراء عتاد GPU أو إعداده. يدير المزوّد تقديم النموذج وتحديثاته وطاقته. ويتولى تطبيقك المصادقة والرفع والطلبات والاستجابات وإعادة المحاولة والفوترة.</p>
+
+        <ul>
+          <li><strong>الملاءمة الجيدة:</strong> النماذج الأولية، والتعديلات المتفرقة، والطلب المتغير، أو الفرق التي بلا خبرة في تشغيل GPU.</li>
+          <li><strong>المقايضات الرئيسة:</strong> كل طلب يحتاج إلى وصول للشبكة؛ والمحتوى المرفوع يعبر حدك المحلي؛ وقد يتغير التسعير وسلوك النموذج.</li>
+          <li><strong>فحص الكلفة:</strong> وفق المراجعة في 18 أغسطس 2026، فإن لدى Google <a
+              href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">صفحة التسعير الحية</a>
+            لا تذكر طبقة مجانية قياسية لـ <code>gemini-3.1-flash-image</code>. لا تبنِ خطتك على ادعاء قديم عن «طبقة مجانية».</li>
+        </ul>
+
+        <h2>اختر نموذجاً محلياً عندما يهم حد البيانات</h2>
+        <p>تفيد الأوزان المحلية عندما يجب أن تبقى الصور على بنية تتحكم فيها، أو عندما لا يتوفر الإنترنت، أو عندما يجعل الاستخدام المتواصل الاستضافة الذاتية تستحق العمل التشغيلي. «الأوزان المفتوحة» لا تعني تلقائياً أنها خفيفة: حجم النموذج والدقة وتنفيذ الانتباه والدقة البصرية والتزامن كلها تؤثر في ذاكرة GPU المطلوبة.</p>
+
+        <p>على سبيل المثال، يسرد مستودع HunyuanImage 3.0 الحالي لدى Tencent معمارية مزيج خبراء بحجم 80B وتوصيات من فئة عدة GPU. وتصف بطاقة Image Edit 2511 الرسمية لدى Qwen نقطة أوزان BF16 بحجم 20B وسير Diffusers، لكنها لا تعطي رقماً واحداً عاماً للحد الأدنى من VRAM. ابدأ من بطاقة النموذج الرسمية بعينها، ثم قس نقطة الأوزان والإعدادات التي اخترتها. إنّ <a href="../guides/quickstart.html">دليل البداية للنموذج المحلي</a> يبقي مسارات النشر منفصلة.</p>
+
+        <h2>اختبار قرار من خمسة أسئلة</h2>
+        <ol>
+          <li><strong>هل يمكن لصورة المصدر أن تغادر بيئتك؟</strong> إذا لم يمكن ذلك، استبعد API المستضافة قبل مقارنة الجودة.</li>
+          <li><strong>كم مرة سيعمل النموذج؟</strong> الطلب المتفرق وGPU المشغولة باستمرار لهما اقتصاد مختلف جداً.</li>
+          <li><strong>هل تستطيع تشغيل العتاد الموثّق؟</strong> احسب كل GPU مطلوب والتخزين وبرنامج التشغيل والتبعية وساعة الخمول.</li>
+          <li><strong>هل تحتاج إلى إصدار نموذج ثابت؟</strong> نقاط الأوزان المحلية أسهل تثبيتاً؛ وقد يتغير السلوك المستضاف خلف اسم منتج ثابت.</li>
+          <li><strong>أي دليل يهم؟</strong> اختبر مدخلاتك الحقيقية. لقطة لوحة الترتيب لا تغني عن مهمة التحرير وزمن الاستجابة ومعدل الفشل لديك.</li>
+        </ol>
+
+        <h2>استخدم نمط طلب Gemini الحالي</h2>
+        <p>إذا كان المسار السحابي مناسباً، يتبع نمط Python المختصر هذا Interactions API الحالية لدى Google. يرمّز الإدخال بـ base64 ويفك ترميز الصورة المعادة. والمثال الأوفى الذي نتعهده موجود في
+          <a href="nano-banana-api-image-editing-python.html">درس Python لـ Nano Banana 2</a>.</p>
+
+        <pre><code>import base64
+from pathlib import Path
+
+from google import genai
+
+source = Path("input.png")
+client = genai.Client()
+interaction = client.interactions.create(
+    model="gemini-3.1-flash-image",
+    input=[
+        {"type": "text", "text": "Replace the background with a quiet library."},
+        {
+            "type": "image",
+            "mime_type": "image/png",
+            "data": base64.b64encode(source.read_bytes()).decode("utf-8"),
+        },
+    ],
+    response_format={"type": "image"},
+)
+
+Path("edited.png").write_bytes(
+    base64.b64decode(interaction.output_image.data)
+)</code></pre>
+
+        <h2>استكشف الحد قبل تغيير النماذج</h2>
+        <ul>
+          <li><strong>خطأ مصادقة أو إذن:</strong> تحقق من المفتاح والمشروع وحالة الفوترة والوصول إلى النموذج ومعرّف النموذج الحالي في Google AI Studio.</li>
+          <li><strong>خطأ حصة أو معدل:</strong> افحص الحدود والتسعير الحاليين للحساب بدل افتراض سماح غير محدود أو مجاني.</li>
+          <li><strong>خطأ شبكة أو وكيل:</strong> اختبر إن كانت البيئة نفسها تستطيع الوصول إلى API من Gemini عبر HTTPS.</li>
+          <li><strong>لم تُعَد صورة:</strong> افحص استجابة API كاملة ونتيجة السلامة؛ لا تفترض أن كل طلب يحتوي <code>output_image</code>.</li>
+          <li><strong>عدم تطابق الخصوصية:</strong> توقّف عن إرسال الصورة إلى API سحابية وانتقل إلى نموذج بأوزان مفتوحة مرخّص على حدة.</li>
+        </ul>
+
+        <p>الجواب العملي ليس أن شكلاً واحداً من المنتج أفضل دائماً. استخدم Nano Banana 2 عندما تكون API المُدارة هي الحد المناسب. واستخدم نموذجاً محلياً منشوراً عندما تستحق السيطرة على البيانات أو الإصدار أو البنية العمل الإضافي. ولا تسمِّ غلاف API «دون اتصال» لمجرد أن الغلاف يعمل على حاسوبك.</p>
+
+        <h2>المصادر الأساسية</h2>
+        <ul>
+          <li><a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">وثائق Google Gemini لتوليد الصور وتحريرها</a></li>
+          <li><a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">تسعير API المطوّرين في Google Gemini</a></li>
+          <li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">مستودع HunyuanImage 3.0 لدى Tencent</a></li>
+          <li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">بطاقة نموذج Qwen-Image-Edit-2511</a></li>
+        </ul>
+      </div>
+    </article>
+
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>
