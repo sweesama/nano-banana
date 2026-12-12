@@ -1,34 +1,99 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
+
 <head>
   <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758496128431673"
     crossorigin="anonymous"></script>
+  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-P0QMF67972"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
+
     gtag('config', 'G-P0QMF67972');
   </script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="theme-color" content="#0b0f14" />
   <meta name="color-scheme" content="dark" />
-  <title>نانو بنانا: ما هو نموذج Gemini للصور وكيف تصل إليه</title>
-  <meta name="description" content="نانو بنانا هو نموذج الصور المستضاف من Google ضمن Gemini. نشرح الوصول من تطبيق Gemini وAI Studio وواجهة API، ونحيل إلى أدلة الموقع الإنجليزية في السعر. الصفحة مرجع، وليست محرّر صور في المتصفح." />
+  <title>ما هو نانو بنانا؟ نظرة على واجهة Gemini للصور</title>
+  <meta name="description"
+    content="نانو بنانا هو نموذج الصور المستضاف من Google ضمن Gemini. تشرح هذه النظرة ما هو نانو بنانا 2، وكيف تعمل الواجهة السحابية، وأين توجد أدلة الإعداد. لا يوجد تنزيل رسمي ولا تطبيق يعمل دون اتصال." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.nano-banana.live/ar/" />
   <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/" />
   <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/" />
   <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/" />
   <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/" />
-  <link rel="icon" href="../favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+  <link rel="preconnect" href="https://www.google-analytics.com" crossorigin>
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="stylesheet" href="../styles.css" />
   <script src="../analytics.js" defer></script>
+  <style>
+    h1 {
+      font-size: clamp(34px, 3.6vw, 44px);
+      line-height: 1.25
+    }
+
+    /* lightweight lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0, 0, 0, .8);
+      z-index: 1000
+    }
+
+    .lightbox.hidden {
+      display: none
+    }
+
+    .lightbox img {
+      max-width: min(92vw, 1400px);
+      max-height: 92vh;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .5);
+      border: 1px solid #233244
+    }
+
+    .lightbox .hint {
+      position: absolute;
+      bottom: 16px;
+      color: #b6c2cf
+    }
+
+    .cursor-zoom {
+      cursor: zoom-in
+    }
+
+    /* Force horizontal layout for comparison rows */
+    .compare-row {
+      display: flex !important;
+      gap: 10px;
+      overflow: auto;
+      padding-bottom: 4px;
+      flex-wrap: nowrap !important;
+      flex-direction: row !important
+    }
+
+    .compare-figure {
+      flex: 0 0 clamp(220px, 22vw, 280px) !important;
+      min-width: 220px !important;
+      display: block !important
+    }
+  </style>
 <!-- PAGE-METADATA:START -->
-<meta property="og:title" content="نانو بنانا: ما هو نموذج Gemini للصور وكيف تصل إليه">
-<meta property="og:description" content="نانو بنانا هو نموذج الصور المستضاف من Google ضمن Gemini. نشرح الوصول من تطبيق Gemini وAI Studio وواجهة API، ونحيل إلى أدلة الموقع الإنجليزية في السعر. الصفحة مرجع، وليست محرّر صور في المتصفح.">
+<meta property="og:title" content="ما هو نانو بنانا؟ نظرة على واجهة Gemini للصور">
+<meta property="og:description" content="نانو بنانا هو نموذج الصور المستضاف من Google ضمن Gemini. تشرح هذه النظرة ما هو نانو بنانا 2، وكيف تعمل الواجهة السحابية، وأين توجد أدلة الإعداد. لا يوجد تنزيل رسمي ولا تطبيق يعمل دون اتصال.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.nano-banana.live/ar/">
 <meta property="og:locale" content="ar_AR">
@@ -38,23 +103,25 @@
 <meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
 <meta property="og:site_name" content="Nano Banana">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="نانو بنانا: ما هو نموذج Gemini للصور وكيف تصل إليه">
-<meta name="twitter:description" content="نانو بنانا هو نموذج الصور المستضاف من Google ضمن Gemini. نشرح الوصول من تطبيق Gemini وAI Studio وواجهة API، ونحيل إلى أدلة الموقع الإنجليزية في السعر. الصفحة مرجع، وليست محرّر صور في المتصفح.">
+<meta name="twitter:title" content="ما هو نانو بنانا؟ نظرة على واجهة Gemini للصور">
+<meta name="twitter:description" content="نانو بنانا هو نموذج الصور المستضاف من Google ضمن Gemini. تشرح هذه النظرة ما هو نانو بنانا 2، وكيف تعمل الواجهة السحابية، وأين توجد أدلة الإعداد. لا يوجد تنزيل رسمي ولا تطبيق يعمل دون اتصال.">
 <meta name="twitter:image" content="https://www.nano-banana.live/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"WebPage","name":"نانو بنانا: ما هو نموذج Gemini للصور وكيف تصل إليه","url":"https://www.nano-banana.live/ar/","inLanguage":"ar","description":"نانو بنانا هو نموذج الصور المستضاف من Google ضمن Gemini. نشرح الوصول من تطبيق Gemini وAI Studio وواجهة API، ونحيل إلى أدلة الموقع الإنجليزية في السعر. الصفحة مرجع، وليست محرّر صور في المتصفح.","isPartOf":{"@id":"https://www.nano-banana.live/#website"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية بالإنجليزية","item":"https://www.nano-banana.live/"},{"@type":"ListItem","position":2,"name":"نانو بنانا بالعربية","item":"https://www.nano-banana.live/ar/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"WebPage","name":"ما هو نانو بنانا؟","url":"https://www.nano-banana.live/ar/","inLanguage":"ar","description":"نانو بنانا هو نموذج الصور المستضاف من Google ضمن Gemini. تشرح هذه النظرة ما هو نانو بنانا 2، وكيف تعمل الواجهة السحابية، وأين توجد أدلة الإعداد. لا يوجد تنزيل رسمي ولا تطبيق يعمل دون اتصال.","isPartOf":{"@id":"https://www.nano-banana.live/#website"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية بالإنجليزية","item":"https://www.nano-banana.live/"},{"@type":"ListItem","position":2,"name":"نانو بنانا بالعربية","item":"https://www.nano-banana.live/ar/"}]}]}</script>
 <!-- PAGE-METADATA:END -->
 </head>
+
 <body>
   <div class="container">
     <nav class="nav">
-      <a href="../index.html" class="logo"><img src="../favicon.png" alt="Nano Banana" width="24" height="24">Nano Banana</a>
+      <a href="../index.html" class="logo"><img src="../favicon.png" alt="Nano Banana" width="24" height="24">Nano
+        Banana</a>
       <div class="nav-links">
-        <a href="../benchmarks/index.html" lang="en">Benchmarks</a>
-        <a href="../prompts/index.html" lang="en">Prompts</a>
-        <a href="../guides/quickstart.html" lang="en">Quickstart</a>
-        <a href="../faq.html" lang="en">FAQ</a>
-        <a href="../about.html" lang="en">About</a>
-        <a href="../blog.html" lang="en">Blog</a>
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="../guides/quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../about.html">عن الموقع</a>
+        <a href="../blog.html">المدونة</a>
       </div>
     </nav>
     <p class="lang-switch" dir="ltr">
@@ -63,62 +130,276 @@
       <a href="../es/" hreflang="es" lang="es">Español</a>
     </p>
     <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية بالإنجليزية</a></li><li><span aria-current="page">نانو بنانا بالعربية</span></li></ol></nav>
+    <div class="tags" role="navigation" aria-label="انتقال سريع">
+      <a class="tag" href="#try">جرّب العرض</a>
+      <a class="tag" href="#comparison">السحابة والمحلي</a>
+      <a class="tag" href="#download">التنزيل</a>
+      <a class="tag" href="#what">أساسيات النموذج</a>
+      <a class="tag" href="#benchmarks">المقارنات</a>
+      <a class="tag" href="#why">لماذا يهم</a>
+      <a class="tag" href="#use-cases">حالات الاستخدام</a>
+      <a class="tag" href="#evidence">المصادر</a>
+      <a class="tag" href="#share">مشاركة</a>
+      <a class="tag" href="#latest">أدلة حسب المهمة</a>
+    </div>
 
     <section class="hero">
-      <h1>نانو بنانا: ما هو وكيف تصل إليه</h1>
-      <p class="lead"><strong>نانو بنانا</strong> هو الاسم الشائع لنموذج الصور المستضاف لدى Google ضمن عائلة Gemini. يولّد صورة من وصف نصي، ويعدّل صورة قائمة إذا أرسلت الصورة مع التعليمات. الأوزان تبقى في سحابة Google، وليس على جهازك.</p>
-      <p>هذه الصفحة ملخص بالعربية لموقع مستقل. الأدلة المفصّلة، وأمثلة بايثون، وجداول المقارنة ما زالت بالإنجليزية، والروابط في الأسفل تقود إليها. الموقع لا يشغّل النموذج في المتصفح، ولا يوفّر محرّر صور هنا.</p>
+      <div class="hero-grid">
+        <div>
+          <h1>ما هو نانو بنانا؟</h1>
+          <p><strong>نانو بنانا هو نموذج الصور المستضاف من Google ضمن Gemini</strong> للتوليد والتحرير. نانو بنانا <span dir="ltr" class="ltr">2</span> هو <span dir="ltr" class="ltr">Gemini 3.1 Flash Image</span>، والأوزان تبقى في سحابة Google. يمكنك استدعاؤه من سكربت بايثون على جهازك، أو استضافة بديل منفصل بأوزان مفتوحة مثل <span dir="ltr" class="ltr">Qwen-Image-Edit-2511</span> أو <span dir="ltr" class="ltr">HiDream-O1-Image</span> أو <span dir="ltr" class="ltr">HunyuanImage 3.0</span>. هذه النظرة المستقلة تُبقي المسارين منفصلين.</p>
+          <p>للبحث عن <a href="../blog/how-to-run-locally.html">نموذج نانو بنانا <span dir="ltr" class="ltr">2</span> المحلي</a> أو عن تشغيل نانو بنانا محلياً، استخدم دليل التثبيت. هو يغطي عميل الواجهة فقط: لم تنشر Google ملف أوزان قابلاً للتنزيل لنانو بنانا <span dir="ltr" class="ltr">2</span>. الإجابات القصيرة، ومنها هل نانو بنانا مفتوح المصدر، موجودة في <a href="../faq.html">الأسئلة الشائعة</a>.</p>
+          <p class="source-note">رُوجعت تسمية النموذج في <time datetime="2026-10-09">9 أكتوبر 2026</time>: توصي Google الآن بـ<a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">نانو بنانا <span dir="ltr" class="ltr">2.1</span> للمشاريع الجديدة</a>. أمثلة نانو بنانا <span dir="ltr" class="ltr">2</span> هنا تبقى مربوطة بإصدارها الصريح، ونموذج أحدث في الواجهة لا يغيّر الفرق بين السحابة والتشغيل المحلي.</p>
+          <p>
+            <a class="btn" href="../benchmarks/index.html">عرض بيانات المقارنة</a>
+            <span style="margin-inline-start:12px"></span>
+            <a class="btn" style="background:#52b788;color:#001428" href="../guides/quickstart.html#nano-banana" data-track="quickstart_cta">افتح
+              البداية السريعة</a>
+          </p>
+          <div class="tags">
+            <span class="tag">محرّر صور بالذكاء الاصطناعي</span>
+            <span class="tag">بدائل بأوزان مفتوحة</span>
+            <span class="tag">تحرير الصور بالذكاء الاصطناعي</span>
+            <span class="tag">استبدال الخلفية</span>
+            <span class="tag">ثبات الشخصية</span>
+          </div>
+        </div>
+        <div>
+          <picture>
+            <source type="image/webp" srcset="../nano-640.webp 640w, ../nano-960.webp 960w, ../nano-1256.webp 1256w"
+              sizes="(max-width: 650px) calc(100vw - 48px), (max-width: 900px) 600px, 480px" />
+            <img class="art" src="../nano-960.jpg" alt="رسم نانو بنانا" width="1256" height="1247" decoding="async" />
+          </picture>
+        </div>
+      </div>
     </section>
 
-    <section class="section">
-      <h2>ما الذي يقصده الاسم</h2>
-      <p>في وثائق Google، نانو بنانا 2 هو <span dir="ltr" class="ltr">Gemini 3.1 Flash Image</span>، ومعرّف النموذج في الواجهة <span dir="ltr" class="ltr"><code>gemini-3.1-flash-image</code></span>. النسخة التي توصي بها Google للمشاريع الجديدة، حسب مراجعة صفحة الموقع الإنجليزية في <time datetime="2026-10-09">9 أكتوبر 2026</time>، هي نانو بنانا 2.1 ومعرّفها <span dir="ltr" class="ltr"><code>gemini-nano-banana-2.1</code></span>. غيّر المعرّف في الطلب إذا انتقلت من مثال قديم إلى النموذج الأحدث. تغيير الاسم لا ينقل التوليد إلى جهازك.</p>
-      <p>Google لم تنشر أوزان هذا النموذج ولا شيفرته التدريبية. لذلك لا يوجد تنزيل رسمي، ولا ملف تثبيت لسطح المكتب، ولا وضع يعمل من دون شبكة. أي ملف يقدّم نفسه على أنه «نانو بنانا» بصيغة <span dir="ltr" class="ltr">exe</span> أو <span dir="ltr" class="ltr">apk</span> ليس إصداراً من Google، وقد يكون ضاراً. هذا ما تقوله <a href="../faq.html">صفحة الأسئلة الشائعة</a> بالإنجليزية.</p>
-      <p class="callout">سكربت بايثون على حاسوبك يظل عميلاً للواجهة. يرسل النص والصورة إلى خوادم Google ويستلم النتيجة. هذا ليس تشغيلاً محلياً للنموذج.</p>
+    <section class="section" id="try">
+      <div class="cta">
+        <h2>جرّب نانو بنانا في <span dir="ltr" class="ltr">LMArena</span></h2>
+        <p class="lead">تحقق خلال دقائق من تحرير الصور بتوجيه نصي. جرّب أوامر حقيقية وقارن النتائج.</p>
+        <p><a class="btn blue" href="https://lmarena.ai/?chat-modality=image" target="_blank" rel="noopener" data-track="lmarena_cta">افتح
+            <span dir="ltr" class="ltr">LMArena</span></a></p>
+      </div>
     </section>
 
-    <section class="section" id="access">
-      <h2>من أين تستخدمه</h2>
-      <p>دليل البداية على الموقع يذكر ثلاث مداخل، وكلها لدى Google وليست على هذا الموقع:</p>
-      <ol class="locale-list">
-        <li>تطبيق Gemini أو موقع Gemini على الويب، إذا كان الحساب والمنطقة يدعمان توليد الصور.</li>
-        <li><a href="https://aistudio.google.com/" target="_blank" rel="noopener">Google AI Studio</a> لإنشاء مفتاح وتجربة الطلب قبل نقله إلى الشيفرة.</li>
-        <li>واجهة Gemini API من سكربت. <a href="../guides/quickstart.html">دليل البداية</a> يفصل مسار السحابة عن مسار الأوزان المفتوحة، و<a href="../blog/how-to-run-locally.html">دليل العميل المحلي</a> يثبّت عميل بايثون. التوليد يبقى بحاجة إلى اتصال.</li>
-      </ol>
-      <p>يمكنك حفظ الصور التي ترجعها الواجهة. لا يمكنك تنزيل النموذج نفسه. وثائق توليد الصور عند Google هي المرجع لصيغة الطلب الحالية: <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener" dir="ltr">ai.google.dev/gemini-api/docs/image-generation</a>.</p>
+    <section class="section" id="comparison">
+      <h2>اختر مساراً محلياً أو سحابياً</h2>
+      <div class="route-table-wrap" role="region" aria-label="مقارنة مسارات التشغيل" tabindex="0">
+        <table class="route-table">
+          <thead><tr><th scope="col">مطلبك</th><th scope="col">أين يعمل الاستدلال</th><th scope="col">الخطوة التالية</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">استخدام نانو بنانا دون بطاقة رسوم محلية</th><td>سحابة Google، وجهازك يشغّل عميل الواجهة</td><td><a href="../blog/how-to-run-locally.html">إعداد عميل بايثون</a></td></tr>
+            <tr><th scope="row">إبقاء الاستدلال على عتادك</th><td>نموذج منفصل بأوزان مفتوحة على جهازك</td><td><a href="../guides/local-ai-image-generator.html">اقرأ دليل مولّد الصور المحلي</a></td></tr>
+            <tr><th scope="row">تشغيل أوزان مفتوحة دون امتلاك بطاقات رسوم مناسبة</th><td>جهاز مستأجر، وليس حاسوبك المحلي</td><td><a href="../guides/cloud-deployment.html">خطّط لنشر على بطاقة رسوم سحابية</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>للمفاضلة في الخصوصية والعتاد والكلفة والصيانة، اقرأ <a href="../blog/cloud-api-versus-local-ai-image-models.html">واجهات السحابة مقابل نماذج الصور المحلية</a>. الاستئجار يبقى بنية بعيدة، وليس حلاً بلا اتصال.</p>
     </section>
 
-    <section class="section" id="pricing">
-      <h2>السعر كما هو موثّق في الأدلة الإنجليزية</h2>
-      <p>الأدلة الإنجليزية لا تعد بمستوى مجاني ولا بسعر ثابت للصورة. <a href="../faq.html">الأسئلة الشائعة</a> تسجّل أنه في 18 أغسطس 2026 لم تُظهر <a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">صفحة أسعار Google</a> مستوى مجانياً لمعرّف <span dir="ltr" class="ltr"><code>gemini-3.1-flash-image</code></span>. دليل التثبيت يكرر التحذير نفسه: راجع السعر الحالي للحساب والنموذج قبل إرسال الصور، ولا تفترض أن التجربة بلا كلفة.</p>
-      <p>الأرقام والحصص تتغير. هذا الموقع لا يبيع رصيداً ولا يوزّع استخداماً مجانياً للواجهة. إذا احتجت رقماً لميزانية، خذه من صفحة Google في يوم الاستخدام، ثم طابق معرّف النموذج مع السطر نفسه. نانو بنانا 2 ونانو بنانا 2.1 سطران مختلفان على تلك الصفحة.</p>
+    <section class="section" id="download">
+      <h2>هل يمكنك تنزيل نانو بنانا؟</h2>
+      <p><strong>لا.</strong> نانو بنانا هو نموذج الصور المستضاف من Google ضمن Gemini. لا توجد أوزان قابلة للتنزيل، ولا تطبيق رسمي لسطح المكتب أو ملف <span dir="ltr" class="ltr">exe</span>، ولا يمكن تشغيله دون اتصال.</p>
+      <p>يمكنك استخدامه في تطبيق Gemini أو على الويب، أو في <a href="https://aistudio.google.com/" target="_blank" rel="noopener">Google AI Studio</a>، أو استدعاء واجهة Gemini من عميل أو سكربت محلي. <a href="../guides/quickstart.html">البداية السريعة</a> هي مسار الانطلاق، و<a href="../blog/how-to-run-locally.html">الدليل المحلي</a> يشرح عميل الواجهة هذا. يمكنك أيضاً تنزيل الصور التي تولّدها. هذه الخطوات تظل بحاجة إلى شبكة، لأن النموذج يبقى في سحابة Google.</p>
+      <p>إذا كنت تحتاج أوزاناً تعمل فعلاً على جهازك، <a href="../guides/quickstart.html#installation-guides">اختر نموذج صور منفصلاً بأوزان مفتوحة</a>. ذلك ليس تنزيلاً لنانو بنانا.</p>
     </section>
 
-    <section class="section" id="local">
-      <h2>إذا كان الشرط أن يعمل النموذج على جهازك</h2>
-      <p>ذلك مسار آخر، وليس تنزيلاً لنانو بنانا. الموقع يوثّق نماذج بأوزان منشورة يمكن تشغيلها محلياً، ولكل منها ترخيص وذاكرة ومتطلبات مختلفة. من نقاط البدء بالإنجليزية: <a href="../guides/local-ai-image-generator.html">دليل مولّد الصور المحلي</a>، و<a href="../blog/hardware-requirements.html">دليل العتاد</a>، و<a href="../blog/cloud-api-versus-local-ai-image-models.html">مقارنة الواجهة السحابية بالتشغيل المحلي</a>.</p>
-      <p>استئجار بطاقة رسوم على سحابة طرف ثالث يبقي الحساب على جهاز بعيد. هو ليس وضعاً بلا اتصال، وليس نانو بنانا.</p>
+    <section class="section" id="what">
+      <h2>النماذج المحلية ونانو بنانا <span dir="ltr" class="ltr">2</span></h2>
+      <p class="lead">نانو بنانا مسار سحابي لتوليد الصور وتحريرها. يغطي هذا الموقع، على حدة، البدائل التي تستضيفها بنفسك، ويربط أوزانها الرسمية وتراخيصها وتعليمات إعدادها. قارن المسارين من دون الخلط بين عميل واجهة محلي ونموذج يعمل محلياً.</p>
+      <div class="kpis">
+        <div class="kpi">
+          <div class="num">واجهة سحابية</div>
+          <div class="label">نانو بنانا <span dir="ltr" class="ltr">2</span></div>
+        </div>
+        <div class="kpi">
+          <div class="num">الأدلة</div>
+          <div class="label">البيانات المعروفة والناقصة موسومة</div>
+        </div>
+        <div class="kpi">
+          <div class="num">جاهزة للنسخ</div>
+          <div class="label">وصفات الأوامر</div>
+        </div>
+      </div>
     </section>
 
-    <section class="section" id="guides">
-      <h2>أدلة إنجليزية للقراءة بعد هذه الصفحة</h2>
-      <ul class="locale-list">
-        <li><a href="../index.html">النظرة العامة بالإنجليزية</a>، وفيها الفرق بين عميل الواجهة والنموذج المحلي.</li>
-        <li><a href="../guides/quickstart.html">البداية السريعة</a> لاختيار المسار قبل التثبيت.</li>
-        <li><a href="../faq.html">أسئلة قصيرة</a> عن المصدر المفتوح والتنزيل والسعر.</li>
-        <li><a href="../blog/nano-banana-api-image-editing-python.html">مثال بايثون</a> لإرسال صورة إلى الواجهة وقراءة النتيجة.</li>
-        <li><a href="../blog/gemini-image-api-privacy-cloud-processing.html">الخصوصية والمعالجة السحابية</a> لما ترسله إلى Gemini.</li>
-        <li><a href="../benchmarks/">لقطات المقارنة</a> مؤرخة ومنسوبة إلى مصدرها، وليست ترتيباً ثابتاً.</li>
-        <li><a href="../about.html">عن الموقع</a>: مرجع مستقل، غير تابع لـ Google.</li>
-      </ul>
+    <section class="section" id="benchmarks">
+      <h2>المقارنات والأدلة</h2>
+      <p class="lead">مقارناتنا المباشرة تنشر المدخلات والإعدادات حين تكون متاحة. لوحة الترتيب الأوسع لقطة مؤرخة من <span dir="ltr" class="ltr">Artificial Analysis</span>، وموسومة كبيانات طرف ثالث. عامل ترتيب النماذج كدليل يتغيّر، لا كادعاءات ثابتة عن المنتج.</p>
+      <p><a href="../benchmarks/portrait-editing.html">راجع مثالاً مكشوفاً للتحرير</a> أو تعرّف إلى <a href="../blog/ai-image-model-benchmark-elo-explained.html">كيف تقرأ درجات <span dir="ltr" class="ltr">Elo</span> لنماذج الصور</a>.</p>
     </section>
+
+    <section class="section" id="why">
+      <h2>لماذا هذا الدليل</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>تحرير موجّه داخل الصورة</h3>
+          <p>استخدم النص والصورة لطلب تغييرات مثل استبدال الخلفية أو إزالة عنصر. «موجّه» يصف منطقة التعديل، ولا يعني أن نموذج Google يعمل على الجهاز.</p>
+        </div>
+        <div class="card">
+          <h3>ثبات الشخصية</h3>
+          <p>راجع <strong>ثبات الشخصية</strong> و<strong>حفظ المشهد</strong> مع مدخلات وأوامر مكشوفة. عامل النتائج التي بلا بيانات تشغيل كاملة كأمثلة، لا كترتيب.</p>
+        </div>
+        <div class="card">
+          <h3>الإفصاح عن الدليل</h3>
+          <p>ننشر المدخلات والإعدادات التي احتُفظ بها فعلاً، ونسمّي صراحة ما ينقص من إصدارات النموذج أو المعاملات أو الأقنعة أو سجلات الاختيار.</p>
+        </div>
+        <div class="card">
+          <h3>اختر المسار الصحيح</h3>
+          <p>استخدم عميل بايثون خفيفاً لنموذج Google السحابي، أو اتبع مستودعاً رسمياً للاستدلال دون اتصال فعلاً. حاجة العتاد تختلف كثيراً بين النماذج المفتوحة.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="use-cases">
+      <h2>استخدامات عملية</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>تحديث صور الحساب</h3>
+          <p>اطلب تغيير الملابس أو الخلفية أو الإضاءة، ثم راجع تفاصيل الهوية عبر عدة نتائج.</p>
+        </div>
+        <div class="card">
+          <h3>تصوير المنتجات</h3>
+          <p>جرّب استبدال الخلفية والإكسسوارات والرتوش الموضعية، وراجع شكل المنتج والملصقات والإضاءة.</p>
+        </div>
+        <div class="card">
+          <h3>مواد تسويقية</h3>
+          <p>كرّر اللافتات والملصقات، ثم تحقق من وضعية العنصر والخط والعلامات التجارية والعيوب البصرية.</p>
+        </div>
+        <div class="card">
+          <h3>صناعة المحتوى</h3>
+          <p>أعدد نسخاً بصرية للمدونات والشبكات، وأبقِ مراجعة بشرية للجودة والحقوق داخل سير العمل.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="evidence">
+      <h2>كيف نتعامل مع الأدلة</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>المصادر الأولية أولاً</h3>
+          <p>هوية النموذج والترخيص وحالة الإصدار وأوامر الإعداد ينبغي أن تربط بوثائق الجهة أو مستودعها أو بطاقة النموذج.</p>
+        </div>
+        <div class="card">
+          <h3>قياسات مؤرخة</h3>
+          <p>الترتيب والسعر والتوفر تتغيّر. نؤرخ اللقطات، ونتجنب عرض القيم المتقلبة كحقائق دائمة.</p>
+        </div>
+        <div class="card">
+          <h3>لا شهادات مختلقة</h3>
+          <p>ننشر ملاحظات مستخدمين منسوبة أو اختبارات قابلة للإعادة، لا اقتباسات تسويقية مجهولة تُعرض كدليل من العملاء.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="share">
+      <h2>مشاركة</h2>
+      <p class="lead">إذا أفادك هذا الموقع، شاركه.</p>
+      <div class="btn-group">
+        <a class="btn"
+          href="https://twitter.com/intent/tweet?text=%D9%86%D8%A7%D9%86%D9%88%20%D8%A8%D9%86%D8%A7%D9%86%D8%A7%20%E2%80%94%20%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A7%D8%AA%20%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B5%D9%88%D8%B1%20%D9%88%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9%D8%A9&amp;url=https%3A%2F%2Fwww.nano-banana.live%2Far%2F"
+          target="_blank" rel="noopener">شارك على X</a>
+        <a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.nano-banana.live%2Far%2F"
+          target="_blank" rel="noopener">شارك على LinkedIn</a>
+      </div>
+    </section>
+
+    <div id="latest">
+      <section class="section guide-index" id="related-guides">
+        <h2>أدلة حسب المهمة</h2>
+        <div class="guide-index-grid">
+          <div>
+            <h3>الواجهة السحابية ومعالجة الأعطال</h3>
+            <ul>
+              <li><a href="../blog/batch-ai-image-editing-workflow-creators.html">سير عمل لتحرير الصور دفعة واحدة: دليل بايثون عملي</a></li>
+              <li><a href="../blog/gemini-image-api-privacy-cloud-processing.html">خصوصية واجهة صور Gemini والمعالجة السحابية</a></li>
+              <li><a href="../blog/gemini-image-api-403-quota-model-errors.html">سير تحرير الصور: إصلاح أخطاء 403 و429 في واجهة صور Gemini</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>النماذج دون اتصال والعتاد</h3>
+            <ul>
+              <li><a href="../blog/open-weights-versus-open-source-image-models.html">الأوزان المفتوحة مقابل المصدر المفتوح: اختيار نموذج صور محلي</a></li>
+              <li><a href="../blog/install-local-ai-image-model-diffusers.html">كيف تثبّت نموذج صور محلياً باستخدام Diffusers</a></li>
+              <li><a href="../blog/flux-hunyuanimage-qwen-image-comparison.html">مقارنة نماذج الصور المحلية: الذاكرة والسرعة والترخيص</a></li>
+              <li><a href="../guides/local-ai-image-generator.html">دليل مولّد الصور بالذكاء الاصطناعي المحلي</a></li>
+              <li><a href="../guides/hidream-o1-image.html">دليل تثبيت HiDream-O1-Image</a></li>
+              <li><a href="../guides/z-image.html">دليل نموذج Z-Image</a></li>
+              <li><a href="../guides/minimax-h3-locally.html">تشغيل MiniMax H3 محلياً</a></li>
+              <li><a href="../guides/first-last-frame-video.html">فيديو الإطار الأول والأخير</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>بطاقات الرسوم السحابية وخيارات النشر</h3>
+            <ul>
+              <li><a href="../blog/stop-cloud-gpu-avoid-charges.html">كيف توقف بطاقة رسوم سحابية لتوليد الصور وتتجنب الرسوم</a></li>
+              <li><a href="../blog/local-gpu-versus-api-cost-image-editing.html">بطاقة رسوم سحابية لتوليد الصور: كلفة المحلي مقابل الواجهة</a></li>
+              <li><a href="../blog/cloud-gpu-security-checklist-ai-images.html">بطاقة رسوم سحابية لتوليد الصور: قائمة أمان</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
 
     <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>المنتج</h4>
+          <ul>
+            <li><a href="../benchmarks/index.html">المقارنات</a></li>
+            <li><a href="../prompts/index.html">وصفات الأوامر</a></li>
+            <li><a href="../guides/quickstart.html">دليل البداية السريعة</a></li>
+            <li><a href="../faq.html">الأسئلة الشائعة</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>مصادر</h4>
+          <ul>
+            <li><a href="../blog.html">المدونة</a></li>
+            <li><a href="../about.html">عن الموقع</a></li>
+            <li><a href="https://lmarena.ai/?chat-modality=image" target="_blank" rel="noopener">جرّب في LMArena</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>قانوني</h4>
+          <ul>
+            <li><a href="../privacy.html">سياسة الخصوصية</a></li>
+            <li><a href="../terms.html">شروط الخدمة</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>تواصل</h4>
+          <ul>
+            <li><a
+                href="https://twitter.com/intent/tweet?text=%D9%86%D8%A7%D9%86%D9%88%20%D8%A8%D9%86%D8%A7%D9%86%D8%A7%20%E2%80%94%20%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A7%D8%AA%20%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B5%D9%88%D8%B1%20%D9%88%D8%A7%D9%84%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9%D8%A9&amp;url=https%3A%2F%2Fwww.nano-banana.live%2Far%2F"
+                target="_blank" rel="noopener">شارك على X</a></li>
+            <li><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.nano-banana.live%2Far%2F"
+                target="_blank" rel="noopener">شارك على LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
       <div class="footer-bottom">
-        <p>© <span id="y"></span> Nano Banana. صفحة عربية مستقلة، والأدلة التفصيلية بالإنجليزية. ليست موقعاً رسمياً لـ Google.</p>
+        <p>© <span id="y"></span> Nano Banana — الإنجليزية أولاً، وصفحات ثابتة. <a href="https://www.nano-banana.live/ar/"
+            target="_blank" rel="noopener">nano-banana.live</a></p>
       </div>
     </footer>
   </div>
-  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="معاينة الصورة"><img
+      id="lightboxImg" alt="معاينة" />
+    <div class="hint">انقر في أي مكان للإغلاق · Esc</div>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();
+    (function () {
+      const lb = document.getElementById('lightbox');
+      const img = document.getElementById('lightboxImg');
+      document.querySelectorAll('.compare-row a[data-fullsrc]').forEach(a => {
+        a.addEventListener('click', e => { e.preventDefault(); img.src = a.getAttribute('data-fullsrc'); lb.classList.remove('hidden'); });
+      });
+      const close = () => { img.src = ''; lb.classList.add('hidden'); }
+      lb.addEventListener('click', close);
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+    })();
+  </script>
 </body>
+
 </html>
