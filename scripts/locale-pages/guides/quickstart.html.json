@@ -1,0 +1,2270 @@
+{
+  "Nano Banana Quickstart: Getting Started Steps": {
+    "ar": "البداية السريعة مع Nano Banana: خطوات البدء",
+    "es": "Inicio rápido de Nano Banana: pasos para empezar"
+  },
+  "Nano Banana Quickstart": {
+    "ar": "البداية السريعة مع Nano Banana",
+    "es": "Inicio rápido de Nano Banana"
+  },
+  "Nano Banana inference is hosted by Google, not installed on your PC.": {
+    "ar": "استدلال Nano Banana مستضاف لدى Google، ولا يُثبَّت على جهازك.",
+    "es": "La inferencia de Nano Banana está alojada en Google; no se instala en tu PC."
+  },
+  "A local Python client needs an internet connection. Offline inference requires a separate open-weight model and a prepared local environment; renting a GPU is a third, remote route.": {
+    "ar": "يحتاج عميل Python المحلي إلى اتصال بالإنترنت. أما الاستدلال دون اتصال فيحتاج نموذجاً منفصلاً بأوزان مفتوحة وبيئة محلية مُجهَّزة؛ واستئجار وحدة GPU مسار ثالث يعمل عن بُعد.",
+    "es": "Un cliente local de Python necesita conexión a internet. La inferencia sin conexión requiere un modelo aparte de pesos abiertos y un entorno local preparado; alquilar una GPU es una tercera vía, en remoto."
+  },
+  "These are the getting-started steps: pick a route, then follow the matching checklist below. To install the API client on your computer, use the": {
+    "ar": "هذه خطوات البدء: اختر مساراً، ثم اتبع قائمة التحقق المناسبة أدناه. لتثبيت عميل API على جهازك، استخدم",
+    "es": "Estos son los pasos para empezar: elige una vía y sigue la lista de comprobación correspondiente más abajo. Para instalar el cliente de la API en tu computadora, usa"
+  },
+  "Nano Banana 2 local model guide": {
+    "ar": "دليل النموذج المحلي Nano Banana 2",
+    "es": "la guía del modelo local Nano Banana 2"
+  },
+  "(run locally / local client). Whether Nano Banana is open source is a short answer on the": {
+    "ar": "(تشغيل محلي / عميل محلي). إن كان Nano Banana مفتوح المصدر، فالجواب المختصر في",
+    "es": "(ejecución local / cliente local). Si Nano Banana es de código abierto, la respuesta breve está en"
+  },
+  "Download & offline use": {
+    "ar": "التنزيل والاستخدام دون اتصال",
+    "es": "Descarga y uso sin conexión"
+  },
+  "You cannot download Nano Banana, and it does not work offline.": {
+    "ar": "لا يمكنك تنزيل Nano Banana، وهو لا يعمل دون اتصال.",
+    "es": "No puedes descargar Nano Banana, y no funciona sin conexión."
+  },
+  "It is Google's hosted Gemini image model. Google has not released the model weights, and there is no official desktop app or Windows .exe.": {
+    "ar": "إنه نموذج الصور Gemini المستضاف من Google. لم تنشر Google أوزان النموذج، ولا يوجد تطبيق سطح مكتب رسمي ولا ملف Windows بصيغة .exe.",
+    "es": "Es el modelo de imagen Gemini alojado por Google. Google no ha publicado los pesos del modelo, y no hay una aplicación de escritorio oficial ni un .exe de Windows."
+  },
+  "To get started, use it in the Gemini app or on the web, open": {
+    "ar": "للبدء، استخدمه في تطبيق Gemini أو على الويب، أو افتح",
+    "es": "Para empezar, úsalo en la aplicación de Gemini o en la web; abre"
+  },
+  "Google AI Studio": {
+    "ar": "Google AI Studio",
+    "es": "Google AI Studio"
+  },
+  ", or call the Gemini API from a script on your computer. The": {
+    "ar": "، أو استدعِ Gemini API من نص برمجي على جهازك.",
+    "es": ", o llama a la API de Gemini desde un script en tu computadora. La"
+  },
+  "local guide": {
+    "ar": "الدليل المحلي",
+    "es": "guía local"
+  },
+  "installs that API client. Generation still needs an internet connection. You can download the images the API returns.": {
+    "ar": "يُثبّت عميل API هذا. ويظل التوليد بحاجة إلى اتصال بالإنترنت. يمكنك تنزيل الصور التي تُرجعها واجهة API.",
+    "es": "instala ese cliente de la API. La generación sigue necesitando conexión a internet. Puedes descargar las imágenes que devuelve la API."
+  },
+  "Do not install unofficial “Nano Banana” .exe or APK files. Those are not Google releases, and they can be malware. If you need a model that runs on your own machine, use a separate open-weight model from the checklist below. That download is not Nano Banana.": {
+    "ar": "لا تثبّت ملفات .exe أو APK غير رسمية باسم “Nano Banana”. فهذه ليست إصدارات من Google، وقد تكون برمجيات خبيثة. إذا كنت تحتاج نموذجاً يعمل على جهازك، فاستخدم نموذجاً منفصلاً بأوزان مفتوحة من قائمة التحقق أدناه. ذلك التنزيل ليس Nano Banana.",
+    "es": "No instales archivos .exe o APK no oficiales de “Nano Banana”. No son publicaciones de Google y pueden ser software malicioso. Si necesitas un modelo que se ejecute en tu propio equipo, usa un modelo aparte de pesos abiertos de la lista de comprobación de abajo. Esa descarga no es Nano Banana."
+  },
+  "Before You Install": {
+    "ar": "قبل التثبيت",
+    "es": "Antes de instalar"
+  },
+  "Choose the boundary:": {
+    "ar": "اختر الحد:",
+    "es": "Elige el límite:"
+  },
+  "Google API, your own machine, or rented GPUs. Start with": {
+    "ar": "واجهة Google API، أو جهازك، أو وحدات GPU مستأجرة. ابدأ بـ",
+    "es": "la API de Google, tu propio equipo o GPU alquiladas. Empieza por"
+  },
+  "the cloud-versus-local comparison": {
+    "ar": "المقارنة بين السحابة والتشغيل المحلي",
+    "es": "la comparación entre la nube y el entorno local"
+  },
+  "Record the exact checkpoint:": {
+    "ar": "سجّل نقطة التحقق الدقيقة:",
+    "es": "Anota el punto de control exacto:"
+  },
+  "generation and editing variants can have different dependencies, licenses and memory use.": {
+    "ar": "قد تختلف إصدارات التوليد والتحرير في التبعيات والتراخيص واستهلاك الذاكرة.",
+    "es": "las variantes de generación y de edición pueden tener dependencias, licencias y uso de memoria distintos."
+  },
+  "Verify hardware before download:": {
+    "ar": "تحقق من العتاد قبل التنزيل:",
+    "es": "Comprueba el hardware antes de descargar:"
+  },
+  "use the official model card rather than a single generic VRAM number. Read": {
+    "ar": "اعتمد بطاقة النموذج الرسمية بدلاً من رقم VRAM عام واحد. اقرأ",
+    "es": "usa la ficha oficial del modelo en lugar de una sola cifra genérica de VRAM. Lee"
+  },
+  "what changes image-model VRAM requirements": {
+    "ar": "ما الذي يغيّر متطلبات VRAM لنماذج الصور",
+    "es": "qué cambia los requisitos de VRAM de un modelo de imagen"
+  },
+  "Separate installation from validation:": {
+    "ar": "افصل التثبيت عن التحقق:",
+    "es": "Separa la instalación de la validación:"
+  },
+  "a successful import is not a successful image generation. Save the version, settings and errors from one baseline run.": {
+    "ar": "نجاح الاستيراد لا يعني نجاح توليد الصورة. احفظ الإصدار والإعدادات والأخطاء من تشغيل مرجعي واحد.",
+    "es": "una importación correcta no es una generación de imagen correcta. Guarda la versión, los ajustes y los errores de una ejecución de referencia."
+  },
+  "For offline use:": {
+    "ar": "للاستخدام دون اتصال:",
+    "es": "Para el uso sin conexión:"
+  },
+  "prepare weights and dependencies while connected, then test the exact pipeline without network access before calling it offline.": {
+    "ar": "جهّز الأوزان والتبعيات وأنت متصل، ثم اختبر المسار نفسه دون وصول إلى الشبكة قبل أن تعدّه بلا اتصال.",
+    "es": "prepara los pesos y las dependencias mientras haya conexión y, después, prueba el flujo exacto sin acceso a la red antes de darlo por listo sin conexión."
+  },
+  "Route notes checked": {
+    "ar": "رُوجعت ملاحظات المسارات في",
+    "es": "Notas de ruta revisadas el"
+  },
+  "October 9, 2026": {
+    "ar": "October 9, 2026",
+    "es": "October 9, 2026"
+  },
+  ". Google recommends": {
+    "ar": ". توصي Google بـ",
+    "es": ". Google recomienda"
+  },
+  "Nano Banana 2.1": {
+    "ar": "Nano Banana 2.1",
+    "es": "Nano Banana 2.1"
+  },
+  "for new API projects. Existing Nano Banana 2 examples use": {
+    "ar": "لمشاريع API الجديدة. أمثلة Nano Banana 2 الحالية تستخدم",
+    "es": "para proyectos nuevos de API. Los ejemplos actuales de Nano Banana 2 usan"
+  },
+  "; select the model explicitly rather than assuming a tutorial always uses the newest release.": {
+    "ar": "؛ حدّد النموذج صراحةً بدلاً من افتراض أن الشرح يستخدم دائماً أحدث إصدار.",
+    "es": "; selecciona el modelo de forma explícita en lugar de suponer que un tutorial usa siempre la versión más reciente."
+  },
+  "For open editing, begin with the": {
+    "ar": "للتحرير المفتوح، ابدأ من",
+    "es": "Para la edición abierta, empieza por"
+  },
+  "official Qwen model card": {
+    "ar": "بطاقة نموذج Qwen الرسمية",
+    "es": "la ficha oficial del modelo Qwen"
+  },
+  ". For HunyuanImage 3.0, consult": {
+    "ar": ". أما HunyuanImage 3.0، فراجع",
+    "es": ". Para HunyuanImage 3.0, consulta"
+  },
+  "Tencent's variant-specific hardware table": {
+    "ar": "جدول العتاد لدى Tencent حسب الإصدار",
+    "es": "la tabla de hardware de Tencent según la variante"
+  },
+  ". The examples below are reference material, not a claim that this site tested every model on your hardware.": {
+    "ar": ". الأمثلة أدناه مادة مرجعية، وليست ادّعاءً بأن هذا الموقع اختبر كل نموذج على عتادك.",
+    "es": ". Los ejemplos de abajo son material de referencia, no una afirmación de que este sitio haya probado cada modelo en tu hardware."
+  },
+  "Batch AI Image Editing Workflow: A Practical Python Guide": {
+    "ar": "سير عمل التحرير الجماعي لصور الذكاء الاصطناعي: دليل Python عملي",
+    "es": "Flujo de edición de imágenes con IA por lotes: una guía práctica de Python"
+  },
+  "Gemini image API Privacy and Cloud Processing Explained": {
+    "ar": "خصوصية واجهة Gemini للصور والمعالجة السحابية، مع الشرح",
+    "es": "Privacidad de la API de imagen de Gemini y el procesamiento en la nube, explicados"
+  },
+  "AI image editing workflow: fixing Gemini image API 403 and 429 errors": {
+    "ar": "سير عمل تحرير صور الذكاء الاصطناعي: معالجة أخطاء 403 و429 في واجهة Gemini للصور",
+    "es": "Flujo de edición de imágenes con IA: corregir los errores 403 y 429 de la API de imagen de Gemini"
+  },
+  "Gemini image API: Aspect Ratio and 4K Resolution": {
+    "ar": "واجهة Gemini للصور: نسبة العرض إلى الارتفاع ودقة 4K",
+    "es": "API de imagen de Gemini: relación de aspecto y resolución 4K"
+  },
+  "Gemini image API: Setting Environment Variables on Windows": {
+    "ar": "واجهة Gemini للصور: ضبط متغيرات البيئة على Windows",
+    "es": "API de imagen de Gemini: configurar variables de entorno en Windows"
+  },
+  "Gemini image API: Input Image Workflow for Image Editing": {
+    "ar": "واجهة Gemini للصور: سير عمل صورة الإدخال لتحرير الصور",
+    "es": "API de imagen de Gemini: flujo de la imagen de entrada para editar imágenes"
+  },
+  "Edit Images with Nano Banana 2 in Python": {
+    "ar": "تحرير الصور باستخدام Nano Banana 2 في Python",
+    "es": "Editar imágenes con Nano Banana 2 en Python"
+  },
+  "Nano Banana 2 Local Model: API Client Install Guide": {
+    "ar": "النموذج المحلي Nano Banana 2: دليل تثبيت عميل API",
+    "es": "Modelo local Nano Banana 2: guía de instalación del cliente de la API"
+  },
+  "Troubleshooting Your Install": {
+    "ar": "استكشاف أخطاء التثبيت وإصلاحها",
+    "es": "Solucionar problemas de la instalación"
+  },
+  "Open Weights vs Open Source: Choosing a local AI image model": {
+    "ar": "الأوزان المفتوحة مقابل المصدر المفتوح: اختيار نموذج صور محلي بالذكاء الاصطناعي",
+    "es": "Pesos abiertos frente a código abierto: elegir un modelo local de imagen con IA"
+  },
+  "How to Install a Local AI Image Model with Diffusers": {
+    "ar": "كيفية تثبيت نموذج صور محلي بالذكاء الاصطناعي باستخدام Diffusers",
+    "es": "Cómo instalar un modelo local de imagen con IA con Diffusers"
+  },
+  "Local AI Image Model Comparison: VRAM, Speed, and License": {
+    "ar": "مقارنة نماذج الصور المحلية بالذكاء الاصطناعي: VRAM والسرعة والترخيص",
+    "es": "Comparación de modelos locales de imagen con IA: VRAM, velocidad y licencia"
+  },
+  "How Much VRAM Does a local AI image model Need? HunyuanImage, Qwen": {
+    "ar": "ما مقدار VRAM الذي يحتاجه نموذج صور محلي بالذكاء الاصطناعي؟ HunyuanImage وQwen",
+    "es": "¿Cuánta VRAM necesita un modelo local de imagen con IA? HunyuanImage, Qwen"
+  },
+  "HunyuanImage vs Qwen Image: choosing a local AI image model": {
+    "ar": "HunyuanImage مقابل Qwen Image: اختيار نموذج صور محلي بالذكاء الاصطناعي",
+    "es": "HunyuanImage frente a Qwen Image: elegir un modelo local de imagen con IA"
+  },
+  "Run Qwen-Image-Edit-2511 Locally with Diffusers": {
+    "ar": "تشغيل Qwen-Image-Edit-2511 محلياً باستخدام Diffusers",
+    "es": "Ejecutar Qwen-Image-Edit-2511 en local con Diffusers"
+  },
+  "HunyuanImage 3.0 Hardware Requirements": {
+    "ar": "متطلبات عتاد HunyuanImage 3.0",
+    "es": "Requisitos de hardware de HunyuanImage 3.0"
+  },
+  "Can My PC Run It? Hardware Truths": {
+    "ar": "هل يستطيع جهازي تشغيله؟ حقائق العتاد",
+    "es": "¿Puede ejecutarlo mi PC? Verdades sobre el hardware"
+  },
+  "Local AI image generator guide": {
+    "ar": "دليل مولّد الصور المحلي بالذكاء الاصطناعي",
+    "es": "Guía del generador local de imágenes con IA"
+  },
+  "HiDream-O1-Image installation guide": {
+    "ar": "دليل تثبيت HiDream-O1-Image",
+    "es": "Guía de instalación de HiDream-O1-Image"
+  },
+  "Z-Image model guide": {
+    "ar": "دليل نموذج Z-Image",
+    "es": "Guía del modelo Z-Image"
+  },
+  "Run MiniMax H3 locally": {
+    "ar": "تشغيل MiniMax H3 محلياً",
+    "es": "Ejecutar MiniMax H3 en local"
+  },
+  "First and last frame video": {
+    "ar": "فيديو الإطار الأول والإطار الأخير",
+    "es": "Video del primer y del último fotograma"
+  },
+  "How to Stop a cloud GPU for AI image generation and Avoid Charges": {
+    "ar": "كيفية إيقاف وحدة GPU سحابية لتوليد صور الذكاء الاصطناعي وتجنّب الرسوم",
+    "es": "Cómo detener una GPU en la nube para generar imágenes con IA y evitar cargos"
+  },
+  "Cloud GPU for AI Image Generation: Local vs API Cost": {
+    "ar": "وحدة GPU سحابية لتوليد صور الذكاء الاصطناعي: تكلفة المحلي مقابل API",
+    "es": "GPU en la nube para generar imágenes con IA: costo local frente a la API"
+  },
+  "Cloud GPU for AI Image Generation: Security Checklist": {
+    "ar": "وحدة GPU سحابية لتوليد صور الذكاء الاصطناعي: قائمة تحقق أمنية",
+    "es": "GPU en la nube para generar imágenes con IA: lista de comprobación de seguridad"
+  },
+  "Rent a Cloud GPU for AI Image Generation: Setup and Reliability": {
+    "ar": "استئجار وحدة GPU سحابية لتوليد صور الذكاء الاصطناعي: الإعداد والموثوقية",
+    "es": "Alquilar una GPU en la nube para generar imágenes con IA: configuración y fiabilidad"
+  },
+  "RunPod vs Vast.ai: Choosing a cloud GPU for AI image generation": {
+    "ar": "RunPod مقابل Vast.ai: اختيار وحدة GPU سحابية لتوليد صور الذكاء الاصطناعي",
+    "es": "RunPod frente a Vast.ai: elegir una GPU en la nube para generar imágenes con IA"
+  },
+  "RunPod GPU pricing: choosing a cloud GPU for AI image generation": {
+    "ar": "أسعار GPU لدى RunPod: اختيار وحدة GPU سحابية لتوليد صور الذكاء الاصطناعي",
+    "es": "Precios de GPU en RunPod: elegir una GPU en la nube para generar imágenes con IA"
+  },
+  "Cloud API Versus Local AI Image Models: A Practical Guide": {
+    "ar": "واجهة API السحابية مقابل نماذج الصور المحلية بالذكاء الاصطناعي: دليل عملي",
+    "es": "API en la nube frente a modelos locales de imagen con IA: una guía práctica"
+  },
+  "Run AI Image Models Without Owning a GPU": {
+    "ar": "تشغيل نماذج صور الذكاء الاصطناعي من دون امتلاك وحدة GPU",
+    "es": "Ejecutar modelos de imagen con IA sin tener una GPU"
+  },
+  "Benchmarks and evidence": {
+    "ar": "الاختبارات المعيارية والأدلة",
+    "es": "Pruebas de referencia y evidencia"
+  },
+  "AI Image Model Benchmark: Cloud Price per 1000 Images": {
+    "ar": "اختبار معياري لنماذج صور الذكاء الاصطناعي: السعر السحابي لكل 1000 صورة",
+    "es": "Prueba de referencia de modelos de imagen con IA: precio en la nube por 1000 imágenes"
+  },
+  "How to Read AI Image Model Benchmark Confidence Intervals": {
+    "ar": "كيفية قراءة فترات الثقة في اختبارات نماذج صور الذكاء الاصطناعي",
+    "es": "Cómo leer los intervalos de confianza en las pruebas de referencia de modelos de imagen con IA"
+  },
+  "AI Image Model Benchmark: Elo vs Image Quality Scores": {
+    "ar": "اختبار معياري لنماذج صور الذكاء الاصطناعي: Elo مقابل درجات جودة الصورة",
+    "es": "Prueba de referencia de modelos de imagen con IA: Elo frente a las puntuaciones de calidad de imagen"
+  },
+  "How an AI image model benchmark works: Elo and confidence": {
+    "ar": "كيف يعمل الاختبار المعياري لنموذج صور بالذكاء الاصطناعي: Elo والثقة",
+    "es": "Cómo funciona una prueba de referencia de un modelo de imagen con IA: Elo y la confianza"
+  },
+  "AI image model benchmark Elo explained": {
+    "ar": "شرح Elo في الاختبار المعياري لنماذج صور الذكاء الاصطناعي",
+    "es": "El Elo de las pruebas de referencia de modelos de imagen con IA, explicado"
+  },
+  "Inspect a disclosed image-editing example": {
+    "ar": "عاين مثالاً منشوراً لتحرير الصور",
+    "es": "Inspecciona un ejemplo divulgado de edición de imágenes"
+  },
+  "Editing prompts and recipes": {
+    "ar": "موجّهات التحرير والوصفات",
+    "es": "Indicaciones y recetas de edición"
+  },
+  "AI image editing prompts: Fix misspelled text and logos": {
+    "ar": "موجّهات تحرير صور الذكاء الاصطناعي: إصلاح النص الخاطئ إملائياً والشعارات",
+    "es": "Indicaciones para editar imágenes con IA: corregir texto mal escrito y logotipos"
+  },
+  "AI Image Editing Prompts for Text and Logo Changes": {
+    "ar": "موجّهات تحرير صور الذكاء الاصطناعي لتغيير النص والشعار",
+    "es": "Indicaciones de edición de imágenes con IA para cambios de texto y logotipo"
+  },
+  "AI image editing prompts for background replacement": {
+    "ar": "موجّهات تحرير صور الذكاء الاصطناعي لاستبدال الخلفية",
+    "es": "Indicaciones de edición de imágenes con IA para sustituir el fondo"
+  },
+  "AI image editing prompts: Preserve identity and lighting": {
+    "ar": "موجّهات تحرير صور الذكاء الاصطناعي: الحفاظ على الهوية والإضاءة",
+    "es": "Indicaciones para editar imágenes con IA: conservar la identidad y la iluminación"
+  },
+  "AI image editing prompts: a four-clause structure": {
+    "ar": "موجّهات تحرير صور الذكاء الاصطناعي: بنية من أربعة بنود",
+    "es": "Indicaciones para editar imágenes con IA: una estructura de cuatro cláusulas"
+  },
+  "Top 5 Nano Banana Recipes": {
+    "ar": "أفضل 5 وصفات لـ Nano Banana",
+    "es": "Las 5 mejores recetas de Nano Banana"
+  },
+  "Choose the Right Route Fast": {
+    "ar": "اختر المسار المناسب بسرعة",
+    "es": "Elige rápido la vía adecuada"
+  },
+  "Match the model to the task, deployment boundary and hardware you actually have.": {
+    "ar": "طابق النموذج مع المهمة وحدّ النشر والعتاد الذي تملكه فعلاً.",
+    "es": "Haz coincidir el modelo con la tarea, el límite de despliegue y el hardware que de verdad tienes."
+  },
+  "Cloud API on CPU": {
+    "ar": "واجهة API سحابية على CPU",
+    "es": "API en la nube sobre CPU"
+  },
+  "Best if you do not own a GPU.": {
+    "ar": "الأنسب إذا كنت لا تملك وحدة GPU.",
+    "es": "La mejor opción si no tienes una GPU."
+  },
+  "No GPU? Compare cloud routes": {
+    "ar": "لا توجد GPU؟ قارن المسارات السحابية",
+    "es": "¿Sin GPU? Compara las vías en la nube"
+  },
+  "Match the exact model to current API or rental requirements.": {
+    "ar": "طابق النموذج المحدد مع متطلبات API أو الاستئجار الحالية.",
+    "es": "Ajusta el modelo exacto a los requisitos actuales de la API o del alquiler."
+  },
+  "Large open editing route": {
+    "ar": "مسار تحرير مفتوح كبير",
+    "es": "Vía abierta de edición de gran tamaño"
+  },
+  "HunyuanImage 3.0, but heavy VRAM.": {
+    "ar": "HunyuanImage 3.0، لكن مع استهلاك مرتفع لذاكرة VRAM.",
+    "es": "HunyuanImage 3.0, pero con mucha VRAM."
+  },
+  "8B open T2I route": {
+    "ar": "مسار T2I مفتوح بحجم 8B",
+    "es": "Vía T2I abierta de 8B"
+  },
+  "HiDream-O1-Image, MIT, 8B UiT.": {
+    "ar": "HiDream-O1-Image, MIT, 8B UiT.",
+    "es": "HiDream-O1-Image, MIT, 8B UiT."
+  },
+  "Latest multimodal preview": {
+    "ar": "أحدث معاينة متعددة الوسائط",
+    "es": "La vista previa multimodal más reciente"
+  },
+  "FLUX 3 for image, video, audio, and action-aware generation.": {
+    "ar": "FLUX 3 للصور والفيديو والصوت والتوليد الواعي بالحركة.",
+    "es": "FLUX 3 para imagen, video, audio y generación consciente de la acción."
+  },
+  "Hosted dense-layout route": {
+    "ar": "مسار مستضاف لتخطيط كثيف",
+    "es": "Vía alojada de composición densa"
+  },
+  "Qwen-Image 3.0 for long prompts and information-rich images.": {
+    "ar": "Qwen-Image 3.0 للموجّهات الطويلة والصور الغنية بالمعلومات.",
+    "es": "Qwen-Image 3.0 para indicaciones largas e imágenes ricas en información."
+  },
+  "Open local image editing": {
+    "ar": "تحرير صور محلي ومفتوح",
+    "es": "Edición local y abierta de imágenes"
+  },
+  "Qwen-Image-Edit-2511 with an official Diffusers pipeline.": {
+    "ar": "Qwen-Image-Edit-2511 مع مسار Diffusers رسمي.",
+    "es": "Qwen-Image-Edit-2511 con un flujo oficial de Diffusers."
+  },
+  "Fast local generation": {
+    "ar": "توليد محلي سريع",
+    "es": "Generación local rápida"
+  },
+  "Z-Image Turbo for efficient local runs.": {
+    "ar": "Z-Image Turbo لتشغيل محلي فعّال.",
+    "es": "Z-Image Turbo para ejecuciones locales eficientes."
+  },
+  "HiDream full guide": {
+    "ar": "الدليل الكامل لـ HiDream",
+    "es": "Guía completa de HiDream"
+  },
+  "Dedicated install and comparison page.": {
+    "ar": "صفحة مخصصة للتثبيت والمقارنة.",
+    "es": "Página dedicada a la instalación y la comparación."
+  },
+  "Featured Models with Visual Examples": {
+    "ar": "نماذج مختارة مع أمثلة مرئية",
+    "es": "Modelos destacados con ejemplos visuales"
+  },
+  "Use this preview to compare hosted-only releases with open models before going into setup commands.": {
+    "ar": "استخدم هذه المعاينة لمقارنة الإصدارات المستضافة فقط بالنماذج المفتوحة قبل الدخول في أوامر الإعداد.",
+    "es": "Usa esta vista previa para comparar las versiones solo alojadas con los modelos abiertos antes de pasar a los comandos de configuración."
+  },
+  "HiDream-O1-Image": {
+    "ar": "HiDream-O1-Image",
+    "es": "HiDream-O1-Image"
+  },
+  "8B MIT open model, native 2048px generation.": {
+    "ar": "نموذج مفتوح بحجم 8B بترخيص MIT، وتوليد أصلي بدقة 2048px.",
+    "es": "Modelo abierto de 8B con licencia MIT y generación nativa a 2048px."
+  },
+  "HunyuanImage 3.0": {
+    "ar": "HunyuanImage 3.0",
+    "es": "HunyuanImage 3.0"
+  },
+  "80B open-weight MoE with editing support.": {
+    "ar": "نموذج MoE بأوزان مفتوحة بحجم 80B مع دعم التحرير.",
+    "es": "MoE de pesos abiertos de 80B con soporte de edición."
+  },
+  "Qwen-Image 3.0": {
+    "ar": "Qwen-Image 3.0",
+    "es": "Qwen-Image 3.0"
+  },
+  "4.5K-token prompts, dense layouts, and 10px text rendering.": {
+    "ar": "موجّهات بطول 4.5K رمز، وتخطيطات كثيفة، ورسم نص بحجم 10px.",
+    "es": "Indicaciones de 4.5K tokens, composiciones densas y texto renderizado a 10px."
+  },
+  "Quick Model Overview": {
+    "ar": "نظرة سريعة على النماذج",
+    "es": "Resumen rápido de modelos"
+  },
+  "Common routes across closed cloud APIs and open, self-hostable models.": {
+    "ar": "مسارات شائعة بين واجهات API السحابية المغلقة والنماذج المفتوحة القابلة للاستضافة الذاتية.",
+    "es": "Vías habituales entre API en la nube cerradas y modelos abiertos que puedes alojar tú mismo."
+  },
+  "Text-to-Image Elo ↗": {
+    "ar": "Elo من النص إلى الصورة ↗",
+    "es": "Elo de texto a imagen ↗"
+  },
+  "Image Editing Elo ↗": {
+    "ar": "Elo لتحرير الصور ↗",
+    "es": "Elo de edición de imágenes ↗"
+  },
+  "Nano Banana 2": {
+    "ar": "Nano Banana 2",
+    "es": "Nano Banana 2"
+  },
+  "Closed": {
+    "ar": "مغلق",
+    "es": "Cerrado"
+  },
+  "Versioned Google cloud route (Gemini 3.1 Flash Image). Cannot run locally.": {
+    "ar": "مسار Google السحابي بإصدار محدد (Gemini 3.1 Flash Image). لا يمكن تشغيله محلياً.",
+    "es": "Vía en la nube de Google con versión fija (Gemini 3.1 Flash Image). No se puede ejecutar en local."
+  },
+  "View the dated leaderboard snapshot": {
+    "ar": "عرض لقطة لوحة الصدارة المؤرخة",
+    "es": "Ver la instantánea fechada de la clasificación"
+  },
+  "ChatGPT Image 2": {
+    "ar": "ChatGPT Image 2",
+    "es": "ChatGPT Image 2"
+  },
+  "OpenAI's proprietary model. Cannot run locally.": {
+    "ar": "نموذج OpenAI الخاص. لا يمكن تشغيله محلياً.",
+    "es": "Modelo propietario de OpenAI. No se puede ejecutar en local."
+  },
+  "Seedream 4.5": {
+    "ar": "Seedream 4.5",
+    "es": "Seedream 4.5"
+  },
+  "Cloud alternative. Cannot run locally.": {
+    "ar": "بديل سحابي. لا يمكن تشغيله محلياً.",
+    "es": "Alternativa en la nube. No se puede ejecutar en local."
+  },
+  "Use it when you want another proprietary quality route.": {
+    "ar": "استخدمه عندما تريد مساراً خاصاً آخر يركّز على الجودة.",
+    "es": "Úsalo cuando quieras otra vía propietaria centrada en la calidad."
+  },
+  "FLUX 3": {
+    "ar": "FLUX 3",
+    "es": "FLUX 3"
+  },
+  "Early Access": {
+    "ar": "وصول مبكر",
+    "es": "Acceso anticipado"
+  },
+  "Multimodal image, video, and audio foundation model with action-aware research.": {
+    "ar": "نموذج أساس متعدد الوسائط للصور والفيديو والصوت، مع أبحاث تراعي الحركة.",
+    "es": "Modelo fundacional multimodal de imagen, video y audio, con investigación consciente de la acción."
+  },
+  "Image access coming soon · no public weights or local deployment yet": {
+    "ar": "الوصول إلى الصور قريباً · لا أوزان عامة ولا نشر محلي بعد",
+    "es": "El acceso a imagen llegará pronto · aún no hay pesos públicos ni despliegue local"
+  },
+  "Hosted Only": {
+    "ar": "مستضاف فقط",
+    "es": "Solo alojado"
+  },
+  "4.5K-token prompts, dense knowledge layouts, 10px text, and complex UI generation.": {
+    "ar": "موجّهات بطول 4.5K رمز، وتخطيطات معرفية كثيفة، ونص بحجم 10px، وتوليد واجهات معقدة.",
+    "es": "Indicaciones de 4.5K tokens, composiciones densas de conocimiento, texto a 10px y generación de interfaces complejas."
+  },
+  "Official examples available · weights and local deployment not released": {
+    "ar": "أمثلة رسمية متاحة · لم تُنشر الأوزان ولا النشر المحلي",
+    "es": "Hay ejemplos oficiales · los pesos y el despliegue local no se han publicado"
+  },
+  "Qwen-Image-Edit-2511": {
+    "ar": "Qwen-Image-Edit-2511",
+    "es": "Qwen-Image-Edit-2511"
+  },
+  "Open": {
+    "ar": "مفتوح",
+    "es": "Abierto"
+  },
+  "20B BF16 image-editing model with an Apache-2.0 license and official Diffusers support.": {
+    "ar": "نموذج تحرير صور بحجم 20B ودقة BF16، بترخيص Apache-2.0 ودعم رسمي من Diffusers.",
+    "es": "Modelo de edición de imágenes de 20B en BF16, con licencia Apache-2.0 y soporte oficial de Diffusers."
+  },
+  "Official model card does not state one universal minimum VRAM figure.": {
+    "ar": "بطاقة النموذج الرسمية لا تذكر حداً أدنى واحداً شاملاً لذاكرة VRAM.",
+    "es": "La ficha oficial del modelo no indica una sola cifra mínima universal de VRAM."
+  },
+  "Z-Image / Turbo": {
+    "ar": "Z-Image / Turbo",
+    "es": "Z-Image / Turbo"
+  },
+  "Fast local generation route. Can run locally.": {
+    "ar": "مسار توليد محلي سريع. يمكن تشغيله محلياً.",
+    "es": "Vía de generación local rápida. Puede ejecutarse en local."
+  },
+  "GLM-Image": {
+    "ar": "GLM-Image",
+    "es": "GLM-Image"
+  },
+  "Knowledge-heavy layouts and text rendering. Can run locally.": {
+    "ar": "تخطيطات كثيفة المعرفة ورسم النص. يمكن تشغيله محلياً.",
+    "es": "Composiciones con mucha información y renderizado de texto. Puede ejecutarse en local."
+  },
+  "80B MoE with CoT reasoning and multi-image editing. Can run locally.": {
+    "ar": "نموذج MoE بحجم 80B مع استدلال CoT وتحرير لعدة صور. يمكن تشغيله محلياً.",
+    "es": "MoE de 80B con razonamiento CoT y edición de varias imágenes. Puede ejecutarse en local."
+  },
+  "8B pixel-level unified Transformer (no VAE). MIT license. Can run locally.": {
+    "ar": "Transformer موحّد على مستوى البكسل بحجم 8B (بلا VAE). ترخيص MIT. يمكن تشغيله محلياً.",
+    "es": "Transformer unificado a nivel de píxel de 8B (sin VAE). Licencia MIT. Puede ejecutarse en local."
+  },
+  "We use Artificial Analysis as a practical third-party preference reference. For this page, the more important distinction is whether a route is": {
+    "ar": "نستخدم Artificial Analysis مرجعاً عملياً من طرف ثالث لتفضيلات المستخدمين. في هذه الصفحة، الفرق الأهم هو ما إذا كان المسار",
+    "es": "Usamos Artificial Analysis como referencia práctica de preferencias de un tercero. En esta página, la distinción más importante es si una vía es"
+  },
+  "closed cloud-only": {
+    "ar": "مغلقاً وسحابياً فقط",
+    "es": "cerrada y solo en la nube"
+  },
+  "or": {
+    "ar": "أو",
+    "es": "o"
+  },
+  "open and locally deployable": {
+    "ar": "مفتوحاً وقابلاً للنشر محلياً",
+    "es": "abierta y desplegable en local"
+  },
+  "Model": {
+    "ar": "النموذج",
+    "es": "Modelo"
+  },
+  "Type": {
+    "ar": "النوع",
+    "es": "Tipo"
+  },
+  "Best For": {
+    "ar": "الأنسب لـ",
+    "es": "Mejor para"
+  },
+  "GPU Req": {
+    "ar": "متطلب GPU",
+    "es": "Requisito de GPU"
+  },
+  "Deploy / Ranking Note": {
+    "ar": "ملاحظة النشر / الترتيب",
+    "es": "Nota de despliegue / clasificación"
+  },
+  "Latest cloud image route with reasoning-driven generation": {
+    "ar": "أحدث مسار سحابي للصور مع توليد قائم على الاستدلال",
+    "es": "La vía de imagen en la nube más reciente, con generación guiada por el razonamiento"
+  },
+  "Cloud only · cannot run locally ·": {
+    "ar": "سحابي فقط · لا يمكن تشغيله محلياً ·",
+    "es": "Solo en la nube · no se puede ejecutar en local ·"
+  },
+  "see the dated leaderboard": {
+    "ar": "انظر لوحة الصدارة المؤرخة",
+    "es": "consulta la clasificación fechada"
+  },
+  "OpenAI's proprietary image generation model": {
+    "ar": "نموذج توليد الصور الخاص من OpenAI",
+    "es": "Modelo propietario de generación de imágenes de OpenAI"
+  },
+  "Alternative proprietary image route": {
+    "ar": "مسار صور خاص بديل",
+    "es": "Vía de imagen propietaria alternativa"
+  },
+  "Cloud only · cannot run locally": {
+    "ar": "سحابي فقط · لا يمكن تشغيله محلياً",
+    "es": "Solo en la nube · no se puede ejecutar en local"
+  },
+  "Multimodal image, video, audio, and action-aware generation": {
+    "ar": "توليد متعدد الوسائط للصور والفيديو والصوت، وواعٍ بالحركة",
+    "es": "Generación multimodal de imagen, video, audio y consciente de la acción"
+  },
+  "Image access coming soon · private/API access and future open-weight FLUX 3 Dev roadmap": {
+    "ar": "الوصول إلى الصور قريباً · وصول خاص أو عبر API، وخارطة طريق لاحقة لأوزان FLUX 3 Dev المفتوحة",
+    "es": "Acceso a imagen próximamente · acceso privado o por API y una hoja de ruta futura del FLUX 3 Dev de pesos abiertos"
+  },
+  "Dense layouts, 4.5K-token prompts, 10px text, and complex UI": {
+    "ar": "تخطيطات كثيفة، وموجّهات بطول 4.5K رمز، ونص بحجم 10px، وواجهات معقدة",
+    "es": "Composiciones densas, indicaciones de 4.5K tokens, texto a 10px e interfaces complejas"
+  },
+  "Cloud preview · official weights and local deployment not released": {
+    "ar": "معاينة سحابية · لم تُنشر الأوزان الرسمية ولا النشر المحلي",
+    "es": "Vista previa en la nube · no se han publicado los pesos oficiales ni el despliegue local"
+  },
+  "Image editing, subject consistency, LoRA-assisted workflows": {
+    "ar": "تحرير الصور، وثبات العنصر، وسير عمل بمساعدة LoRA",
+    "es": "Edición de imágenes, coherencia del sujeto y flujos asistidos por LoRA"
+  },
+  "Not specified in official model card": {
+    "ar": "غير محدد في بطاقة النموذج الرسمية",
+    "es": "No se indica en la ficha oficial del modelo"
+  },
+  "20B BF16 · Apache-2.0 · official Diffusers pipeline": {
+    "ar": "20B BF16 · Apache-2.0 · مسار Diffusers رسمي",
+    "es": "20B BF16 · Apache-2.0 · flujo oficial de Diffusers"
+  },
+  "Fast local generation, 8-step efficiency, balanced quality/speed": {
+    "ar": "توليد محلي سريع، وكفاءة من 8 خطوات، وتوازن بين الجودة والسرعة",
+    "es": "Generación local rápida, eficiencia en 8 pasos y equilibrio entre calidad y velocidad"
+  },
+  "16GB+": {
+    "ar": "16GB+",
+    "es": "16GB+"
+  },
+  "Local deployable · official GitHub release ·": {
+    "ar": "قابل للنشر محلياً · إصدار GitHub رسمي ·",
+    "es": "Desplegable en local · publicación oficial en GitHub ·"
+  },
+  "Text rendering, knowledge-heavy layouts, rich image-to-image tasks": {
+    "ar": "رسم النص، وتخطيطات كثيفة المعرفة، ومهام غنية من صورة إلى صورة",
+    "es": "Renderizado de texto, composiciones con mucha información y tareas ricas de imagen a imagen"
+  },
+  "CUDA required; official repository gives no fixed minimum": {
+    "ar": "CUDA مطلوب؛ والمستودع الرسمي لا يذكر حداً أدنى ثابتاً",
+    "es": "Se requiere CUDA; el repositorio oficial no indica un mínimo fijo"
+  },
+  "Local deployable · official Hugging Face release ·": {
+    "ar": "قابل للنشر محلياً · إصدار Hugging Face رسمي ·",
+    "es": "Desplegable en local · publicación oficial en Hugging Face ·"
+  },
+  "CoT reasoning, intelligent editing, multi-image fusion (up to 3 inputs)": {
+    "ar": "استدلال CoT، وتحرير ذكي، ودمج عدة صور (حتى 3 مدخلات)",
+    "es": "Razonamiento CoT, edición inteligente y fusión de varias imágenes (hasta 3 entradas)"
+  },
+  "Base ≥3×80GB; Instruct ≥8×80GB": {
+    "ar": "Base ≥3×80GB; Instruct ≥8×80GB",
+    "es": "Base ≥3×80GB; Instruct ≥8×80GB"
+  },
+  "Official repository recommendation · Tencent Community License": {
+    "ar": "توصية المستودع الرسمي · Tencent Community License",
+    "es": "Recomendación del repositorio oficial · Tencent Community License"
+  },
+  "Long-text rendering, instruction editing, subject-driven personalization, storyboards": {
+    "ar": "رسم النصوص الطويلة، والتحرير بالتعليمات، والتخصيص حسب العنصر، ولوحات القصة",
+    "es": "Renderizado de texto largo, edición por instrucciones, personalización según el sujeto y guiones gráficos"
+  },
+  "Check exact variant": {
+    "ar": "تحقق من الإصدار المحدد",
+    "es": "Comprueba la variante exacta"
+  },
+  "· MIT License": {
+    "ar": "· ترخيص MIT",
+    "es": "· Licencia MIT"
+  },
+  "⚠️ Important: Nano Banana is Closed-Source": {
+    "ar": "⚠️ مهم: Nano Banana مغلق المصدر",
+    "es": "⚠️ Importante: Nano Banana es de código cerrado"
+  },
+  "Nano Banana 2 (Gemini 3.1 Flash Image) is a closed-source cloud API": {
+    "ar": "Nano Banana 2 (Gemini 3.1 Flash Image) واجهة API سحابية مغلقة المصدر",
+    "es": "Nano Banana 2 (Gemini 3.1 Flash Image) es una API en la nube de código cerrado"
+  },
+  "and": {
+    "ar": "و",
+    "es": "y"
+  },
+  "cannot be deployed locally": {
+    "ar": "لا يمكن نشره محلياً",
+    "es": "no se puede desplegar en local"
+  },
+  ". If you're looking to run AI image generation on your own hardware, please scroll down to our": {
+    "ar": ". إذا كنت تريد تشغيل توليد صور الذكاء الاصطناعي على عتادك، فانتقل للأسفل إلى",
+    "es": ". Si buscas generar imágenes con IA en tu propio hardware, baja hasta nuestras"
+  },
+  "Open-Source Alternatives": {
+    "ar": "بدائل المصدر المفتوح",
+    "es": "Alternativas de código abierto"
+  },
+  "section below — we provide detailed guides for": {
+    "ar": "في القسم أدناه — نقدّم أدلة مفصّلة لـ",
+    "es": "de la sección de más abajo — ofrecemos guías detalladas de"
+  },
+  "Qwen-Image": {
+    "ar": "Qwen-Image",
+    "es": "Qwen-Image"
+  },
+  ", and": {
+    "ar": "، و",
+    "es": ", y"
+  },
+  "Z-Image": {
+    "ar": "Z-Image",
+    "es": "Z-Image"
+  },
+  ", all of which can run locally with the right GPU and software stack.": {
+    "ar": "، ويمكن تشغيلها جميعاً محلياً مع وحدة GPU وحزمة البرامج المناسبة.",
+    "es": ", y todos ellos pueden ejecutarse en local con la GPU y la pila de software adecuadas."
+  },
+  "💡 No GPU? You Can Still Run Open Models": {
+    "ar": "💡 لا توجد GPU؟ ما زال بإمكانك تشغيل النماذج المفتوحة",
+    "es": "💡 ¿Sin GPU? Aún puedes ejecutar modelos abiertos"
+  },
+  "Hardware ranges from consumer GPUs to multi-node-class configurations. Check each official model card before renting a machine; a single 48GB or 80GB GPU is not enough for every model listed here.": {
+    "ar": "يتراوح العتاد من وحدات GPU الاستهلاكية إلى تكوينات من فئة عدة عقد. راجع بطاقة كل نموذج رسمية قبل استئجار جهاز؛ فوحدة GPU واحدة بسعة 48GB أو 80GB لا تكفي لكل نموذج مذكور هنا.",
+    "es": "El hardware va desde GPU de consumo hasta configuraciones de clase multinodo. Revisa la ficha oficial de cada modelo antes de alquilar un equipo; una sola GPU de 48GB o 80GB no basta para todos los modelos que aparecen aquí."
+  },
+  "See our": {
+    "ar": "اطّلع على",
+    "es": "Consulta nuestra"
+  },
+  "Run Without a GPU guide": {
+    "ar": "دليل التشغيل من دون GPU",
+    "es": "guía para ejecutar sin GPU"
+  },
+  "for provider choices, configuration checks, and a process for verifying current costs before you rent.": {
+    "ar": "لخيارات المزودين وفحوصات الضبط وعملية التحقق من التكاليف الحالية قبل الاستئجار.",
+    "es": "para las opciones de proveedores, las comprobaciones de configuración y un proceso para verificar los costos actuales antes de alquilar."
+  },
+  "Versioned Example": {
+    "ar": "مثال بإصدار محدد",
+    "es": "Ejemplo con versión fija"
+  },
+  "Closed-Source": {
+    "ar": "مغلق المصدر",
+    "es": "Código cerrado"
+  },
+  "Cloud API only; inference does not run locally.": {
+    "ar": "واجهة API سحابية فقط؛ والاستدلال لا يعمل محلياً.",
+    "es": "Solo API en la nube; la inferencia no se ejecuta en local."
+  },
+  "This section refers to Nano Banana 2,": {
+    "ar": "يشير هذا القسم إلى Nano Banana 2،",
+    "es": "Esta sección se refiere a Nano Banana 2,"
+  },
+  ". For a new project, check": {
+    "ar": ". وللمشروع الجديد، راجع",
+    "es": ". Para un proyecto nuevo, consulta"
+  },
+  "Google's current model selection": {
+    "ar": "اختيار Google الحالي للنموذج",
+    "es": "la selección actual de modelos de Google"
+  },
+  ", which recommends Nano Banana 2.1 as checked on October 9, 2026.": {
+    "ar": "، وهو يوصي بـ Nano Banana 2.1 حسب المراجعة في 9 أكتوبر 2026.",
+    "es": ", que recomienda Nano Banana 2.1 según la revisión del 9 de octubre de 2026."
+  },
+  "Install the SDK in your chosen environment:": {
+    "ar": "ثبّت SDK في البيئة التي تختارها:",
+    "es": "Instala el SDK en el entorno que elijas:"
+  },
+  "After configuring an API key as described in": {
+    "ar": "بعد إعداد مفتاح API كما هو موضح في",
+    "es": "Después de configurar una clave de API como se describe en"
+  },
+  "the local-client setup guide": {
+    "ar": "دليل إعداد العميل المحلي",
+    "es": "la guía de configuración del cliente local"
+  },
+  ", initialize it in Python:": {
+    "ar": "، هيّئه في Python:",
+    "es": ", inicialízala en Python:"
+  },
+  "Launch AI Studio": {
+    "ar": "تشغيل AI Studio",
+    "es": "Abrir AI Studio"
+  },
+  "Prefer open models?": {
+    "ar": "تفضّل النماذج المفتوحة؟",
+    "es": "¿Prefieres modelos abiertos?"
+  },
+  "Match the rental configuration to the official hardware requirements first; HunyuanImage 3.0, Qwen-Image-Edit-2511, and HiDream-O1-Image do not share the same footprint. See": {
+    "ar": "طابق إعداد الاستئجار مع متطلبات العتاد الرسمية أولاً؛ فـ HunyuanImage 3.0 وQwen-Image-Edit-2511 وHiDream-O1-Image لا تشترك في البصمة نفسها. انظر",
+    "es": "Ajusta primero la configuración del alquiler a los requisitos oficiales de hardware; HunyuanImage 3.0, Qwen-Image-Edit-2511 y HiDream-O1-Image no comparten la misma huella. Consulta"
+  },
+  "Run Without a GPU →": {
+    "ar": "التشغيل من دون GPU →",
+    "es": "Ejecutar sin GPU →"
+  },
+  "OpenAI documents": {
+    "ar": "توثّق OpenAI",
+    "es": "OpenAI documenta"
+  },
+  "GPT Image 2": {
+    "ar": "GPT Image 2",
+    "es": "GPT Image 2"
+  },
+  "as an API image-generation and editing model. The linked model page does not provide a self-hosted checkpoint. Running an API client on your computer is not local model inference.": {
+    "ar": "بوصفه نموذج API لتوليد الصور وتحريرها. صفحة النموذج المرتبطة لا تقدّم نقطة تحقق للاستضافة الذاتية. وتشغيل عميل API على جهازك ليس استدلالاً محلياً للنموذج.",
+    "es": "como modelo de la API para generar y editar imágenes. La página enlazada del modelo no ofrece un punto de control para autoalojarlo. Ejecutar un cliente de la API en tu computadora no es inferencia local del modelo."
+  },
+  "Deployment:": {
+    "ar": "النشر:",
+    "es": "Despliegue:"
+  },
+  "OpenAI API or ChatGPT; these are hosted services": {
+    "ar": "OpenAI API أو ChatGPT؛ وهذه خدمات مستضافة",
+    "es": "API de OpenAI o ChatGPT; son servicios alojados"
+  },
+  "Local Install:": {
+    "ar": "التثبيت المحلي:",
+    "es": "Instalación local:"
+  },
+  "Not possible — no weights released": {
+    "ar": "غير ممكن — لم تُنشر الأوزان",
+    "es": "No es posible — no se han publicado los pesos"
+  },
+  "Visit Official Site ↗": {
+    "ar": "زيارة الموقع الرسمي ↗",
+    "es": "Visitar el sitio oficial ↗"
+  },
+  "Alternative": {
+    "ar": "بديل",
+    "es": "Alternativa"
+  },
+  "⚠️ Cloud API Only.": {
+    "ar": "⚠️ واجهة API سحابية فقط.",
+    "es": "⚠️ Solo API en la nube."
+  },
+  "Another cloud alternative with excellent quality.": {
+    "ar": "بديل سحابي آخر بجودة ممتازة.",
+    "es": "Otra alternativa en la nube con una calidad excelente."
+  },
+  "HunyuanImage 3.0 Instruct": {
+    "ar": "HunyuanImage 3.0 Instruct",
+    "es": "HunyuanImage 3.0 Instruct"
+  },
+  "Open Weights": {
+    "ar": "أوزان مفتوحة",
+    "es": "Pesos abiertos"
+  },
+  "80B MoE": {
+    "ar": "80B MoE",
+    "es": "80B MoE"
+  },
+  "Tencent describes HunyuanImage 3.0 as an": {
+    "ar": "تصف Tencent نموذج HunyuanImage 3.0 بأنه",
+    "es": "Tencent describe HunyuanImage 3.0 como un"
+  },
+  "80B-parameter MoE model": {
+    "ar": "نموذج MoE من 80B معامل",
+    "es": "modelo MoE de 80B parámetros"
+  },
+  "with 13B active parameters per token. There are two variants:": {
+    "ar": "مع 13B معامل نشط لكل رمز. هناك إصداران:",
+    "es": "con 13B parámetros activos por token. Hay dos variantes:"
+  },
+  "(text-to-image) and": {
+    "ar": "(من النص إلى الصورة) و",
+    "es": "(texto a imagen) y"
+  },
+  "(editing + reasoning). The Instruct version excels at": {
+    "ar": "(تحرير + استدلال). يتفوّق إصدار Instruct في",
+    "es": "(edición + razonamiento). La versión Instruct destaca en"
+  },
+  "image editing": {
+    "ar": "تحرير الصور",
+    "es": "la edición de imágenes"
+  },
+  "via reasoning, prompt self-rewrite, and multi-image fusion (up to 3 inputs). For changing third-party preference scores, use the": {
+    "ar": "عبر الاستدلال وإعادة كتابة الموجّه ذاتياً ودمج عدة صور (حتى 3 مدخلات). ولمتابعة تغيّر درجات التفضيل لدى طرف ثالث، استخدم",
+    "es": "mediante razonamiento, reescritura automática de la indicación y fusión de varias imágenes (hasta 3 entradas). Para seguir el cambio de las puntuaciones de preferencia de terceros, usa"
+  },
+  "dated benchmark snapshot": {
+    "ar": "لقطة الاختبار المعياري المؤرخة",
+    "es": "la instantánea fechada de la prueba de referencia"
+  },
+  "and keep provider claims separate from independent tests.": {
+    "ar": "وأبقِ ادّعاءات المزود منفصلة عن الاختبارات المستقلة.",
+    "es": "y mantén las afirmaciones del proveedor separadas de las pruebas independientes."
+  },
+  "Base model:": {
+    "ar": "النموذج الأساس:",
+    "es": "Modelo base:"
+  },
+  "official recommendation ≥3 × 80GB VRAM": {
+    "ar": "التوصية الرسمية ≥3 × 80GB من VRAM",
+    "es": "recomendación oficial ≥3 × 80GB de VRAM"
+  },
+  "Instruct / Instruct-Distil:": {
+    "ar": "Instruct / Instruct-Distil:",
+    "es": "Instruct / Instruct-Distil:"
+  },
+  "official recommendation ≥8 × 80GB VRAM": {
+    "ar": "التوصية الرسمية ≥8 × 80GB من VRAM",
+    "es": "recomendación oficial ≥8 × 80GB de VRAM"
+  },
+  "Distil Version:": {
+    "ar": "إصدار Distil:",
+    "es": "Versión Distil:"
+  },
+  "8 sampling steps recommended; the official table still lists the same VRAM class": {
+    "ar": "يُوصى بـ 8 خطوات معاينة؛ وما زال الجدول الرسمي يذكر فئة VRAM نفسها",
+    "es": "se recomiendan 8 pasos de muestreo; la tabla oficial sigue indicando la misma clase de VRAM"
+  },
+  "Planning cloud deployment?": {
+    "ar": "تخطّط لنشر سحابي؟",
+    "es": "¿Planeas un despliegue en la nube?"
+  },
+  "Follow the": {
+    "ar": "اتبع",
+    "es": "Sigue"
+  },
+  "official hardware table": {
+    "ar": "جدول العتاد الرسمي",
+    "es": "la tabla oficial de hardware"
+  },
+  ", then use our": {
+    "ar": "، ثم استخدم",
+    "es": ", y después usa nuestra"
+  },
+  "cloud planning guide": {
+    "ar": "دليل التخطيط السحابي",
+    "es": "guía de planificación en la nube"
+  },
+  ". Verify the provider's current multi-GPU price before launch.": {
+    "ar": ". تحقق من سعر المزود الحالي لعدة وحدات GPU قبل الإطلاق.",
+    "es": ". Verifica el precio actual del proveedor para varias GPU antes de empezar."
+  },
+  "Reasoning-Level Image Editing: Transform at Your Command": {
+    "ar": "تحرير صور بمستوى الاستدلال: حوّل وفق أمرك",
+    "es": "Edición de imágenes con razonamiento: transforma según tu orden"
+  },
+  "Native multimodal models are capable of first analyzing the content of user-provided images and editing instructions before generating an edited result.": {
+    "ar": "تستطيع النماذج متعددة الوسائط الأصيلة أن تحلّل أولاً محتوى الصور التي يقدّمها المستخدم وتعليمات التحرير قبل توليد النتيجة المعدَّلة.",
+    "es": "Los modelos multimodales nativos pueden analizar primero el contenido de las imágenes que aporta el usuario y las instrucciones de edición antes de generar un resultado editado."
+  },
+  "PROMPT": {
+    "ar": "الموجّه",
+    "es": "Indicación"
+  },
+  "Change to real photograph portrait.": {
+    "ar": "حوّل إلى صورة شخصية فوتوغرافية حقيقية.",
+    "es": "Cambia a un retrato fotográfico real."
+  },
+  "Change the perspective to a top down view.": {
+    "ar": "غيّر المنظور إلى مشهد من الأعلى.",
+    "es": "Cambia la perspectiva a una vista desde arriba."
+  },
+  "Change the lighting to Rembrandt lighting; the subject's face should be high-definition and textured.": {
+    "ar": "غيّر الإضاءة إلى إضاءة Rembrandt؛ ويجب أن يكون وجه الشخص عالي الوضوح وذا ملمس.",
+    "es": "Cambia la iluminación a iluminación Rembrandt; el rostro del sujeto debe verse en alta definición y con textura."
+  },
+  "Restore and colorize the entire photo, making every detail very high definition.": {
+    "ar": "رمّم الصورة كاملة وأضف إليها الألوان، واجعل كل تفصيل عالي الوضوح جداً.",
+    "es": "Restaura y colorea toda la foto, y haz que cada detalle quede en muy alta definición."
+  },
+  "Remove facial blisters and repair the face, while preserving the subject's identity and original features.": {
+    "ar": "أزل البثور من الوجه وأصلح الوجه، مع الحفاظ على هوية الشخص وملامحه الأصلية.",
+    "es": "Quita las ampollas del rostro y repáralo, conservando la identidad del sujeto y sus rasgos originales."
+  },
+  "Replace the croissant with lasagna.": {
+    "ar": "استبدل الكرواسون باللازانيا.",
+    "es": "Sustituye el cruasán por lasaña."
+  },
+  "Make the bird fly.": {
+    "ar": "اجعل الطائر يطير.",
+    "es": "Haz que el pájaro vuele."
+  },
+  "Remove clutter from the background.": {
+    "ar": "أزل الفوضى من الخلفية.",
+    "es": "Quita el desorden del fondo."
+  },
+  "Make this doll wearing superman's outfit.": {
+    "ar": "اجعل هذه الدمية ترتدي زي سوبرمان.",
+    "es": "Haz que esta muñeca lleve el traje de Superman."
+  },
+  "Multi-Image Fusion: Infinite Possibilities": {
+    "ar": "دمج عدة صور: إمكانات لا نهائية",
+    "es": "Fusión de varias imágenes: posibilidades infinitas"
+  },
+  "Enables the fusion of up to three input images and generates outputs consistent with reference images.": {
+    "ar": "يتيح دمج ما يصل إلى ثلاث صور إدخال، ويولّد مخرجات متسقة مع الصور المرجعية.",
+    "es": "Permite fusionar hasta tres imágenes de entrada y genera resultados coherentes con las imágenes de referencia."
+  },
+  "Apply the logo from Image 1 onto the belly of the plush toy in Image 2, ensuring that the cute style and texture of the toy remain unchanged.": {
+    "ar": "ضع الشعار من الصورة 1 على بطن الدمية القماشية في الصورة 2، مع إبقاء أسلوب الدمية اللطيف وملمسها من دون تغيير.",
+    "es": "Aplica el logotipo de la Imagen 1 en el vientre del peluche de la Imagen 2, y mantén sin cambios el estilo tierno y la textura del juguete."
+  },
+  "Generate an image of pears that perfectly matches the artistic aesthetic and style of the provided concept.": {
+    "ar": "ولّد صورة كمثرى تطابق تماماً الحس الفني وأسلوب المفهوم المقدَّم.",
+    "es": "Genera una imagen de peras que coincida por completo con la estética artística y el estilo del concepto proporcionado."
+  },
+  "Based on the reference style, generate a rear-view portrait of an Asian woman with Eastern aesthetics, balancing different fruits on her head. Change the background color, maintaining consistent artistic beauty.": {
+    "ar": "استناداً إلى الأسلوب المرجعي، ولّد صورة من الخلف لامرأة آسيوية بحس شرقي، توازن فواكه مختلفة على رأسها. غيّر لون الخلفية، مع الحفاظ على جمال فني متسق.",
+    "es": "Según el estilo de referencia, genera un retrato de espaldas de una mujer asiática con estética oriental, equilibrando distintas frutas sobre la cabeza. Cambia el color del fondo y mantén una belleza artística coherente."
+  },
+  "In my birthday photo, decorate the wall behind me with the same balloon arrangement seen on the wall in Image 2, excluding any foreground table content. Maintain the vertical aspect ratio and resolution of Image 1 unchanged.": {
+    "ar": "في صورة عيد ميلادي، زيّن الجدار خلفي بترتيب البالونات نفسه الظاهر على الجدار في الصورة 2، من دون أي محتوى للطاولة في المقدمة. أبقِ النسبة العمودية للعرض إلى الارتفاع ودقة الصورة 1 من دون تغيير.",
+    "es": "En mi foto de cumpleaños, decora la pared detrás de mí con la misma disposición de globos que se ve en la pared de la Imagen 2, sin incluir el contenido de la mesa del primer plano. Mantén sin cambios la relación de aspecto vertical y la resolución de la Imagen 1."
+  },
+  "A photorealistic selfie taken jointly by the characters from Image 1 and Image 2. The background is changed to a modern city street scene. Transform the original oil painting style into realistic photography. The entire image must have the authentic look and feel of an iPhone shot, including slight motion blur to indicate movement.": {
+    "ar": "صورة سيلفي واقعية يلتقطها معاً الشخصيات من الصورة 1 والصورة 2. تُغيَّر الخلفية إلى مشهد شارع في مدينة حديثة. حوّل أسلوب اللوحة الزيتية الأصلي إلى تصوير واقعي. يجب أن تبدو الصورة كلها بمظهر لقطة iPhone الحقيقي وإحساسها، مع ضبابية حركة خفيفة تدل على الحركة.",
+    "es": "Una selfie fotorrealista tomada en conjunto por los personajes de la Imagen 1 y la Imagen 2. El fondo pasa a ser una calle de una ciudad moderna. Transforma el estilo original de pintura al óleo en fotografía realista. Toda la imagen debe tener el aspecto y la sensación auténticos de una toma de iPhone, incluida una leve borrosidad de movimiento que indique desplazamiento."
+  },
+  "Generate a dynamic image of the penguin wearing the birthday hat from Image 1 riding on the back of the unicorn from Image 2. The unicorn is galloping at full speed.": {
+    "ar": "ولّد صورة حيوية لبطريق يرتدي قبعة عيد الميلاد من الصورة 1 وهو يركب ظهر الحصان أحادي القرن من الصورة 2. الحصان يعدو بأقصى سرعة.",
+    "es": "Genera una imagen dinámica del pingüino con el gorro de cumpleaños de la Imagen 1, montado en el lomo del unicornio de la Imagen 2. El unicornio galopa a toda velocidad."
+  },
+  "A group photo of me and my best friend in the style of Image 2. Maintain the specific horizontal aspect ratio and resolution of Image 2.": {
+    "ar": "صورة جماعية لي ولأفضل أصدقائي بأسلوب الصورة 2. أبقِ النسبة الأفقية المحددة للعرض إلى الارتفاع ودقة الصورة 2.",
+    "es": "Una foto de grupo mía y de mi mejor amigo al estilo de la Imagen 2. Mantén la relación de aspecto horizontal concreta y la resolución de la Imagen 2."
+  },
+  "Merge them into a new species, retaining their respective characteristics.": {
+    "ar": "ادمجهما في نوع جديد، مع الإبقاء على خصائص كل منهما.",
+    "es": "Fusiónalos en una especie nueva, conservando las características de cada uno."
+  },
+  "Change the hairstyle of the boy on the left to the short wolf-tail hairstyle shown on the right. Do not alter the features of the character on the left.": {
+    "ar": "غيّر تسريحة الفتى على اليسار إلى تسريحة ذيل الذئب القصيرة الظاهرة على اليمين. لا تغيّر ملامح الشخصية على اليسار.",
+    "es": "Cambia el peinado del chico de la izquierda al peinado corto de cola de lobo que se muestra a la derecha. No alteres los rasgos del personaje de la izquierda."
+  },
+  "Generate an image of me strolling through the forest shown in Image 2.": {
+    "ar": "ولّد صورة لي وأنا أتجول في الغابة الظاهرة في الصورة 2.",
+    "es": "Genera una imagen de mí paseando por el bosque que se muestra en la Imagen 2."
+  },
+  "🤗 Hugging Face": {
+    "ar": "🤗 Hugging Face",
+    "es": "🤗 Hugging Face"
+  },
+  "💻 GitHub": {
+    "ar": "💻 GitHub",
+    "es": "💻 GitHub"
+  },
+  "⚡ Distil (Fast)": {
+    "ar": "⚡ Distil (سريع)",
+    "es": "⚡ Distil (rápido)"
+  },
+  "📄 arXiv Paper": {
+    "ar": "📄 ورقة arXiv",
+    "es": "📄 Artículo de arXiv"
+  },
+  "Technical Details": {
+    "ar": "تفاصيل تقنية",
+    "es": "Detalles técnicos"
+  },
+  "We use an MoE LLM as the base model and introduce image understanding and generation capabilities into the model. For image understanding tasks, we utilize a joint feature composed of VAE and ViT as the image input; for image generation tasks, we incorporate Diffusion-based image modeling into the LLM architecture based on the Transfusion approach. Through mixed training of different multimodal tasks, we are able to unleash the potential of the MoE architecture and enhance the model's generalization ability. HunyuanImage 3.0 is the image generation component of this model.": {
+    "ar": "نستخدم نموذج لغة كبيراً من نوع MoE بوصفه النموذج الأساس، ونُدخل إليه قدرات فهم الصور وتوليدها. في مهام فهم الصور نستخدم سمة مشتركة من VAE وViT بوصفها مدخل الصورة؛ وفي مهام توليد الصور نُدخل نمذجة صور قائمة على الانتشار إلى بنية النموذج اللغوي وفق نهج Transfusion. ومن خلال تدريب مختلط على مهام متعددة الوسائط مختلفة، يمكن إطلاق إمكانات بنية MoE وتعزيز قدرة النموذج على التعميم. HunyuanImage 3.0 هو مكوّن توليد الصور في هذا النموذج.",
+    "es": "Usamos un LLM de tipo MoE como modelo base e incorporamos capacidades de comprensión y de generación de imágenes. En las tareas de comprensión de imágenes utilizamos una característica conjunta de VAE y ViT como entrada de la imagen; en las tareas de generación incorporamos el modelado de imágenes basado en difusión a la arquitectura del LLM según el enfoque Transfusion. Con un entrenamiento mixto de distintas tareas multimodales, se puede desplegar el potencial de la arquitectura MoE y mejorar la capacidad de generalización del modelo. HunyuanImage 3.0 es el componente de generación de imágenes de este modelo."
+  },
+  "Decoder-Only Transformer (Hunyuan-A13B) — unified architecture for image understanding, language modeling, and image generation.": {
+    "ar": "Transformer من نوع المفكّك فقط (Hunyuan-A13B) — بنية موحّدة لفهم الصور ونمذجة اللغة وتوليد الصور.",
+    "es": "Transformer solo decodificador (Hunyuan-A13B): arquitectura unificada para comprender imágenes, modelar el lenguaje y generar imágenes."
+  },
+  "For multimodal data with intertwined text and images, we have specifically designed attention masks and 2D positional encoding. The attention mask isolates noisy images from clean images, ensuring that different images within a rich-text sequence do not interfere with each other. By employing 2D RoPE compatible with the original 1D RoPE of the LLM base model, we promote more efficient learning and convergence of image structures.": {
+    "ar": "للبيانات متعددة الوسائط التي يتداخل فيها النص مع الصور، صممنا خصيصاً أقنعة انتباه وترميزاً موضعياً ثنائي الأبعاد. يعزل قناع الانتباه الصور المشوشة عن الصور النظيفة، بحيث لا تتداخل الصور المختلفة داخل تسلسل غني بالنص. وباستخدام RoPE ثنائي الأبعاد متوافق مع RoPE الأحادي البعد الأصلي في النموذج اللغوي الأساس، ندعم تعلّماً وتقارباً أكفأ لبنى الصور.",
+    "es": "Para datos multimodales en los que el texto y las imágenes se entrelazan, diseñamos máscaras de atención y una codificación posicional 2D. La máscara de atención separa las imágenes ruidosas de las limpias, de modo que las distintas imágenes dentro de una secuencia rica en texto no se interfieran. Al emplear un RoPE 2D compatible con el RoPE 1D original del LLM base, favorecemos un aprendizaje y una convergencia más eficientes de las estructuras de imagen."
+  },
+  "2D RoPE illustration with joint feature — attention mask design ensures text and image tokens do not interfere during training.": {
+    "ar": "رسم توضيحي لـ RoPE ثنائي الأبعاد مع السمة المشتركة — تصميم قناع الانتباه يضمن ألا تتداخل رموز النص والصورة أثناء التدريب.",
+    "es": "Ilustración de RoPE 2D con característica conjunta: el diseño de la máscara de atención evita que los tokens de texto y de imagen se interfieran durante el entrenamiento."
+  },
+  "Native Chain-of-Thought (CoT) Generation:": {
+    "ar": "توليد أصيل بسلسلة التفكير (CoT):",
+    "es": "Generación nativa con cadena de pensamiento (CoT):"
+  },
+  "To leverage the advantages of native multimodal models, we have constructed a Chain-of-Thought process for every image-to-image data point. The model is guided to first analyze the features of the original image, then further decompose the user's instructions. By combining the image feature analysis with the user's intent, the model constructs a more complex and systematic fine-grained editing command. This command includes specific details on how to modify the areas requiring change, as well as which features from the original image must be preserved. Ultimately, the model expands the user's prompt into a complex, detailed, and structured instruction.": {
+    "ar": "للاستفادة من مزايا النماذج متعددة الوسائط الأصيلة، بنينا عملية سلسلة تفكير لكل نقطة بيانات من صورة إلى صورة. يُوجَّه النموذج أولاً إلى تحليل سمات الصورة الأصلية، ثم إلى تفكيك تعليمات المستخدم أكثر. وبجمع تحليل سمات الصورة مع قصد المستخدم، يبني النموذج أمراً للتحرير أدق وأكثر منهجية. يتضمن هذا الأمر تفاصيل محددة عن كيفية تعديل المواضع التي تحتاج تغييراً، وعن السمات التي يجب الحفاظ عليها من الصورة الأصلية. وفي النهاية يوسّع النموذج موجّه المستخدم إلى تعليمة معقّدة ومفصّلة ومنظَّمة.",
+    "es": "Para aprovechar las ventajas de los modelos multimodales nativos, construimos un proceso de cadena de pensamiento para cada punto de datos de imagen a imagen. El modelo se guía para analizar primero las características de la imagen original y, después, descomponer con más detalle las instrucciones del usuario. Al combinar el análisis de las características de la imagen con la intención del usuario, el modelo construye una orden de edición más compleja, sistemática y de grano fino. Esta orden incluye detalles concretos sobre cómo modificar las zonas que deben cambiar y qué características de la imagen original deben conservarse. Al final, el modelo amplía la indicación del usuario hasta convertirla en una instrucción compleja, detallada y estructurada."
+  },
+  "Native CoT Generation workflow — the model analyzes input images, decomposes instructions, and constructs structured editing commands before generation.": {
+    "ar": "سير عمل التوليد الأصيل بـ CoT — يحلّل النموذج صور الإدخال، ويفكّك التعليمات، ويبني أوامر تحرير منظَّمة قبل التوليد.",
+    "es": "Flujo de generación CoT nativa: el modelo analiza las imágenes de entrada, descompone las instrucciones y construye órdenes de edición estructuradas antes de generar."
+  },
+  "Model Variants": {
+    "ar": "إصدارات النموذج",
+    "es": "Variantes del modelo"
+  },
+  "Focus": {
+    "ar": "التركيز",
+    "es": "Enfoque"
+  },
+  "Steps": {
+    "ar": "الخطوات",
+    "es": "Pasos"
+  },
+  "Link": {
+    "ar": "الرابط",
+    "es": "Enlace"
+  },
+  "HunyuanImage-3.0": {
+    "ar": "HunyuanImage-3.0",
+    "es": "HunyuanImage-3.0"
+  },
+  "Text-to-Image": {
+    "ar": "من النص إلى صورة",
+    "es": "Texto a imagen"
+  },
+  "HF": {
+    "ar": "HF",
+    "es": "HF"
+  },
+  "HunyuanImage-3.0-Instruct": {
+    "ar": "HunyuanImage-3.0-Instruct",
+    "es": "HunyuanImage-3.0-Instruct"
+  },
+  "Editing + Reasoning": {
+    "ar": "تحرير + استدلال",
+    "es": "Edición + razonamiento"
+  },
+  "HunyuanImage-3.0-Instruct-Distil": {
+    "ar": "HunyuanImage-3.0-Instruct-Distil",
+    "es": "HunyuanImage-3.0-Instruct-Distil"
+  },
+  "Fast Inference": {
+    "ar": "استدلال سريع",
+    "es": "Inferencia rápida"
+  },
+  "Quick Start: Transformers": {
+    "ar": "بداية سريعة: Transformers",
+    "es": "Inicio rápido: Transformers"
+  },
+  "License": {
+    "ar": "الترخيص",
+    "es": "Licencia"
+  },
+  "Tencent Hunyuan Community License.": {
+    "ar": "ترخيص Tencent Hunyuan Community.",
+    "es": "Licencia Tencent Hunyuan Community."
+  },
+  "Review the repository's current license terms and restrictions before commercial deployment.": {
+    "ar": "راجع شروط الترخيص الحالية وقيوده في المستودع قبل أي نشر تجاري.",
+    "es": "Revisa las condiciones y restricciones actuales de la licencia del repositorio antes de un despliegue comercial."
+  },
+  "Citation": {
+    "ar": "الاستشهاد",
+    "es": "Cita"
+  },
+  "Knowledge": {
+    "ar": "معرفة",
+    "es": "Conocimiento"
+  },
+  "9B Params": {
+    "ar": "9B معامل",
+    "es": "9B parámetros"
+  },
+  "A hybrid autoregressive model for dense information generation.": {
+    "ar": "نموذج هجين ذو انحدار ذاتي لتوليد المعلومات الكثيفة.",
+    "es": "Un modelo autorregresivo híbrido para generar información densa."
+  },
+  "Official offload reference:": {
+    "ar": "مرجع التفريغ الرسمي:",
+    "es": "Referencia oficial de descarga:"
+  },
+  "about 23GB GPU memory with CPU offload, at slower speed": {
+    "ar": "نحو 23GB من ذاكرة GPU مع تفريغ إلى CPU، وبسرعة أبطأ",
+    "es": "unos 23GB de memoria de GPU con descarga a la CPU, a menor velocidad"
+  },
+  "Planning note:": {
+    "ar": "ملاحظة تخطيط:",
+    "es": "Nota de planificación:"
+  },
+  "measure your resolution and pipeline; this is not a universal minimum": {
+    "ar": "قِس الدقة والمسار لديك؛ فهذا ليس حداً أدنى شاملاً",
+    "es": "mide tu resolución y tu flujo; esto no es un mínimo universal"
+  },
+  "T2I Dense Knowledge": {
+    "ar": "معرفة كثيفة T2I",
+    "es": "Conocimiento denso T2I"
+  },
+  "🤖 ModelScope": {
+    "ar": "🤖 ModelScope",
+    "es": "🤖 ModelScope"
+  },
+  "Full Technical Details (Repo Mirror)": {
+    "ar": "التفاصيل التقنية الكاملة (مرآة المستودع)",
+    "es": "Detalles técnicos completos (espejo del repositorio)"
+  },
+  "GLM-Image: Auto-regressive for Dense-knowledge and High-fidelity Image Generation": {
+    "ar": "GLM-Image: انحدار ذاتي للمعرفة الكثيفة وتوليد صور عالي الدقة",
+    "es": "GLM-Image: autorregresivo para conocimiento denso y generación de imágenes de alta fidelidad"
+  },
+  "Zhipu AI Team · 2025": {
+    "ar": "Zhipu AI Team · 2025",
+    "es": "Zhipu AI Team · 2025"
+  },
+  "Hybrid Architecture: AR Transformer (Semantic) + Diffusion Decoder (Detail).": {
+    "ar": "بنية هجينة: Transformer من نوع AR (دلالي) + مفكّك انتشار (للتفاصيل).",
+    "es": "Arquitectura híbrida: Transformer AR (semántico) + decodificador de difusión (detalle)."
+  },
+  "Introduction": {
+    "ar": "مقدمة",
+    "es": "Introducción"
+  },
+  "GLM-Image is an image generation model that adopts a hybrid autoregressive + diffusion decoder architecture. According to the official release, it shows significant advantages in text rendering and knowledge-intensive generation, while also supporting text-to-image and rich image-to-image workflows.": {
+    "ar": "GLM-Image نموذج لتوليد الصور يعتمد بنية هجينة من انحدار ذاتي ومفكّك انتشار. وبحسب الإصدار الرسمي، يُظهر مزايا واضحة في رسم النص والتوليد كثيف المعرفة، كما يدعم سير عمل من النص إلى الصورة ومن صورة إلى صورة بصورة غنية.",
+    "es": "GLM-Image es un modelo de generación de imágenes con una arquitectura híbrida de autorregresión y decodificador de difusión. Según la publicación oficial, muestra ventajas claras en el renderizado de texto y en la generación intensiva en conocimiento, y también admite flujos de texto a imagen y de imagen a imagen con bastante riqueza."
+  },
+  "Architecture": {
+    "ar": "البنية",
+    "es": "Arquitectura"
+  },
+  "Autoregressive Generator": {
+    "ar": "المولّد ذو الانحدار الذاتي",
+    "es": "Generador autorregresivo"
+  },
+  ": 9B parameter model initialized from GLM-4-9B. Expands 256 compact tokens to 1K-4K visual tokens.": {
+    "ar": ": نموذج من 9B معامل مُهيّأ من GLM-4-9B. يوسّع 256 رمزاً مضغوطاً إلى رموز بصرية من 1K-4K.",
+    "es": ": modelo de 9B parámetros inicializado a partir de GLM-4-9B. Amplía 256 tokens compactos a tokens visuales de 1K-4K."
+  },
+  "Diffusion Decoder": {
+    "ar": "مفكّك الانتشار",
+    "es": "Decodificador de difusión"
+  },
+  ": 7B parameter single-stream DiT for latent decoding. Features a Glyph Encoder for text rendering.": {
+    "ar": ": نموذج DiT أحادي التدفق من 7B معامل لفك ترميز الكمون. يتضمن مرمّز محارف لرسم النص.",
+    "es": ": DiT de un solo flujo y 7B parámetros para la decodificación latente. Incluye un codificador de glifos para renderizar texto."
+  },
+  "Inference Cost (H100)": {
+    "ar": "تكلفة الاستدلال (H100)",
+    "es": "Costo de inferencia (H100)"
+  },
+  "Res": {
+    "ar": "الدقة",
+    "es": "Resolución"
+  },
+  "Batch": {
+    "ar": "الدفعة",
+    "es": "Lote"
+  },
+  "Time (s)": {
+    "ar": "الزمن (ث)",
+    "es": "Tiempo (s)"
+  },
+  "Peak VRAM": {
+    "ar": "ذروة VRAM",
+    "es": "VRAM máxima"
+  },
+  "1024x1024": {
+    "ar": "1024x1024",
+    "es": "1024x1024"
+  },
+  "37.82 GB": {
+    "ar": "37.82 GB",
+    "es": "37.82 GB"
+  },
+  "2048x2048": {
+    "ar": "2048x2048",
+    "es": "2048x2048"
+  },
+  "45.08 GB": {
+    "ar": "45.08 GB",
+    "es": "45.08 GB"
+  },
+  "512x512": {
+    "ar": "512x512",
+    "es": "512x512"
+  },
+  "34.26 GB": {
+    "ar": "34.26 GB",
+    "es": "34.26 GB"
+  },
+  "Quick Start: Diffusers": {
+    "ar": "بداية سريعة: Diffusers",
+    "es": "Inicio rápido: Diffusers"
+  },
+  "Quick Start: SGLang Server": {
+    "ar": "بداية سريعة: خادم SGLang",
+    "es": "Inicio rápido: servidor SGLang"
+  },
+  "Note:": {
+    "ar": "ملاحظة:",
+    "es": "Nota:"
+  },
+  "Target image resolution must be divisible by 32. The official notes say inference can run with about 23GB GPU memory using CPU offload, but runtime cost is still relatively high and some serving integrations are still being added.": {
+    "ar": "يجب أن تكون دقة الصورة المستهدفة قابلة للقسمة على 32. تقول الملاحظات الرسمية إن الاستدلال يمكن أن يعمل بنحو 23GB من ذاكرة GPU باستخدام التفريغ إلى CPU، لكن تكلفة التشغيل ما زالت مرتفعة نسبياً وبعض تكاملات التقديم ما زالت تُضاف.",
+    "es": "La resolución de la imagen de destino debe ser divisible por 32. Las notas oficiales dicen que la inferencia puede ejecutarse con unos 23GB de memoria de GPU usando descarga a la CPU, pero el costo de ejecución sigue siendo relativamente alto y algunas integraciones de servicio aún se están añadiendo."
+  },
+  "Multimodal": {
+    "ar": "متعدد الوسائط",
+    "es": "Multimodal"
+  },
+  "is Black Forest Labs' new multimodal foundation model. It jointly learns from images, video, and audio in one architecture, aiming to understand the shared structure of the physical and digital world rather than treating each modality as an isolated task.": {
+    "ar": "هو نموذج الأساس متعدد الوسائط الجديد من Black Forest Labs. يتعلّم من الصور والفيديو والصوت معاً في بنية واحدة، بهدف فهم البنية المشتركة للعالم المادي والرقمي بدلاً من التعامل مع كل وسيط بوصفه مهمة منفصلة.",
+    "es": "es el nuevo modelo fundacional multimodal de Black Forest Labs. Aprende a la vez de imágenes, video y audio en una sola arquitectura, para entender la estructura compartida del mundo físico y digital en lugar de tratar cada modalidad como una tarea aislada."
+  },
+  "Access:": {
+    "ar": "الوصول:",
+    "es": "Acceso:"
+  },
+  "Early Access through Black Forest Labs; FLUX 3 Image access is planned for the coming weeks.": {
+    "ar": "وصول مبكر عبر Black Forest Labs؛ ومن المخطط إتاحة FLUX 3 Image خلال الأسابيع المقبلة.",
+    "es": "Acceso anticipado a través de Black Forest Labs; el acceso a FLUX 3 Image está previsto para las próximas semanas."
+  },
+  "Video:": {
+    "ar": "الفيديو:",
+    "es": "Video:"
+  },
+  "Up to 20 seconds with native audio, including text-to-video, image-to-video, video-to-video, keyframes, multilingual dialogue, and clip chaining.": {
+    "ar": "حتى 20 ثانية مع صوت أصيل، بما في ذلك التحويل من نص إلى فيديو ومن صورة إلى فيديو ومن فيديو إلى فيديو، والإطارات المفتاحية، والحوار متعدد اللغات، وربط المقاطع.",
+    "es": "Hasta 20 segundos con audio nativo, incluidos texto a video, imagen a video, video a video, fotogramas clave, diálogo multilingüe y encadenado de clips."
+  },
+  "Local status:": {
+    "ar": "الوضع المحلي:",
+    "es": "Estado local:"
+  },
+  "Public weights and local deployment are not available yet. The launch plan mentions private/API access first and a future open-weight FLUX 3 Dev release.": {
+    "ar": "الأوزان العامة والنشر المحلي غير متاحين بعد. تذكر خطة الإطلاق الوصول الخاص أو عبر API أولاً، ثم إصداراً لاحقاً من FLUX 3 Dev بأوزان مفتوحة.",
+    "es": "Los pesos públicos y el despliegue local aún no están disponibles. El plan de lanzamiento menciona primero un acceso privado o por API y, más adelante, una publicación de FLUX 3 Dev con pesos abiertos."
+  },
+  "How to read this entry:": {
+    "ar": "كيف تقرأ هذا المدخل:",
+    "es": "Cómo leer esta ficha:"
+  },
+  "FLUX 3 is included as a current model watchlist item, not as a local install guide or confirmed benchmark result. Black Forest Labs describes the early evaluations as preliminary and expects further improvements during Early Access.": {
+    "ar": "أُدرج FLUX 3 بوصفه عنصراً حالياً في قائمة المتابعة، لا بوصفه دليل تثبيت محلي أو نتيجة اختبار معياري مؤكدة. تصف Black Forest Labs التقييمات المبكرة بأنها أولية وتتوقع مزيداً من التحسين أثناء الوصول المبكر.",
+    "es": "FLUX 3 se incluye como un elemento actual de la lista de seguimiento, no como una guía de instalación local ni como un resultado confirmado de prueba de referencia. Black Forest Labs describe las evaluaciones iniciales como preliminares y espera más mejoras durante el acceso anticipado."
+  },
+  "Official capability overview: FLUX 3 is presented as one multimodal foundation spanning image, video, audio, and action prediction. Served through the official Black Forest Labs CDN with automatic format optimization.": {
+    "ar": "نظرة عامة رسمية على القدرات: يُقدَّم FLUX 3 بوصفه أساساً واحداً متعدد الوسائط يشمل الصورة والفيديو والصوت والتنبؤ بالحركة. ويُقدَّم عبر CDN الرسمي لدى Black Forest Labs مع تحسين تلقائي للتنسيق.",
+    "es": "Resumen oficial de capacidades: FLUX 3 se presenta como una sola base multimodal que abarca imagen, video, audio y predicción de acciones. Se sirve desde la CDN oficial de Black Forest Labs con optimización automática del formato."
+  },
+  "📖 Official FLUX 3 Announcement": {
+    "ar": "📖 الإعلان الرسمي عن FLUX 3",
+    "es": "📖 Anuncio oficial de FLUX 3"
+  },
+  "🖤 Black Forest Labs": {
+    "ar": "🖤 Black Forest Labs",
+    "es": "🖤 Black Forest Labs"
+  },
+  "Capabilities, Release Plan, and Local Status": {
+    "ar": "القدرات وخطة الإطلاق والوضع المحلي",
+    "es": "Capacidades, plan de lanzamiento y estado local"
+  },
+  "FLUX 3 — Real World Models: Towards Multimodal Flow Models as the Backbone of Visual Intelligence": {
+    "ar": "FLUX 3 — نماذج العالم الحقيقي: نحو نماذج تدفق متعددة الوسائط بوصفها عماد الذكاء البصري",
+    "es": "FLUX 3 — Modelos del mundo real: hacia modelos de flujo multimodales como base de la inteligencia visual"
+  },
+  "Black Forest Labs · Announced July 23, 2026 · Early Access": {
+    "ar": "Black Forest Labs · أُعلن في 23 يوليو 2026 · وصول مبكر",
+    "es": "Black Forest Labs · Anunciado el 23 de julio de 2026 · Acceso anticipado"
+  },
+  "FLUX 3 is designed as one shared multimodal flow-matching foundation for content creation, perception, action prediction, and future physical-AI workflows.": {
+    "ar": "صُمّم FLUX 3 بوصفه أساساً واحداً مشتركاً لمطابقة التدفق متعدد الوسائط، لإنشاء المحتوى والإدراك والتنبؤ بالحركة وسير عمل الذكاء الاصطناعي الفيزيائي لاحقاً.",
+    "es": "FLUX 3 está diseñado como una base compartida de emparejamiento de flujo multimodal para la creación de contenido, la percepción, la predicción de acciones y futuros flujos de IA física."
+  },
+  "Highlighted Capabilities": {
+    "ar": "قدرات بارزة",
+    "es": "Capacidades destacadas"
+  },
+  "Video with audio:": {
+    "ar": "فيديو مع صوت:",
+    "es": "Video con audio:"
+  },
+  "Generates video clips up to 20 seconds with native audio generation.": {
+    "ar": "يولّد مقاطع فيديو تصل إلى 20 ثانية مع توليد صوت أصيل.",
+    "es": "Genera clips de video de hasta 20 segundos con generación de audio nativo."
+  },
+  "Reference-guided generation:": {
+    "ar": "توليد موجَّه بالمرجع:",
+    "es": "Generación guiada por referencia:"
+  },
+  "Supports image-to-video, video-to-video, visual references, keyframes, and audio/video continuation.": {
+    "ar": "يدعم التحويل من صورة إلى فيديو ومن فيديو إلى فيديو، والمراجع البصرية، والإطارات المفتاحية، ومتابعة الصوت والفيديو.",
+    "es": "Admite imagen a video, video a video, referencias visuales, fotogramas clave y continuación de audio y video."
+  },
+  "Multilingual and stylistic range:": {
+    "ar": "نطاق لغوي وأسلوبي:",
+    "es": "Alcance multilingüe y de estilos:"
+  },
+  "Handles multilingual dialogue, animation, cinematics, candid footage, and varied aspect ratios.": {
+    "ar": "يتعامل مع الحوار متعدد اللغات والرسوم المتحركة والأسلوب السينمائي واللقطات العفوية ونسب أبعاد متنوعة.",
+    "es": "Maneja diálogo multilingüe, animación, cine, tomas espontáneas y distintas relaciones de aspecto."
+  },
+  "Image generation and editing:": {
+    "ar": "توليد الصور وتحريرها:",
+    "es": "Generación y edición de imágenes:"
+  },
+  "The official announcement says complex prompt following and multilingual text rendering have improved over earlier FLUX generations.": {
+    "ar": "يقول الإعلان الرسمي إن اتباع الموجّهات المعقّدة ورسم النص متعدد اللغات تحسّنا مقارنة بأجيال FLUX السابقة.",
+    "es": "El anuncio oficial dice que el seguimiento de indicaciones complejas y el renderizado de texto multilingüe han mejorado respecto a las generaciones anteriores de FLUX."
+  },
+  "Action-aware research:": {
+    "ar": "أبحاث واعية بالحركة:",
+    "es": "Investigación consciente de la acción:"
+  },
+  "The same backbone is being explored for action prediction and robotics partnerships such as FLUX-mimic.": {
+    "ar": "يجري استكشاف العمود نفسه للتنبؤ بالحركة وشراكات الروبوتات مثل FLUX-mimic.",
+    "es": "Se está explorando la misma base para la predicción de acciones y para colaboraciones en robótica como FLUX-mimic."
+  },
+  "Release Plan": {
+    "ar": "خطة الإطلاق",
+    "es": "Plan de lanzamiento"
+  },
+  "FLUX 3 Video:": {
+    "ar": "FLUX 3 Video:",
+    "es": "FLUX 3 Video:"
+  },
+  "Video and audio generation/editing through APIs and private weight access after Early Access.": {
+    "ar": "توليد الفيديو والصوت وتحريرهما عبر واجهات API ووصول خاص إلى الأوزان بعد الوصول المبكر.",
+    "es": "Generación y edición de video y audio mediante API y acceso privado a los pesos después del acceso anticipado."
+  },
+  "FLUX 3 Image:": {
+    "ar": "FLUX 3 Image:",
+    "es": "FLUX 3 Image:"
+  },
+  "Image synthesis and editing through APIs and private weight access; image Early Access is expected in the following weeks.": {
+    "ar": "تركيب الصور وتحريرها عبر واجهات API ووصول خاص إلى الأوزان؛ ويُتوقَّع الوصول المبكر للصور في الأسابيع التالية.",
+    "es": "Síntesis y edición de imágenes mediante API y acceso privado a los pesos; el acceso anticipado a imagen se espera en las semanas siguientes."
+  },
+  "FLUX 3 Dev:": {
+    "ar": "FLUX 3 Dev:",
+    "es": "FLUX 3 Dev:"
+  },
+  "Black Forest Labs lists future open-weight access to a multimodal backbone for content creation and action prediction.": {
+    "ar": "تذكر Black Forest Labs وصولاً مستقبلياً بأوزان مفتوحة إلى عمود متعدد الوسائط لإنشاء المحتوى والتنبؤ بالحركة.",
+    "es": "Black Forest Labs menciona un acceso futuro de pesos abiertos a una base multimodal para crear contenido y predecir acciones."
+  },
+  "Benchmark Caution": {
+    "ar": "تنبيه حول الاختبار المعياري",
+    "es": "Precaución con las pruebas de referencia"
+  },
+  "The official comparisons against other video models are preliminary, use an evolving model and evaluation harness, and should not be treated as a stable leaderboard ranking. We will add reproducible results only after public access and fixed evaluation details are available.": {
+    "ar": "المقارنات الرسمية مع نماذج الفيديو الأخرى أولية، وتستخدم نموذجاً وإطار تقييم ما زالا قيد التطور، ولا ينبغي عدّها ترتيباً ثابتاً في لوحة الصدارة. سنضيف نتائج قابلة لإعادة الإنتاج فقط بعد توفر وصول عام وتفاصيل تقييم ثابتة.",
+    "es": "Las comparaciones oficiales con otros modelos de video son preliminares, usan un modelo y un entorno de evaluación que siguen cambiando, y no deben tomarse como un puesto estable en la clasificación. Añadiremos resultados reproducibles solo cuando haya acceso público y detalles de evaluación fijos."
+  },
+  "Official Source": {
+    "ar": "المصدر الرسمي",
+    "es": "Fuente oficial"
+  },
+  "Read the Black Forest Labs FLUX 3 announcement": {
+    "ar": "اقرأ إعلان Black Forest Labs عن FLUX 3",
+    "es": "Lee el anuncio de FLUX 3 de Black Forest Labs"
+  },
+  "for the current Early Access status, capability descriptions, evaluations, and launch plan.": {
+    "ar": "لمعرفة حالة الوصول المبكر الحالية ووصف القدرات والتقييمات وخطة الإطلاق.",
+    "es": "para conocer el estado actual del acceso anticipado, la descripción de capacidades, las evaluaciones y el plan de lanzamiento."
+  },
+  "4.5K Tokens": {
+    "ar": "4.5K رمز",
+    "es": "4.5K tokens"
+  },
+  "is Alibaba's third-generation image foundation model. The official release focuses on": {
+    "ar": "هو نموذج أساس الصور من الجيل الثالث لدى Alibaba. ويركّز الإصدار الرسمي على",
+    "es": "es el modelo fundacional de imagen de tercera generación de Alibaba. La publicación oficial se centra en"
+  },
+  "rich content": {
+    "ar": "المحتوى الغني",
+    "es": "contenido rico"
+  },
+  "authentic details": {
+    "ar": "التفاصيل الأصيلة",
+    "es": "detalles auténticos"
+  },
+  "deep knowledge": {
+    "ar": "المعرفة العميقة",
+    "es": "conocimiento profundo"
+  },
+  ": it accepts prompts up to": {
+    "ar": ": يقبل موجّهات يصل طولها إلى",
+    "es": ": acepta indicaciones de hasta"
+  },
+  "4.5K tokens": {
+    "ar": "4.5K رمز",
+    "es": "4.5K tokens"
+  },
+  ", renders text as small as": {
+    "ar": "، ويرسم النص بحجم يصل إلى",
+    "es": ", renderiza texto tan pequeño como"
+  },
+  "10px": {
+    "ar": "10px",
+    "es": "10px"
+  },
+  ", supports 12 languages, and targets dense layouts such as knowledge graphics, newspapers, academic pages, storyboards, and layered UI mockups.": {
+    "ar": "، ويدعم 12 لغة، ويستهدف التخطيطات الكثيفة مثل الرسوم المعرفية والصحف والصفحات الأكاديمية ولوحات القصة ونماذج الواجهات المتراكبة.",
+    "es": ", admite 12 idiomas y apunta a composiciones densas como gráficos de conocimiento, periódicos, páginas académicas, guiones gráficos y maquetas de interfaz en capas."
+  },
+  "Hosted experience through Qwen Chat; no official downloadable weights yet.": {
+    "ar": "تجربة مستضافة عبر Qwen Chat؛ ولا توجد أوزان رسمية قابلة للتنزيل بعد.",
+    "es": "Experiencia alojada a través de Qwen Chat; aún no hay pesos oficiales descargables."
+  },
+  "Best for:": {
+    "ar": "الأنسب لـ:",
+    "es": "Ideal para:"
+  },
+  "Information-rich images, long prompts, multilingual typography, small text, and complex interfaces.": {
+    "ar": "الصور الغنية بالمعلومات، والموجّهات الطويلة، والخطوط متعددة اللغات، والنص الصغير، والواجهات المعقّدة.",
+    "es": "Imágenes ricas en información, indicaciones largas, tipografía multilingüe, texto pequeño e interfaces complejas."
+  },
+  "Official parameter count, license, model card, and local deployment instructions have not been released.": {
+    "ar": "لم يُنشر العدد الرسمي للمعاملات ولا الترخيص ولا بطاقة النموذج ولا تعليمات النشر المحلي.",
+    "es": "No se han publicado el número oficial de parámetros, la licencia, la ficha del modelo ni las instrucciones de despliegue local."
+  },
+  "Rich content in one pass: nine knowledge panels combine diagrams, formulas, comics, and multilingual labels.": {
+    "ar": "محتوى غني في مرور واحد: تسع لوحات معرفية تجمع المخططات والمعادلات والقصص المصورة والتسميات متعددة اللغات.",
+    "es": "Contenido rico en una sola pasada: nueve paneles de conocimiento combinan diagramas, fórmulas, cómics y etiquetas multilingües."
+  },
+  "Vertical composition and nested interfaces: a Qwen conversation contains a structured coffee-making guide.": {
+    "ar": "تكوين عمودي وواجهات متداخلة: محادثة Qwen تضم دليلاً منظماً لتحضير القهوة.",
+    "es": "Composición vertical e interfaces anidadas: una conversación de Qwen contiene una guía estructurada para preparar café."
+  },
+  "Knowledge-rich infographic: long Chinese text, classification details, diagrams, maps, and scale references stay organized.": {
+    "ar": "رسم معلوماتي غني بالمعرفة: يبقى النص الصيني الطويل وتفاصيل التصنيف والمخططات والخرائط ومراجع المقياس منظمة.",
+    "es": "Infografía rica en conocimiento: el texto largo en chino, los detalles de clasificación, los diagramas, los mapas y las referencias de escala se mantienen ordenados."
+  },
+  "Small-text precision: dense mathematical prose, LaTeX formulas, superscripts, subscripts, and theorem notation.": {
+    "ar": "دقة النص الصغير: نثر رياضي كثيف، ومعادلات LaTeX، وأسس، ورموز سفلية، وترميز النظريات.",
+    "es": "Precisión del texto pequeño: prosa matemática densa, fórmulas LaTeX, superíndices, subíndices y notación de teoremas."
+  },
+  "A realistic newspaper page demonstrates dense typography, editorial hierarchy, and practical production layouts.": {
+    "ar": "صفحة صحيفة واقعية تُظهر خطوطاً كثيفة وتسلسلاً تحريرياً وتخطيطات إنتاج عملية.",
+    "es": "Una página de periódico realista muestra tipografía densa, jerarquía editorial y composiciones prácticas de producción."
+  },
+  "Original page": {
+    "ar": "الصفحة الأصلية",
+    "es": "Página original"
+  },
+  "Edited with handwritten annotations": {
+    "ar": "بعد التحرير بتعليقات مكتوبة بخط اليد",
+    "es": "Editada con anotaciones manuscritas"
+  },
+  "Image editing example: Qwen-Image 3.0 adds natural red handwritten annotations, underlines, circles, arrows, and route analysis while preserving the original page.": {
+    "ar": "مثال لتحرير الصور: يضيف Qwen-Image 3.0 تعليقات حمراء طبيعية بخط اليد وتسطيرات ودوائر وأسهماً وتحليلاً للمسار مع الحفاظ على الصفحة الأصلية.",
+    "es": "Ejemplo de edición de imagen: Qwen-Image 3.0 añade anotaciones manuscritas rojas naturales, subrayados, círculos, flechas y un análisis de la ruta, y conserva la página original."
+  },
+  "World knowledge and interface rendering: a structured visual design with multilingual content and UI-like composition.": {
+    "ar": "معرفة العالم ورسم الواجهة: تصميم بصري منظّم بمحتوى متعدد اللغات وتكوين يشبه الواجهة.",
+    "es": "Conocimiento del mundo y renderizado de interfaz: un diseño visual estructurado con contenido multilingüe y una composición parecida a una interfaz."
+  },
+  "Authentic details: portrait, hair, skin, and material textures rendered with fine-grained visual detail.": {
+    "ar": "تفاصيل أصيلة: صورة شخصية وشعر وبشرة وملمس مواد مرسومة بتفاصيل بصرية دقيقة.",
+    "es": "Detalles auténticos: retrato, cabello, piel y texturas de materiales renderizados con detalle visual fino."
+  },
+  "Damaged painting": {
+    "ar": "لوحة متضررة",
+    "es": "Pintura dañada"
+  },
+  "Restored painting": {
+    "ar": "لوحة مرمَّمة",
+    "es": "Pintura restaurada"
+  },
+  "Restoration example: missing and damaged areas are repaired while the original ink gradients, brushwork, composition, and traditional painting style are preserved.": {
+    "ar": "مثال للترميم: تُصلح المناطق المفقودة والمتضررة مع الحفاظ على تدرجات الحبر الأصلية وضربات الفرشاة والتكوين وأسلوب الرسم التقليدي.",
+    "es": "Ejemplo de restauración: las zonas ausentes y dañadas se reparan y se conservan los degradados de tinta originales, la pincelada, la composición y el estilo pictórico tradicional."
+  },
+  "Style and layout knowledge: a manga-style page combines cinematic panels, speech bubbles, Japanese typography, and consistent characters.": {
+    "ar": "معرفة الأسلوب والتخطيط: صفحة بأسلوب المانغا تجمع لوحات سينمائية وفقاعات حوار وخطوطاً يابانية وشخصيات متسقة.",
+    "es": "Conocimiento de estilo y composición: una página al estilo manga combina viñetas cinematográficas, globos de diálogo, tipografía japonesa y personajes coherentes."
+  },
+  "World knowledge applied to UI: a realistic development environment includes code, project structure, warnings, and console output.": {
+    "ar": "معرفة العالم مطبَّقة على الواجهة: بيئة تطوير واقعية تضم كوداً وبنية مشروع وتحذيرات ومخرجات الطرفية.",
+    "es": "Conocimiento del mundo aplicado a la interfaz: un entorno de desarrollo realista incluye código, estructura del proyecto, avisos y salida de consola."
+  },
+  "Original insect photograph": {
+    "ar": "صورة الحشرة الأصلية",
+    "es": "Fotografía original del insecto"
+  },
+  "Scientific information graphic": {
+    "ar": "رسم معلوماتي علمي",
+    "es": "Gráfico informativo científico"
+  },
+  "Knowledge expansion example: the source insect photograph becomes a publication-style scientific plate with taxonomy, morphology labels, close-up details, habitat notes, and scale references.": {
+    "ar": "مثال لتوسيع المعرفة: تصبح صورة الحشرة المصدر لوحة علمية بأسلوب المنشورات، مع التصنيف وتسميات الشكل وتفاصيل مقرّبة وملاحظات الموطن ومراجع المقياس.",
+    "es": "Ejemplo de ampliación de conocimiento: la fotografía original del insecto se convierte en una lámina científica de estilo editorial, con taxonomía, etiquetas de morfología, detalles en primer plano, notas de hábitat y referencias de escala."
+  },
+  "Multilingual production design: a Korean fashion collection page combines a title, garment guide, color palette, quotes, and coordinated lifestyle scenes.": {
+    "ar": "تصميم إنتاج متعدد اللغات: صفحة مجموعة أزياء كورية تجمع عنواناً ودليل ملابس ولوحة ألوان واقتباسات ومشاهد حياة منسّقة.",
+    "es": "Diseño de producción multilingüe: una página de una colección de moda coreana combina un título, una guía de prendas, una paleta de color, citas y escenas de estilo de vida coordinadas."
+  },
+  "🚀 Try Qwen Chat": {
+    "ar": "🚀 جرّب Qwen Chat",
+    "es": "🚀 Probar Qwen Chat"
+  },
+  "📖 Official Blog": {
+    "ar": "📖 المدونة الرسمية",
+    "es": "📖 Blog oficial"
+  },
+  "☁️ English Release": {
+    "ar": "☁️ الإصدار الإنجليزي",
+    "es": "☁️ Publicación en inglés"
+  },
+  "Full Introduction and Release Status": {
+    "ar": "المقدمة الكاملة وحالة الإصدار",
+    "es": "Introducción completa y estado de la publicación"
+  },
+  "Qwen-Image 3.0: Rich Content, Authentic Details, Deep Knowledge": {
+    "ar": "Qwen-Image 3.0: محتوى غني، وتفاصيل أصيلة، ومعرفة عميقة",
+    "es": "Qwen-Image 3.0: contenido rico, detalles auténticos y conocimiento profundo"
+  },
+  "Alibaba / Qwen Team · Released July 21, 2026 · Hosted preview": {
+    "ar": "فريق Alibaba / Qwen · صدر في 21 يوليو 2026 · معاينة مستضافة",
+    "es": "Equipo de Alibaba / Qwen · Publicado el 21 de julio de 2026 · Vista previa alojada"
+  },
+  "The third-generation Qwen-Image release moves from attractive images toward practical, information-rich visual production.": {
+    "ar": "ينتقل إصدار Qwen-Image من الجيل الثالث من الصور الجذابة نحو إنتاج بصري عملي غني بالمعلومات.",
+    "es": "La publicación de tercera generación de Qwen-Image pasa de las imágenes atractivas a una producción visual práctica y rica en información."
+  },
+  "Key Features": {
+    "ar": "السمات الرئيسية",
+    "es": "Funciones principales"
+  },
+  "Rich Content:": {
+    "ar": "محتوى غني:",
+    "es": "Contenido rico:"
+  },
+  "Up to 4.5K-token instructions for newspapers, storyboards, exam papers, complex diagrams, and nine-panel knowledge graphics.": {
+    "ar": "تعليمات يصل طولها إلى 4.5K رمز للصحف ولوحات القصة وأوراق الاختبار والمخططات المعقّدة والرسوم المعرفية من تسع لوحات.",
+    "es": "Instrucciones de hasta 4.5K tokens para periódicos, guiones gráficos, exámenes, diagramas complejos y gráficos de conocimiento de nueve paneles."
+  },
+  "Authentic Details:": {
+    "ar": "تفاصيل أصيلة:",
+    "es": "Detalles auténticos:"
+  },
+  "Official examples emphasize approximately 10px text, formulas, annotations, pores, hair strands, and realistic material textures.": {
+    "ar": "تركّز الأمثلة الرسمية على نص بحجم 10px تقريباً، والمعادلات، والتعليقات، والمسام، وخيوط الشعر، وملمس المواد الواقعي.",
+    "es": "Los ejemplos oficiales destacan texto de aproximadamente 10px, fórmulas, anotaciones, poros, mechones de cabello y texturas realistas de los materiales."
+  },
+  "Deep Knowledge:": {
+    "ar": "معرفة عميقة:",
+    "es": "Conocimiento profundo:"
+  },
+  "Native rendering across 12 languages, multiple fonts, 100+ artistic styles, and realistic web, game, and livestream interfaces.": {
+    "ar": "رسم أصيل عبر 12 لغة، وخطوط متعددة، و100+ أسلوب فني، وواجهات واقعية للويب والألعاب والبث المباشر.",
+    "es": "Renderizado nativo en 12 idiomas, varias fuentes, 100+ estilos artísticos e interfaces realistas de web, juegos y transmisiones en vivo."
+  },
+  "Spatial Composition:": {
+    "ar": "التكوين المكاني:",
+    "es": "Composición espacial:"
+  },
+  "Supports side-by-side content expansion and nested picture-in-picture interfaces in one generated image.": {
+    "ar": "يدعم توسيع المحتوى جنباً إلى جنب وواجهات صورة داخل صورة متداخلة في صورة واحدة مولَّدة.",
+    "es": "Admite ampliar el contenido en paralelo e interfaces anidadas de imagen dentro de imagen en una sola imagen generada."
+  },
+  "Official Release Status": {
+    "ar": "حالة الإصدار الرسمي",
+    "es": "Estado oficial de la publicación"
+  },
+  "Qwen-Image 3.0 is currently documented through the official announcement and available as a hosted experience. As of this page update, the official Qwen repositories and model hubs do not provide downloadable 3.0 weights, a confirmed license, a model card, parameter count, benchmark table, or local deployment instructions.": {
+    "ar": "يُوثَّق Qwen-Image 3.0 حالياً عبر الإعلان الرسمي وهو متاح كتجربة مستضافة. حتى تحديث هذه الصفحة، لا تقدّم مستودعات Qwen الرسمية ومراكز النماذج أوزان 3.0 قابلة للتنزيل، ولا ترخيصاً مؤكداً، ولا بطاقة نموذج، ولا عدد معاملات، ولا جدول اختبار معياري، ولا تعليمات نشر محلي.",
+    "es": "Qwen-Image 3.0 está documentado por ahora en el anuncio oficial y disponible como experiencia alojada. En la actualización de esta página, los repositorios oficiales de Qwen y los centros de modelos no ofrecen pesos 3.0 descargables, una licencia confirmada, una ficha del modelo, un número de parámetros, una tabla de pruebas de referencia ni instrucciones de despliegue local."
+  },
+  "Local alternative:": {
+    "ar": "بديل محلي:",
+    "es": "Alternativa local:"
+  },
+  "If you need a released Qwen editing model, use the Qwen-Image-Edit-2511 section below. Do not treat Qwen-Image 3.0 as open-weight until official downloadable weights and a license are published.": {
+    "ar": "إذا كنت تحتاج نموذج تحرير من Qwen منشوراً، فاستخدم قسم Qwen-Image-Edit-2511 أدناه. لا تعدّ Qwen-Image 3.0 ذا أوزان مفتوحة إلى أن تُنشر أوزان رسمية قابلة للتنزيل وترخيص.",
+    "es": "Si necesitas un modelo de edición de Qwen ya publicado, usa la sección de Qwen-Image-Edit-2511 más abajo. No trates Qwen-Image 3.0 como de pesos abiertos hasta que se publiquen pesos oficiales descargables y una licencia."
+  },
+  "Official Sources": {
+    "ar": "المصادر الرسمية",
+    "es": "Fuentes oficiales"
+  },
+  "Qwen official announcement": {
+    "ar": "الإعلان الرسمي من Qwen",
+    "es": "Anuncio oficial de Qwen"
+  },
+  "Alibaba Cloud Community English version": {
+    "ar": "النسخة الإنجليزية من Alibaba Cloud Community",
+    "es": "Versión en inglés de Alibaba Cloud Community"
+  },
+  "Qwen Chat image generation": {
+    "ar": "توليد الصور في Qwen Chat",
+    "es": "Generación de imágenes en Qwen Chat"
+  },
+  "Images: Qwen-Image 3.0 official announcement examples, mirrored to this site's Cloudflare R2 CDN for efficient delivery.": {
+    "ar": "الصور: أمثلة الإعلان الرسمي لـ Qwen-Image 3.0، منسوخة إلى CDN لدى Cloudflare R2 لهذا الموقع لتقديمها بكفاءة.",
+    "es": "Imágenes: ejemplos del anuncio oficial de Qwen-Image 3.0, replicados en la CDN de Cloudflare R2 de este sitio para una entrega eficiente."
+  },
+  "20B BF16": {
+    "ar": "20B BF16",
+    "es": "20B BF16"
+  },
+  "Apache-2.0": {
+    "ar": "Apache-2.0",
+    "es": "Apache-2.0"
+  },
+  "is a released image-to-image model from the Qwen team. Its official model card highlights reduced image drift, improved single- and multi-person consistency, integrated LoRA support, industrial-design use cases, and stronger geometric reasoning.": {
+    "ar": "هو نموذج منشور من صورة إلى صورة من فريق Qwen. تبرز بطاقة النموذج الرسمية انخفاض انجراف الصورة، وتحسّن الاتساق لشخص واحد ولعدة أشخاص، ودعم LoRA المدمج، وحالات استخدام التصميم الصناعي، واستدلالاً هندسياً أقوى.",
+    "es": "es un modelo publicado de imagen a imagen del equipo de Qwen. Su ficha oficial destaca menos deriva de la imagen, mejor coherencia de una persona y de varias, soporte integrado de LoRA, casos de diseño industrial y un razonamiento geométrico más sólido."
+  },
+  "Official size:": {
+    "ar": "الحجم الرسمي:",
+    "es": "Tamaño oficial:"
+  },
+  "20B parameters, BF16 weights": {
+    "ar": "20B معامل، وأوزان BF16",
+    "es": "20B parámetros, pesos BF16"
+  },
+  "VRAM:": {
+    "ar": "VRAM:",
+    "es": "VRAM:"
+  },
+  "no single minimum is stated on the official model card; measure the exact pipeline, precision, and offloading setup you use": {
+    "ar": "لا تذكر بطاقة النموذج الرسمية حداً أدنى واحداً؛ قِس المسار والدقة وإعداد التفريغ الذي تستخدمه تحديداً",
+    "es": "la ficha oficial del modelo no indica un mínimo único; mide el flujo, la precisión y la configuración de descarga que uses"
+  },
+  "🤗 Official Model Card": {
+    "ar": "🤗 بطاقة النموذج الرسمية",
+    "es": "🤗 Ficha oficial del modelo"
+  },
+  "💻 Official Repository": {
+    "ar": "💻 المستودع الرسمي",
+    "es": "💻 Repositorio oficial"
+  },
+  "Official Diffusers quick start": {
+    "ar": "البداية السريعة الرسمية لـ Diffusers",
+    "es": "Inicio rápido oficial de Diffusers"
+  },
+  "Qwen · 20B BF16 · Apache-2.0": {
+    "ar": "Qwen · 20B BF16 · Apache-2.0",
+    "es": "Qwen · 20B BF16 · Apache-2.0"
+  },
+  "The following structure follows the official model card. Use a CUDA environment with enough memory for the selected precision and loading strategy.": {
+    "ar": "البنية التالية تتبع بطاقة النموذج الرسمية. استخدم بيئة CUDA بذاكرة كافية للدقة واستراتيجية التحميل المختارتين.",
+    "es": "La estructura siguiente sigue la ficha oficial del modelo. Usa un entorno CUDA con memoria suficiente para la precisión y la estrategia de carga elegidas."
+  },
+  "For multi-image editing and the latest supported parameters, use the complete example on the": {
+    "ar": "لتحرير عدة صور ولأحدث المعاملات المدعومة، استخدم المثال الكامل في",
+    "es": "Para editar varias imágenes y ver los parámetros admitidos más recientes, usa el ejemplo completo de"
+  },
+  "official model card": {
+    "ar": "بطاقة النموذج الرسمية",
+    "es": "la ficha oficial del modelo"
+  },
+  "8B Unified": {
+    "ar": "8B موحّد",
+    "es": "8B unificado"
+  },
+  "MIT License": {
+    "ar": "ترخيص MIT",
+    "es": "Licencia MIT"
+  },
+  "by": {
+    "ar": "من",
+    "es": "de"
+  },
+  "HiDream.ai (智象未来)": {
+    "ar": "HiDream.ai (智象未来)",
+    "es": "HiDream.ai (智象未来)"
+  },
+  "— an 8B natively-unified image foundation model built on a": {
+    "ar": "— نموذج أساس للصور موحّد أصلاً بحجم 8B مبني على",
+    "es": "— un modelo fundacional de imagen unificado de forma nativa, de 8B, construido sobre un"
+  },
+  "Pixel-Level Unified Transformer (UiT)": {
+    "ar": "المحوّل الموحّد على مستوى البكسل (UiT)",
+    "es": "Transformer unificado a nivel de píxel (UiT)"
+  },
+  ": one end-to-end model on raw pixels with": {
+    "ar": ": نموذج واحد من طرف إلى طرف على البكسلات الخام،",
+    "es": ": un modelo de extremo a extremo sobre píxeles en bruto,"
+  },
+  "no VAE and no separate text encoder": {
+    "ar": "بلا VAE وبلا مرمّز نص منفصل",
+    "es": "sin VAE y sin un codificador de texto aparte"
+  },
+  ". The official repository includes full and distilled Dev variants and supports text-to-image, editing, and subject-driven personalization at up to": {
+    "ar": ". يتضمن المستودع الرسمي الإصدار الكامل وإصدارات Dev المقطّرة، ويدعم التحويل من النص إلى الصورة والتحرير والتخصيص حسب العنصر حتى",
+    "es": ". El repositorio oficial incluye la variante completa y las variantes Dev destiladas, y admite texto a imagen, edición y personalización según el sujeto hasta"
+  },
+  "2,048 × 2,048": {
+    "ar": "2,048 × 2,048",
+    "es": "2,048 × 2,048"
+  },
+  "✅ Open-Source — HiDream-O1-Image (8B)": {
+    "ar": "✅ مفتوح المصدر — HiDream-O1-Image (8B)",
+    "es": "✅ Código abierto — HiDream-O1-Image (8B)"
+  },
+  "MIT licensed": {
+    "ar": "مرخّص بـ MIT",
+    "es": "con licencia MIT"
+  },
+  "and fully self-hostable. Ranked": {
+    "ar": "وقابل بالكامل للاستضافة الذاتية. وصُنّف",
+    "es": "y totalmente autoalojable. Clasificado"
+  },
+  "#8 open-weights": {
+    "ar": "المركز 8 للأوزان المفتوحة",
+    "es": "en el n.º 8 de pesos abiertos"
+  },
+  "in an April 2026 AA Text-to-Image Arena snapshot. This is the version the install guide below covers.": {
+    "ar": "في لقطة أبريل 2026 من AA Text-to-Image Arena. هذا هو الإصدار الذي يغطيه دليل التثبيت أدناه.",
+    "es": "en una instantánea de abril de 2026 de AA Text-to-Image Arena. Esta es la versión que cubre la guía de instalación de abajo."
+  },
+  "🚀 Try Online": {
+    "ar": "🚀 جرّب عبر الإنترنت",
+    "es": "🚀 Probar en línea"
+  },
+  "⭐ Commercial — HiDream-O1-Image-1.5": {
+    "ar": "⭐ تجاري — HiDream-O1-Image-1.5",
+    "es": "⭐ Comercial — HiDream-O1-Image-1.5"
+  },
+  "A separate closed-source commercial route. Cloud / online access only — do not treat it as the downloadable 8B model covered by this guide.": {
+    "ar": "مسار تجاري منفصل مغلق المصدر. الوصول السحابي أو عبر الإنترنت فقط — لا تعدّه النموذج القابل للتنزيل بحجم 8B الذي يغطيه هذا الدليل.",
+    "es": "Una vía comercial aparte y de código cerrado. Solo acceso en la nube o en línea: no la trates como el modelo descargable de 8B que cubre esta guía."
+  },
+  "🌐 Try on vivago.ai": {
+    "ar": "🌐 جرّب على vivago.ai",
+    "es": "🌐 Probar en vivago.ai"
+  },
+  "General generation: photoreal scenes, stylized visuals, and high-resolution native synthesis.": {
+    "ar": "توليد عام: مشاهد واقعية، ومرئيات منمّقة، وتركيب أصيل عالي الدقة.",
+    "es": "Generación general: escenas fotorrealistas, imágenes estilizadas y síntesis nativa de alta resolución."
+  },
+  "Text and layout: long-text rendering, posters, typography, and structured composition.": {
+    "ar": "النص والتخطيط: رسم النصوص الطويلة، والملصقات، والخطوط، والتكوين المنظّم.",
+    "es": "Texto y composición: renderizado de texto largo, carteles, tipografía y composición estructurada."
+  },
+  "IP and characters: subject-driven personalization and consistent visual identity.": {
+    "ar": "الملكية الفكرية والشخصيات: تخصيص حسب العنصر وهوية بصرية متسقة.",
+    "es": "Propiedad intelectual y personajes: personalización según el sujeto e identidad visual coherente."
+  },
+  "Memory planning:": {
+    "ar": "تخطيط الذاكرة:",
+    "es": "Planificación de memoria:"
+  },
+  "the official repository does not publish one universal minimum; measure the full or Dev checkpoint, resolution, and attention setup before choosing a GPU.": {
+    "ar": "لا ينشر المستودع الرسمي حداً أدنى واحداً شاملاً؛ قِس نقطة التحقق الكاملة أو Dev، والدقة، وإعداد الانتباه قبل اختيار وحدة GPU.",
+    "es": "el repositorio oficial no publica un mínimo universal; mide el punto de control completo o Dev, la resolución y la configuración de atención antes de elegir una GPU."
+  },
+  "A CUDA-capable GPU is required; flash-attn strongly recommended. The optional Prompt Agent (Gemma-4-31B-it) can be offloaded to an external API to save VRAM.": {
+    "ar": "يلزم وجود وحدة GPU تدعم CUDA؛ ويُنصح بشدة بـ flash-attn. يمكن تفريغ وكيل الموجّه الاختياري (Gemma-4-31B-it) إلى API خارجية لتوفير VRAM.",
+    "es": "Se requiere una GPU compatible con CUDA; se recomienda mucho flash-attn. El agente de indicaciones opcional (Gemma-4-31B-it) puede descargarse a una API externa para ahorrar VRAM."
+  },
+  "HiDream-O1-Image: A Natively Unified Image Generative Foundation Model with Pixel-level Unified Transformer": {
+    "ar": "HiDream-O1-Image: نموذج أساس توليدي للصور موحّد أصلاً مع محوّل موحّد على مستوى البكسل",
+    "es": "HiDream-O1-Image: un modelo fundacional generativo de imagen unificado de forma nativa con un Transformer unificado a nivel de píxel"
+  },
+  "HiDream.ai · arXiv:2605.11061 · 2026 · 8B Parameters": {
+    "ar": "HiDream.ai · arXiv:2605.11061 · 2026 · 8B معامل",
+    "es": "HiDream.ai · arXiv:2605.11061 · 2026 · 8B parámetros"
+  },
+  "One end-to-end model on raw pixels — no VAE, no disjoint text encoder.": {
+    "ar": "نموذج واحد من طرف إلى طرف على البكسلات الخام — بلا VAE، وبلا مرمّز نص منفصل.",
+    "es": "Un modelo de extremo a extremo sobre píxeles en bruto: sin VAE y sin un codificador de texto separado."
+  },
+  "Project Updates": {
+    "ar": "تحديثات المشروع",
+    "es": "Actualizaciones del proyecto"
+  },
+  "Open-sourced HiDream-O1-Image (8B) — both undistilled (full) and distilled (Dev) variants, plus the Reasoning-Driven Prompt Agent.": {
+    "ar": "نُشر HiDream-O1-Image (8B) كمصدر مفتوح — الإصدار غير المقطّر (الكامل) وإصدار Dev المقطّر، إضافة إلى وكيل الموجّه القائم على الاستدلال.",
+    "es": "Se publicó en código abierto HiDream-O1-Image (8B): las variantes sin destilar (completa) y destilada (Dev), además del agente de indicaciones guiado por razonamiento."
+  },
+  "Open-sourced HiDream-O1-Image-Dev-2604 with its prompt refiner, tailored for text-to-image.": {
+    "ar": "نُشر HiDream-O1-Image-Dev-2604 كمصدر مفتوح مع منقّح الموجّه الخاص به، وهو مهيأ للتحويل من النص إلى الصورة.",
+    "es": "Se publicó en código abierto HiDream-O1-Image-Dev-2604 con su refinador de indicaciones, preparado para texto a imagen."
+  },
+  "Dev-2604 was released as the distilled text-to-image variant.": {
+    "ar": "صدر Dev-2604 بوصفه الإصدار المقطّر للتحويل من النص إلى الصورة.",
+    "es": "Dev-2604 se publicó como la variante destilada de texto a imagen."
+  },
+  "Pixel-Level Unified Transformer:": {
+    "ar": "المحوّل الموحّد على مستوى البكسل:",
+    "es": "Transformer unificado a nivel de píxel:"
+  },
+  "One end-to-end model on raw pixels, no VAE, no disjoint text encoder.": {
+    "ar": "نموذج واحد من طرف إلى طرف على البكسلات الخام، بلا VAE وبلا مرمّز نص منفصل.",
+    "es": "Un modelo de extremo a extremo sobre píxeles en bruto, sin VAE y sin un codificador de texto separado."
+  },
+  "One Model, Many Tasks:": {
+    "ar": "نموذج واحد، مهام كثيرة:",
+    "es": "Un modelo, muchas tareas:"
+  },
+  "Text-to-image, long-text rendering, instruction editing, subject-driven personalization, and storyboard generation in a single architecture.": {
+    "ar": "التحويل من النص إلى الصورة، ورسم النصوص الطويلة، والتحرير بالتعليمات، والتخصيص حسب العنصر، وتوليد لوحات القصة في بنية واحدة.",
+    "es": "Texto a imagen, renderizado de texto largo, edición por instrucciones, personalización según el sujeto y generación de guiones gráficos en una sola arquitectura."
+  },
+  "Reasoning-Driven Prompt Agent:": {
+    "ar": "وكيل الموجّه القائم على الاستدلال:",
+    "es": "Agente de indicaciones guiado por razonamiento:"
+  },
+  "Built-in \"thinking\" agent that resolves implicit knowledge, layout, and text rendering before generation.": {
+    "ar": "وكيل «تفكير» مدمج يحلّ المعرفة الضمنية والتخطيط ورسم النص قبل التوليد.",
+    "es": "Agente de «pensamiento» integrado que resuelve el conocimiento implícito, la composición y el renderizado de texto antes de generar."
+  },
+  "Native High Resolution:": {
+    "ar": "دقة عالية أصيلة:",
+    "es": "Alta resolución nativa:"
+  },
+  "Direct synthesis up to 2,048 × 2,048 with sharp detail.": {
+    "ar": "تركيب مباشر حتى 2,048 × 2,048 بتفاصيل حادة.",
+    "es": "Síntesis directa de hasta 2,048 × 2,048 con detalle nítido."
+  },
+  "8B Unified Architecture:": {
+    "ar": "بنية موحّدة بحجم 8B:",
+    "es": "Arquitectura unificada de 8B:"
+  },
+  "One released model family covers generation, editing, and subject-driven workflows.": {
+    "ar": "عائلة نماذج منشورة واحدة تغطي التوليد والتحرير وسير العمل حسب العنصر.",
+    "es": "Una sola familia de modelos publicada cubre la generación, la edición y los flujos según el sujeto."
+  },
+  "Full (undistilled)": {
+    "ar": "كامل (غير مقطّر)",
+    "es": "Completo (sin destilar)"
+  },
+  "Highest quality; recommended for editing tasks": {
+    "ar": "أعلى جودة؛ ويُوصى به لمهام التحرير",
+    "es": "La calidad más alta; recomendado para tareas de edición"
+  },
+  "HiDream-O1-Image-Dev": {
+    "ar": "HiDream-O1-Image-Dev",
+    "es": "HiDream-O1-Image-Dev"
+  },
+  "Distilled": {
+    "ar": "مقطّر",
+    "es": "Destilado"
+  },
+  "Faster inference": {
+    "ar": "استدلال أسرع",
+    "es": "Inferencia más rápida"
+  },
+  "HiDream-O1-Image-Dev-2604": {
+    "ar": "HiDream-O1-Image-Dev-2604",
+    "es": "HiDream-O1-Image-Dev-2604"
+  },
+  "Distilled (latest)": {
+    "ar": "مقطّر (الأحدث)",
+    "es": "Destilado (el más reciente)"
+  },
+  "Text-to-image; AA Arena #8 open-weights": {
+    "ar": "من النص إلى الصورة؛ المركز 8 للأوزان المفتوحة في AA Arena",
+    "es": "Texto a imagen; n.º 8 de pesos abiertos en AA Arena"
+  },
+  "Installation": {
+    "ar": "التثبيت",
+    "es": "Instalación"
+  },
+  "Quick Start: Text-to-Image": {
+    "ar": "بداية سريعة: من النص إلى صورة",
+    "es": "Inicio rápido: texto a imagen"
+  },
+  "Reasoning-Driven Prompt Agent (optional)": {
+    "ar": "وكيل الموجّه القائم على الاستدلال (اختياري)",
+    "es": "Agente de indicaciones guiado por razonamiento (opcional)"
+  },
+  "Web Demo": {
+    "ar": "عرض على الويب",
+    "es": "Demostración web"
+  },
+  "The code and the HiDream-O1-Image models are released under the": {
+    "ar": "يُنشر الكود ونماذج HiDream-O1-Image بموجب",
+    "es": "El código y los modelos HiDream-O1-Image se publican bajo la"
+  },
+  "— free for personal and commercial use.": {
+    "ar": "— مجاناً للاستخدام الشخصي والتجاري.",
+    "es": "— gratis para uso personal y comercial."
+  },
+  "Z-Image Turbo": {
+    "ar": "Z-Image Turbo",
+    "es": "Z-Image Turbo"
+  },
+  "Speed": {
+    "ar": "السرعة",
+    "es": "Velocidad"
+  },
+  "6B Params": {
+    "ar": "6B معامل",
+    "es": "6B parámetros"
+  },
+  "A 6B distilled model using": {
+    "ar": "نموذج مقطّر بحجم 6B يستخدم",
+    "es": "Un modelo destilado de 6B que usa"
+  },
+  "8-step": {
+    "ar": "8 خطوات",
+    "es": "8 pasos"
+  },
+  "generation via Decoupled-DMD.": {
+    "ar": "للتوليد عبر Decoupled-DMD.",
+    "es": "de generación mediante Decoupled-DMD."
+  },
+  "📖 View Full Z-Image Documentation →": {
+    "ar": "📖 عرض توثيق Z-Image الكامل →",
+    "es": "📖 Ver la documentación completa de Z-Image →"
+  },
+  "Official reference:": {
+    "ar": "المرجع الرسمي:",
+    "es": "Referencia oficial:"
+  },
+  "designed to fit within 16GB consumer GPU memory": {
+    "ar": "مصمَّم ليتسع ضمن ذاكرة GPU استهلاكية بسعة 16GB",
+    "es": "diseñado para caber en 16GB de memoria de una GPU de consumo"
+  },
+  "Compatibility:": {
+    "ar": "التوافق:",
+    "es": "Compatibilidad:"
+  },
+  "verify BF16, CUDA, and current Diffusers support for your exact GPU": {
+    "ar": "تحقق من دعم BF16 وCUDA ودعم Diffusers الحالي لوحدة GPU لديك تحديداً",
+    "es": "comprueba la compatibilidad con BF16, CUDA y el soporte actual de Diffusers para tu GPU concreta"
+  },
+  "📖 Read Full Guide": {
+    "ar": "📖 اقرأ الدليل الكامل",
+    "es": "📖 Leer la guía completa"
+  },
+  "Z-Image: An Efficient Image Generation Foundation Model": {
+    "ar": "Z-Image: نموذج أساس فعّال لتوليد الصور",
+    "es": "Z-Image: un modelo fundacional eficiente para generar imágenes"
+  },
+  "Tongyi-MAI · arXiv:2511.22699 · 2025": {
+    "ar": "Tongyi-MAI · arXiv:2511.22699 · 2025",
+    "es": "Tongyi-MAI · arXiv:2511.22699 · 2025"
+  },
+  "Single-Stream DiT with Decoupled-DMD Distillation.": {
+    "ar": "DiT أحادي التدفق مع تقطير Decoupled-DMD.",
+    "es": "DiT de un solo flujo con destilación Decoupled-DMD."
+  },
+  "Model Zoo": {
+    "ar": "مجموعة النماذج",
+    "es": "Colección de modelos"
+  },
+  "Quality": {
+    "ar": "الجودة",
+    "es": "Calidad"
+  },
+  "VRAM Friendly": {
+    "ar": "ملائم لذاكرة VRAM",
+    "es": "Apto para poca VRAM"
+  },
+  "Z-Image-Turbo": {
+    "ar": "Z-Image-Turbo",
+    "es": "Z-Image-Turbo"
+  },
+  "Very High": {
+    "ar": "عالية جداً",
+    "es": "Muy alta"
+  },
+  "✅ Yes": {
+    "ar": "✅ نعم",
+    "es": "✅ Sí"
+  },
+  "Z-Image-Base": {
+    "ar": "Z-Image-Base",
+    "es": "Z-Image-Base"
+  },
+  "High": {
+    "ar": "عالية",
+    "es": "Alta"
+  },
+  "❌ No": {
+    "ar": "❌ لا",
+    "es": "❌ No"
+  },
+  "Z-Image-Edit": {
+    "ar": "Z-Image-Edit",
+    "es": "Z-Image-Edit"
+  },
+  "Editing": {
+    "ar": "تحرير",
+    "es": "Edición"
+  },
+  "⚠️ Med": {
+    "ar": "⚠️ متوسط",
+    "es": "⚠️ Medio"
+  },
+  "Decoupled-DMD Algorithm": {
+    "ar": "خوارزمية Decoupled-DMD",
+    "es": "Algoritmo Decoupled-DMD"
+  },
+  "Core Insight:": {
+    "ar": "الفكرة الأساسية:",
+    "es": "Idea central:"
+  },
+  "Decoupling CFG Augmentation (Engine) from Distribution Matching (Shield). This allows 8-step inference with high fidelity.": {
+    "ar": "فصل تعزيز CFG (المحرك) عن مطابقة التوزيع (الدرع). وهذا يتيح استدلالاً من 8 خطوات بدقة عالية.",
+    "es": "Separar el aumento de CFG (motor) de la coincidencia de distribución (escudo). Esto permite una inferencia de 8 pasos con alta fidelidad."
+  },
+  "Community Acceleration (Low VRAM)": {
+    "ar": "تسريع من المجتمع (VRAM منخفضة)",
+    "es": "Aceleración de la comunidad (poca VRAM)"
+  },
+  "stable-diffusion.cpp:": {
+    "ar": "stable-diffusion.cpp:",
+    "es": "stable-diffusion.cpp:"
+  },
+  "Pure C++ inference. Runs on 4GB VRAM.": {
+    "ar": "استدلال بلغة C++ خالصة. يعمل على 4GB من VRAM.",
+    "es": "Inferencia en C++ puro. Se ejecuta con 4GB de VRAM."
+  },
+  "View Details →": {
+    "ar": "عرض التفاصيل →",
+    "es": "Ver detalles →"
+  },
+  "Cache-DiT:": {
+    "ar": "Cache-DiT:",
+    "es": "Cache-DiT:"
+  },
+  "4x speedup on multi-GPU.": {
+    "ar": "تسريع بمقدار 4x على عدة وحدات GPU.",
+    "es": "Aceleración de 4x en varias GPU."
+  },
+  "LeMiCa:": {
+    "ar": "LeMiCa:",
+    "es": "LeMiCa:"
+  },
+  "Training-free timestep acceleration.": {
+    "ar": "تسريع الخطوات الزمنية من دون تدريب.",
+    "es": "Aceleración de los pasos de tiempo sin entrenamiento."
+  },
+  "© 2026 Nano Banana — English‑first, static‑first.": {
+    "ar": "© 2026 Nano Banana — الإنجليزية أولاً، والثابت أولاً.",
+    "es": "© 2026 Nano Banana — primero el inglés, primero lo estático."
+  },
+  "Getting started with Nano Banana: choose the cloud API, an open-weight model, or a rented GPU, then follow the first checklist. The API client install is a separate guide. There is no model download or offline mode.": {
+    "ar": "البدء مع Nano Banana: اختر واجهة API السحابية أو نموذجاً بأوزان مفتوحة أو وحدة GPU مستأجرة، ثم اتبع قائمة التحقق الأولى. تثبيت عميل API دليل منفصل. لا يوجد تنزيل للنموذج ولا وضع دون اتصال.",
+    "es": "Primeros pasos con Nano Banana: elige la API en la nube, un modelo de pesos abiertos o una GPU alquilada, y sigue la primera lista de comprobación. La instalación del cliente de la API es una guía aparte. No hay descarga del modelo ni modo sin conexión."
+  },
+  "Breadcrumb": {
+    "ar": "مسار التنقل",
+    "es": "Miga de pan"
+  },
+  "HiDream-O1-Image visual examples": {
+    "ar": "أمثلة مرئية لـ HiDream-O1-Image",
+    "es": "Ejemplos visuales de HiDream-O1-Image"
+  },
+  "HunyuanImage 3.0 visual example": {
+    "ar": "مثال مرئي لـ HunyuanImage 3.0",
+    "es": "Ejemplo visual de HunyuanImage 3.0"
+  },
+  "Qwen-Image 3.0 dense knowledge infographic examples": {
+    "ar": "أمثلة رسوم معلوماتية كثيفة المعرفة من Qwen-Image 3.0",
+    "es": "Ejemplos de infografías de conocimiento denso de Qwen-Image 3.0"
+  },
+  "HunyuanImage 3.0 image editing example": {
+    "ar": "مثال لتحرير الصور باستخدام HunyuanImage 3.0",
+    "es": "Ejemplo de edición de imagen con HunyuanImage 3.0"
+  },
+  "HunyuanImage 3.0 technical architecture diagram": {
+    "ar": "مخطط البنية التقنية لـ HunyuanImage 3.0",
+    "es": "Diagrama de la arquitectura técnica de HunyuanImage 3.0"
+  },
+  "GLM-Image model showcase example": {
+    "ar": "مثال عرض لنموذج GLM-Image",
+    "es": "Ejemplo de presentación del modelo GLM-Image"
+  },
+  "GLM-Image architecture diagram": {
+    "ar": "مخطط بنية GLM-Image",
+    "es": "Diagrama de arquitectura de GLM-Image"
+  },
+  "FLUX 3 multimodal capability overview showing image, video, audio, and action prediction applications": {
+    "ar": "نظرة عامة على قدرات FLUX 3 متعددة الوسائط تُظهر تطبيقات الصورة والفيديو والصوت والتنبؤ بالحركة",
+    "es": "Resumen de capacidades multimodales de FLUX 3 que muestra aplicaciones de imagen, video, audio y predicción de acciones"
+  },
+  "Qwen-Image 3.0 multi-panel knowledge infographic with mathematics, biology, medicine, and business diagrams": {
+    "ar": "رسم معلوماتي متعدد اللوحات من Qwen-Image 3.0 بمخططات للرياضيات والأحياء والطب والأعمال",
+    "es": "Infografía de conocimiento de varios paneles de Qwen-Image 3.0 con diagramas de matemáticas, biología, medicina y negocios"
+  },
+  "Qwen-Image 3.0 nested Qwen chat and coffee-making interface mockup": {
+    "ar": "نموذج واجهة متداخلة من Qwen-Image 3.0 لمحادثة Qwen ودليل تحضير القهوة",
+    "es": "Maqueta de Qwen-Image 3.0 con un chat de Qwen anidado y una interfaz para preparar café"
+  },
+  "Qwen-Image 3.0 whale shark educational infographic in Chinese": {
+    "ar": "رسم معلوماتي تعليمي عن قرش الحوت من Qwen-Image 3.0 باللغة الصينية",
+    "es": "Infografía educativa de Qwen-Image 3.0 sobre el tiburón ballena, en chino"
+  },
+  "Qwen-Image 3.0 academic mathematics page with formulas and theorem text": {
+    "ar": "صفحة رياضيات أكاديمية من Qwen-Image 3.0 بمعادلات ونص نظريات",
+    "es": "Página académica de matemáticas de Qwen-Image 3.0 con fórmulas y texto de teoremas"
+  },
+  "Qwen-Image 3.0 newspaper front page about the model release": {
+    "ar": "الصفحة الأولى لصحيفة من Qwen-Image 3.0 عن إصدار النموذج",
+    "es": "Portada de periódico de Qwen-Image 3.0 sobre la publicación del modelo"
+  },
+  "Original historical travel book page with route map and Chinese text": {
+    "ar": "صفحة أصلية من كتاب رحلات تاريخي مع خريطة طريق ونص صيني",
+    "es": "Página original de un libro histórico de viajes con un mapa de ruta y texto en chino"
+  },
+  "Qwen-Image 3.0 edited historical travel book page with red handwritten analysis and route annotations": {
+    "ar": "صفحة كتاب الرحلات التاريخي بعد تحرير Qwen-Image 3.0، مع تحليل أحمر بخط اليد وتعليقات على الطريق",
+    "es": "Página editada por Qwen-Image 3.0 de un libro histórico de viajes, con análisis manuscrito en rojo y anotaciones de la ruta"
+  },
+  "Qwen-Image 3.0 multilingual interface and information design example": {
+    "ar": "مثال من Qwen-Image 3.0 لواجهة متعددة اللغات وتصميم معلومات",
+    "es": "Ejemplo de Qwen-Image 3.0 de una interfaz multilingüe y diseño de información"
+  },
+  "Qwen-Image 3.0 detailed portrait and visual texture example": {
+    "ar": "مثال من Qwen-Image 3.0 لصورة شخصية مفصّلة وملمس بصري",
+    "es": "Ejemplo de Qwen-Image 3.0 de un retrato detallado y textura visual"
+  },
+  "Damaged traditional Chinese painting before Qwen-Image 3.0 restoration": {
+    "ar": "لوحة صينية تقليدية متضررة قبل ترميم Qwen-Image 3.0",
+    "es": "Pintura tradicional china dañada antes de la restauración con Qwen-Image 3.0"
+  },
+  "Qwen-Image 3.0 restored traditional Chinese painting with preserved ink style and brushwork": {
+    "ar": "لوحة صينية تقليدية رمّمها Qwen-Image 3.0 مع الحفاظ على أسلوب الحبر وضربات الفرشاة",
+    "es": "Pintura tradicional china restaurada por Qwen-Image 3.0, con el estilo de tinta y la pincelada conservados"
+  },
+  "Qwen-Image 3.0 Japanese manga page with cinematic panels and precise text": {
+    "ar": "صفحة مانغا يابانية من Qwen-Image 3.0 بلوحات سينمائية ونص دقيق",
+    "es": "Página de manga japonés de Qwen-Image 3.0 con viñetas cinematográficas y texto preciso"
+  },
+  "Qwen-Image 3.0 realistic Python IDE and machine learning interface": {
+    "ar": "واجهة واقعية لبيئة Python والتعلّم الآلي من Qwen-Image 3.0",
+    "es": "Interfaz realista de un IDE de Python y de aprendizaje automático de Qwen-Image 3.0"
+  },
+  "Original damselfly photograph used as the source image": {
+    "ar": "صورة الرعاش الأصلية المستخدمة صورةً مصدراً",
+    "es": "Fotografía original de un caballito del diablo usada como imagen de origen"
+  },
+  "Qwen-Image 3.0 scientific insect plate with taxonomy, annotations, close-up details, and scale bar": {
+    "ar": "لوحة حشرة علمية من Qwen-Image 3.0 مع التصنيف والتعليقات وتفاصيل مقرّبة وشريط مقياس",
+    "es": "Lámina científica de un insecto de Qwen-Image 3.0 con taxonomía, anotaciones, detalles en primer plano y barra de escala"
+  },
+  "Qwen-Image 3.0 Korean fashion collection infographic with dress guide and styling examples": {
+    "ar": "رسم معلوماتي من Qwen-Image 3.0 لمجموعة أزياء كورية مع دليل فستان وأمثلة تنسيق",
+    "es": "Infografía de Qwen-Image 3.0 de una colección de moda coreana con guía de vestido y ejemplos de estilo"
+  },
+  "HiDream-O1-Image general generation examples": {
+    "ar": "أمثلة التوليد العام من HiDream-O1-Image",
+    "es": "Ejemplos de generación general de HiDream-O1-Image"
+  },
+  "HiDream-O1-Image text rendering and layout examples": {
+    "ar": "أمثلة رسم النص والتخطيط من HiDream-O1-Image",
+    "es": "Ejemplos de renderizado de texto y composición de HiDream-O1-Image"
+  },
+  "HiDream-O1-Image IP and character consistency examples": {
+    "ar": "أمثلة اتساق الملكية الفكرية والشخصيات من HiDream-O1-Image",
+    "es": "Ejemplos de coherencia de propiedad intelectual y personajes de HiDream-O1-Image"
+  },
+  "Z-Image model showcase example": {
+    "ar": "مثال عرض لنموذج Z-Image",
+    "es": "Ejemplo de presentación del modelo Z-Image"
+  },
+  "Z-Image Decoupled-DMD algorithm diagram": {
+    "ar": "مخطط خوارزمية Decoupled-DMD في Z-Image",
+    "es": "Diagrama del algoritmo Decoupled-DMD de Z-Image"
+  }
+}
