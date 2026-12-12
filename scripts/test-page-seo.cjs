@@ -68,17 +68,31 @@ for (const locale of ['ar', 'es']) {
   if (locale === 'ar') assert.match(rendered, /<html lang="ar" dir="rtl">/);
 }
 const extraArticle = { slug: 'newly-published-locale', title: 'A new Gemini image API guide', publishDate: '2099-01-01', category: 'API Tutorial' };
-const englishWithExtra = updateTopicHub(englishHome, [...articles, extraArticle], homeHub);
-assert.match(englishWithExtra, /newly-published-locale\.html/);
-assert.throws(() => renderLocaleHomepage(englishWithExtra, 'ar', [...articles, extraArticle]), /newly-published-locale/);
-assert.throws(() => renderLocaleHomepage(englishWithExtra, 'es', [...articles, extraArticle]), /newly-published-locale/);
-const translatedHome = renderLocaleHomepage(englishWithExtra, 'ar', [...articles, extraArticle], {
+const articlesWithExtra = [...articles, extraArticle];
+const englishWithExtra = updateTopicHub(englishHome, articlesWithExtra, homeHub);
+assert.match(englishWithExtra, /newly-published-locale\.html/, 'English homepage lists the new article');
+for (const locale of ['ar', 'es']) {
+  const omitted = renderLocaleHomepage(englishWithExtra, locale, articlesWithExtra);
+  assert.doesNotMatch(omitted, /newly-published-locale\.html/);
+  assert.doesNotMatch(omitted, /A new Gemini image API guide/);
+  assert.match(omitted, new RegExp(`locale-warning: omitted newly-published-locale from the ${locale} homepage`));
+  assert.doesNotMatch(omitted, />Guides by task</);
+  assert.equal((omitted.match(/<section\b/g) || []).length, 11);
+  assert.match(omitted, /class="art"/);
+  assert.match(omitted, /class="route-table"/);
+  assert.equal((omitted.match(/class="card"/g) || []).length, 11);
+  assert.equal((omitted.match(/class="tag"/g) || []).length, (englishHome.match(/class="tag"/g) || []).length);
+}
+const translatedHome = renderLocaleHomepage(englishWithExtra, 'ar', articlesWithExtra, {
   articles: { 'newly-published-locale': { ar: 'دليل جديد لواجهة صور Gemini', es: 'Una guía nueva de la API de imágenes de Gemini' } },
 });
 assert.match(translatedHome, /دليل جديد لواجهة صور Gemini/);
 assert.match(translatedHome, /newly-published-locale\.html/);
 assert.doesNotMatch(translatedHome, /A new Gemini image API guide/);
+assert.doesNotMatch(translatedHome, /locale-warning: omitted newly-published-locale/);
 assert.doesNotMatch(translatedHome, />Guides by task</);
+const workflow = fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'weekly-blog.yml'), 'utf8');
+assert.match(workflow, /git add [^\n]*web\/ar\/index\.html [^\n]*web\/es\/index\.html/);
 assert.deepEqual(syncPageSeo({ webDir: web, write() { throw new Error('unexpected homepage write'); } }), []);
 function walk(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).filter(entry => !['node_modules', '.diagnostics'].includes(entry.name))

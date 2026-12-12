@@ -200,6 +200,38 @@ article('flux-hunyuanimage-qwen-image-comparison', 'مقارنة نماذج ال
 article('stop-cloud-gpu-avoid-charges', 'كيف توقف بطاقة رسوم سحابية لتوليد الصور وتتجنب الرسوم', 'Cómo detener una GPU en la nube para generar imágenes y evitar cargos');
 article('local-gpu-versus-api-cost-image-editing', 'بطاقة رسوم سحابية لتوليد الصور: كلفة المحلي مقابل الواجهة', 'GPU en la nube para generar imágenes: coste local frente a la API');
 article('cloud-gpu-security-checklist-ai-images', 'بطاقة رسوم سحابية لتوليد الصور: قائمة أمان', 'GPU en la nube para generar imágenes: lista de seguridad');
+article('how-to-run-locally', 'نانو بنانا 2: دليل تثبيت عميل الواجهة', 'Nano Banana 2: guía para instalar el cliente de la API');
+article('run-without-gpu', 'تشغيل نماذج الصور دون امتلاك بطاقة رسوم', 'Ejecutar modelos de imagen sin tener una GPU');
+article('hardware-requirements', 'هل يشغّله جهازك؟ حقائق العتاد', '¿Lo ejecuta tu PC? Datos reales de hardware');
+article('troubleshooting-install', 'معالجة أعطال التثبيت', 'Resolver problemas de instalación');
+article('top-prompt-recipes', 'خمس وصفات لنانو بنانا', 'Cinco recetas de Nano Banana');
+article('nano-banana-api-image-editing-python', 'تحرير الصور بنانو بنانا 2 في بايثون', 'Editar imágenes con Nano Banana 2 en Python');
+article('hunyuanimage-local-deployment-requirements', 'متطلبات عتاد HunyuanImage 3.0', 'Requisitos de hardware de HunyuanImage 3.0');
+article('qwen-image-local-image-editing-guide', 'تشغيل Qwen-Image-Edit-2511 محلياً باستخدام Diffusers', 'Ejecutar Qwen-Image-Edit-2511 en local con Diffusers');
+article('cloud-api-versus-local-ai-image-models', 'الواجهة السحابية مقابل نماذج الصور المحلية: دليل عملي', 'API en la nube frente a modelos locales de imagen: guía práctica');
+article('ai-image-model-benchmark-elo-explained', 'شرح درجات Elo في مقارنات نماذج الصور', 'Qué significa el Elo en las comparativas de modelos de imagen');
+article('gemini-image-editing-api-input-image-workflow', 'واجهة صور Gemini: سير إرسال الصورة للتحرير', 'API de imágenes de Gemini: flujo de la imagen de entrada');
+article('gemini-image-api-environment-variables-windows', 'واجهة صور Gemini: متغيرات البيئة في ويندوز', 'API de imágenes de Gemini: variables de entorno en Windows');
+article('gemini-image-api-aspect-ratio-resolution', 'واجهة صور Gemini: نسبة الأبعاد ودقة 4K', 'API de imágenes de Gemini: relación de aspecto y resolución 4K');
+article('hunyuanimage-versus-qwen-image-local-editing', 'HunyuanImage مقابل Qwen Image: اختيار نموذج صور محلي', 'HunyuanImage frente a Qwen Image: elegir un modelo local de imágenes');
+article('local-ai-image-model-vram-requirements', 'كم ذاكرة رسوم يحتاج نموذج الصور المحلي؟ HunyuanImage وQwen', 'Cuánta VRAM necesita un modelo local de imágenes: HunyuanImage y Qwen');
+article('runpod-gpu-choice-ai-image-models', 'أسعار بطاقات RunPod: اختيار بطاقة سحابية لتوليد الصور', 'Precios de GPU en RunPod: elegir una GPU en la nube para generar imágenes');
+article('runpod-versus-vastai-image-generation', 'RunPod مقابل Vast.ai: اختيار بطاقة سحابية لتوليد الصور', 'RunPod frente a Vast.ai: elegir una GPU en la nube para generar imágenes');
+article('rent-gpu-for-one-ai-image-project', 'استئجار بطاقة رسوم سحابية لمشروع صور: الإعداد والاعتمادية', 'Alquilar una GPU en la nube para un proyecto de imágenes: instalación y fiabilidad');
+article('prompt-structure-precise-ai-image-editing', 'أوامر تحرير الصور: بنية من أربع عبارات', 'Indicaciones para editar imágenes: una estructura de cuatro partes');
+article('preserve-identity-lighting-ai-image-edits', 'أوامر تحرير الصور: الحفاظ على الهوية والإضاءة', 'Indicaciones para editar imágenes: conservar identidad e iluminación');
+article('ai-image-prompt-recipes-background-replacement', 'أوامر تحرير الصور لاستبدال الخلفية', 'Indicaciones para sustituir el fondo con edición de imágenes');
+article('ai-image-editing-prompts-text-logos', 'أوامر تحرير الصور لتغيير النص والشعارات', 'Indicaciones para cambiar texto y logotipos en imágenes');
+article('fix-misspelled-text-ai-images', 'أوامر تحرير الصور: تصحيح النص والشعارات', 'Indicaciones para corregir texto y logotipos mal escritos');
+article('how-artificial-analysis-image-rankings-work', 'كيف تعمل مقارنة نماذج الصور: Elo وهامش الثقة', 'Cómo funciona una comparativa de modelos de imagen: Elo e intervalo');
+article('elo-score-versus-image-quality-benchmark', 'مقارنة نماذج الصور: درجة Elo مقابل جودة الصورة', 'Comparativa de modelos de imagen: Elo frente a la calidad');
+article('read-confidence-intervals-ai-leaderboards', 'كيف تقرأ هامش الثقة في مقارنات نماذج الصور', 'Cómo leer los intervalos de confianza en las comparativas de modelos de imagen');
+article('image-model-price-per-1000-images-explained', 'مقارنة نماذج الصور: سعر السحابة لكل ألف صورة', 'Comparativa de modelos de imagen: precio en la nube por cada 1000 imágenes');
+article('fix-python-package-api-proxy-errors-image-models', 'إصلاح أخطاء حزم بايثون ووكيل الواجهة لنماذج الصور', 'Corregir errores de paquetes de Python y del proxy de la API en modelos de imagen');
+article('image-model-output-file-formats-color-profiles', 'صيغ ملفات الإخراج وملفات الألوان لنماذج الصور', 'Formatos de archivo y perfiles de color en la salida de los modelos de imagen');
+article('ai-image-editing-workflow-product-photography', 'سير تحرير الصور لتصوير المنتجات', 'Flujo de edición de imágenes para fotografía de producto');
+article('ai-image-editing-workflow-social-media-assets', 'سير تحرير الصور لمواد الشبكات', 'Flujo de edición de imágenes para piezas de redes sociales');
+article('when-to-use-ai-image-api-instead-of-local-model', 'متى تستخدم واجهة صور بدل نموذج محلي', 'Cuándo usar una API de imágenes en lugar de un modelo local');
 
 module.exports = {
   meta: {

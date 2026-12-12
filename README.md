@@ -35,7 +35,7 @@ This repository is not an official Google, Gemini, Qwen, Tencent, or HiDream pro
 - Manual `dry_run` runs generate and validate without publishing. Publishing is restricted to `main`; local diagnostic files are ignored by Git.
 - To retry a reviewed topic, set its status to `pending` and remove `failureCount`, `nextAttemptAt`, and `lastError` from `web/blog/queue.json`.
 - Blog publication updates the blog index date in the sitemap and the published-article directories in both AI summary files. Failed writes restore these files with the rest of the publication.
-- Publication also updates task-based article directories on the homepage, quickstart, cloud guide, benchmarks, and FAQ, together with modification dates for changed hubs. The Arabic and Spanish homepages are rebuilt from the English homepage and `scripts/home-locale-strings.cjs`; publication fails if a newly listed guide has no Arabic and Spanish title. These pages participate in the same rollback.
+- Publication also updates task-based article directories on the homepage, quickstart, cloud guide, benchmarks, and FAQ, together with modification dates for changed hubs. These pages participate in the same rollback.
 - Shared SEO templates preserve article dates and existing schema, add visible breadcrumbs and a publisher link to About, and provide PNG social previews. They do not invent tests, authors, or article-specific images.
 - Titles are rewritten by the editor when too long or incomplete, never shortened by cutting off words.
 - `sync-benchmarks.yml` runs weekly, validates the static site, and commits the benchmark snapshot together with its sitemap modification date.

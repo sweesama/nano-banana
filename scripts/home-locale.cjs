@@ -172,19 +172,22 @@ function translateTopic(topic, messages, locale) {
     const key = normalize(inner);
     return `<${tag}${attrs}>${requireMessage(messages.text, key, locale, 'heading')}</${tag}>`;
   });
-  html = html.replace(/<a\b([^>]*href="([^"]+)"[^>]*)>([^<]*)<\/a>/gi, (full, attrs, href, inner) => {
+  html = html.replace(/<li>\s*<a\b([^>]*href="([^"]+)"[^>]*)>([^<]*)<\/a>\s*<\/li>/gi, (full, attrs, href, inner) => {
     const slug = href.match(/(?:^|\/)blog\/([^"/]+)\.html$/)?.[1];
     const source = normalize(inner);
     if (slug) {
       const translated = messages.articles[slug]?.[locale];
-      if (!translated) throw new Error(`Missing ${locale} homepage title for article ${slug}. Add it to scripts/home-locale-strings.cjs before publishing.`);
-      if (normalize(translated) === source) throw new Error(`Refusing to publish the English title on the ${locale} homepage: ${slug}`);
-      return `<a${attrs}>${escapeHtml(translated)}</a>`;
+      if (!translated || normalize(translated) === source) {
+        const warning = `locale-warning: omitted ${slug} from the ${locale} homepage because it has no translated title`;
+        console.warn(warning);
+        return `<!-- ${warning} -->`;
+      }
+      return `<li><a${attrs}>${escapeHtml(translated)}</a></li>`;
     }
     const translated = messages.guides[source]?.[locale];
     if (!translated) throw new Error(`Missing ${locale} homepage title for guide link “${source}”. Add it to scripts/home-locale-strings.cjs.`);
     if (normalize(translated) === source) throw new Error(`Refusing to publish the English guide label on the ${locale} homepage: ${source}`);
-    return `<a${attrs}>${escapeHtml(translated)}</a>`;
+    return `<li><a${attrs}>${escapeHtml(translated)}</a></li>`;
   });
   if (/Guides by task|Cloud API and troubleshooting|Offline models and hardware|Cloud GPUs and deployment choices/.test(html)) {
     throw new Error(`English guide headings remain on the ${locale} homepage`);
