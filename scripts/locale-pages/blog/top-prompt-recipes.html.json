@@ -1,0 +1,94 @@
+{
+  "Top 5 Nano Banana Recipes | Prompt Engineering | Nano Banana": {
+    "ar": "أفضل 5 وصفات لـ Nano Banana | هندسة الأوامر | Nano Banana",
+    "es": "Las 5 mejores recetas de Nano Banana | Ingeniería de indicaciones | Nano Banana"
+  },
+  "Top 5 Nano Banana Recipes (2026)": {
+    "ar": "أفضل 5 وصفات لـ Nano Banana (2026)",
+    "es": "Las 5 mejores recetas de Nano Banana (2026)"
+  },
+  "Recipes • Jan 08, 2026": {
+    "ar": "وصفات • 08 يناير 2026",
+    "es": "Recetas • 08 ene 2026"
+  },
+  "Stop using tags. Start using instructions.": {
+    "ar": "توقّف عن استخدام الوسوم. ابدأ باستخدام التعليمات.",
+    "es": "Deja de usar etiquetas. Empieza a usar instrucciones."
+  },
+  "Mode: Instruction": {
+    "ar": "الوضع: تعليمة",
+    "es": "Modo: Instrucción"
+  },
+  "Nano Banana 2 uses": {
+    "ar": "يستخدم Nano Banana 2",
+    "es": "Nano Banana 2 usa"
+  },
+  "Gemini 3.1 Flash Image": {
+    "ar": "Gemini 3.1 Flash Image",
+    "es": "Gemini 3.1 Flash Image"
+  },
+  ", a closed, cloud-hosted model designed for natural-language image generation and editing. Start with a concrete instruction describing what to change and what to preserve; avoid unsupported claims that one prompt style always beats another model.": {
+    "ar": "، وهو نموذج مغلق مستضاف في السحابة، مصمَّم لتوليد الصور وتحريرها بلغة طبيعية. ابدأ بتعليمة محددة تصف ما الذي يتغير وما الذي يُحفظ؛ وتجنّب الادعاءات غير المدعومة بأن أسلوب أمر واحد يتفوق دائماً على نموذج آخر.",
+    "es": ", un modelo cerrado y alojado en la nube, diseñado para generar y editar imágenes con lenguaje natural. Empieza con una instrucción concreta que describa qué cambiar y qué conservar; evita afirmaciones sin respaldo de que un estilo de indicación siempre supere a otro modelo."
+  },
+  "Recipe 1: The \"Fix Hand\" Instruction": {
+    "ar": "الوصفة 1: تعليمة «إصلاح اليد»",
+    "es": "Receta 1: la instrucción «Arreglar la mano»"
+  },
+  "Instead of masking and praying, tell the model what the hand is doing.": {
+    "ar": "بدل القناع ثم الرجاء، أخبر النموذج بما تفعله اليد.",
+    "es": "En lugar de enmascarar y rezar, dile al modelo qué está haciendo la mano."
+  },
+  "Recipe 2: The Lighting Match Swap": {
+    "ar": "الوصفة 2: التبديل مع مطابقة الإضاءة",
+    "es": "Receta 2: el cambio con coincidencia de iluminación"
+  },
+  "When changing backgrounds, consistency is key.": {
+    "ar": "عند تغيير الخلفيات، الاتساق هو الأساس.",
+    "es": "Al cambiar los fondos, la coherencia es la clave."
+  },
+  "Recipe 3: Style Transfer (Without LoRA)": {
+    "ar": "الوصفة 3: نقل الأسلوب (دون LoRA)",
+    "es": "Receta 3: transferencia de estilo (sin LoRA)"
+  },
+  "Gemini is smart enough to mimic styles without training.": {
+    "ar": "Gemini قادر بما يكفي لمحاكاة الأساليب دون تدريب.",
+    "es": "Gemini es lo bastante capaz para imitar estilos sin entrenamiento."
+  },
+  "Recipe 4: The \"Negative\" Command": {
+    "ar": "الوصفة 4: الأمر «السلبي»",
+    "es": "Receta 4: la orden «negativa»"
+  },
+  "Negative prompts are implicit in instructions.": {
+    "ar": "الأوامر السلبية تكون ضمنية داخل التعليمات.",
+    "es": "Las indicaciones negativas quedan implícitas en las instrucciones."
+  },
+  "Recipe 5: Text Insertion": {
+    "ar": "الوصفة 5: إدراج النص",
+    "es": "Receta 5: inserción de texto"
+  },
+  "Nano Banana Pro is SOTA at typography.": {
+    "ar": "Nano Banana Pro في الصدارة في فن الخط.",
+    "es": "Nano Banana Pro va a la cabeza en tipografía."
+  },
+  "Want more? Check our": {
+    "ar": "تريد المزيد؟ راجع",
+    "es": "¿Quieres más? Consulta nuestra"
+  },
+  "Full Prompt Database": {
+    "ar": "قاعدة الأوامر الكاملة",
+    "es": "base completa de indicaciones"
+  },
+  "Instruction-style prompts for Nano Banana 2 (Gemini 3.1 Flash Image), including targeted edits, background changes, and consistency requests.": {
+    "ar": "أوامر بأسلوب التعليمات لـ Nano Banana 2 (Gemini 3.1 Flash Image)، تشمل تحريرات موجّهة وتغييرات للخلفية وطلبات الاتساق.",
+    "es": "Indicaciones en forma de instrucciones para Nano Banana 2 (Gemini 3.1 Flash Image), incluidos retoques localizados, cambios de fondo y peticiones de coherencia."
+  },
+  "Nano": {
+    "ar": "Nano",
+    "es": "Nano"
+  },
+  "Breadcrumb": {
+    "ar": "مسار التنقل",
+    "es": "Ruta de navegación"
+  }
+}
