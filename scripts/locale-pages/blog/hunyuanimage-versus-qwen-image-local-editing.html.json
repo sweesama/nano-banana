@@ -1,0 +1,334 @@
+{
+  "HunyuanImage vs Qwen Image: choosing a local AI image model | Nano Banana": {
+    "ar": "HunyuanImage مقابل Qwen Image: اختيار نموذج صور محلي بالذكاء الاصطناعي | Nano Banana",
+    "es": "HunyuanImage frente a Qwen Image: elegir un modelo local de imagen con IA | Nano Banana"
+  },
+  "HunyuanImage vs Qwen Image: choosing a local AI image model": {
+    "ar": "HunyuanImage مقابل Qwen Image: اختيار نموذج صور محلي بالذكاء الاصطناعي",
+    "es": "HunyuanImage frente a Qwen Image: elegir un modelo local de imagen con IA"
+  },
+  "Local Models • Sep 14, 2026 • Updated Oct 9, 2026": {
+    "ar": "نماذج محلية • 14 سبتمبر 2026 • محدّث في 9 أكتوبر 2026",
+    "es": "Modelos locales • 14 sep 2026 • Actualizado el 9 oct 2026"
+  },
+  "Compare HunyuanImage 3.0 and Qwen-Image-Edit-2511 for local editing. Learn VRAM needs, installation steps, and which open-weights model fits your GPU.": {
+    "ar": "قارن HunyuanImage 3.0 وQwen-Image-Edit-2511 للتحرير المحلي. تعرّف احتياجات VRAM وخطوات التثبيت وأي نموذج ذي أوزان مفتوحة يناسب GPU لديك.",
+    "es": "Compara HunyuanImage 3.0 y Qwen-Image-Edit-2511 para la edición local. Conoce las necesidades de VRAM, los pasos de instalación y qué modelo de pesos abiertos encaja con tu GPU."
+  },
+  "If you want to edit images on your own hardware, two open-weights options dominate recent discussions: Tencent's HunyuanImage 3.0 and Alibaba's Qwen-Image-Edit-2511. This article compares them for local editing, explains what each model actually does, and gives you concrete installation steps. It also covers the VRAM question that decides whether a local AI image model will run on your machine at all.": {
+    "ar": "إذا أردت تحرير الصور على عتادك، يهيمن خياران ذوا أوزان مفتوحة على النقاشات الأخيرة: HunyuanImage 3.0 من Tencent وQwen-Image-Edit-2511 من Alibaba. يقارن هذا المقال بينهما للتحرير المحلي، ويشرح ما يفعله كل نموذج فعلًا، ويعطيك خطوات تثبيت ملموسة. ويغطي أيضًا سؤال VRAM الذي يقرر ما إذا كان نموذج صور بالذكاء الاصطناعي المحلي سيعمل على جهازك أصلًا.",
+    "es": "Si quieres editar imágenes en tu propio hardware, dos opciones de pesos abiertos dominan los debates recientes: HunyuanImage 3.0 de Tencent y Qwen-Image-Edit-2511 de Alibaba. Este artículo los compara para la edición local, explica qué hace realmente cada modelo y te da pasos de instalación concretos. También trata la pregunta de VRAM que decide si un modelo local de imagen con IA llegará a funcionar en tu equipo."
+  },
+  "What each model is built for": {
+    "ar": "ما الذي بُني كل نموذج من أجله",
+    "es": "Para qué está hecho cada modelo"
+  },
+  "HunyuanImage 3.0 is a native multimodal model for image generation. According to its": {
+    "ar": "HunyuanImage 3.0 نموذج متعدد الوسائط أصيل لتوليد الصور. بحسب",
+    "es": "HunyuanImage 3.0 es un modelo multimodal nativo para la generación de imágenes. Según su"
+  },
+  "official GitHub repository": {
+    "ar": "مستودع GitHub الرسمي",
+    "es": "repositorio oficial de GitHub"
+  },
+  ", it supports text-to-image (T2I), image-to-image (TI2I) for creative editing, and multi-image fusion with up to three reference images. The Instruct variant adds reasoning and prompt enhancement, and a distilled checkpoint (HunyuanImage-3.0-Instruct-Distil) is available for efficient deployment with 8-step sampling recommended. The repository also notes vLLM acceleration support.": {
+    "ar": "، يدعم النص إلى الصورة (T2I) والصورة إلى الصورة (TI2I) للتحرير الإبداعي ودمج صور متعددة بما يصل إلى ثلاث صور مرجعية. تضيف نسخة Instruct الاستدلال وتحسين الأمر، وتتوفر نقطة تحقق مقطّرة (HunyuanImage-3.0-Instruct-Distil) للنشر الكفء مع التوصية بأخذ عينات من 8 خطوات. ويذكر المستودع أيضًا دعم تسريع vLLM.",
+    "es": ", admite texto a imagen (T2I), imagen a imagen (TI2I) para edición creativa y fusión de varias imágenes con hasta tres imágenes de referencia. La variante Instruct añade razonamiento y mejora de la indicación, y hay un punto de control destilado (HunyuanImage-3.0-Instruct-Distil) para un despliegue eficiente con un muestreo de 8 pasos recomendado. El repositorio también menciona soporte de aceleración vLLM."
+  },
+  "Qwen-Image-Edit-2511 is a dedicated image editing model. Its": {
+    "ar": "Qwen-Image-Edit-2511 نموذج مخصص لتحرير الصور. وتفيد",
+    "es": "Qwen-Image-Edit-2511 es un modelo dedicado a la edición de imágenes. Su"
+  },
+  "Hugging Face model card": {
+    "ar": "بطاقة النموذج على Hugging Face",
+    "es": "ficha del modelo en Hugging Face"
+  },
+  "describes it as an enhanced version over Qwen-Image-Edit-2509 with better consistency, mitigation of image drift, improved character consistency, integrated LoRA capabilities, enhanced industrial design generation, and stronger geometric reasoning. It is an image-to-image model, not a general text-to-image generator. The model card lists it as 20B parameters in BF16, with Apache 2.0 licensing.": {
+    "ar": "بأنه نسخة محسّنة عن Qwen-Image-Edit-2509 باتساق أفضل، وتخفيف لانجراف الصورة، وتحسين لاتساق الشخصية، وقدرات LoRA مدمجة، وتوليد تصميم صناعي محسّن، واستدلال هندسي أقوى. وهو نموذج من صورة إلى صورة، لا مولّد عام من النص إلى الصورة. وتدرجه بطاقة النموذج كـ 20B من المعاملات بصيغة BF16، بترخيص Apache 2.0.",
+    "es": "lo describe como una versión mejorada respecto a Qwen-Image-Edit-2509, con mejor consistencia, mitigación de la deriva de la imagen, mejor consistencia de personajes, capacidades LoRA integradas, generación de diseño industrial mejorada y un razonamiento geométrico más sólido. Es un modelo de imagen a imagen, no un generador general de texto a imagen. La ficha lo lista como 20B parámetros en BF16, con licencia Apache 2.0."
+  },
+  "So the first decision is not \"which is better\" but \"which task do you have.\" If you need a single model that can generate from text and also edit, HunyuanImage 3.0 is the broader tool. If your work is almost entirely editing existing images, Qwen-Image-Edit-2511 is purpose-built for that.": {
+    "ar": "لذا فالقرار الأول ليس «أيها أفضل» بل «ما المهمة التي لديك». إذا كنت تحتاج نموذجًا واحدًا يولّد من النص ويحرّر أيضًا، فإن HunyuanImage 3.0 هو الأداة الأوسع. إذا كان عملك تقريبًا تحرير صور موجودة، فإن Qwen-Image-Edit-2511 مبني لهذا الغرض.",
+    "es": "Así que la primera decisión no es «cuál es mejor», sino «qué tarea tienes». Si necesitas un solo modelo que genere desde texto y también edite, HunyuanImage 3.0 es la herramienta más amplia. Si tu trabajo es casi por completo editar imágenes existentes, Qwen-Image-Edit-2511 está hecho para eso."
+  },
+  "VRAM and hardware requirements": {
+    "ar": "VRAM ومتطلبات العتاد",
+    "es": "VRAM y requisitos de hardware"
+  },
+  "Neither source publishes a simple minimum VRAM number. That is an important boundary: the GitHub repository and the Hugging Face model card do not state official VRAM requirements. Any specific number you see elsewhere should be treated as community-reported, not official.": {
+    "ar": "لا ينشر أي من المصدرين رقم VRAM أدنى بسيطًا. وهذا حد مهم: لا يذكر مستودع GitHub ولا بطاقة نموذج Hugging Face متطلبات VRAM رسمية. وأي رقم محدد تراه في مكان آخر ينبغي معاملته كمبلغ عنه من المجتمع، لا كرقم رسمي.",
+    "es": "Ninguna de las dos fuentes publica un número mínimo simple de VRAM. Ese es un límite importante: el repositorio de GitHub y la ficha del modelo en Hugging Face no indican requisitos oficiales de VRAM. Cualquier cifra concreta que veas en otro lugar debe tratarse como informada por la comunidad, no como oficial."
+  },
+  "What the sources do tell us:": {
+    "ar": "ما تخبرنا به المصادر فعلًا:",
+    "es": "Lo que sí nos dicen las fuentes:"
+  },
+  "HunyuanImage 3.0 uses a mixture-of-experts architecture. The repository states it has 13 billion activated parameters per token, which is a measure of compute per token, not total model size. The total parameter count is not stated in the fetched source.": {
+    "ar": "يستخدم HunyuanImage 3.0 بنية خليط خبراء. يذكر المستودع أن لديه 13 مليار معامل مفعّل لكل رمز، وهذا مقياس حوسبة لكل رمز لا حجم النموذج الكلي. ولم يُذكر العدد الكلي للمعاملات في المصدر المجلوب.",
+    "es": "HunyuanImage 3.0 usa una arquitectura de mezcla de expertos. El repositorio indica que tiene 13 mil millones de parámetros activados por token, lo que mide el cómputo por token, no el tamaño total del modelo. El recuento total de parámetros no aparece en la fuente obtenida."
+  },
+  "Qwen-Image-Edit-2511 is listed at 20B parameters in BF16 on its model card. Loading 20B parameters in BF16 requires roughly 40 GB just for weights, before any activation memory or pipeline overhead. That is a rough arithmetic estimate, not an official requirement.": {
+    "ar": "يُدرج Qwen-Image-Edit-2511 عند 20B من المعاملات بصيغة BF16 في بطاقة نموذجه. ويتطلب تحميل 20B من المعاملات بصيغة BF16 نحو 40 GB للأوزان وحدها، قبل أي ذاكرة تنشيط أو عبء للمسار. وهذا تقدير حسابي تقريبي، لا متطلب رسمي.",
+    "es": "Qwen-Image-Edit-2511 figura con 20B parámetros en BF16 en su ficha. Cargar 20B parámetros en BF16 requiere unos 40 GB solo para los pesos, antes de la memoria de activación o la sobrecarga del pipeline. Es una estimación aritmética aproximada, no un requisito oficial."
+  },
+  "HunyuanImage 3.0 requires Python 3.12+ and CUDA 12.8, with PyTorch 2.8.0, torchvision 0.23.0, and torchaudio 2.8.0 installed from the CUDA 12.8 index. FlashInfer v0.5.0 is recommended for optimized MoE inference.": {
+    "ar": "يتطلب HunyuanImage 3.0 إصدار Python 3.12+ وCUDA 12.8، مع تثبيت PyTorch 2.8.0 وtorchvision 0.23.0 وtorchaudio 2.8.0 من فهرس CUDA 12.8. ويُنصح بـ FlashInfer v0.5.0 لاستدلال MoE المحسّن.",
+    "es": "HunyuanImage 3.0 requiere Python 3.12+ y CUDA 12.8, con PyTorch 2.8.0, torchvision 0.23.0 y torchaudio 2.8.0 instalados desde el índice de CUDA 12.8. Se recomienda FlashInfer v0.5.0 para una inferencia MoE optimizada."
+  },
+  "For a broader discussion of how VRAM maps to model size and quantization, see our": {
+    "ar": "لنقاش أوسع عن كيفية ربط VRAM بحجم النموذج والتكميم، راجع",
+    "es": "Para un análisis más amplio de cómo se relaciona VRAM con el tamaño del modelo y la cuantización, consulta nuestra"
+  },
+  "hardware requirements guide": {
+    "ar": "دليل متطلبات العتاد",
+    "es": "guía de requisitos de hardware"
+  },
+  ". If you are deciding between local and hosted options, the": {
+    "ar": ". إذا كنت تختار بين الخيارات المحلية والمستضافة، فإن",
+    "es": ". Si estás decidiendo entre opciones locales y alojadas, la"
+  },
+  "quickstart guide": {
+    "ar": "دليل البداية السريعة",
+    "es": "guía de inicio rápido"
+  },
+  "covers the cloud API path, which avoids local VRAM limits entirely.": {
+    "ar": "يغطي مسار API السحابية، الذي يتجنّب حدود VRAM المحلية تمامًا.",
+    "es": "cubre la ruta de la API en la nube, que evita por completo los límites locales de VRAM."
+  },
+  "Installation: HunyuanImage 3.0": {
+    "ar": "التثبيت: HunyuanImage 3.0",
+    "es": "Instalación: HunyuanImage 3.0"
+  },
+  "The repository provides a local installation path. The steps below follow the official instructions.": {
+    "ar": "يوفّر المستودع مسار تثبيت محلي. وتتبع الخطوات أدناه التعليمات الرسمية.",
+    "es": "El repositorio ofrece una ruta de instalación local. Los pasos siguientes siguen las instrucciones oficiales."
+  },
+  "Clone the repository:": {
+    "ar": "استنسخ المستودع:",
+    "es": "Clona el repositorio:"
+  },
+  "Install PyTorch with CUDA 12.8:": {
+    "ar": "ثبّت PyTorch مع CUDA 12.8:",
+    "es": "Instala PyTorch con CUDA 12.8:"
+  },
+  "Install other dependencies:": {
+    "ar": "ثبّت الاعتماديات الأخرى:",
+    "es": "Instala las demás dependencias:"
+  },
+  "Optionally install FlashInfer for faster MoE inference:": {
+    "ar": "اختياريًا، ثبّت FlashInfer لاستدلال MoE أسرع:",
+    "es": "Opcionalmente, instala FlashInfer para una inferencia MoE más rápida:"
+  },
+  "The repository notes that when FlashInfer is enabled, the first inference may take about 10 minutes due to kernel compilation. Subsequent runs on the same machine are faster.": {
+    "ar": "يذكر المستودع أنه عند تفعيل FlashInfer قد يستغرق الاستدلال الأول نحو 10 دقائق بسبب تجميع النواة. وتكون التشغيلات اللاحقة على الجهاز نفسه أسرع.",
+    "es": "El repositorio indica que, cuando FlashInfer está activado, la primera inferencia puede tardar unos 10 minutos por la compilación del núcleo. Las ejecuciones posteriores en la misma máquina son más rápidas."
+  },
+  "Download model weights. For the Instruct variant:": {
+    "ar": "نزّل أوزان النموذج. لنسخة Instruct:",
+    "es": "Descarga los pesos del modelo. Para la variante Instruct:"
+  },
+  "Run the demo:": {
+    "ar": "شغّل العرض:",
+    "es": "Ejecuta la demo:"
+  },
+  "The repository also documents command-line arguments such as": {
+    "ar": "يوثّق المستودع أيضًا وسائط سطر الأوامر مثل",
+    "es": "El repositorio también documenta argumentos de línea de comandos como"
+  },
+  "(default 50),": {
+    "ar": "(الافتراضي 50)،",
+    "es": "(predeterminado 50),"
+  },
+  "(can be": {
+    "ar": "(يمكن أن يكون",
+    "es": "(puede ser"
+  },
+  "or explicit like": {
+    "ar": "أو صريحًا مثل",
+    "es": "o explícito como"
+  },
+  "), and": {
+    "ar": ")، و",
+    "es": "), y"
+  },
+  "(options include": {
+    "ar": "(تشمل الخيارات",
+    "es": "(las opciones incluyen"
+  },
+  ", and": {
+    "ar": "، و",
+    "es": ", y"
+  },
+  "). For image-to-image editing, the example in the repository uses": {
+    "ar": "). لتحرير صورة إلى صورة، يستخدم المثال في المستودع",
+    "es": "). Para la edición de imagen a imagen, el ejemplo del repositorio usa"
+  },
+  "and": {
+    "ar": "و",
+    "es": "y"
+  },
+  "to align output size to the input image.": {
+    "ar": "لمواءمة حجم المخرجات مع صورة الإدخال.",
+    "es": "para alinear el tamaño de salida con la imagen de entrada."
+  },
+  "Installation: Qwen-Image-Edit-2511": {
+    "ar": "التثبيت: Qwen-Image-Edit-2511",
+    "es": "Instalación: Qwen-Image-Edit-2511"
+  },
+  "The model card provides a Diffusers-based quick start. The steps are shorter because the model is designed to work with the standard Diffusers pipeline.": {
+    "ar": "توفّر بطاقة النموذج بداية سريعة مبنية على Diffusers. والخطوات أقصر لأن النموذج مصمم للعمل مع مسار Diffusers القياسي.",
+    "es": "La ficha del modelo ofrece un inicio rápido basado en Diffusers. Los pasos son más cortos porque el modelo está pensado para funcionar con el pipeline estándar de Diffusers."
+  },
+  "Install the latest Diffusers from source:": {
+    "ar": "ثبّت أحدث Diffusers من المصدر:",
+    "es": "Instala la última versión de Diffusers desde el código fuente:"
+  },
+  "Load the pipeline and run an edit. The model card shows this example:": {
+    "ar": "حمّل المسار ونفّذ تحريرًا. تعرض بطاقة النموذج هذا المثال:",
+    "es": "Carga el pipeline y ejecuta una edición. La ficha del modelo muestra este ejemplo:"
+  },
+  "Note that the model card uses": {
+    "ar": "لاحظ أن بطاقة النموذج تستخدم",
+    "es": "Ten en cuenta que la ficha del modelo usa"
+  },
+  ", not a generic": {
+    "ar": "، وليس",
+    "es": ", no un"
+  },
+  ". The model card also shows a simpler": {
+    "ar": "العام. وتعرض بطاقة النموذج أيضًا مثالًا أبسط عبر",
+    "es": "genérico. La ficha del modelo también muestra un ejemplo más simple con"
+  },
+  "example for basic use, but the full editing example uses the Plus pipeline. Use the pipeline name exactly as shown in the source.": {
+    "ar": "للاستخدام الأساسي، لكن مثال التحرير الكامل يستخدم مسار Plus. استخدم اسم المسار كما يظهر في المصدر تمامًا.",
+    "es": "para el uso básico, pero el ejemplo completo de edición usa el pipeline Plus. Usa el nombre del pipeline exactamente como aparece en la fuente."
+  },
+  "Editing capabilities compared": {
+    "ar": "مقارنة قدرات التحرير",
+    "es": "Comparación de capacidades de edición"
+  },
+  "Both models support image-to-image editing, but the emphasis differs.": {
+    "ar": "يدعم كلا النموذجين تحرير صورة إلى صورة، لكن التركيز يختلف.",
+    "es": "Ambos modelos admiten la edición de imagen a imagen, pero el énfasis difiere."
+  },
+  "HunyuanImage 3.0": {
+    "ar": "HunyuanImage 3.0",
+    "es": "HunyuanImage 3.0"
+  },
+  "highlights multi-image fusion with up to three inputs, style transfer, element preservation, and background replacement. The repository showcases precise editing with element preservation and style transformation. It also supports multi-turn interaction according to the open-source plan.": {
+    "ar": "يبرز دمج صور متعددة بما يصل إلى ثلاثة مدخلات، ونقل الأسلوب، والحفاظ على العناصر، واستبدال الخلفية. ويعرض المستودع تحريرًا دقيقًا مع الحفاظ على العناصر وتحويل الأسلوب. ويدعم أيضًا التفاعل متعدد الجولات وفق خطة المصدر المفتوح.",
+    "es": "destaca la fusión de varias imágenes con hasta tres entradas, la transferencia de estilo, la conservación de elementos y el reemplazo de fondo. El repositorio muestra edición precisa con conservación de elementos y transformación de estilo. También admite interacción de varios turnos según el plan de código abierto."
+  },
+  "Qwen-Image-Edit-2511": {
+    "ar": "Qwen-Image-Edit-2511",
+    "es": "Qwen-Image-Edit-2511"
+  },
+  "focuses on consistency. The model card specifically calls out improved character consistency, improved multi-person consistency (fusing two separate person images into a coherent group shot), and mitigation of image drift. It also integrates selected community LoRAs directly into the base model, so effects like lighting enhancement and new viewpoint generation work without extra tuning. Industrial design applications such as batch product design and material replacement are also highlighted.": {
+    "ar": "يركّز على الاتساق. وتذكر بطاقة النموذج تحديدًا تحسين اتساق الشخصية، وتحسين اتساق عدة أشخاص (دمج صورتي شخص منفصلتين في لقطة جماعية متماسكة)، وتخفيف انجراف الصورة. كما تدمج LoRA مجتمعية مختارة مباشرة في النموذج الأساسي، فتعمل تأثيرات مثل تحسين الإضاءة وتوليد زاوية رؤية جديدة دون ضبط إضافي. وتُبرز أيضًا تطبيقات التصميم الصناعي مثل تصميم المنتجات على دفعات واستبدال المواد.",
+    "es": "se centra en la consistencia. La ficha menciona en concreto una mejor consistencia de personajes, una mejor consistencia de varias personas (fusionar dos imágenes separadas de personas en una toma de grupo coherente) y la mitigación de la deriva de la imagen. También integra LoRA comunitarias seleccionadas directamente en el modelo base, de modo que efectos como la mejora de la iluminación y la generación de un nuevo punto de vista funcionan sin ajuste extra. También se destacan aplicaciones de diseño industrial como el diseño de productos por lotes y el reemplazo de materiales."
+  },
+  "If your editing work involves keeping a character or product consistent across many edits, Qwen-Image-Edit-2511's stated improvements target exactly that. If you need to combine multiple reference images or generate from scratch as well as edit, HunyuanImage 3.0 covers more ground.": {
+    "ar": "إذا كان تحرير عملك يتضمن إبقاء شخصية أو منتج متسقًا عبر تعديلات كثيرة، فإن التحسينات المذكورة لـ Qwen-Image-Edit-2511 تستهدف ذلك بالضبط. إذا كنت تحتاج إلى دمج عدة صور مرجعية أو التوليد من الصفر إلى جانب التحرير، فإن HunyuanImage 3.0 يغطي نطاقًا أوسع.",
+    "es": "Si tu edición consiste en mantener coherente un personaje o un producto a lo largo de muchas ediciones, las mejoras declaradas de Qwen-Image-Edit-2511 apuntan exactamente a eso. Si necesitas combinar varias imágenes de referencia o generar desde cero además de editar, HunyuanImage 3.0 cubre más terreno."
+  },
+  "Practical decision checklist": {
+    "ar": "قائمة قرار عملية",
+    "es": "Lista práctica de decisión"
+  },
+  "Task:": {
+    "ar": "المهمة:",
+    "es": "Tarea:"
+  },
+  "Text-to-image plus editing? HunyuanImage 3.0. Editing only? Qwen-Image-Edit-2511.": {
+    "ar": "نص إلى صورة مع التحرير؟ HunyuanImage 3.0. التحرير فقط؟ Qwen-Image-Edit-2511.",
+    "es": "¿Texto a imagen más edición? HunyuanImage 3.0. ¿Solo edición? Qwen-Image-Edit-2511."
+  },
+  "Consistency:": {
+    "ar": "الاتساق:",
+    "es": "Consistencia:"
+  },
+  "Character or multi-person consistency is critical? Qwen-Image-Edit-2511 explicitly targets this.": {
+    "ar": "اتساق الشخصية أو عدة أشخاص حاسم؟ يستهدف Qwen-Image-Edit-2511 ذلك صراحة.",
+    "es": "¿Es crítica la consistencia de un personaje o de varias personas? Qwen-Image-Edit-2511 lo aborda de forma explícita."
+  },
+  "Multi-image fusion:": {
+    "ar": "دمج صور متعددة:",
+    "es": "Fusión de varias imágenes:"
+  },
+  "Need to combine up to three references? HunyuanImage 3.0 documents this.": {
+    "ar": "تحتاج إلى دمج ما يصل إلى ثلاثة مراجع؟ يوثّق HunyuanImage 3.0 ذلك.",
+    "es": "¿Necesitas combinar hasta tres referencias? HunyuanImage 3.0 lo documenta."
+  },
+  "Installation complexity:": {
+    "ar": "تعقيد التثبيت:",
+    "es": "Complejidad de la instalación:"
+  },
+  "Qwen uses standard Diffusers and a shorter setup. Hunyuan requires specific PyTorch and CUDA versions plus optional FlashInfer compilation.": {
+    "ar": "يستخدم Qwen مسار Diffusers القياسي وإعدادًا أقصر. ويتطلب Hunyuan إصدارات محددة من PyTorch وCUDA بالإضافة إلى تجميع FlashInfer الاختياري.",
+    "es": "Qwen usa Diffusers estándar y una configuración más corta. Hunyuan exige versiones concretas de PyTorch y CUDA, además de una compilación opcional de FlashInfer."
+  },
+  "VRAM:": {
+    "ar": "VRAM:",
+    "es": "VRAM:"
+  },
+  "Neither source states official minimums. Qwen is listed at 20B BF16 parameters; Hunyuan's total size is not stated in the fetched source. Check community reports and your own hardware before committing.": {
+    "ar": "لا يذكر أي من المصدرين حدودًا دنيا رسمية. يُدرج Qwen عند معاملات 20B بصيغة BF16؛ ولا يُذكر الحجم الكلي لـ Hunyuan في المصدر المجلوب. راجع تقارير المجتمع وعتادك قبل الالتزام.",
+    "es": "Ninguna fuente indica mínimos oficiales. Qwen figura con parámetros 20B en BF16; el tamaño total de Hunyuan no aparece en la fuente obtenida. Consulta los informes de la comunidad y tu propio hardware antes de comprometerte."
+  },
+  "License:": {
+    "ar": "الترخيص:",
+    "es": "Licencia:"
+  },
+  "Qwen-Image is Apache 2.0 per the model card. HunyuanImage 3.0's license is in its repository; check the LICENSE file for terms.": {
+    "ar": "Qwen-Image بترخيص Apache 2.0 وفق بطاقة النموذج. وترخيص HunyuanImage 3.0 في مستودعه؛ راجع ملف LICENSE للشروط.",
+    "es": "Qwen-Image es Apache 2.0 según la ficha del modelo. La licencia de HunyuanImage 3.0 está en su repositorio; consulta el archivo LICENSE para las condiciones."
+  },
+  "What about FLUX and other open-weights models?": {
+    "ar": "ماذا عن FLUX ونماذج الأوزان المفتوحة الأخرى؟",
+    "es": "¿Y FLUX y otros modelos de pesos abiertos?"
+  },
+  "FLUX is another family of open-weights image models often mentioned alongside these two. The fetched sources for this article do not cover FLUX installation or VRAM, so we cannot compare it here. If you are evaluating multiple open-weights image models, treat each model's official repository as the authority for installation and hardware claims.": {
+    "ar": "FLUX عائلة أخرى من نماذج الصور ذات الأوزان المفتوحة تُذكر غالبًا إلى جانب هذين. ولا تغطي المصادر المجلوبة لهذا المقال تثبيت FLUX أو VRAM، لذا لا يمكننا المقارنة هنا. إذا كنت تقيّم عدة نماذج صور ذات أوزان مفتوحة، فاجعل المستودع الرسمي لكل نموذج المرجع لادعاءات التثبيت والعتاد.",
+    "es": "FLUX es otra familia de modelos de imagen de pesos abiertos que suele mencionarse junto a estos dos. Las fuentes obtenidas para este artículo no cubren la instalación ni la VRAM de FLUX, así que no podemos compararlo aquí. Si evalúas varios modelos de imagen de pesos abiertos, trata el repositorio oficial de cada modelo como la autoridad para las afirmaciones de instalación y hardware."
+  },
+  "Cloud APIs versus local models": {
+    "ar": "واجهات API السحابية مقابل النماذج المحلية",
+    "es": "API en la nube frente a modelos locales"
+  },
+  "Running either model locally means you manage the GPU, the CUDA version, and the model weights. A cloud API like the Gemini image API does not make a local model run on your machine; it sends your request to a hosted service. If your hardware cannot fit a 20B BF16 model, a hosted API is a practical alternative. Nano Banana's": {
+    "ar": "تشغيل أي من النموذجين محليًا يعني أنك تدير GPU وإصدار CUDA وأوزان النموذج. وAPI سحابية مثل API صور Gemini لا تجعل نموذجًا محليًا يعمل على جهازك؛ فهي ترسل طلبك إلى خدمة مستضافة. إذا لم يتسع عتادك لنموذج 20B بصيغة BF16، فإن API مستضافة بديل عملي. ولدى Nano Banana",
+    "es": "Ejecutar cualquiera de los dos modelos en local significa que gestionas la GPU, la versión de CUDA y los pesos del modelo. Una API en la nube como la API de imágenes Gemini no hace que un modelo local se ejecute en tu equipo; envía tu solicitud a un servicio alojado. Si tu hardware no admite un modelo 20B en BF16, una API alojada es una alternativa práctica. De Nano Banana, la"
+  },
+  "walks through the API path, and the": {
+    "ar": "يستعرض مسار API، و",
+    "es": "recorre la ruta de la API, y la"
+  },
+  "benchmarks page": {
+    "ar": "صفحة المقارنات",
+    "es": "página de comparativas"
+  },
+  "explains how to interpret model comparisons without over-reading a single score.": {
+    "ar": "تشرح كيف تُفسَّر مقارنات النماذج دون المبالغة في قراءة درجة واحدة.",
+    "es": "explica cómo interpretar las comparaciones de modelos sin leer de más una sola puntuación."
+  },
+  "Bottom line": {
+    "ar": "الخلاصة",
+    "es": "En resumen"
+  },
+  "Choose HunyuanImage 3.0 if you want one local model that generates and edits, supports multi-image fusion, and offers a distilled checkpoint for faster sampling. Choose Qwen-Image-Edit-2511 if editing is your main job and consistency across characters or groups matters most. In both cases, verify VRAM against your own hardware, because neither official source publishes a minimum requirement. Start with the installation steps above, and fall back to a hosted API if your GPU cannot handle the weights.": {
+    "ar": "اختر HunyuanImage 3.0 إذا أردت نموذجًا محليًا واحدًا يولّد ويحرّر، ويدعم دمج صور متعددة، ويقدّم نقطة تحقق مقطّرة لأخذ عينات أسرع. واختر Qwen-Image-Edit-2511 إذا كان التحرير عملك الأساسي وكان الاتساق عبر الشخصيات أو المجموعات هو الأهم. في الحالتين، تحقق من VRAM مقابل عتادك، لأن أيًا من المصدرين الرسميين لا ينشر متطلبًا أدنى. ابدأ بخطوات التثبيت أعلاه، وعد إلى API مستضافة إذا لم تستطع GPU لديك تحمّل الأوزان.",
+    "es": "Elige HunyuanImage 3.0 si quieres un modelo local que genere y edite, admita la fusión de varias imágenes y ofrezca un punto de control destilado para un muestreo más rápido. Elige Qwen-Image-Edit-2511 si la edición es tu tarea principal y la consistencia entre personajes o grupos es lo que más importa. En ambos casos, verifica la VRAM con tu propio hardware, porque ninguna de las dos fuentes oficiales publica un requisito mínimo. Empieza por los pasos de instalación de arriba y recurre a una API alojada si tu GPU no puede con los pesos."
+  },
+  "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0": {
+    "ar": "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0",
+    "es": "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0"
+  },
+  "https://huggingface.co/Qwen/Qwen-Image-Edit-2511": {
+    "ar": "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+    "es": "https://huggingface.co/Qwen/Qwen-Image-Edit-2511"
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  }
+}
