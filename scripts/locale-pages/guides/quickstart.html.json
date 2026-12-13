@@ -601,7 +601,7 @@
   },
   "Best For": {
     "ar": "الأنسب لـ",
-    "es": "Mejor para"
+    "es": "Ideal para"
   },
   "GPU Req": {
     "ar": "متطلب GPU",
@@ -2386,5 +2386,265 @@
   "Microsoft AI": {
     "ar": "Microsoft AI",
     "es": "Microsoft AI"
+  },
+  "Updated weekly": {
+    "ar": "يُحدَّث أسبوعياً",
+    "es": "Actualizado semanalmente"
+  },
+  "Open (auto-detected)": {
+    "ar": "مفتوح (مُكتشف تلقائياً)",
+    "es": "Abierto (detectado autom.)"
+  },
+  "API only": {
+    "ar": "عبر API فقط",
+    "es": "Solo API"
+  },
+  "Install guide →": {
+    "ar": "دليل التثبيت ←",
+    "es": "Guía de instalación →"
+  },
+  "Pick an open model by your GPU": {
+    "ar": "اختر نموذجاً مفتوحاً حسب بطاقة الرسوميات",
+    "es": "Elige un modelo abierto según tu GPU"
+  },
+  "Match your graphics card VRAM to a verified open-weight release before reading full install commands.": {
+    "ar": "طابق ذاكرة بطاقة الرسوميات (VRAM) مع إصدار موثّق مفتوح الأوزان قبل قراءة أوامر التثبيت الكاملة.",
+    "es": "Compara la VRAM de tu tarjeta gráfica con una versión verificada de pesos abiertos antes de pasar a la instalación."
+  },
+  "GPU VRAM Tier": {
+    "ar": "فئة ذاكرة GPU",
+    "es": "Nivel de VRAM"
+  },
+  "Guide": {
+    "ar": "الدليل",
+    "es": "Guía"
+  },
+  "≤ 8 GB VRAM": {
+    "ar": "≤ 8 GB VRAM",
+    "es": "≤ 8 GB VRAM"
+  },
+  "12–16 GB VRAM": {
+    "ar": "12–16 GB VRAM",
+    "es": "12–16 GB VRAM"
+  },
+  "24 GB VRAM": {
+    "ar": "24 GB VRAM",
+    "es": "24 GB VRAM"
+  },
+  "Multi-GPU / Cloud": {
+    "ar": "بطاقات متعددة / سحابة",
+    "es": "Multi-GPU / Nube"
+  },
+  "Verify exact variant": {
+    "ar": "تحقق من النسخة المطلوبة",
+    "es": "Verificar variante exacta"
+  },
+  "Hardware and VRAM guide": {
+    "ar": "دليل العتاد وذاكرة VRAM",
+    "es": "Guía de hardware y VRAM"
+  },
+  "No verified 2026 top-10 open-weight release at 8 GB yet": {
+    "ar": "لا يوجد إصدار مفتوح الأوزان مُتحقّق ضمن أفضل 10 لعام 2026 يعمل على 8 GB حتى الآن",
+    "es": "Ningún modelo abierto del top 10 de 2026 está verificado para 8 GB todavía"
+  },
+  "Cloud API or GPU rental": {
+    "ar": "واجهة سحابية أو استئجار GPU",
+    "es": "API en la nube o alquiler de GPU"
+  },
+  "Cloud or GPU options →": {
+    "ar": "خيارات السحابة وGPU ←",
+    "es": "Opciones en nube o GPU →"
+  },
+  "Open weights": {
+    "ar": "أوزان مفتوحة",
+    "es": "Pesos abiertos"
+  },
+  "MIT": {
+    "ar": "MIT",
+    "es": "MIT"
+  },
+  "Tencent Hunyuan Community License": {
+    "ar": "رخصة مجتمع Tencent Hunyuan",
+    "es": "Licencia comunitaria Tencent Hunyuan"
+  },
+  "20B BF16 · verify offload or multi-GPU": {
+    "ar": "20B BF16 · تحقق من التفريغ أو تعدد البطاقات",
+    "es": "20B BF16 · verifica offload o multi-GPU"
+  },
+  "Base ≥ 3×80 GB, Instruct ≥ 8×80 GB": {
+    "ar": "الأساسي ≥ 3×80 GB، وInstruct ≥ 8×80 GB",
+    "es": "Base ≥ 3×80 GB, Instruct ≥ 8×80 GB"
+  },
+  "8B UiT · verify full or Dev variant": {
+    "ar": "8B UiT · تحقق من النسخة الكاملة أو Dev",
+    "es": "8B UiT · verifica la variante completa o Dev"
+  },
+  "Fits within 16 GB consumer GPU memory": {
+    "ar": "يعمل ضمن 16 GB من ذاكرة البطاقات الاستهلاكية",
+    "es": "Cabe en tarjetas gráficas de consumo de 16 GB"
+  },
+  "~23 GB with CPU offload (34–45 GB native)": {
+    "ar": "~23 GB مع تفريغ المعالج (34–45 GB أصلي)",
+    "es": "~23 GB con CPU offload (34–45 GB nativo)"
+  },
+  "2x32 GB lossless TP2, or ~24 GB int8 offload": {
+    "ar": "2x32 GB بدون فقدان TP2 أو ~24 GB بتفريغ int8",
+    "es": "2x32 GB TP2 sin pérdida o ~24 GB con offload int8"
+  },
+  "Image editing, subject consistency, LoRA workflows": {
+    "ar": "تحرير الصور، ثبات الشخصيات، ومسارات LoRA",
+    "es": "Edición de imágenes, consistencia de sujeto y flujos LoRA"
+  },
+  "CoT reasoning, editing, multi-image fusion (up to 3 inputs)": {
+    "ar": "استدلال CoT، تحرير، ودمج حتى 3 صور",
+    "es": "Razonamiento CoT, edición y fusión de hasta 3 imágenes"
+  },
+  "Long-text rendering, instruction editing, up to 2048px": {
+    "ar": "رسم النصوص الطويلة، التحرير بالتعليمات، حتى 2048px",
+    "es": "Texto largo, edición por instrucciones y hasta 2048px"
+  },
+  "Fast 8-step local generation on single GPUs": {
+    "ar": "توليد محلي سريع بـ 8 خطوات على بطاقة واحدة",
+    "es": "Generación local rápida en 8 pasos en una sola GPU"
+  },
+  "Dense knowledge layouts and glyph text rendering": {
+    "ar": "تخطيطات معرفية كثيفة ورسم دقيق للنصوص",
+    "es": "Diseños densos de conocimiento y renderizado de texto"
+  },
+  "Native T2I and T2VA generation (~108 GB weights)": {
+    "ar": "توليد صور وصوت/فيديو أصلي (حوالي 108 GB أوزان)",
+    "es": "Generación nativa T2I y T2VA (~108 GB de pesos)"
+  },
+  "Pick your route first: use the hosted API, run a true open-weight model on your GPU, or rent a cloud GPU per hour.": {
+    "ar": "اختر مسارك أولاً: استخدم واجهة API المستضافة، أو شغّل نموذجاً مفتوح الأوزان على بطاقتك الرسومية، أو استأجر بطاقة GPU سحابية بالساعة.",
+    "es": "Elige primero tu ruta: usa la API alojada, ejecuta un modelo real de pesos abiertos en tu GPU o alquila una GPU en la nube por horas."
+  },
+  "Can You Run Nano Banana Locally? Download and Offline Status": {
+    "ar": "هل يمكنك تشغيل Nano Banana محلياً؟ حالة التنزيل والعمل دون اتصال",
+    "es": "¿Se puede ejecutar Nano Banana en local? Descarga y estado sin conexión"
+  },
+  "It is Google’s hosted Gemini image model with no public weights or official Windows .exe. A Python script runs locally as an API client only and still needs an internet connection; do not install unofficial .exe or APK installers.": {
+    "ar": "إنه نموذج صور Gemini المستضاف من Google دون أوزان عامة أو ملف Windows .exe رسمي. يعمل سكريبت Python محلياً كعميل API فقط ويحتاج إلى اتصال بالإنترنت؛ لا تثبّت ملفات .exe أو APK غير الرسمية.",
+    "es": "Es el modelo de imágenes Gemini alojado por Google, sin pesos públicos ni instalador oficial .exe para Windows. Un script de Python en local funciona solo como cliente API y sigue necesitando internet; no instales archivos .exe ni APK no oficiales."
+  },
+  "No GPU Needed": {
+    "ar": "لا يتطلب GPU",
+    "es": "Sin GPU local"
+  },
+  "1. Use the Official API": {
+    "ar": "1. استخدم واجهة API الرسمية",
+    "es": "1. Usa la API oficial"
+  },
+  "Call Google’s hosted Nano Banana 2.1 or Gemini 3.1 Flash Image model in Gemini App, AI Studio, or a local Python script.": {
+    "ar": "استدعِ نموذج Nano Banana 2.1 أو Gemini 3.1 Flash Image المستضاف من Google عبر تطبيق Gemini أو AI Studio أو سكريبت Python محلي.",
+    "es": "Invoca el modelo Nano Banana 2.1 o Gemini 3.1 Flash Image alojado por Google desde Gemini App, AI Studio o un script local en Python."
+  },
+  "Setup API Client": {
+    "ar": "إعداد عميل API",
+    "es": "Configurar cliente API"
+  },
+  "Python Guide": {
+    "ar": "دليل Python",
+    "es": "Guía de Python"
+  },
+  "16 GB+ GPU": {
+    "ar": "بطاقة GPU بسعة 16 GB+",
+    "es": "GPU de 16 GB+"
+  },
+  "2. Run Open Models Locally": {
+    "ar": "2. شغّل النماذج المفتوحة محلياً",
+    "es": "2. Ejecuta modelos abiertos en local"
+  },
+  "Download real open-weight alternatives such as Z-Image Turbo, GLM-Image, HiDream-O1-Image, or Qwen-Image-Edit-2511.": {
+    "ar": "نزّل بدائل حقيقية مفتوحة الأوزان مثل Z-Image Turbo أو GLM-Image أو HiDream-O1-Image أو Qwen-Image-Edit-2511.",
+    "es": "Descarga alternativas reales de pesos abiertos como Z-Image Turbo, GLM-Image, HiDream-O1-Image o Qwen-Image-Edit-2511."
+  },
+  "Match Your GPU": {
+    "ar": "طابق بطاقتك",
+    "es": "Elige según tu GPU"
+  },
+  "Open Models": {
+    "ar": "النماذج المفتوحة",
+    "es": "Modelos abiertos"
+  },
+  "Pay Per Hour": {
+    "ar": "الدفع بالساعة",
+    "es": "Pago por hora"
+  },
+  "3. Rent a Cloud GPU": {
+    "ar": "3. استأجر بطاقة GPU سحابية",
+    "es": "3. Alquila una GPU en la nube"
+  },
+  "Need 24 GB–80 GB+ VRAM for HunyuanImage 3.0, GLM-Image, or MiniMax H3 without buying hardware? Spin up an on-demand Pod and stop it when finished.": {
+    "ar": "هل تحتاج إلى 24 GB–80 GB+ من VRAM لتشغيل HunyuanImage 3.0 أو GLM-Image أو MiniMax H3 دون شراء عتاد؟ شغّل Pod عند الطلب وأوقفه فور الانتهاء.",
+    "es": "¿Necesitas entre 24 GB y 80 GB+ de VRAM para HunyuanImage 3.0, GLM-Image o MiniMax H3 sin comprar hardware? Inicia un Pod bajo demanda y detenlo al terminar."
+  },
+  "Launch RunPod →": {
+    "ar": "افتح RunPod ←",
+    "es": "Abrir RunPod →"
+  },
+  "Compare Costs": {
+    "ar": "قارن التكاليف",
+    "es": "Comparar costes"
+  },
+  "Referral link: qualifying usage may support this site at no extra cost to you. Check current": {
+    "ar": "رابط إحالة: الاستخدام المؤهل قد يدعم هذا الموقع دون أي تكلفة إضافية عليك. راجع أسعار",
+    "es": "Enlace de referido: el uso válido puede apoyar este sitio sin coste adicional para ti. Consulta los precios actuales de"
+  },
+  "RunPod vs Vast.ai": {
+    "ar": "RunPod مقابل Vast.ai",
+    "es": "RunPod frente a Vast.ai"
+  },
+  "pricing before renting.": {
+    "ar": "الحالية قبل الاستئجار.",
+    "es": "antes de alquilar."
+  },
+  "Open-Weight Models You Can Self-Host": {
+    "ar": "نماذج مفتوحة الأوزان يمكنك استضافتها ذاتياً",
+    "es": "Modelos de pesos abiertos para autoalojamiento"
+  },
+  "Ordered from practical single-GPU and editing routes to multi-GPU research releases. Expand any card for install commands, full specs, and visual examples.": {
+    "ar": "مرتّبة من مسارات البطاقة الواحدة والتحرير العملية إلى إصدارات البطاقات المتعددة. وسّع أي بطاقة لعرض أوامر التثبيت والمواصفات والأمثلة.",
+    "es": "Ordenados desde opciones prácticas de una sola GPU y edición hasta modelos multi-GPU. Despliega cualquier tarjeta para ver comandos, especificaciones y ejemplos."
+  },
+  "~108 GB Weights": {
+    "ar": "حوالي 108 GB أوزان",
+    "es": "~108 GB de pesos"
+  },
+  "Native text-to-image and text-to-video-audio generation with published hardware profiles for 2x32 GB lossless TP2 or ~24 GB int8 offload.": {
+    "ar": "توليد أصلي للصور والفيديو والصوت مع ملفات عتاد منشورة لـ 2x32 GB بدون فقدان TP2 أو ~24 GB مع تفريغ int8.",
+    "es": "Generación nativa de imagen y vídeo con audio con perfiles publicados para 2x32 GB TP2 sin pérdida o ~24 GB con offload int8."
+  },
+  "Official weight footprint:": {
+    "ar": "حجم الأوزان الرسمي:",
+    "es": "Tamaño oficial de pesos:"
+  },
+  "approximately 108 GB across components": {
+    "ar": "حوالي 108 GB عبر جميع المكونات",
+    "es": "aproximadamente 108 GB en total"
+  },
+  "Tested profiles:": {
+    "ar": "الملفات المختبرة:",
+    "es": "Perfiles probados:"
+  },
+  "2x RTX 5090 32 GB (TP2 offload) or 1x RTX 4090 24 GB (~18 GB peak w/ int8 offload)": {
+    "ar": "2x RTX 5090 32 GB (تفريغ TP2) أو 1x RTX 4090 24 GB (ذروة ~18 GB مع تفريغ int8)",
+    "es": "2x RTX 5090 de 32 GB (offload TP2) o 1x RTX 4090 de 24 GB (pico ~18 GB con offload int8)"
+  },
+  "📖 Read Full MiniMax H3 Guide": {
+    "ar": "📖 اقرأ دليل MiniMax H3 الكامل",
+    "es": "📖 Leer guía completa de MiniMax H3"
+  },
+  "Cloud API, Hosted, and Early-Access Models": {
+    "ar": "نماذج API السحابية والمستضافة والوصول المبكر",
+    "es": "Modelos API en la nube, alojados y de acceso anticipado"
+  },
+  "These models do not publish downloadable weights for offline local inference.": {
+    "ar": "هذه النماذج لا تنشر أوزاناً قابلة للتنزيل للتشغيل المحلي دون اتصال.",
+    "es": "Estos modelos no publican pesos descargables para inferencia local sin conexión."
+  },
+  "Python SDK quick start": {
+    "ar": "البدء السريع لحزمة Python SDK",
+    "es": "Inicio rápido con el SDK de Python"
   }
 }

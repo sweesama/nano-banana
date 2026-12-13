@@ -84,10 +84,22 @@ jobs:
             const fs = require("fs");
             const items = JSON.parse(fs.readFileSync(process.env.UNREVIEWED_MODELS_PATH, "utf8"));
             if (!items.length) process.exit(0);
-            console.log("New Artificial Analysis top-10 models have no entry in `scripts/model-registry.json` and need human review (license, open-weights status, install route):");
+            console.log("New Artificial Analysis top-10 models have no entry in `scripts/model-registry.json` and need human review before adding install guides:");
             console.log("");
             for (const m of items) {
-              console.log(`- **${m.name}** (${m.creator || "Unknown"}) — ${m.board}, Elo: ${m.elo ?? "n/a"}`);
+              const hf = m.hfDetection
+                ? (m.hfDetection.status === "open" && m.hfDetection.repoId
+                    ? `HF auto-detected: https://huggingface.co/${m.hfDetection.repoId}`
+                    : `HF check: ${m.hfDetection.status} (${m.hfDetection.checkedDate || "n/a"})`)
+                : "HF check: not run";
+              console.log(`### ${m.name} (${m.creator || "Unknown"})`);
+              console.log(`- Board: \`${m.board}\` | Elo: \`${m.elo ?? "n/a"}\` | ${hf}`);
+              console.log("- [ ] Confirm license & open-weights status (`scripts/model-registry.json`)");
+              console.log("- [ ] Verify official weights link (Hugging Face / GitHub / API docs)");
+              console.log("- [ ] Confirm VRAM tier (`8` / `16` / `24` / `multi`)");
+              console.log("- [ ] Verify install command source (Diffusers / ComfyUI / official repo)");
+              console.log("- [ ] Upload sample comparison images to R2 and add showcase alt text");
+              console.log("");
             }
           ')
           if [ -z "$BODY" ]; then

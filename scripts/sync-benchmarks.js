@@ -3,11 +3,29 @@ const path = require('path');
 const { SITE_URL, updateSitemapDates } = require('./content-metadata.cjs');
 const { syncPageSeo } = require('./sync-page-seo.cjs');
 const {
+  cleanModelText,
+  matchRegistryEntry,
+  renderModelDirectory,
   renderQuickstartRanking,
+  replaceQuickstartDirectoryBlock,
   replaceQuickstartRankingBlock,
   unreviewedModels,
   updateQuickstartLocaleJson,
 } = require('./quickstart-ranking.cjs');
+
+const HF_ORG_MAP = {
+  'black forest labs': 'black-forest-labs',
+  'black forest': 'black-forest-labs',
+  tencent: 'tencent',
+  alibaba: 'Qwen',
+  qwen: 'Qwen',
+  'microsoft ai': 'microsoft',
+  microsoft: 'microsoft',
+  openai: 'openai',
+  google: 'google',
+  klingai: 'Kwai-Kolors',
+  hidream: 'HiDream-ai',
+};
 
 const API_KEY = process.env.AA_API_KEY;
 const ROOT = path.resolve(__dirname, '..');
@@ -85,12 +103,13 @@ function formatPrice(value) {
 function textRows(data) {
   return data.map((item, index) => {
     const rank = Number(item.rank) || index + 1;
-    const creator = item.model_creator?.name || 'Unknown';
+    const creator = cleanModelText(item.model_creator?.name || 'Unknown');
+    const name = cleanModelText(item.name);
     return `              <tr class="${rowClass(rank)}">
                 <td style="font-weight:${rank <= 3 ? 800 : 700};color:${rank === 1 ? '#ffd700' : rank === 2 ? '#e5e7eb' : rank === 3 ? '#fb923c' : '#d1d5db'};font-size:1.1rem;">${rank}</td>
                 <td style="color:#9ca3af;">—</td>
                 <td>${creatorCell(creator)}</td>
-                <td style="font-weight:600;">${escapeHtml(item.name)}</td>
+                <td style="font-weight:600;">${escapeHtml(name)}</td>
                 <td style="text-align:center;font-weight:${rank <= 3 ? 700 : 600};color:#fff;font-size:1.05rem;">${Number(item.elo).toLocaleString()}</td>
                 <td style="text-align:center;color:#6b7280;font-size:0.85rem;">${formatCi(item.ci_95)}</td>
                 <td data-field="samples" style="text-align:center;color:#9ca3af;">${formatSamples(item.samples)}</td>
@@ -103,12 +122,13 @@ function textRows(data) {
 function editingRows(data) {
   return data.map((item, index) => {
     const rank = Number(item.rank) || index + 1;
-    const creator = item.model_creator?.name || 'Unknown';
+    const creator = cleanModelText(item.model_creator?.name || 'Unknown');
+    const name = cleanModelText(item.name);
     return `              <tr class="${rowClass(rank)}">
                 <td style="font-weight:${rank <= 3 ? 800 : 700};color:${rank === 1 ? '#ffd700' : rank === 2 ? '#e5e7eb' : rank === 3 ? '#fb923c' : '#4ade80'};font-size:1.1rem;">${rank}</td>
                 <td style="color:#9ca3af;">—</td>
                 <td>${creatorCell(creator)}</td>
-                <td style="font-weight:600;">${escapeHtml(item.name)}</td>
+                <td style="font-weight:600;">${escapeHtml(name)}</td>
                 <td style="text-align:center;font-weight:${rank <= 3 ? 700 : 600};color:${rank <= 3 ? '#fff' : '#4ade80'};font-size:1.05rem;">${Number(item.elo).toLocaleString()}</td>
                 <td style="text-align:center;color:#6b7280;font-size:0.85rem;">${formatCi(item.ci_95)}</td>
                 <td data-field="samples" style="text-align:center;color:#9ca3af;">${formatSamples(item.samples)}</td>
@@ -198,6 +218,90 @@ function writeBenchmarkSnapshot(html, date, webDir = path.join(ROOT, 'web'), wri
   }
 }
 
+function stripVariantSuffix(name) {
+  return cleanModelText(name)
+    .replace(/\s*\([^)]*\)\s*/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function normalizeSlug(value) {
+  return cleanModelText(value).toLowerCase().replace(/[^a-z0-9]+/g, '');
+}
+
+function repoMatchesModel(repo, baseName, creator) {
+  const repoId = String(repo?.id || '');
+  const parts = repoId.split('/');
+  if (parts.length !== 2 || !parts[0] || !parts[1]) return false;
+  if (repo.private || repo.disabled) return false;
+
+  const repoOrg = parts[0].toLowerCase();
+  const mappedOrg = HF_ORG_MAP[cleanModelText(creator).toLowerCase()];
+  if (mappedOrg) {
+    if (repoOrg !== mappedOrg.toLowerCase()) return false;
+  } else {
+    const creatorSlug = normalizeSlug(creator);
+    if (!creatorSlug || normalizeSlug(repoOrg) !== creatorSlug) return false;
+  }
+
+  const coreName = stripVariantSuffix(baseName).replace(/\bimage\b/gi, ' ').replace(/\s+/g, ' ').trim();
+  const coreSlug = normalizeSlug(coreName || baseName);
+  const repoSlug = normalizeSlug(parts[1]);
+  return Boolean(coreSlug && repoSlug.includes(coreSlug));
+}
+
+async function detectHuggingFaceWeights(models = [], {
+  fetchFn = fetch,
+  date = new Date().toISOString().slice(0, 10),
+  timeoutMs = 10000,
+} = {}) {
+  const checkedDate = cleanModelText(date).slice(0, 10);
+  const detections = new Map();
+  const seen = new Set();
+
+  for (const item of models) {
+    const label = cleanModelText(item?.name || item?.slug || '');
+    if (!label) continue;
+    const key = label.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+
+    const baseName = stripVariantSuffix(label) || label;
+    const creator = cleanModelText(item?.model_creator?.name || item?.creator || '');
+    const org = HF_ORG_MAP[creator.toLowerCase()] || null;
+    const url = `https://huggingface.co/api/models?search=${encodeURIComponent(baseName)}&limit=10`;
+
+    const controller = typeof AbortController === 'function' ? new AbortController() : null;
+    const timer = controller ? setTimeout(() => controller.abort(), timeoutMs) : null;
+    try {
+      const response = await fetchFn(url, {
+        headers: { accept: 'application/json' },
+        ...(controller ? { signal: controller.signal } : {}),
+      });
+      if (!response.ok) {
+        console.warn(`HF lookup failed for "${label}": HTTP ${response.status}`);
+        detections.set(key, { status: 'unverified', checkedDate, repoId: null, org });
+        continue;
+      }
+      const repos = await response.json();
+      const match = Array.isArray(repos)
+        ? repos.find(repo => repoMatchesModel(repo, baseName, creator))
+        : null;
+      if (match) {
+        detections.set(key, { status: 'open', checkedDate, repoId: match.id, org: match.id.split('/')[0] });
+      } else {
+        detections.set(key, { status: 'api_only', checkedDate, repoId: null, org });
+      }
+    } catch (error) {
+      console.warn(`HF lookup error for "${label}": ${error.message}`);
+      detections.set(key, { status: 'unverified', checkedDate, repoId: null, org });
+    } finally {
+      if (timer) clearTimeout(timer);
+    }
+  }
+  return detections;
+}
+
 function writeQuickstartSnapshot({
   textToImage,
   imageEditing,
@@ -205,6 +309,7 @@ function writeQuickstartSnapshot({
   webDir = path.join(ROOT, 'web'),
   registryPath = path.join(ROOT, 'scripts', 'model-registry.json'),
   localeJsonPath = path.join(ROOT, 'scripts', 'locale-pages', 'guides', 'quickstart.html.json'),
+  detections = null,
   write = fs.writeFileSync,
 } = {}) {
   const registry = JSON.parse(fs.readFileSync(registryPath, 'utf8'));
@@ -223,8 +328,11 @@ function writeQuickstartSnapshot({
   try {
     updateQuickstartLocaleJson({ textToImage, editing: imageEditing, registry, localeJsonPath, write });
     const original = fs.readFileSync(quickstartPath, 'utf8').replace(/\r\n/g, '\n');
-    const block = renderQuickstartRanking({ textToImage, editing: imageEditing, registry, date });
-    const updated = replaceQuickstartRankingBlock(original, block);
+    const block = renderQuickstartRanking({ textToImage, editing: imageEditing, registry, detections, date });
+    let updated = replaceQuickstartRankingBlock(original, block);
+    if (updated.includes('<!-- MODEL-DIRECTORY:START -->')) {
+      updated = replaceQuickstartDirectoryBlock(updated, renderModelDirectory(registry));
+    }
     const changed = updated !== original;
     if (changed) write(quickstartPath, updated, 'utf8');
     syncPageSeo({
@@ -238,7 +346,7 @@ function writeQuickstartSnapshot({
     throw error;
   }
 
-  return unreviewedModels({ textToImage, editing: imageEditing, registry });
+  return unreviewedModels({ textToImage, editing: imageEditing, registry, detections });
 }
 
 async function main() {
@@ -249,13 +357,23 @@ async function main() {
   ]);
   const now = new Date();
   const isoDate = now.toISOString().slice(0, 10);
+  const registry = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'model-registry.json'), 'utf8'));
+  const candidates = [...textToImage.slice(0, 10), ...imageEditing.slice(0, 10)].filter(item => {
+    const entry = matchRegistryEntry(item, registry);
+    return !entry || entry.openWeights === null || entry.openWeights === undefined;
+  });
+  const detections = await detectHuggingFaceWeights(candidates, { date: isoDate });
+
   const html = refreshBenchmarkHtml(fs.readFileSync(HTML_PATH, 'utf8'), textToImage, imageEditing, now);
   writeBenchmarkSnapshot(html, isoDate);
-  const unreviewed = writeQuickstartSnapshot({ textToImage, imageEditing, date: isoDate });
+  const unreviewed = writeQuickstartSnapshot({ textToImage, imageEditing, date: isoDate, detections });
 
   console.log('Updated ' + textToImage.length + ' text-to-image and ' + imageEditing.length + ' image-editing models.');
-  console.log('Top 5 Text-to-Image:', textToImage.slice(0, 5).map(m => `${m.name} (${m.elo})`).join(', '));
-  console.log('Top 5 Image Editing:', imageEditing.slice(0, 5).map(m => `${m.name} (${m.elo})`).join(', '));
+  console.log('Top 5 Text-to-Image:', textToImage.slice(0, 5).map(m => `${cleanModelText(m.name)} (${m.elo})`).join(', '));
+  console.log('Top 5 Image Editing:', imageEditing.slice(0, 5).map(m => `${cleanModelText(m.name)} (${m.elo})`).join(', '));
+  if (detections.size) {
+    console.log('HF weight checks:', [...detections.entries()].map(([k, v]) => `${k}=${v.status}${v.repoId ? `(${v.repoId})` : ''}`).join(', '));
+  }
   console.log(`Unreviewed top-10 models (${unreviewed.length}):`, unreviewed.map(m => `${m.name} [${m.board}]`).join(', ') || 'none');
   console.log('Snapshot date: ' + isoDate);
 
@@ -263,8 +381,9 @@ async function main() {
     const lines = [
       `## Benchmark & Quick Start Ranking Sync (${isoDate})`,
       '',
-      `- Text-to-Image Top 5: ${textToImage.slice(0, 5).map(m => `${m.name} (${m.elo})`).join(', ')}`,
-      `- Image Editing Top 5: ${imageEditing.slice(0, 5).map(m => `${m.name} (${m.elo})`).join(', ')}`,
+      `- Text-to-Image Top 5: ${textToImage.slice(0, 5).map(m => `${cleanModelText(m.name)} (${m.elo})`).join(', ')}`,
+      `- Image Editing Top 5: ${imageEditing.slice(0, 5).map(m => `${cleanModelText(m.name)} (${m.elo})`).join(', ')}`,
+      `- Hugging Face checks (${detections.size}): ${detections.size ? [...detections.entries()].map(([k, v]) => `${k} -> ${v.status}${v.repoId ? ` (${v.repoId})` : ''}`).join('; ') : 'None'}`,
       `- Unreviewed Top-10 Models (${unreviewed.length}): ${unreviewed.length ? unreviewed.map(m => `${m.name} (${m.creator}, ${m.board})`).join('; ') : 'None'}`,
       '',
     ];
@@ -286,4 +405,9 @@ if (require.main === module) {
   });
 }
 
-module.exports = { refreshBenchmarkHtml, writeBenchmarkSnapshot, writeQuickstartSnapshot };
+module.exports = {
+  detectHuggingFaceWeights,
+  refreshBenchmarkHtml,
+  writeBenchmarkSnapshot,
+  writeQuickstartSnapshot,
+};

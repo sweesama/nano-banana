@@ -1,18 +1,38 @@
 [
   {
     "name": "Nano Banana 3",
-    "match": ["nano banana 3", "gemini-nano-banana-3"],
+    "match": ["nano banana 3", "nanobanana 3", "gemini-nano-banana-3"],
     "openWeights": false,
     "license": "Proprietary",
+    "vramTier": null,
+    "vramLabel": "Cloud API only",
+    "bestFor": "Google flagship cloud API and Gemini App generation",
     "localRoute": "#nano-banana",
+    "links": {
+      "hf": null,
+      "github": null,
+      "demo": "https://ai.google.dev/gemini-api/docs/image-generation"
+    },
+    "image": null,
+    "order": 101,
     "source": "https://ai.google.dev/gemini-api/docs/image-generation"
   },
   {
     "name": "Nano Banana 2",
-    "match": ["nano banana 2", "nano banana pro", "gemini-3.1-flash-image"],
+    "match": ["nano banana 2", "nanobanana 2", "nano banana pro", "gemini-3.1-flash-image"],
     "openWeights": false,
     "license": "Proprietary",
+    "vramTier": null,
+    "vramLabel": "Cloud API only",
+    "bestFor": "Reasoning-driven cloud generation via Gemini API",
     "localRoute": "#nano-banana",
+    "links": {
+      "hf": null,
+      "github": null,
+      "demo": "https://ai.google.dev/gemini-api/docs/image-generation"
+    },
+    "image": null,
+    "order": 102,
     "source": "https://ai.google.dev/gemini-api/docs/image-generation"
   },
   {
@@ -20,7 +40,17 @@
     "match": ["gpt image 2.6", "gpt image 2.5"],
     "openWeights": null,
     "license": null,
+    "vramTier": null,
+    "vramLabel": null,
+    "bestFor": "Artificial Analysis top-ranked OpenAI series",
     "localRoute": null,
+    "links": {
+      "hf": null,
+      "github": null,
+      "demo": null
+    },
+    "image": null,
+    "order": 103,
     "source": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
   },
   {
@@ -28,7 +58,17 @@
     "match": ["gpt image 2", "chatgpt image 2"],
     "openWeights": false,
     "license": "Proprietary",
+    "vramTier": null,
+    "vramLabel": "Cloud API only",
+    "bestFor": "OpenAI API and ChatGPT hosted generation",
     "localRoute": "#chatgpt-image-2",
+    "links": {
+      "hf": null,
+      "github": null,
+      "demo": "https://developers.openai.com/api/docs/models/gpt-image-2"
+    },
+    "image": null,
+    "order": 104,
     "source": "https://developers.openai.com/api/docs/models/gpt-image-2"
   },
   {
@@ -36,7 +76,17 @@
     "match": ["seedream 4.5", "seedream4_5"],
     "openWeights": false,
     "license": "Proprietary",
+    "vramTier": null,
+    "vramLabel": "Cloud API only",
+    "bestFor": "Alternative proprietary cloud image route",
     "localRoute": "#seedream",
+    "links": {
+      "hf": null,
+      "github": null,
+      "demo": "https://seed.bytedance.com/en/seedream4_5"
+    },
+    "image": null,
+    "order": 105,
     "source": "https://seed.bytedance.com/en/seedream4_5"
   },
   {
@@ -44,7 +94,17 @@
     "match": ["mai-image-2.7"],
     "openWeights": null,
     "license": null,
+    "vramTier": null,
+    "vramLabel": null,
+    "bestFor": "Top-ranked image editing series on Artificial Analysis",
     "localRoute": null,
+    "links": {
+      "hf": null,
+      "github": null,
+      "demo": null
+    },
+    "image": null,
+    "order": 106,
     "source": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
   },
   {
@@ -52,7 +112,17 @@
     "match": ["flux 3.1"],
     "openWeights": null,
     "license": null,
+    "vramTier": null,
+    "vramLabel": null,
+    "bestFor": "Artificial Analysis Fast and Quality leaderboard tracks",
     "localRoute": null,
+    "links": {
+      "hf": null,
+      "github": null,
+      "demo": null
+    },
+    "image": null,
+    "order": 107,
     "source": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
   },
   {
@@ -60,7 +130,17 @@
     "match": ["flux 3"],
     "openWeights": false,
     "license": "Early Access",
+    "vramTier": null,
+    "vramLabel": "Early Access API",
+    "bestFor": "Multimodal image, video, and audio preview",
     "localRoute": "#flux-3",
+    "links": {
+      "hf": null,
+      "github": null,
+      "demo": "https://bfl.ai/blog/flux-3"
+    },
+    "image": "https://cdn.sanity.io/images/2gpum2i6/production/67e6dbce8f40db2163330184d35c8dfe4d80bb32-3400x3659.png?fm=webp&fit=max&w=1200&q=72",
+    "order": 108,
     "source": "https://bfl.ai/blog/flux-3"
   },
   {
@@ -68,7 +148,17 @@
     "match": ["kling image 4.0"],
     "openWeights": null,
     "license": null,
+    "vramTier": null,
+    "vramLabel": null,
+    "bestFor": "Artificial Analysis high-Elo text-to-image and editing track",
     "localRoute": null,
+    "links": {
+      "hf": null,
+      "github": null,
+      "demo": null
+    },
+    "image": null,
+    "order": 109,
     "source": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
   },
   {
@@ -76,7 +166,17 @@
     "match": ["qwen-image 3.0", "qwen image 3.0"],
     "openWeights": false,
     "license": "Hosted Only",
+    "vramTier": null,
+    "vramLabel": "Hosted preview only",
+    "bestFor": "4.5K-token prompts, dense layouts, 10px text via Qwen Chat",
     "localRoute": "#qwen-image-3",
+    "links": {
+      "hf": null,
+      "github": null,
+      "demo": "https://chat.qwen.ai/?inputFeature=t2i"
+    },
+    "image": "https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/qwen-image-3/compressed_1.webp",
+    "order": 110,
     "source": "https://www.nano-banana.live/guides/quickstart.html#qwen-image-3"
   },
   {
@@ -84,7 +184,17 @@
     "match": ["qwen-image-edit-2511", "qwen image edit 2511"],
     "openWeights": true,
     "license": "Apache-2.0",
+    "vramTier": "multi",
+    "vramLabel": "20B BF16 · verify offload or multi-GPU",
+    "bestFor": "Image editing, subject consistency, LoRA workflows",
     "localRoute": "#qwen-image",
+    "links": {
+      "hf": "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+      "github": "https://github.com/QwenLM/Qwen-Image",
+      "demo": "https://chat.qwen.ai"
+    },
+    "image": null,
+    "order": 1,
     "source": "https://huggingface.co/Qwen/Qwen-Image-Edit-2511"
   },
   {
@@ -92,7 +202,17 @@
     "match": ["hunyuanimage 3.0", "hunyuanimage-3.0", "hunyuan image 3.0"],
     "openWeights": true,
     "license": "Tencent Hunyuan Community License",
+    "vramTier": "multi",
+    "vramLabel": "Base ≥ 3×80 GB, Instruct ≥ 8×80 GB",
+    "bestFor": "CoT reasoning, editing, multi-image fusion (up to 3 inputs)",
     "localRoute": "#hunyuan-image",
+    "links": {
+      "hf": "https://huggingface.co/tencent/HunyuanImage-3.0-Instruct",
+      "github": "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0",
+      "demo": null
+    },
+    "image": "https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/hunyuan%203.0%20instruct/d9c4f6f7f800a9b4c905.png",
+    "order": 2,
     "source": "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0"
   },
   {
@@ -100,7 +220,17 @@
     "match": ["hidream-o1-image", "hidream o1 image"],
     "openWeights": true,
     "license": "MIT",
+    "vramTier": null,
+    "vramLabel": "8B UiT · verify full or Dev variant",
+    "bestFor": "Long-text rendering, instruction editing, up to 2048px",
     "localRoute": "#hidream-o1-image",
+    "links": {
+      "hf": "https://huggingface.co/HiDream-ai/HiDream-O1-Image",
+      "github": "https://github.com/HiDream-ai/HiDream-O1-Image",
+      "demo": "https://huggingface.co/spaces/HiDream-ai/HiDream-O1-Image"
+    },
+    "image": "https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/HiDream/general.webp",
+    "order": 3,
     "source": "https://huggingface.co/HiDream-ai/HiDream-O1-Image"
   },
   {
@@ -108,7 +238,17 @@
     "match": ["z-image turbo", "z-image"],
     "openWeights": true,
     "license": "Open weights",
+    "vramTier": "16",
+    "vramLabel": "Fits within 16 GB consumer GPU memory",
+    "bestFor": "Fast 8-step local generation on single GPUs",
     "localRoute": "#z-image",
+    "links": {
+      "hf": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+      "github": null,
+      "demo": "https://lmarena.ai/?chat-modality=image"
+    },
+    "image": "https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/Z-Image%20-%20Efficient%20Image%20Generation%20with%20Single-Stream%20Diffusion/imgi_8_5.png",
+    "order": 4,
     "source": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"
   },
   {
@@ -116,7 +256,17 @@
     "match": ["glm-image", "glm image"],
     "openWeights": true,
     "license": "Open weights",
+    "vramTier": "24",
+    "vramLabel": "~23 GB with CPU offload (34–45 GB native)",
+    "bestFor": "Dense knowledge layouts and glyph text rendering",
     "localRoute": "#glm-image",
+    "links": {
+      "hf": "https://huggingface.co/zai-org/GLM-Image",
+      "github": null,
+      "demo": null
+    },
+    "image": "https://raw.githubusercontent.com/zai-org/GLM-Image/main/resources/show_case_t2i.jpeg",
+    "order": 5,
     "source": "https://huggingface.co/zai-org/GLM-Image"
   },
   {
@@ -124,7 +274,17 @@
     "match": ["minimax h3", "minimax-h3"],
     "openWeights": true,
     "license": "Open weights",
+    "vramTier": "multi",
+    "vramLabel": "2x32 GB lossless TP2, or ~24 GB int8 offload",
+    "bestFor": "Native T2I and T2VA generation (~108 GB weights)",
     "localRoute": "minimax-h3-locally.html",
+    "links": {
+      "hf": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+      "github": "https://github.com/MiniMax-AI/MiniMax-H3",
+      "demo": null
+    },
+    "image": null,
+    "order": 6,
     "source": "https://github.com/MiniMax-AI/MiniMax-H3"
   }
 ]
