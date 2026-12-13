@@ -1,0 +1,130 @@
+[
+  {
+    "name": "Nano Banana 3",
+    "match": ["nano banana 3", "gemini-nano-banana-3"],
+    "openWeights": false,
+    "license": "Proprietary",
+    "localRoute": "#nano-banana",
+    "source": "https://ai.google.dev/gemini-api/docs/image-generation"
+  },
+  {
+    "name": "Nano Banana 2",
+    "match": ["nano banana 2", "nano banana pro", "gemini-3.1-flash-image"],
+    "openWeights": false,
+    "license": "Proprietary",
+    "localRoute": "#nano-banana",
+    "source": "https://ai.google.dev/gemini-api/docs/image-generation"
+  },
+  {
+    "name": "GPT Image 2.6 / 2.5",
+    "match": ["gpt image 2.6", "gpt image 2.5"],
+    "openWeights": null,
+    "license": null,
+    "localRoute": null,
+    "source": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+  },
+  {
+    "name": "GPT Image 2",
+    "match": ["gpt image 2", "chatgpt image 2"],
+    "openWeights": false,
+    "license": "Proprietary",
+    "localRoute": "#chatgpt-image-2",
+    "source": "https://developers.openai.com/api/docs/models/gpt-image-2"
+  },
+  {
+    "name": "Seedream 4.5",
+    "match": ["seedream 4.5", "seedream4_5"],
+    "openWeights": false,
+    "license": "Proprietary",
+    "localRoute": "#seedream",
+    "source": "https://seed.bytedance.com/en/seedream4_5"
+  },
+  {
+    "name": "MAI-Image-2.7",
+    "match": ["mai-image-2.7"],
+    "openWeights": null,
+    "license": null,
+    "localRoute": null,
+    "source": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+  },
+  {
+    "name": "FLUX 3.1 Image",
+    "match": ["flux 3.1"],
+    "openWeights": null,
+    "license": null,
+    "localRoute": null,
+    "source": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+  },
+  {
+    "name": "FLUX 3",
+    "match": ["flux 3"],
+    "openWeights": false,
+    "license": "Early Access",
+    "localRoute": "#flux-3",
+    "source": "https://bfl.ai/blog/flux-3"
+  },
+  {
+    "name": "Kling Image 4.0",
+    "match": ["kling image 4.0"],
+    "openWeights": null,
+    "license": null,
+    "localRoute": null,
+    "source": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+  },
+  {
+    "name": "Qwen-Image 3.0",
+    "match": ["qwen-image 3.0", "qwen image 3.0"],
+    "openWeights": false,
+    "license": "Hosted Only",
+    "localRoute": "#qwen-image-3",
+    "source": "https://www.nano-banana.live/guides/quickstart.html#qwen-image-3"
+  },
+  {
+    "name": "Qwen-Image-Edit-2511",
+    "match": ["qwen-image-edit-2511", "qwen image edit 2511"],
+    "openWeights": true,
+    "license": "Apache-2.0",
+    "localRoute": "#qwen-image",
+    "source": "https://huggingface.co/Qwen/Qwen-Image-Edit-2511"
+  },
+  {
+    "name": "HunyuanImage 3.0",
+    "match": ["hunyuanimage 3.0", "hunyuanimage-3.0", "hunyuan image 3.0"],
+    "openWeights": true,
+    "license": "Tencent Hunyuan Community License",
+    "localRoute": "#hunyuan-image",
+    "source": "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0"
+  },
+  {
+    "name": "HiDream-O1-Image",
+    "match": ["hidream-o1-image", "hidream o1 image"],
+    "openWeights": true,
+    "license": "MIT",
+    "localRoute": "#hidream-o1-image",
+    "source": "https://huggingface.co/HiDream-ai/HiDream-O1-Image"
+  },
+  {
+    "name": "Z-Image / Turbo",
+    "match": ["z-image turbo", "z-image"],
+    "openWeights": true,
+    "license": "Open weights",
+    "localRoute": "#z-image",
+    "source": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"
+  },
+  {
+    "name": "GLM-Image",
+    "match": ["glm-image", "glm image"],
+    "openWeights": true,
+    "license": "Open weights",
+    "localRoute": "#glm-image",
+    "source": "https://huggingface.co/zai-org/GLM-Image"
+  },
+  {
+    "name": "MiniMax H3",
+    "match": ["minimax h3", "minimax-h3"],
+    "openWeights": true,
+    "license": "Open weights",
+    "localRoute": "minimax-h3-locally.html",
+    "source": "https://github.com/MiniMax-AI/MiniMax-H3"
+  }
+]

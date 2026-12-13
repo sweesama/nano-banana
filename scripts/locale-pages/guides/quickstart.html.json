@@ -2278,5 +2278,113 @@
   "Z-Image Decoupled-DMD algorithm diagram": {
     "ar": "مخطط خوارزمية Decoupled-DMD في Z-Image",
     "es": "Diagrama del algoritmo Decoupled-DMD de Z-Image"
+  },
+  "Live Leaderboard Snapshot": {
+    "ar": "لقطة الترتيب المباشر للنماذج",
+    "es": "Clasificación actual de modelos"
+  },
+  "Top 5 models on Artificial Analysis paired with local deployment status.": {
+    "ar": "أفضل 5 نماذج على Artificial Analysis مقترنة بحالة التشغيل المحلي.",
+    "es": "Los 5 mejores modelos en Artificial Analysis junto con su estado de despliegue local."
+  },
+  "Text-to-Image Top 5": {
+    "ar": "أفضل 5 نماذج تحويل النص إلى صورة",
+    "es": "Top 5 de texto a imagen"
+  },
+  "Image Editing Top 5": {
+    "ar": "أفضل 5 نماذج تحرير الصور",
+    "es": "Top 5 de edición de imágenes"
+  },
+  "Creator": {
+    "ar": "المطوّر",
+    "es": "Creador"
+  },
+  "Elo": {
+    "ar": "Elo",
+    "es": "Elo"
+  },
+  "Weights": {
+    "ar": "الأوزان",
+    "es": "Pesos"
+  },
+  "Unverified": {
+    "ar": "غير مُتحقّق",
+    "es": "Sin verificar"
+  },
+  "Top open-weight models you can run yourself": {
+    "ar": "أبرز النماذج مفتوحة الأوزان التي يمكنك تشغيلها محلياً",
+    "es": "Principales modelos de pesos abiertos que puedes ejecutar en local"
+  },
+  "Snapshot": {
+    "ar": "لقطة البيانات",
+    "es": "Instantánea"
+  },
+  "source: Artificial Analysis": {
+    "ar": "المصدر: Artificial Analysis",
+    "es": "fuente: Artificial Analysis"
+  },
+  "From leaderboard": {
+    "ar": "من التصنيف",
+    "es": "Del ranking"
+  },
+  "Verified local guide": {
+    "ar": "دليل محلي مُتحقّق",
+    "es": "Guía local verificada"
+  },
+  "GPT Image 2.6 Sunburst (max)": {
+    "ar": "GPT Image 2.6 Sunburst (max)",
+    "es": "GPT Image 2.6 Sunburst (max)"
+  },
+  "GPT Image 2.6 Flare (max)": {
+    "ar": "GPT Image 2.6 Flare (max)",
+    "es": "GPT Image 2.6 Flare (max)"
+  },
+  "GPT Image 2.5 Sunburst (max)": {
+    "ar": "GPT Image 2.5 Sunburst (max)",
+    "es": "GPT Image 2.5 Sunburst (max)"
+  },
+  "GPT Image 2.5 Flare (max)": {
+    "ar": "GPT Image 2.5 Flare (max)",
+    "es": "GPT Image 2.5 Flare (max)"
+  },
+  "Nano Banana 3": {
+    "ar": "Nano Banana 3",
+    "es": "Nano Banana 3"
+  },
+  "MAI-Image-2.7": {
+    "ar": "MAI-Image-2.7",
+    "es": "MAI-Image-2.7"
+  },
+  "GPT Image 2.6 / 2.5": {
+    "ar": "GPT Image 2.6 / 2.5",
+    "es": "GPT Image 2.6 / 2.5"
+  },
+  "FLUX 3.1 Image": {
+    "ar": "FLUX 3.1 Image",
+    "es": "FLUX 3.1 Image"
+  },
+  "Kling Image 4.0": {
+    "ar": "Kling Image 4.0",
+    "es": "Kling Image 4.0"
+  },
+  "MiniMax H3": {
+    "ar": "MiniMax H3",
+    "es": "MiniMax H3"
+  },
+  "Can You Run Nano Banana as a Local AI Image Model?": {
+    "ar": "هل يمكنك تشغيل Nano Banana كنموذج صور محلي بالذكاء الاصطناعي؟",
+    "es": "¿Puedes ejecutar Nano Banana como un modelo de imagen local?"
+  },
+  "OpenAI": {
+    "ar": "OpenAI",
+    "es": "OpenAI"
+  },
+  "Google": {
+    "ar": "Google",
+    "es": "Google"
+  },
+  "Microsoft AI": {
+    "ar": "Microsoft AI",
+    "es": "Microsoft AI"
   }
 }

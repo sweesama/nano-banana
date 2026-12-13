@@ -599,11 +599,19 @@
       }
     }
 
+    .ranking-boards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 8px;
+    }
+
     @media (max-width: 980px) {
       .overview-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
-      .decision-grid {
+      .decision-grid,
+      .ranking-boards {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
@@ -617,6 +625,7 @@
         grid-template-columns: minmax(0, 1fr);
       }
       .decision-grid,
+      .ranking-boards,
       .featured-model-strip {
         grid-template-columns: 1fr;
       }
@@ -746,6 +755,132 @@
         </a>
       </div>
     </div>
+
+    <!-- MODEL-RANKING:START -->
+    <div class="overview-panel" id="live-model-ranking" style="margin-top: 24px;">
+      <div class="overview-top">
+        <div>
+          <h3>Live Leaderboard Snapshot</h3>
+          <p>Top 5 models on Artificial Analysis paired with local deployment status.</p>
+        </div>
+      </div>
+      <div class="ranking-boards">
+        <div class="table-wrapper" style="margin-top: 14px;">
+          <h4>Text-to-Image Top 5</h4>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Model</th>
+                <th>Creator</th>
+                <th>Elo</th>
+                <th>Weights</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>GPT Image 2.6 Sunburst (max)</td>
+                <td>OpenAI</td>
+                <td>1,264</td>
+                <td><span class="badge badge-gray">Unverified</span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>GPT Image 2.6 Flare (max)</td>
+                <td>OpenAI</td>
+                <td>1,228</td>
+                <td><span class="badge badge-gray">Unverified</span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>GPT Image 2.5 Sunburst (max)</td>
+                <td>OpenAI</td>
+                <td>1,227</td>
+                <td><span class="badge badge-gray">Unverified</span></td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>GPT Image 2.5 Flare (max)</td>
+                <td>OpenAI</td>
+                <td>1,212</td>
+                <td><span class="badge badge-gray">Unverified</span></td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>Nano Banana 3</td>
+                <td>Google</td>
+                <td>1,212</td>
+                <td><span class="badge badge-gray">Closed</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-wrapper" style="margin-top: 14px;">
+          <h4>Image Editing Top 5</h4>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Model</th>
+                <th>Creator</th>
+                <th>Elo</th>
+                <th>Weights</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>MAI-Image-2.7</td>
+                <td>Microsoft AI</td>
+                <td>1,217</td>
+                <td><span class="badge badge-gray">Unverified</span></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>GPT Image 2.6 Sunburst (max)</td>
+                <td>OpenAI</td>
+                <td>1,211</td>
+                <td><span class="badge badge-gray">Unverified</span></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>GPT Image 2.6 Flare (max)</td>
+                <td>OpenAI</td>
+                <td>1,207</td>
+                <td><span class="badge badge-gray">Unverified</span></td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>GPT Image 2.5 Sunburst (max)</td>
+                <td>OpenAI</td>
+                <td>1,205</td>
+                <td><span class="badge badge-gray">Unverified</span></td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>Nano Banana 3</td>
+                <td>Google</td>
+                <td>1,189</td>
+                <td><span class="badge badge-gray">Closed</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div style="margin-top: 18px;">
+        <h4>Top open-weight models you can run yourself</h4>
+        <ul>
+          <li><a href="#qwen-image">Qwen-Image-Edit-2511</a> (<span>Verified local guide</span>)</li>
+          <li><a href="#hunyuan-image">HunyuanImage 3.0</a> (<span>Verified local guide</span>)</li>
+          <li><a href="#hidream-o1-image">HiDream-O1-Image</a> (<span>Verified local guide</span>)</li>
+          <li><a href="#z-image">Z-Image / Turbo</a> (<span>Verified local guide</span>)</li>
+          <li><a href="#glm-image">GLM-Image</a> (<span>Verified local guide</span>)</li>
+        </ul>
+      </div>
+      <p class="overview-note">Snapshot <time datetime="2026-12-13">2026-12-13</time> · <span>source: Artificial Analysis</span></p>
+    </div>
+    <!-- MODEL-RANKING:END -->
 
     <div class="overview-panel" style="margin-top: 24px;">
       <div class="overview-top">
