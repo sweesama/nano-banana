@@ -136,7 +136,7 @@ assert.doesNotMatch(sanitized, /<link rel="icon"/);
 const baseArticle = {
   title: 'Gemini image API deployment boundary explained',
   description: 'A source-backed explanation of hosted image inference, local clients, and separately released open-weight models for practical deployment decisions.',
-  content: `<h2>Cloud route</h2><p>Read <a href="${sourceUrl}">Google's documentation</a>, <a href="${internalOne}">the FAQ</a>, and <a href="${internalTwo}">the quickstart</a>.</p><h2>Decision</h2><ul><li>Privacy</li><li>Cost</li><li>Hardware</li></ul>`,
+  content: `<h2>Cloud route</h2><p>Read <a href="${sourceUrl}">Google's documentation</a>, <a href="${internalOne}">the FAQ</a>, and <a href="${internalTwo}">the quickstart</a>.</p><h2>Decision</h2><ul><li>Privacy</li><li>Cost</li><li>Hardware</li></ul><p>Review the route checklist in <a href="${internalTwo}">our quickstart guide</a> before deploying.</p>`,
 };
 
 assert.doesNotThrow(() => validateArticle(baseArticle, item, cluster));
@@ -159,6 +159,11 @@ assert.throws(
   () => validateArticle({ ...baseArticle, content: `${baseArticle.content}<p>Use the free tier.</p>` }, item, cluster),
   /pricing page/,
 );
+assert.throws(
+  () => validateArticle({ ...baseArticle, content: `<h2>Cloud route</h2><p>Read <a href="${sourceUrl}">Google's documentation</a>, <a href="${internalOne}">the FAQ</a>, and <a href="${internalTwo}">the quickstart</a>.</p>` }, item, cluster),
+  /quickstart\.html/,
+);
+assert.equal(isRepairableContentError(new Error('Article must link to /guides/quickstart.html in both the intro and conclusion.')), true);
 assert.throws(
   () => validateArticle({ ...baseArticle, description: `${baseArticle.description.slice(0, -1)}, and.` }, item, cluster),
   /incomplete phrase/,

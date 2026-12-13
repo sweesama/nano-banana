@@ -3,6 +3,10 @@
     "ar": "البداية السريعة مع Nano Banana: خطوات البدء",
     "es": "Inicio rápido de Nano Banana: pasos para empezar"
   },
+  "Nano Banana Quickstart: Local Client, Open Models & API": {
+    "ar": "البداية السريعة مع Nano Banana: العميل المحلي والنماذج المفتوحة وواجهة API",
+    "es": "Inicio rápido de Nano Banana: cliente local, modelos abiertos y API"
+  },
   "Nano Banana Quickstart": {
     "ar": "البداية السريعة مع Nano Banana",
     "es": "Inicio rápido de Nano Banana"
@@ -30,6 +34,10 @@
   "Download & offline use": {
     "ar": "التنزيل والاستخدام دون اتصال",
     "es": "Descarga y uso sin conexión"
+  },
+  "Can You Run Nano Banana Locally? Download & Offline Status": {
+    "ar": "هل يمكنك تشغيل Nano Banana محلياً؟ حالة التنزيل والعمل دون اتصال",
+    "es": "¿Puedes ejecutar Nano Banana en local? Estado de descarga y modo sin conexión"
   },
   "You cannot download Nano Banana, and it does not work offline.": {
     "ar": "لا يمكنك تنزيل Nano Banana، وهو لا يعمل دون اتصال.",
@@ -2146,6 +2154,10 @@
   "Getting started with Nano Banana: choose the cloud API, an open-weight model, or a rented GPU, then follow the first checklist. The API client install is a separate guide. There is no model download or offline mode.": {
     "ar": "البدء مع Nano Banana: اختر واجهة API السحابية أو نموذجاً بأوزان مفتوحة أو وحدة GPU مستأجرة، ثم اتبع قائمة التحقق الأولى. تثبيت عميل API دليل منفصل. لا يوجد تنزيل للنموذج ولا وضع دون اتصال.",
     "es": "Primeros pasos con Nano Banana: elige la API en la nube, un modelo de pesos abiertos o una GPU alquilada, y sigue la primera lista de comprobación. La instalación del cliente de la API es una guía aparte. No hay descarga del modelo ni modo sin conexión."
+  },
+  "Can you run Nano Banana locally? No offline download exists. Use the hosted Google API client or pick open-weight local models (Qwen, HunyuanImage, HiDream) or a rented GPU.": {
+    "ar": "هل يمكنك تشغيل Nano Banana محلياً؟ لا يوجد تنزيل للعمل دون اتصال. استخدم عميل Google API المستضاف أو اختر نماذج محلية بأوزان مفتوحة (Qwen وHunyuanImage وHiDream) أو وحدة GPU مستأجرة.",
+    "es": "¿Puedes ejecutar Nano Banana en local? No existe descarga sin conexión. Usa el cliente alojado de la API de Google o elige modelos locales de pesos abiertos (Qwen, HunyuanImage, HiDream) o una GPU alquilada."
   },
   "Breadcrumb": {
     "ar": "مسار التنقل",

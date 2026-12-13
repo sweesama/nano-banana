@@ -54,7 +54,7 @@
       "primaryTerms": ["AI image editing prompts", "background replacement prompt", "preserve identity AI image edit"],
       "relatedTerms": ["AI image prompt for text and logos", "product image editing prompt", "keep face unchanged AI edit", "AI image prompt recipes"],
       "evidenceUrls": ["https://ai.google.dev/gemini-api/docs/image-generation", "https://www.nano-banana.live/prompts/"],
-      "internalLinks": ["https://www.nano-banana.live/prompts/", "https://www.nano-banana.live/blog/top-prompt-recipes.html", "https://www.nano-banana.live/faq.html"]
+      "internalLinks": ["https://www.nano-banana.live/prompts/", "https://www.nano-banana.live/blog/top-prompt-recipes.html", "https://www.nano-banana.live/guides/quickstart.html", "https://www.nano-banana.live/faq.html"]
     },
     {
       "id": "benchmarks",

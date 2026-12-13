@@ -465,12 +465,17 @@ function findAbsoluteProductClaim(value) {
   return '';
 }
 
+function countQuickstartLinks(content) {
+  return (String(content || '').match(/<a\b[^>]*href=["'][^"']*\/guides\/quickstart\.html(?:[#?][^"']*)?["']/gi) || []).length;
+}
+
 function scoreArticle(article, item, cluster) {
   const text = `${article.title} ${article.description} ${article.content}`.toLowerCase();
   const [minWords] = DEPTHS[item.depth] || DEPTHS.standard;
   const primaryTermInTitle = cluster.primaryTerms.some(term => article.title.toLowerCase().includes(term.toLowerCase()));
   const primaryTermInBody = cluster.primaryTerms.some(term => article.content.toLowerCase().includes(term.toLowerCase()));
   const internalLinkCount = (article.content.match(/href=["'](?:\.\.\/|\/|https:\/\/www\.nano-banana\.live)/gi) || []).length;
+  const quickstartLinkCount = countQuickstartLinks(article.content);
   let score = 0;
   if (article.title.length >= 35 && article.title.length <= 70) score += 15;
   if (article.description.length >= 100 && article.description.length <= 170) score += 10;
@@ -481,6 +486,7 @@ function scoreArticle(article, item, cluster) {
   if (primaryTermInTitle) score += 10;
   if (primaryTermInBody) score += 5;
   if (internalLinkCount >= 2) score += 5;
+  if (quickstartLinkCount >= 2) score += 5;
   if (!BANNED_PHRASES.some(phrase => text.includes(phrase))) score += 5;
   return Math.min(score, 100);
 }
@@ -504,6 +510,7 @@ function validateArticle(article, item, cluster) {
   }
   if (!cluster.primaryTerms.some(term => article.title.toLowerCase().includes(term.toLowerCase()))) throw new Error('Title does not contain a researched primary keyword.');
   if (cluster.internalLinks.filter(url => article.content.includes(url)).length < 2) throw new Error('Article does not contain at least two researched internal links.');
+  if (countQuickstartLinks(article.content) < 2) throw new Error('Article must link to /guides/quickstart.html in both the intro and conclusion.');
   if (item.sourceUrls.filter(url => article.content.includes(url)).length !== item.sourceUrls.length) throw new Error('Article does not cite every required source near the relevant claim.');
   if (!item.sourceUrls.some(isAuthoritativeExternalSource)) throw new Error('Queue item needs at least one approved authoritative external source.');
   if (/\b(?:we tested|our tests show|our customers|users say)\b/i.test(article.content)) throw new Error('Unsubstantiated first-party experience or testimonial claim detected.');
@@ -515,7 +522,7 @@ function validateArticle(article, item, cluster) {
 }
 
 function isRepairableContentError(error) {
-  return /title is too long|title ends with an incomplete phrase|researched primary keyword|researched internal links|cite every required source|absolute product claim|free-tier claim|first-party experience|testimonial claim/i.test(error?.message || '');
+  return /title is too long|title ends with an incomplete phrase|researched primary keyword|researched internal links|quickstart\.html|cite every required source|absolute product claim|free-tier claim|first-party experience|testimonial claim/i.test(error?.message || '');
 }
 
 function extractRelevantSourceText(value, keyword = '', maxChars = 12000) {
@@ -643,7 +650,7 @@ Content rules:
 - The title MUST contain the required title phrase above, word-for-word (case-insensitive), and use related terms only where they help the reader.
 - Write a complete, concise title of 35-70 characters. Do not leave an unfinished question or cut off a phrase to meet the length.
 - Answer the search intent directly in the opening paragraph; never stuff keywords or write a generic introduction.
-- Include at least two links from the preferred internal-link list with descriptive anchor text.
+- Include at least two links from the preferred internal-link list with descriptive anchor text, and link to https://www.nano-banana.live/guides/quickstart.html both in the opening section (intro) and again in the closing section (conclusion).
 - Cite claims by linking to source URLs near the relevant discussion. Do not add a Sources section — the publishing script generates one automatically.
 - Treat the supplied source text as the complete evidence boundary. A fact absent from it must be omitted or explicitly labeled unknown.
 - Keep volatile prices, quotas, rankings, and availability dated and linked to the source that states them.
@@ -766,7 +773,7 @@ ${evidence}
 Return exactly {"title":"...","description":"...","content":"..."}.
 Write a complete title of 35-70 characters; rewrite it concisely instead of truncating words.
 Avoid repeating an absolute-product phrase flagged in the findings, including in a negation or heading. Use neutral wording about documented commitments or unknown limitations instead.
-Treat every audit finding as a deletion or correction instruction. Do not retain a disputed claim merely because it is generally plausible, and do not replace it with a nearby unsupported detail. Remove unsupported or conflicting ranks, scores, prices, sample counts, open-weight labels, and model status claims. Do not mention prices, costs, free tiers, quotas, regional availability, environment auto-loading, request-size limits, rate-limit advice, retry policy, model compatibility, alternative API names, or extra allowed values unless an official supplied source explicitly states them. For API code, preserve only the exact documented API surface and field names. If exact executable syntax is absent from the evidence, omit the code rather than guessing. When relevant evidence documents provenance labels or breaking API changes, include the practical implication with a nearby citation. For benchmark topics, explain the interpretation method and snapshot drift without copying a current leaderboard table. Preserve every required source URL and at least two required internal links in relevant anchor tags. Keep the title phrase verbatim. Use valid article-body HTML only.`,
+Treat every audit finding as a deletion or correction instruction. Do not retain a disputed claim merely because it is generally plausible, and do not replace it with a nearby unsupported detail. Remove unsupported or conflicting ranks, scores, prices, sample counts, open-weight labels, and model status claims. Do not mention prices, costs, free tiers, quotas, regional availability, environment auto-loading, request-size limits, rate-limit advice, retry policy, model compatibility, alternative API names, or extra allowed values unless an official supplied source explicitly states them. For API code, preserve only the exact documented API surface and field names. If exact executable syntax is absent from the evidence, omit the code rather than guessing. When relevant evidence documents provenance labels or breaking API changes, include the practical implication with a nearby citation. For benchmark topics, explain the interpretation method and snapshot drift without copying a current leaderboard table. Preserve every required source URL, at least two required internal links in relevant anchor tags, and links to https://www.nano-banana.live/guides/quickstart.html in both the intro and conclusion. Keep the title phrase verbatim. Use valid article-body HTML only.`,
       },
     ];
     let repaired;
