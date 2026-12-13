@@ -257,10 +257,10 @@ function resolveMaxTokens(provider, label, requested) {
   if (provider === 'minimax') {
     // M3's reasoning tokens share the completion budget. A 7k ceiling can cut
     // otherwise valid long-form JSON midway through a quoted HTML string.
-    return Math.max(requested, label === 'source-audit' ? 8192 : 24576);
+    return Math.max(requested, label === 'source-audit' ? 16384 : 24576);
   }
   if (provider === 'deepseek' && label === 'source-audit') {
-    return Math.max(requested, 4096);
+    return Math.max(requested, 12288);
   }
   return requested;
 }
@@ -327,6 +327,7 @@ async function requestJsonModel(model, messages, { label, temperature, maxTokens
   let retryInstruction;
   for (let attempt = 1; attempt <= MAX_MODEL_ATTEMPTS; attempt++) {
     let responseText = '';
+    let finishReason;
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(new Error(`Model timeout after ${Math.round(API_TIMEOUT_MS / 1000)}s`)), API_TIMEOUT_MS);
     const payload = {
@@ -355,6 +356,10 @@ async function requestJsonModel(model, messages, { label, temperature, maxTokens
         response = await client.chat.completions.create({ ...payload, response_format: undefined }, { signal: controller.signal });
       }
       responseText = response.choices?.[0]?.message?.content || '';
+      finishReason = response.choices?.[0]?.finish_reason;
+      if (!responseText.trim()) {
+        throw new Error(`Model did not return a JSON object (empty content, finish_reason=${finishReason || 'unknown'}).`);
+      }
       const data = parseJson(responseText);
       Object.defineProperty(data, MODEL_ROUTE, { value: model, enumerable: false, configurable: true });
       console.log(`[${label}] ${model} returned valid JSON.`);
@@ -362,7 +367,7 @@ async function requestJsonModel(model, messages, { label, temperature, maxTokens
     } catch (error) {
       lastError = error;
       const kind = classifyModelError(error);
-      saveDiagnostic(null, label, { model, attempt, rawResponse: responseText || undefined, error });
+      saveDiagnostic(null, label, { model, attempt, finishReason, rawResponse: responseText || undefined, error });
       if (kind === 'retryable-output') {
         retryInstruction = 'The last response was not valid JSON. Return one JSON object only. Escape double quotes and line breaks inside string values; do not include raw control characters or markdown fences.';
       }

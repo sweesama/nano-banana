@@ -45,8 +45,8 @@ assert.deepEqual(parseModelRoute('minimax:MiniMax-M3'), { provider: 'minimax', m
 assert.equal(verifierModelsForAuthor('minimax:MiniMax-M3')[0], 'deepseek:deepseek-v4-flash');
 assert.equal(verifierModelsForAuthor('deepseek:deepseek-v4-flash')[0], 'minimax:MiniMax-M3');
 assert.equal(resolveMaxTokens('minimax', 'article', 7000), 24576);
-assert.equal(resolveMaxTokens('minimax', 'source-audit', 1800), 8192);
-assert.equal(resolveMaxTokens('deepseek', 'source-audit', 1800), 4096);
+assert.equal(resolveMaxTokens('minimax', 'source-audit', 1800), 16384);
+assert.equal(resolveMaxTokens('deepseek', 'source-audit', 1800), 12288);
 assert.equal(resolveMaxTokens('nvidia', 'article', 7000), 7000);
 assert.equal(classifyModelError({ status: 410, message: 'Gone' }), 'permanent');
 assert.equal(classifyModelError({ status: 429, message: 'Rate limited' }), 'transient');
@@ -78,6 +78,7 @@ for (const text of [
   assert.notEqual(findAbsoluteProductClaim(text), '', text);
 }
 assert.equal(classifyModelError(new SyntaxError('Bad control character in string literal')), 'retryable-output');
+assert.equal(classifyModelError(new Error('Model did not return a JSON object (empty content, finish_reason=length).')), 'retryable-output');
 assert.equal(isRepairableContentError(new Error('Article does not cite every required source near the relevant claim.')), true);
 assert.equal(isRepairableContentError(new Error('Unsafe HTML detected.')), false);
 
