@@ -343,6 +343,69 @@ function ensureEnglishSwitcher(html, englishRelative, locales) {
   return next.replace(/(<nav class="nav">[\s\S]*?<\/nav>)/i, '$1\n    ' + languageSwitcher(englishRelative, 'en', cluster));
 }
 
+function localeCopiesAvailable(webDir, pages = englishPages(webDir)) {
+  const present = [];
+  for (const rel of pages) {
+    if (LOCALES.every(locale => fs.existsSync(path.join(webDir, locale, rel)))) present.push(rel);
+  }
+  return new Set(present);
+}
+
+function clipLocaleText(value) {
+  const text = String(value).replace(/\s+/g, ' ').trim();
+  return JSON.stringify(text.length > 80 ? text.slice(0, 77) + '...' : text);
+}
+
+// A missing Arabic/Spanish dictionary entry is not a publish failure. The
+// locale page is skipped, and an older locale page is left in place. Fail
+// only when that page disappears or English source text is what remains.
+function localeDriftProblems({ englishHtml, localeHtml = '', englishRelative, locale, localeExists = true } = {}) {
+  if (!localeExists) {
+    return fs.existsSync(bundlePath(englishRelative))
+      ? [`${locale}/${englishRelative} lost its translated page`]
+      : [];
+  }
+  const problems = [];
+  const dict = pageDict(englishRelative);
+  const localePieces = new Set(visiblePieces(localeHtml));
+  for (const key of visiblePieces(englishHtml)) {
+    const translated = dict[key]?.[locale];
+    const norm = translated ? translated.replace(/\s+/g, ' ').trim() : '';
+    if (norm && norm !== key) {
+      if (!localeHtml.includes(norm)) problems.push(`${locale}/${englishRelative} lost its translation for ${clipLocaleText(key)}`);
+      if (localePieces.has(key)) problems.push(`${locale}/${englishRelative} contains English source text: ${clipLocaleText(key)}`);
+    } else if (!norm && localePieces.has(key)) {
+      problems.push(`${locale}/${englishRelative} contains untranslated English: ${clipLocaleText(key)}`);
+    }
+  }
+  if (problems.length <= 8) return problems;
+  return [...problems.slice(0, 8), `${locale}/${englishRelative} has ${problems.length - 8} more locale regressions`];
+}
+
+function localePublishBlockers(webDir = path.resolve(__dirname, '..', 'web')) {
+  const problems = [];
+  for (const rel of englishPages(webDir)) {
+    const englishHtml = fs.readFileSync(path.join(webDir, rel), 'utf8');
+    const present = LOCALES.filter(locale => fs.existsSync(path.join(webDir, locale, rel)));
+    for (const locale of LOCALES) {
+      const file = path.join(webDir, locale, rel);
+      const localeExists = present.includes(locale);
+      if (!localeExists && present.length) {
+        problems.push(`${locale}/${rel} lost its translated page`);
+        continue;
+      }
+      problems.push(...localeDriftProblems({
+        englishHtml,
+        localeHtml: localeExists ? fs.readFileSync(file, 'utf8') : '',
+        englishRelative: rel,
+        locale,
+        localeExists,
+      }));
+    }
+  }
+  return problems;
+}
+
 function syncLocaleSite({ webDir = path.resolve(__dirname, '..', 'web'), write = fs.writeFileSync, date = '2026-12-12' } = {}) {
   const pages = englishPages(webDir);
   const warnings = [];
@@ -356,7 +419,10 @@ function syncLocaleSite({ webDir = path.resolve(__dirname, '..', 'web'), write =
     }
     ready.push(rel);
   }
-  const available = new Set(ready);
+  // Keep links on a locale page that already exists. New untranslated strings
+  // skip regeneration; they must not send readers from /ar or /es to English.
+  const available = localeCopiesAvailable(webDir, pages);
+  for (const rel of ready) available.add(rel);
   const written = [];
   for (const rel of ready) {
     const html = fs.readFileSync(path.join(webDir, rel), 'utf8');
@@ -445,8 +511,13 @@ module.exports = {
   englishRelativeFromAbsolute,
   extractMissing,
   hrefBetween,
+  localeCopiesAvailable,
+  localeDriftProblems,
+  localePublishBlockers,
   missingKeys,
+  pageDict,
   renderLocalePage,
   retargetAbsoluteInternalLinks,
   syncLocaleSite,
+  visiblePieces,
 };

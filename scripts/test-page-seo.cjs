@@ -6,7 +6,7 @@ const { SITE_URL } = require('./content-metadata.cjs');
 const { IMAGE_URL, HUBS, applyPageSeo, buildPageMetadata, breadcrumbsFor, renderBreadcrumbs, updateTopicHub } = require('./page-seo.cjs');
 const { syncPageSeo } = require('./sync-page-seo.cjs');
 const { LOCALE_FILES, renderLocaleHomepage } = require('./home-locale.cjs');
-const { syncLocaleSite, missingKeys, renderLocalePage, englishRelativeFromAbsolute } = require('./locale-site.cjs');
+const { syncLocaleSite, missingKeys, renderLocalePage, englishRelativeFromAbsolute, localeCopiesAvailable, localeDriftProblems, localePublishBlockers, pageDict, visiblePieces } = require('./locale-site.cjs');
 const web = path.resolve(__dirname, '..', 'web');
 const articles = JSON.parse(fs.readFileSync(path.join(web, 'blog', 'articles.json'), 'utf8'));
 const graphFor = html => JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
@@ -94,9 +94,47 @@ assert.doesNotMatch(translatedHome, /locale-warning: omitted newly-published-loc
 assert.doesNotMatch(translatedHome, />Guides by task</);
 const workflow = fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'weekly-blog.yml'), 'utf8');
 assert.match(workflow, /git add [^\n]*\bweb\/ar\b [^\n]*\bweb\/es\b/);
+assert.deepEqual(localePublishBlockers(web), []);
 const localeSync = syncLocaleSite({ webDir: web, write() { throw new Error('unexpected locale write'); } });
 assert.deepEqual(localeSync.written, []);
-assert.deepEqual(localeSync.warnings, []);
+const aboutEnglish = fs.readFileSync(path.join(web, 'about.html'), 'utf8');
+const aboutArabic = fs.readFileSync(path.join(web, 'ar/about.html'), 'utf8');
+const aboutSample = visiblePieces(aboutEnglish)
+  .map(key => ({ key, ar: pageDict('about.html')[key]?.ar }))
+  .filter(item => item.ar && item.ar !== item.key && aboutArabic.includes(item.ar))
+  .sort((a, b) => b.ar.length - a.ar.length)[0];
+assert.ok(aboutSample, 'about page has an Arabic translation to use as a fixture');
+const aboutWithNewParagraph = aboutEnglish.replace('</h1>', '</h1>\n<p>A newly published sentence with no Arabic or Spanish translation.</p>');
+assert.deepEqual(localeDriftProblems({ englishHtml: aboutWithNewParagraph, localeHtml: aboutArabic, englishRelative: 'about.html', locale: 'ar' }), []);
+const leakedAbout = aboutArabic.split(aboutSample.ar).join(aboutSample.key);
+const leakedProblems = localeDriftProblems({ englishHtml: aboutEnglish, localeHtml: leakedAbout, englishRelative: 'about.html', locale: 'ar' });
+assert.ok(leakedProblems.some(problem => problem.startsWith('ar/about.html contains English source text:')), leakedProblems.join('\n'));
+const strippedAbout = aboutArabic.split(aboutSample.ar).join('');
+const strippedProblems = localeDriftProblems({ englishHtml: aboutEnglish, localeHtml: strippedAbout, englishRelative: 'about.html', locale: 'ar' });
+assert.ok(strippedProblems.some(problem => problem.startsWith('ar/about.html lost its translation for')), strippedProblems.join('\n'));
+assert.deepEqual(localeDriftProblems({ englishHtml: aboutEnglish, englishRelative: 'about.html', locale: 'ar', localeExists: false }), ['ar/about.html lost its translated page']);
+const futureArticle = fs.readFileSync(path.join(web, 'blog/how-to-run-locally.html'), 'utf8');
+assert.deepEqual(localeDriftProblems({ englishHtml: futureArticle, englishRelative: 'blog/future-untranslated-article.html', locale: 'ar', localeExists: false }), []);
+const localeTargets = localeCopiesAvailable(web);
+assert.equal(renderLocalePage(aboutEnglish, 'about.html', 'ar', localeTargets).html, aboutArabic.replace(/\r\n/g, '\n'));
+const droppedTargets = new Set(localeTargets);
+droppedTargets.delete('blog.html');
+droppedTargets.delete('benchmarks/index.html');
+droppedTargets.delete('guides/quickstart.html');
+const retargetedAbout = renderLocalePage(aboutEnglish, 'about.html', 'ar', droppedTargets);
+assert.match(retargetedAbout.html, /href="\.\.\/blog\.html"/);
+assert.match(retargetedAbout.html, /href="\.\.\/benchmarks\/index\.html"/);
+assert.match(retargetedAbout.html, /href="\.\.\/guides\/quickstart\.html"/);
+assert.doesNotMatch(retargetedAbout.html, /href="\.\/blog\.html"/);
+const benchmarkEnglish = fs.readFileSync(path.join(web, 'benchmarks/index.html'), 'utf8');
+const benchmarkArabic = fs.readFileSync(path.join(web, 'ar/benchmarks/index.html'), 'utf8');
+const benchmarkNote = 'Locale check snapshot note December 15, 2026.';
+const refreshedBenchmark = benchmarkEnglish.replace('</h1>', '</h1><p>' + benchmarkNote + '</p>');
+assert.notEqual(refreshedBenchmark, benchmarkEnglish);
+assert.deepEqual(localeDriftProblems({ englishHtml: refreshedBenchmark, localeHtml: benchmarkArabic, englishRelative: 'benchmarks/index.html', locale: 'ar' }), []);
+const leakedBenchmark = benchmarkArabic.replace('</h1>', '</h1><p>' + benchmarkNote + '</p>');
+const leakedBenchmarkProblems = localeDriftProblems({ englishHtml: refreshedBenchmark, localeHtml: leakedBenchmark, englishRelative: 'benchmarks/index.html', locale: 'ar' });
+assert.ok(leakedBenchmarkProblems.some(problem => problem.includes('contains untranslated English')), leakedBenchmarkProblems.join('\n'));
 for (const rel of ['about.html', 'faq.html', 'blog.html', 'guides/quickstart.html', 'blog/nano-banana-api-image-editing-python.html']) {
   const english = fs.readFileSync(path.join(web, rel), 'utf8');
   for (const locale of ['ar', 'es']) {
