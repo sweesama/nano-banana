@@ -466,15 +466,215 @@
     "sourceAudit": "automated-pass"
   },
   {
-    "keyword": "why AI image model rankings change every week",
-    "slug": "why-ai-image-rankings-change-every-week",
-    "category": "Benchmarks",
-    "emoji": "🔃",
-    "depth": "brief",
+    "keyword": "can you run Nano Banana self hosted or offline",
+    "slug": "nano-banana-local-vs-self-hosted-open-models",
+    "category": "Local Models",
+    "emoji": "🔒",
+    "depth": "deep",
     "status": "pending",
     "sourceUrls": [
-      "https://artificialanalysis.ai/image/leaderboard/text-to-image",
-      "https://www.nano-banana.live/benchmarks/"
+      "https://ai.google.dev/gemini-api/docs/image-generation",
+      "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+      "https://www.nano-banana.live/guides/quickstart.html",
+      "https://www.nano-banana.live/faq.html"
+    ]
+  },
+  {
+    "keyword": "Nano Banana 2 and Pro local open-weight alternatives",
+    "slug": "nano-banana-2-pro-offline-alternatives",
+    "category": "Local Models",
+    "emoji": "🧩",
+    "depth": "deep",
+    "status": "pending",
+    "sourceUrls": [
+      "https://ai.google.dev/gemini-api/docs/models",
+      "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0",
+      "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
+  },
+  {
+    "keyword": "can MiniMax H3 run on 8GB VRAM locally",
+    "slug": "minimax-h3-8gb-vram-requirements",
+    "category": "Local Models",
+    "emoji": "💾",
+    "depth": "deep",
+    "status": "pending",
+    "sourceUrls": [
+      "https://github.com/MiniMax-AI/MiniMax-H3",
+      "https://www.nano-banana.live/guides/minimax-h3-locally.html",
+      "https://www.nano-banana.live/blog/hardware-requirements.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
+  },
+  {
+    "keyword": "rent a cloud GPU for Stable Diffusion and ComfyUI",
+    "slug": "rent-cloud-gpu-for-stable-diffusion-comfyui",
+    "category": "Cloud GPU",
+    "emoji": "☁️",
+    "depth": "deep",
+    "status": "pending",
+    "sourceUrls": [
+      "https://www.runpod.io/gpu-instance/pricing",
+      "https://docs.runpod.io/pods/manage-pods",
+      "https://www.nano-banana.live/guides/cloud-deployment.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
+  },
+  {
+    "keyword": "Nano Banana download for PC and unofficial installer risks",
+    "slug": "unofficial-nano-banana-exe-apk-download-risks",
+    "category": "Troubleshooting",
+    "emoji": "🛡️",
+    "depth": "standard",
+    "status": "pending",
+    "sourceUrls": [
+      "https://ai.google.dev/gemini-api/docs/quickstart",
+      "https://ai.google.dev/gemini-api/docs/image-generation",
+      "https://www.nano-banana.live/guides/quickstart.html",
+      "https://www.nano-banana.live/faq.html"
+    ]
+  },
+  {
+    "keyword": "can Ollama run Nano Banana or local image models",
+    "slug": "can-you-run-nano-banana-with-ollama",
+    "category": "Local Models",
+    "emoji": "🦙",
+    "depth": "standard",
+    "status": "pending",
+    "sourceUrls": [
+      "https://ai.google.dev/gemini-api/docs/quickstart",
+      "https://huggingface.co/docs/diffusers/index",
+      "https://www.nano-banana.live/guides/quickstart.html",
+      "https://www.nano-banana.live/blog/how-to-run-locally.html"
+    ]
+  },
+  {
+    "keyword": "Qwen-Image-Edit-2511 BF16 VRAM and Diffusers setup",
+    "slug": "qwen-image-edit-2511-bf16-requirements",
+    "category": "Local Models",
+    "emoji": "🎛️",
+    "depth": "standard",
+    "status": "pending",
+    "sourceUrls": [
+      "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+      "https://huggingface.co/docs/diffusers/index",
+      "https://www.nano-banana.live/blog/hardware-requirements.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
+  },
+  {
+    "keyword": "cost per image on a rented cloud GPU vs API",
+    "slug": "cost-per-image-rented-cloud-gpu",
+    "category": "Cloud GPU",
+    "emoji": "💵",
+    "depth": "deep",
+    "status": "pending",
+    "sourceUrls": [
+      "https://www.runpod.io/gpu-instance/pricing",
+      "https://vast.ai/pricing",
+      "https://ai.google.dev/gemini-api/docs/pricing",
+      "https://www.nano-banana.live/guides/cloud-deployment.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
+  },
+  {
+    "keyword": "fix CUDA out of memory errors when running local image models",
+    "slug": "fix-cuda-out-of-memory-local-image-models",
+    "category": "Troubleshooting",
+    "emoji": "🧯",
+    "depth": "deep",
+    "status": "pending",
+    "sourceUrls": [
+      "https://huggingface.co/docs/diffusers/index",
+      "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0",
+      "https://www.nano-banana.live/blog/troubleshooting-install.html",
+      "https://www.nano-banana.live/guides/cloud-deployment.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
+  },
+  {
+    "keyword": "HiDream-O1-Image local installation and VRAM guide",
+    "slug": "hidream-o1-image-local-setup-vram",
+    "category": "Local Models",
+    "emoji": "⚡",
+    "depth": "standard",
+    "status": "pending",
+    "sourceUrls": [
+      "https://huggingface.co/HiDream-ai/HiDream-O1-Image",
+      "https://github.com/HiDream-ai/HiDream-O1-Image",
+      "https://www.nano-banana.live/guides/hidream-o1-image.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
+  },
+  {
+    "keyword": "FLUX.1-dev local VRAM requirements and offloading",
+    "slug": "flux-dev-vram-quantization-local-pc",
+    "category": "Local Models",
+    "emoji": "🖥️",
+    "depth": "standard",
+    "status": "pending",
+    "sourceUrls": [
+      "https://huggingface.co/black-forest-labs/FLUX.1-dev",
+      "https://huggingface.co/docs/diffusers/index",
+      "https://www.nano-banana.live/guides/cloud-deployment.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
+  },
+  {
+    "keyword": "batch generate AI images on a cloud GPU safely",
+    "slug": "batch-generate-images-cloud-gpu-overnight",
+    "category": "Cloud GPU",
+    "emoji": "🌙",
+    "depth": "standard",
+    "status": "pending",
+    "sourceUrls": [
+      "https://docs.runpod.io/pods/manage-pods",
+      "https://www.runpod.io/gpu-instance/pricing",
+      "https://www.nano-banana.live/guides/cloud-deployment.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
+  },
+  {
+    "keyword": "cloud GPU rental versus API credits for image generation",
+    "slug": "gpu-rental-versus-api-credits-image-generation",
+    "category": "Cloud GPU",
+    "emoji": "⚖️",
+    "depth": "standard",
+    "status": "pending",
+    "sourceUrls": [
+      "https://www.runpod.io/gpu-instance/pricing",
+      "https://ai.google.dev/gemini-api/docs/pricing",
+      "https://www.nano-banana.live/guides/cloud-deployment.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
+  },
+  {
+    "keyword": "Gemini image API failed requests billing and safety filters",
+    "slug": "gemini-image-api-failed-filtered-request-billing",
+    "category": "API Guide",
+    "emoji": "🧾",
+    "depth": "standard",
+    "status": "pending",
+    "sourceUrls": [
+      "https://ai.google.dev/gemini-api/docs/pricing",
+      "https://ai.google.dev/gemini-api/docs/troubleshooting",
+      "https://www.nano-banana.live/faq.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
+  },
+  {
+    "keyword": "Nano Banana free access in Google AI Studio vs API billing",
+    "slug": "nano-banana-free-access-google-ai-studio-limits",
+    "category": "API Guide",
+    "emoji": "🔑",
+    "depth": "standard",
+    "status": "pending",
+    "sourceUrls": [
+      "https://ai.google.dev/gemini-api/docs/pricing",
+      "https://ai.google.dev/gemini-api/docs/quickstart",
+      "https://www.nano-banana.live/faq.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
     ]
   },
   {
@@ -488,19 +688,8 @@
       "https://ai.google.dev/gemini-api/docs/quickstart",
       "https://ai.google.dev/gemini-api/docs/troubleshooting",
       "https://www.nano-banana.live/blog/troubleshooting-install.html",
+      "https://www.nano-banana.live/guides/quickstart.html",
       "https://github.com/sweesama/nano-banana/blob/main/code/nano_api.py"
-    ]
-  },
-  {
-    "keyword": "image model output file formats and color profiles",
-    "slug": "image-model-output-file-formats-color-profiles",
-    "category": "Workflows",
-    "emoji": "🖼️",
-    "depth": "standard",
-    "status": "pending",
-    "sourceUrls": [
-      "https://www.nano-banana.live/blog/how-to-run-locally.html",
-      "https://ai.google.dev/gemini-api/docs/image-generation"
     ]
   },
   {
@@ -513,20 +702,8 @@
     "sourceUrls": [
       "https://ai.google.dev/gemini-api/docs/image-generation",
       "https://www.nano-banana.live/prompts/",
-      "https://www.nano-banana.live/blog/top-prompt-recipes.html"
-    ]
-  },
-  {
-    "keyword": "AI image editing workflow for social media assets",
-    "slug": "ai-image-editing-workflow-social-media-assets",
-    "category": "Workflows",
-    "emoji": "📱",
-    "depth": "standard",
-    "status": "pending",
-    "sourceUrls": [
-      "https://ai.google.dev/gemini-api/docs/image-generation",
-      "https://www.nano-banana.live/prompts/",
-      "https://www.nano-banana.live/blog/top-prompt-recipes.html"
+      "https://www.nano-banana.live/blog/top-prompt-recipes.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
     ]
   },
   {
@@ -541,6 +718,43 @@
       "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0",
       "https://www.nano-banana.live/faq.html",
       "https://www.nano-banana.live/guides/quickstart.html"
+    ]
+  },
+  {
+    "keyword": "why AI image model rankings change every week",
+    "slug": "why-ai-image-rankings-change-every-week",
+    "category": "Benchmarks",
+    "emoji": "🔃",
+    "depth": "brief",
+    "status": "deferred",
+    "sourceUrls": [
+      "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+      "https://www.nano-banana.live/benchmarks/"
+    ]
+  },
+  {
+    "keyword": "image model output file formats and color profiles",
+    "slug": "image-model-output-file-formats-color-profiles",
+    "category": "Workflows",
+    "emoji": "🖼️",
+    "depth": "standard",
+    "status": "deferred",
+    "sourceUrls": [
+      "https://www.nano-banana.live/blog/how-to-run-locally.html",
+      "https://ai.google.dev/gemini-api/docs/image-generation"
+    ]
+  },
+  {
+    "keyword": "AI image editing workflow for social media assets",
+    "slug": "ai-image-editing-workflow-social-media-assets",
+    "category": "Workflows",
+    "emoji": "📱",
+    "depth": "standard",
+    "status": "deferred",
+    "sourceUrls": [
+      "https://ai.google.dev/gemini-api/docs/image-generation",
+      "https://www.nano-banana.live/prompts/",
+      "https://www.nano-banana.live/blog/top-prompt-recipes.html"
     ]
   }
 ]

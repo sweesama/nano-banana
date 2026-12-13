@@ -45,8 +45,8 @@ assert.deepEqual(parseModelRoute('minimax:MiniMax-M3'), { provider: 'minimax', m
 assert.equal(verifierModelsForAuthor('minimax:MiniMax-M3')[0], 'deepseek:deepseek-v4-flash');
 assert.equal(verifierModelsForAuthor('deepseek:deepseek-v4-flash')[0], 'minimax:MiniMax-M3');
 assert.equal(resolveMaxTokens('minimax', 'article', 7000), 24576);
-assert.equal(resolveMaxTokens('minimax', 'source-audit', 1800), 8192);
-assert.equal(resolveMaxTokens('deepseek', 'source-audit', 1800), 4096);
+assert.equal(resolveMaxTokens('minimax', 'source-audit', 1800), 16384);
+assert.equal(resolveMaxTokens('deepseek', 'source-audit', 1800), 12288);
 assert.equal(resolveMaxTokens('nvidia', 'article', 7000), 7000);
 assert.equal(classifyModelError({ status: 410, message: 'Gone' }), 'permanent');
 assert.equal(classifyModelError({ status: 429, message: 'Rate limited' }), 'transient');
@@ -78,6 +78,7 @@ for (const text of [
   assert.notEqual(findAbsoluteProductClaim(text), '', text);
 }
 assert.equal(classifyModelError(new SyntaxError('Bad control character in string literal')), 'retryable-output');
+assert.equal(classifyModelError(new Error('Model did not return a JSON object (empty content, finish_reason=length).')), 'retryable-output');
 assert.equal(isRepairableContentError(new Error('Article does not cite every required source near the relevant claim.')), true);
 assert.equal(isRepairableContentError(new Error('Unsafe HTML detected.')), false);
 
@@ -136,7 +137,7 @@ assert.doesNotMatch(sanitized, /<link rel="icon"/);
 const baseArticle = {
   title: 'Gemini image API deployment boundary explained',
   description: 'A source-backed explanation of hosted image inference, local clients, and separately released open-weight models for practical deployment decisions.',
-  content: `<h2>Cloud route</h2><p>Read <a href="${sourceUrl}">Google's documentation</a>, <a href="${internalOne}">the FAQ</a>, and <a href="${internalTwo}">the quickstart</a>.</p><h2>Decision</h2><ul><li>Privacy</li><li>Cost</li><li>Hardware</li></ul>`,
+  content: `<h2>Cloud route</h2><p>Read <a href="${sourceUrl}">Google's documentation</a>, <a href="${internalOne}">the FAQ</a>, and <a href="${internalTwo}">the quickstart</a>.</p><h2>Decision</h2><ul><li>Privacy</li><li>Cost</li><li>Hardware</li></ul><p>Review the route checklist in <a href="${internalTwo}">our quickstart guide</a> before deploying.</p>`,
 };
 
 assert.doesNotThrow(() => validateArticle(baseArticle, item, cluster));
@@ -159,6 +160,11 @@ assert.throws(
   () => validateArticle({ ...baseArticle, content: `${baseArticle.content}<p>Use the free tier.</p>` }, item, cluster),
   /pricing page/,
 );
+assert.throws(
+  () => validateArticle({ ...baseArticle, content: `<h2>Cloud route</h2><p>Read <a href="${sourceUrl}">Google's documentation</a>, <a href="${internalOne}">the FAQ</a>, and <a href="${internalTwo}">the quickstart</a>.</p>` }, item, cluster),
+  /quickstart\.html/,
+);
+assert.equal(isRepairableContentError(new Error('Article must link to /guides/quickstart.html in both the intro and conclusion.')), true);
 assert.throws(
   () => validateArticle({ ...baseArticle, description: `${baseArticle.description.slice(0, -1)}, and.` }, item, cluster),
   /incomplete phrase/,

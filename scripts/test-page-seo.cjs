@@ -65,7 +65,10 @@ for (const locale of ['ar', 'es']) {
   assert.equal((rendered.match(/class="card"/g) || []).length, (englishHome.match(/class="card"/g) || []).length);
   assert.match(rendered, /class="art"/);
   assert.match(rendered, /class="route-table"/);
-  assert.deepEqual(guideHrefs(rendered), guideHrefs(englishHome));
+  const omittedSlugs = [...rendered.matchAll(/locale-warning: omitted (\S+) from the /g)].map(match => match[1]);
+  for (const slug of omittedSlugs) assert.ok(articles.some(article => article.slug === slug), 'Omitted homepage link must be a published article: ' + slug);
+  const expectedHrefs = guideHrefs(englishHome).filter(href => !omittedSlugs.some(slug => href.endsWith('blog/' + slug + '.html')));
+  assert.deepEqual(guideHrefs(rendered), expectedHrefs);
   if (locale === 'ar') assert.match(rendered, /<html lang="ar" dir="rtl">/);
 }
 const extraArticle = { slug: 'newly-published-locale', title: 'A new Gemini image API guide', publishDate: '2099-01-01', category: 'API Tutorial' };
