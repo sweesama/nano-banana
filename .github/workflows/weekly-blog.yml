@@ -57,6 +57,7 @@ jobs:
         env:
           MINIMAX_API_KEY: ${{ secrets.MINIMAX_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          BLOG_API_TIMEOUT_MS: '300000'
           BLOG_DIAGNOSTICS_DIR: ${{ runner.temp }}/nano-banana-blog-diagnostics
         run: node generate-article.js
 
