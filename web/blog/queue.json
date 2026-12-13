@@ -593,6 +593,174 @@
     ]
   },
   {
+    "keyword": "best open-source image generation models for 16GB VRAM GPUs",
+    "titleTerm": "16GB VRAM open image models",
+    "searchQueries": [
+      "best open source image model 16gb vram",
+      "16gb vram ai image generator",
+      "z-image turbo 16gb vram",
+      "run open image model 16gb gpu"
+    ],
+    "slug": "best-open-source-image-models-16gb-vram",
+    "category": "Local Models",
+    "emoji": "🎮",
+    "depth": "deep",
+    "status": "pending",
+    "sourceUrls": [
+      "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+      "https://huggingface.co/HiDream-ai/HiDream-O1-Image",
+      "https://www.nano-banana.live/guides/quickstart.html",
+      "https://www.nano-banana.live/blog/hardware-requirements.html"
+    ]
+  },
+  {
+    "keyword": "best open-source image models for 24GB VRAM workstation GPUs",
+    "titleTerm": "24GB VRAM open image models",
+    "searchQueries": [
+      "best open source image model 24gb vram",
+      "rtx 4090 ai image generation model",
+      "glm-image 24gb vram",
+      "qwen image edit 2511 24gb"
+    ],
+    "slug": "best-open-source-image-models-24gb-vram",
+    "category": "Local Models",
+    "emoji": "🖥️",
+    "depth": "deep",
+    "status": "pending",
+    "sourceUrls": [
+      "https://huggingface.co/zai-org/GLM-Image",
+      "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+      "https://www.nano-banana.live/guides/quickstart.html",
+      "https://www.nano-banana.live/blog/local-ai-image-model-vram-requirements.html"
+    ]
+  },
+  {
+    "keyword": "Z-Image Turbo local installation and 8-step setup on 16GB GPUs",
+    "titleTerm": "Z-Image Turbo local setup",
+    "searchQueries": [
+      "z-image turbo local",
+      "z-image turbo 16gb vram",
+      "install z-image turbo diffusers",
+      "8-step open weight image generator"
+    ],
+    "slug": "z-image-turbo-local-install-16gb-gpu",
+    "category": "Local Models",
+    "emoji": "⚡",
+    "depth": "standard",
+    "status": "pending",
+    "sourceUrls": [
+      "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo",
+      "https://huggingface.co/docs/diffusers/index",
+      "https://www.nano-banana.live/guides/z-image.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
+  },
+  {
+    "keyword": "GLM-Image local setup with CPU offload around 23GB GPU memory",
+    "titleTerm": "GLM-Image local offload",
+    "searchQueries": [
+      "glm-image cpu offload",
+      "glm-image local install",
+      "zai-org glm-image vram",
+      "glm-image 23gb vram"
+    ],
+    "slug": "glm-image-local-cpu-offload-24gb-vram",
+    "category": "Local Models",
+    "emoji": "🧠",
+    "depth": "standard",
+    "status": "pending",
+    "sourceUrls": [
+      "https://huggingface.co/zai-org/GLM-Image",
+      "https://huggingface.co/docs/diffusers/index",
+      "https://www.nano-banana.live/guides/quickstart.html",
+      "https://www.nano-banana.live/guides/cloud-deployment.html"
+    ]
+  },
+  {
+    "keyword": "HiDream-O1-Image versus Qwen-Image-Edit-2511 for local workflows",
+    "titleTerm": "HiDream vs Qwen Image",
+    "searchQueries": [
+      "hidream vs qwen image",
+      "hidream-o1-image vs qwen-image-edit-2511",
+      "mit vs apache open image model",
+      "local image editing model comparison"
+    ],
+    "slug": "hidream-o1-image-vs-qwen-image-edit-local",
+    "category": "Comparisons",
+    "emoji": "⚖️",
+    "depth": "deep",
+    "status": "pending",
+    "sourceUrls": [
+      "https://huggingface.co/HiDream-ai/HiDream-O1-Image",
+      "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+      "https://www.nano-banana.live/guides/hidream-o1-image.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
+  },
+  {
+    "keyword": "choosing a cloud GPU tier for ComfyUI and Diffusers image generation",
+    "titleTerm": "ComfyUI cloud GPU rental",
+    "searchQueries": [
+      "comfyui cloud gpu rental",
+      "best cloud gpu for comfyui",
+      "rent gpu for comfyui image generation",
+      "comfyui runpod vastai"
+    ],
+    "slug": "best-cloud-gpu-for-comfyui-image-generation",
+    "category": "Cloud GPU",
+    "emoji": "☁️",
+    "depth": "standard",
+    "status": "pending",
+    "sourceUrls": [
+      "https://www.runpod.io/gpu-instance/pricing",
+      "https://vast.ai/pricing",
+      "https://www.nano-banana.live/guides/cloud-deployment.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
+  },
+  {
+    "keyword": "Vast.ai versus RunPod 24GB and 48GB GPU pricing for open image models",
+    "titleTerm": "Vast.ai vs RunPod 24GB GPU",
+    "searchQueries": [
+      "vastai vs runpod 24gb gpu",
+      "cheapest 24gb cloud gpu ai image",
+      "runpod rtx 4090 vs vastai",
+      "rent 48gb gpu open image models"
+    ],
+    "slug": "vastai-vs-runpod-24gb-gpu-for-open-image-models",
+    "category": "Cloud GPU",
+    "emoji": "💸",
+    "depth": "standard",
+    "status": "pending",
+    "sourceUrls": [
+      "https://www.runpod.io/gpu-instance/pricing",
+      "https://vast.ai/pricing",
+      "https://www.nano-banana.live/blog/runpod-versus-vastai-image-generation.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
+  },
+  {
+    "keyword": "self-hosting an open-source image model behind an HTTP API with Diffusers and SGLang",
+    "titleTerm": "self host diffusers image api",
+    "searchQueries": [
+      "self host diffusers image api",
+      "sglang diffusion image serving",
+      "expose open source image model api",
+      "local image generation server"
+    ],
+    "slug": "self-host-open-source-image-model-api-sglang-diffusers",
+    "category": "Local Models",
+    "emoji": "🔌",
+    "depth": "deep",
+    "status": "pending",
+    "sourceUrls": [
+      "https://huggingface.co/docs/diffusers/index",
+      "https://github.com/MiniMax-AI/MiniMax-H3",
+      "https://www.nano-banana.live/guides/quickstart.html",
+      "https://www.nano-banana.live/guides/cloud-deployment.html"
+    ]
+  },
+  {
     "keyword": "can Ollama run Nano Banana or local image models",
     "titleTerm": "Ollama",
     "searchQueries": [
