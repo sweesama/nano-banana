@@ -10,11 +10,11 @@ on:
         required: false
         default: false
         type: boolean
-      list_nvidia_models:
-        description: Temporary - list available NVIDIA NIM model IDs
+      model_list_override:
+        description: Optional comma-separated BLOG_MODEL_LIST override for testing
         required: false
-        default: false
-        type: boolean
+        default: ''
+        type: string
 
 permissions:
   contents: write
@@ -56,25 +56,16 @@ jobs:
         working-directory: web/blog/scripts
         run: npm test
 
-      - name: List NVIDIA NIM models
-        if: github.event_name == 'workflow_dispatch' && inputs.list_nvidia_models == true
-        env:
-          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
-        run: |
-          RESP=$(curl -s -w "\nHTTP_STATUS:%{http_code}" -H "Authorization: Bearer $NVIDIA_API_KEY" https://integrate.api.nvidia.com/v1/models)
-          STATUS=$(printf '%s\n' "$RESP" | sed -n 's/^HTTP_STATUS://p')
-          echo "NVIDIA /v1/models HTTP status: $STATUS"
-          BODY=$(printf '%s\n' "$RESP" | sed '/^HTTP_STATUS:/d')
-          printf '%s' "$BODY" | jq -r '.data[]?.id' | sort
-
       - name: Generate and source-audit one article
         id: generate
-        if: inputs.list_nvidia_models != true
         continue-on-error: true
         working-directory: web/blog/scripts
         env:
           MINIMAX_API_KEY: ${{ secrets.MINIMAX_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          BLOG_MODEL_LIST: ${{ inputs.model_list_override || 'minimax:MiniMax-M3,deepseek:deepseek-v4-flash,nvidia:moonshotai/kimi-k3.1-pro' }}
+          BLOG_VERIFIER_MODEL_LIST: 'deepseek:deepseek-v4-flash,minimax:MiniMax-M3,nvidia:moonshotai/kimi-k3.1-pro'
           BLOG_API_TIMEOUT_MS: '300000'
           BLOG_DIAGNOSTICS_DIR: ${{ runner.temp }}/nano-banana-blog-diagnostics
         run: node generate-article.js
