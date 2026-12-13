@@ -18,9 +18,9 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="theme-color" content="#0b0f14" />
   <meta name="color-scheme" content="dark" />
-  <title>What Is Nano Banana? Gemini Image API Overview</title>
+  <title>Nano Banana: Cloud API, Local Open Models &amp; Benchmarks</title>
   <meta name="description"
-    content="Nano Banana is Google's hosted Gemini image model. This overview explains what Nano Banana 2 is, how the cloud API works, and where the setup guides are. There is no official download or offline app." />
+    content="Nano Banana is Google’s hosted Gemini image model with no official offline download. Choose your route: call the Google API, pick local open-weight alternatives, or check weekly benchmarks." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.nano-banana.live/" />
   <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/" />
@@ -92,8 +92,8 @@
     }
   </style>
 <!-- PAGE-METADATA:START -->
-<meta property="og:title" content="What Is Nano Banana? Gemini Image API Overview">
-<meta property="og:description" content="Nano Banana is Google&#39;s hosted Gemini image model. This overview explains what Nano Banana 2 is, how the cloud API works, and where the setup guides are. There is no official download or offline app.">
+<meta property="og:title" content="Nano Banana: Cloud API, Local Open Models &amp; Benchmarks">
+<meta property="og:description" content="Nano Banana is Google’s hosted Gemini image model with no official offline download. Choose your route: call the Google API, pick local open-weight alternatives, or check weekly benchmarks.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.nano-banana.live/">
 <meta property="og:image" content="https://www.nano-banana.live/og.png">
@@ -102,10 +102,10 @@
 <meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
 <meta property="og:site_name" content="Nano Banana">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="What Is Nano Banana? Gemini Image API Overview">
-<meta name="twitter:description" content="Nano Banana is Google&#39;s hosted Gemini image model. This overview explains what Nano Banana 2 is, how the cloud API works, and where the setup guides are. There is no official download or offline app.">
+<meta name="twitter:title" content="Nano Banana: Cloud API, Local Open Models &amp; Benchmarks">
+<meta name="twitter:description" content="Nano Banana is Google’s hosted Gemini image model with no official offline download. Choose your route: call the Google API, pick local open-weight alternatives, or check weekly benchmarks.">
 <meta name="twitter:image" content="https://www.nano-banana.live/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"WebSite","name":"Nano Banana","url":"https://www.nano-banana.live/","inLanguage":"en","description":"Nano Banana is Google's hosted Gemini image model. This overview explains what Nano Banana 2 is, how the cloud API works, and where the setup guides are. There is no official download or offline app.","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"@id":"https://www.nano-banana.live/#website"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"WebSite","name":"Nano Banana","url":"https://www.nano-banana.live/","inLanguage":"en","description":"Nano Banana is Google’s hosted Gemini image model with no official offline download. Choose your route: call the Google API, pick local open-weight alternatives, or check weekly benchmarks.","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"@id":"https://www.nano-banana.live/#website"}]}</script>
 <!-- PAGE-METADATA:END -->
 </head>
 
@@ -129,8 +129,8 @@
       <a href="es/" hreflang="es" lang="es">Español</a>
     </p>
     <div class="tags" role="navigation" aria-label="Quick jump">
-      <a class="tag" href="#try">Try demo</a>
       <a class="tag" href="#comparison">Cloud vs local</a>
+      <a class="tag" href="#try">Try demo</a>
       <a class="tag" href="#download">Download</a>
       <a class="tag" href="#what">Model basics</a>
       <a class="tag" href="#benchmarks">Benchmarks</a>
@@ -144,15 +144,14 @@
     <section class="hero">
       <div class="hero-grid">
         <div>
-          <h1>What Is Nano Banana?</h1>
-          <p><strong>Nano Banana is Google's hosted Gemini image model</strong> for generation and editing. Nano Banana 2 is Gemini 3.1 Flash Image, and the weights stay in Google's cloud. You can call it from a local Python script, or self-host a separate open-weight alternative such as <strong>Qwen-Image-Edit-2511</strong>, <strong>HiDream-O1-Image</strong>, or <strong>HunyuanImage 3.0</strong>. This independent overview keeps those two routes separate.</p>
-          <p>For a <a href="blog/how-to-run-locally.html">Nano Banana 2 local model</a> or how to run Nano Banana locally, use the install guide. It covers the API client only: Google has not released a downloadable Nano Banana 2 checkpoint. Short answers, including whether Nano Banana is open source, are on the <a href="faq.html">FAQ</a>.</p>
+          <h1>Nano Banana: Cloud API &amp; Local Alternatives</h1>
+          <p><strong>Nano Banana is Google’s hosted Gemini image model</strong> with no official offline installer. Pick your route fast: call the hosted API via Python, compare self-hostable open-weight models (<strong>Qwen-Image-Edit-2511</strong>, <strong>HiDream-O1-Image</strong>, <strong>Z-Image Turbo</strong>, <strong>HunyuanImage 3.0</strong>), or check live benchmarks.</p>
+          <p>Looking for a <a href="blog/how-to-run-locally.html">Nano Banana 2 local model</a>? That guide installs the Python API client only—use <a href="guides/quickstart.html">Quickstart</a> to match open models to your GPU or check short answers on the <a href="faq.html">FAQ</a>.</p>
           <p class="source-note">Model selection checked <time datetime="2026-10-09">October 9, 2026</time>: Google now recommends <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Nano Banana 2.1 for new projects</a>. Nano Banana 2 examples here remain explicitly versioned; a newer API model does not change the cloud/local distinction.</p>
-          <p>
-            <a class="btn" href="benchmarks/index.html">See benchmark data</a>
-            <span style="margin-left:12px"></span>
-            <a class="btn" style="background:#52b788;color:#001428" href="guides/quickstart.html#nano-banana" data-track="quickstart_cta">Open
-              Quickstart</a>
+          <p style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+            <a class="btn" style="background:#52b788;color:#001428" href="guides/quickstart.html" data-track="quickstart_cta">Open Quickstart</a>
+            <a class="btn" href="benchmarks/index.html">See Benchmarks</a>
+            <a class="btn" href="blog/how-to-run-locally.html">Python API Guide</a>
           </p>
           <div class="tags">
             <span class="tag">AI image editor</span>
@@ -172,15 +171,6 @@
       </div>
     </section>
 
-    <section class="section" id="try">
-      <div class="cta">
-        <h2>Try Nano Banana in LMArena</h2>
-        <p class="lead">Validate text‑guided image editing in minutes. Try real prompts and compare outputs.</p>
-        <p><a class="btn blue" href="https://lmarena.ai/?chat-modality=image" target="_blank" rel="noopener" data-track="lmarena_cta">Open
-            LMArena →</a></p>
-      </div>
-    </section>
-
     <section class="section" id="comparison">
       <h2>Choose a Local or Cloud Route</h2>
       <div class="route-table-wrap" role="region" aria-label="Deployment route comparison" tabindex="0">
@@ -188,12 +178,21 @@
           <thead><tr><th scope="col">Your requirement</th><th scope="col">Where inference runs</th><th scope="col">Next step</th></tr></thead>
           <tbody>
             <tr><th scope="row">Use Nano Banana without a local GPU</th><td>Google's cloud; your computer runs the API client</td><td><a href="blog/how-to-run-locally.html">Set up the Python client</a></td></tr>
-            <tr><th scope="row">Keep inference on your own hardware</th><td>A separate open-weight model on your machine</td><td><a href="guides/local-ai-image-generator.html">Read the local AI image generator guide</a></td></tr>
-            <tr><th scope="row">Run open weights without owning suitable GPUs</th><td>A rented machine, not your local computer</td><td><a href="guides/cloud-deployment.html">Plan a cloud GPU deployment</a></td></tr>
+            <tr><th scope="row">Keep inference on your own hardware</th><td>A separate open-weight model on your machine</td><td><a href="guides/quickstart.html#gpu-model-picker">Match open models to your GPU</a></td></tr>
+            <tr><th scope="row">Run open weights without owning suitable GPUs</th><td>A rented machine, not your local computer</td><td><a href="guides/quickstart.html#route-cloud">Compare RunPod and cloud GPU options</a></td></tr>
           </tbody>
         </table>
       </div>
-      <p>For privacy, hardware, cost and maintenance trade-offs, read <a href="blog/cloud-api-versus-local-ai-image-models.html">cloud APIs versus local image models</a>. A rental is still remote infrastructure, not an offline solution.</p>
+      <p>Need full hardware trade-offs? Read <a href="blog/cloud-api-versus-local-ai-image-models.html">cloud APIs versus local image models</a>, the <a href="guides/local-ai-image-generator.html">local generator guide</a>, or the <a href="guides/cloud-deployment.html">cloud GPU planning guide</a>.</p>
+    </section>
+
+    <section class="section" id="try">
+      <div class="cta">
+        <h2>Try Nano Banana in LMArena</h2>
+        <p class="lead">Validate text‑guided image editing in minutes. Try real prompts and compare outputs.</p>
+        <p><a class="btn blue" href="https://lmarena.ai/?chat-modality=image" target="_blank" rel="noopener" data-track="lmarena_cta">Open
+            LMArena →</a></p>
+      </div>
     </section>
 
     <section class="section" id="download">

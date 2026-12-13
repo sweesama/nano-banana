@@ -350,5 +350,69 @@
   "Breadcrumb": {
     "ar": "مسار الصفحة",
     "es": "Ruta de navegación"
+  },
+  "Pick Your Route Before Installing": {
+    "ar": "اختر مسارك قبل التثبيت",
+    "es": "Elige tu ruta antes de instalar"
+  },
+  "Nano Banana 2 cannot run offline": {
+    "ar": "لا يمكن تشغيل نانو بنانا 2 دون اتصال",
+    "es": "Nano Banana 2 no puede ejecutarse sin conexión"
+  },
+  "because its weights stay on Google’s Gemini servers. Choose the setup that matches what you actually want to run:": {
+    "ar": "لأن أوزانه تبقى على خوادم Gemini التابعة لـ Google. اختر الإعداد المناسب لما تريد تشغيله فعلياً:",
+    "es": "porque sus pesos permanecen en los servidores Gemini de Google. Elige la configuración que encaje con lo que realmente quieres ejecutar:"
+  },
+  "1. Call Google’s hosted API from Python (no GPU needed):": {
+    "ar": "1. استدعاء واجهة Google السحابية من بايثون (دون الحاجة لبطاقة GPU):",
+    "es": "1. Llamar a la API alojada de Google desde Python (sin necesidad de GPU):"
+  },
+  "continue with Steps 1–5 below.": {
+    "ar": "أكمل الخطوات 1–5 أدناه.",
+    "es": "continúa con los pasos 1–5 más abajo."
+  },
+  "2. Run real open-weight models on your own GPU:": {
+    "ar": "2. تشغيل نماذج حقيقية مفتوحة الأوزان على بطاقتك:",
+    "es": "2. Ejecutar modelos reales de pesos abiertos en tu propia GPU:"
+  },
+  "pick a verified release by VRAM in the": {
+    "ar": "اختر إصداراً موثّقاً حسب الذاكرة من",
+    "es": "elige una versión verificada según tu VRAM en el"
+  },
+  "Quickstart GPU Picker": {
+    "ar": "منتقي البطاقات في البداية السريعة",
+    "es": "selector de GPU de Inicio rápido"
+  },
+  "Z-Image Turbo": {
+    "ar": "Z-Image Turbo",
+    "es": "Z-Image Turbo"
+  },
+  "GLM-Image": {
+    "ar": "GLM-Image",
+    "es": "GLM-Image"
+  },
+  "HiDream-O1-Image": {
+    "ar": "HiDream-O1-Image",
+    "es": "HiDream-O1-Image"
+  },
+  "Qwen-Image-Edit-2511": {
+    "ar": "Qwen-Image-Edit-2511",
+    "es": "Qwen-Image-Edit-2511"
+  },
+  "3. Need 24 GB–80 GB+ VRAM without buying hardware?": {
+    "ar": "3. هل تحتاج 24 GB–80 GB+ VRAM دون شراء عتاد؟",
+    "es": "3. ¿Necesitas 24 GB–80 GB+ de VRAM sin comprar hardware?"
+  },
+  "Compare cloud GPU options": {
+    "ar": "قارن خيارات GPU السحابية",
+    "es": "Compara opciones de GPU en la nube"
+  },
+  "launch an hourly RunPod GPU": {
+    "ar": "شغّل بطاقة RunPod بالساعة",
+    "es": "inicia una GPU de RunPod por horas"
+  },
+  "Referral disclosure: the RunPod link includes a referral parameter that may support this site at no extra cost to you.": {
+    "ar": "إفصاح الإحالة: يتضمن رابط RunPod معرّف إحالة قد يدعم هذا الموقع دون تكلفة إضافية عليك.",
+    "es": "Aviso de referido: el enlace a RunPod incluye un parámetro de referido que puede apoyar este sitio sin coste adicional para ti."
   }
 }

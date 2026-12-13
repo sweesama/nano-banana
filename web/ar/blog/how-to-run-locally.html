@@ -71,10 +71,15 @@
             <div class="article-content">
                 <p class="source-note">تم التحقق من اختيار النموذج <time datetime="2026-10-09">9 أكتوبر 2026</time>: توصي Google <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Nano Banana 2.1 للمشاريع الجديدة</a>. ويبقى درس Nano Banana 2 المرتبط مثبتًا على <code>gemini-3.1-flash-image</code>. تشرح هذه الصفحة إعداد العميل، لا تحويل نموذج Google إلى أوزان محلية.</p>
                 <div
-                    style="background: rgba(255, 0, 0, 0.1); border-left: 4px solid #f87171; padding: 20px; margin-bottom: 30px; border-radius: 0 8px 8px 0;">
-                    <h3 style="margin-top: 0; color: #f87171;">واقع «مغلق المصدر»</h3>
-                    <p>قبل أن نبدأ، توضيح حاسم: <strong>لا يمكن لـ Nano Banana 2 أن يعمل دون اتصال فعلًا.</strong></p>
-                    <p>لماذا؟ لأن النموذج الأساسي <strong>مغلق المصدر</strong>. يعمل على بنية صور Gemini الحالية من Google، بينما يعمل جهازك كمتحكم محلي فقط. عندما «تشغّله محليًا»، فأنت في الواقع تشغّل <strong>عميلًا محليًا</strong> يرسل التعليمات إلى النموذج السحابي.</p>
+                    style="background: rgba(192, 235, 117, 0.06); border: 1px solid rgba(192, 235, 117, 0.32); padding: 20px; margin-bottom: 30px; border-radius: 12px;">
+                    <h2 style="margin-top: 0; font-size: 1.25rem; color: #fff;">اختر مسارك قبل التثبيت</h2>
+                    <p style="margin-bottom: 14px;"><strong>لا يمكن تشغيل نانو بنانا 2 دون اتصال</strong> لأن أوزانه تبقى على خوادم Gemini التابعة لـ Google. اختر الإعداد المناسب لما تريد تشغيله فعلياً:</p>
+                    <ul style="margin: 0 0 14px 0; padding-left: 20px;">
+                        <li><strong>1. استدعاء واجهة Google السحابية من بايثون (دون الحاجة لبطاقة GPU):</strong> أكمل الخطوات 1–5 أدناه.</li>
+                        <li><strong>2. تشغيل نماذج حقيقية مفتوحة الأوزان على بطاقتك:</strong> اختر إصداراً موثّقاً حسب الذاكرة من <a href="../guides/quickstart.html#gpu-model-picker">منتقي البطاقات في البداية السريعة</a> (<a href="../guides/quickstart.html#z-image">Z-Image Turbo</a>, <a href="../guides/quickstart.html#glm-image">GLM-Image</a>, <a href="../guides/quickstart.html#hidream-o1-image">HiDream-O1-Image</a>، أو <a href="../guides/quickstart.html#qwen-image">Qwen-Image-Edit-2511</a>).</li>
+                        <li><strong>3. هل تحتاج 24 GB–80 GB+ VRAM دون شراء عتاد؟</strong> <a href="run-without-gpu.html">قارن خيارات GPU السحابية</a> أو <a href="https://runpod.io?ref=jcni0c53" target="_blank" rel="sponsored noopener noreferrer" data-track="runpod_signup">شغّل بطاقة RunPod بالساعة</a>.</li>
+                    </ul>
+                    <p style="margin: 0; font-size: 0.85rem; color: var(--text-muted);">إفصاح الإحالة: يتضمن رابط RunPod معرّف إحالة قد يدعم هذا الموقع دون تكلفة إضافية عليك.</p>
                 </div>
 
                 <h2>الخطوة 1: احصل على مفتاح API</h2>

@@ -17,16 +17,16 @@ function article(slug, ar, es) {
   articles[slug] = { ar, es };
 }
 
-add('What Is Nano Banana?', 'ما هو نانو بنانا؟', '¿Qué es Nano Banana?');
+add('Nano Banana: Cloud API &amp; Local Alternatives', 'نانو بنانا: الواجهة السحابية والبدائل المحلية', 'Nano Banana: API en la nube y alternativas locales');
 add(
-  "Nano Banana is Google's hosted Gemini image model for generation and editing. Nano Banana 2 is Gemini 3.1 Flash Image, and the weights stay in Google's cloud. You can call it from a local Python script, or self-host a separate open-weight alternative such as Qwen-Image-Edit-2511 , HiDream-O1-Image , or HunyuanImage 3.0 . This independent overview keeps those two routes separate.",
-  '<strong>نانو بنانا هو نموذج الصور المستضاف من Google ضمن Gemini</strong> للتوليد والتحرير. نانو بنانا ' + ltr('2') + ' هو ' + ltr('Gemini 3.1 Flash Image') + '، والأوزان تبقى في سحابة Google. يمكنك استدعاؤه من سكربت بايثون على جهازك، أو استضافة بديل منفصل بأوزان مفتوحة مثل ' + ltr('Qwen-Image-Edit-2511') + ' أو ' + ltr('HiDream-O1-Image') + ' أو ' + ltr('HunyuanImage 3.0') + '. هذه النظرة المستقلة تُبقي المسارين منفصلين.',
-  '<strong>Nano Banana es el modelo de imagen de Gemini alojado por Google</strong> para generar y editar. Nano Banana 2 es Gemini 3.1 Flash Image, y los pesos permanecen en la nube de Google. Puedes llamarlo desde un script local de Python, o alojar por tu cuenta una alternativa distinta de pesos abiertos, como <strong>Qwen-Image-Edit-2511</strong>, <strong>HiDream-O1-Image</strong> o <strong>HunyuanImage 3.0</strong>. Este resumen independiente mantiene esas dos rutas separadas.'
+  'Nano Banana is Google’s hosted Gemini image model with no official offline installer. Pick your route fast: call the hosted API via Python, compare self-hostable open-weight models ( Qwen-Image-Edit-2511 , HiDream-O1-Image , Z-Image Turbo , HunyuanImage 3.0 ), or check live benchmarks.',
+  '<strong>نانو بنانا هو نموذج الصور المستضاف من Google ضمن Gemini</strong> دون مثبّت رسمي للعمل دون اتصال. اختر مسارك بسرعة: استدعِ الواجهة السحابية عبر بايثون، أو قارن النماذج مفتوحة الأوزان (' + ltr('Qwen-Image-Edit-2511') + ' و' + ltr('HiDream-O1-Image') + ' و' + ltr('Z-Image Turbo') + ' و' + ltr('HunyuanImage 3.0') + ')، أو راجع الترتيب الأسبوعي.',
+  '<strong>Nano Banana es el modelo de imagen de Gemini alojado por Google</strong> sin instalador oficial sin conexión. Elige tu ruta rápido: llama a la API alojada mediante Python, compara modelos autoalojables de pesos abiertos (<strong>Qwen-Image-Edit-2511</strong>, <strong>HiDream-O1-Image</strong>, <strong>Z-Image Turbo</strong>, <strong>HunyuanImage 3.0</strong>) o consulta las comparativas en directo.'
 );
 add(
-  'For a Nano Banana 2 local model or how to run Nano Banana locally, use the install guide. It covers the API client only: Google has not released a downloadable Nano Banana 2 checkpoint. Short answers, including whether Nano Banana is open source, are on the FAQ .',
-  'للبحث عن <a href="blog/how-to-run-locally.html">نموذج نانو بنانا ' + ltr('2') + ' المحلي</a> أو عن تشغيل نانو بنانا محلياً، استخدم دليل التثبيت. هو يغطي عميل الواجهة فقط: لم تنشر Google ملف أوزان قابلاً للتنزيل لنانو بنانا ' + ltr('2') + '. الإجابات القصيرة، ومنها هل نانو بنانا مفتوح المصدر، موجودة في <a href="faq.html">الأسئلة الشائعة</a>.',
-  'Si buscas un <a href="blog/how-to-run-locally.html">modelo local de Nano Banana 2</a> o cómo ejecutar Nano Banana en local, usa la guía de instalación. Cubre solo el cliente de la API: Google no ha publicado un checkpoint descargable de Nano Banana 2. Las respuestas breves, incluida si Nano Banana es de código abierto, están en las <a href="faq.html">preguntas frecuentes</a>.'
+  'Looking for a Nano Banana 2 local model ? That guide installs the Python API client only—use Quickstart to match open models to your GPU or check short answers on the FAQ .',
+  'هل تبحث عن <a href="blog/how-to-run-locally.html">نموذج نانو بنانا ' + ltr('2') + ' المحلي</a>؟ ذلك الدليل يثبّت عميل بايثون فقط—استخدم <a href="guides/quickstart.html">البداية السريعة</a> لمطابقة النماذج المفتوحة مع بطاقتك أو راجع <a href="faq.html">الأسئلة الشائعة</a>.',
+  '¿Buscas un <a href="blog/how-to-run-locally.html">modelo local de Nano Banana 2</a>? Esa guía instala solo el cliente de Python: usa el <a href="guides/quickstart.html">Inicio rápido</a> para elegir modelo según tu GPU o consulta las respuestas breves en las <a href="faq.html">preguntas frecuentes</a>.'
 );
 add(
   'Model selection checked October 9, 2026 : Google now recommends Nano Banana 2.1 for new projects . Nano Banana 2 examples here remain explicitly versioned; a newer API model does not change the cloud/local distinction.',
@@ -34,9 +34,9 @@ add(
   'La selección de modelo se revisó el <time datetime="2026-10-09">9 de octubre de 2026</time>: Google recomienda ahora <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Nano Banana 2.1 para proyectos nuevos</a>. Los ejemplos de Nano Banana 2 en esta página siguen identificados por versión; un modelo más nuevo de la API no cambia la distinción entre nube y local.'
 );
 add(
-  'See benchmark data Open Quickstart',
-  '<a class="btn" href="benchmarks/index.html">عرض بيانات المقارنة</a><span style="margin-inline-start:12px"></span><a class="btn" style="background:#52b788;color:#001428" href="guides/quickstart.html#nano-banana" data-track="quickstart_cta">افتح البداية السريعة</a>',
-  '<a class="btn" href="benchmarks/index.html">Ver los datos de comparativas</a><span style="margin-inline-start:12px"></span><a class="btn" style="background:#52b788;color:#001428" href="guides/quickstart.html#nano-banana" data-track="quickstart_cta">Abrir el inicio rápido</a>'
+  'Open Quickstart See Benchmarks Python API Guide',
+  '<a class="btn" style="background:#52b788;color:#001428" href="guides/quickstart.html" data-track="quickstart_cta">افتح البداية السريعة</a><a class="btn" href="benchmarks/index.html">عرض المقارنات</a><a class="btn" href="blog/how-to-run-locally.html">دليل عميل Python</a>',
+  '<a class="btn" style="background:#52b788;color:#001428" href="guides/quickstart.html" data-track="quickstart_cta">Abrir el inicio rápido</a><a class="btn" href="benchmarks/index.html">Ver comparativas</a><a class="btn" href="blog/how-to-run-locally.html">Guía de la API Python</a>'
 );
 add('Try Nano Banana in LMArena', 'جرّب نانو بنانا في ' + ltr('LMArena'), 'Prueba Nano Banana en LMArena');
 add('Validate text\u2011guided image editing in minutes. Try real prompts and compare outputs.', 'تحقق خلال دقائق من تحرير الصور بتوجيه نصي. جرّب أوامر حقيقية وقارن النتائج.', 'Comprueba en minutos la edición de imágenes guiada por texto. Prueba indicaciones reales y compara los resultados.');
@@ -47,9 +47,9 @@ add(
 );
 add('Choose a Local or Cloud Route', 'اختر مساراً محلياً أو سحابياً', 'Elige una ruta local o en la nube');
 add(
-  'For privacy, hardware, cost and maintenance trade-offs, read cloud APIs versus local image models . A rental is still remote infrastructure, not an offline solution.',
-  'للمفاضلة في الخصوصية والعتاد والكلفة والصيانة، اقرأ <a href="blog/cloud-api-versus-local-ai-image-models.html">واجهات السحابة مقابل نماذج الصور المحلية</a>. الاستئجار يبقى بنية بعيدة، وليس حلاً بلا اتصال.',
-  'Para las diferencias de privacidad, hardware, coste y mantenimiento, lee <a href="blog/cloud-api-versus-local-ai-image-models.html">las API en la nube frente a los modelos de imagen locales</a>. Un alquiler sigue siendo infraestructura remota, no una solución sin conexión.'
+  'Need full hardware trade-offs? Read cloud APIs versus local image models , the local generator guide , or the cloud GPU planning guide .',
+  'هل تحتاج لمقارنة العتاد الكاملة؟ اقرأ <a href="blog/cloud-api-versus-local-ai-image-models.html">واجهات السحابة مقابل النماذج المحلية</a>، أو <a href="guides/local-ai-image-generator.html">دليل مولّد الصور المحلي</a>، أو <a href="guides/cloud-deployment.html">دليل تخطيط بطاقات GPU السحابية</a>.',
+  '¿Necesitas ver todas las diferencias de hardware? Lee <a href="blog/cloud-api-versus-local-ai-image-models.html">API en la nube frente a modelos locales</a>, la <a href="guides/local-ai-image-generator.html">guía del generador local</a> o la <a href="guides/cloud-deployment.html">guía de despliegue en GPU en la nube</a>.'
 );
 add('Can you download Nano Banana?', 'هل يمكنك تنزيل نانو بنانا؟', '¿Se puede descargar Nano Banana?');
 add(
@@ -158,10 +158,10 @@ add("Google's cloud; your computer runs the API client", 'سحابة Google، و
 add('Set up the Python client', 'إعداد عميل بايثون', 'Configurar el cliente de Python');
 add('Keep inference on your own hardware', 'إبقاء الاستدلال على عتادك', 'Mantener la inferencia en tu propio hardware');
 add('A separate open-weight model on your machine', 'نموذج منفصل بأوزان مفتوحة على جهازك', 'Un modelo distinto de pesos abiertos en tu máquina');
-add('Read the local AI image generator guide', 'اقرأ دليل مولّد الصور المحلي', 'Leer la guía del generador local de imágenes');
+add('Match open models to your GPU', 'طابق النماذج المفتوحة مع بطاقتك', 'Elige modelos abiertos para tu GPU');
 add('Run open weights without owning suitable GPUs', 'تشغيل أوزان مفتوحة دون امتلاك بطاقات رسوم مناسبة', 'Ejecutar pesos abiertos sin tener GPUs adecuadas');
 add('A rented machine, not your local computer', 'جهاز مستأجر، وليس حاسوبك المحلي', 'Una máquina alquilada, no tu ordenador local');
-add('Plan a cloud GPU deployment', 'خطّط لنشر على بطاقة رسوم سحابية', 'Planificar un despliegue en GPU en la nube');
+add('Compare RunPod and cloud GPU options', 'قارن خيارات RunPod والبطاقات السحابية', 'Comparar RunPod y opciones de GPU en la nube');
 add('Share on X', 'شارك على X', 'Compartir en X');
 add('Share on LinkedIn', 'شارك على LinkedIn', 'Compartir en LinkedIn');
 add('Prompt Recipes', 'وصفات الأوامر', 'Recetas de indicaciones');
@@ -236,8 +236,8 @@ article('when-to-use-ai-image-api-instead-of-local-model', 'متى تستخدم 
 module.exports = {
   meta: {
     ar: {
-      title: 'ما هو نانو بنانا؟ نظرة على واجهة Gemini للصور',
-      description: 'نانو بنانا هو نموذج الصور المستضاف من Google ضمن Gemini. تشرح هذه النظرة ما هو نانو بنانا 2، وكيف تعمل الواجهة السحابية، وأين توجد أدلة الإعداد. لا يوجد تنزيل رسمي ولا تطبيق يعمل دون اتصال.',
+      title: 'نانو بنانا: الواجهة السحابية، النماذج المفتوحة والمقارنات',
+      description: 'نانو بنانا هو نموذج الصور المستضاف من Google دون تنزيل رسمي للعمل دون اتصال. اختر مسارك: واجهة Google السحابية، أو بدائل محلية مفتوحة الأوزان، أو الترتيب الأسبوعي.',
       locale: 'ar_AR',
       breadcrumbAria: 'مسار الصفحة',
       breadcrumbHome: 'الرئيسية بالإنجليزية',
@@ -245,8 +245,8 @@ module.exports = {
       shareText: 'نانو بنانا — مقارنات تحرير الصور والبداية السريعة',
     },
     es: {
-      title: '¿Qué es Nano Banana? Resumen de la API de imágenes de Gemini',
-      description: 'Nano Banana es el modelo de imagen de Gemini alojado por Google. Este resumen explica qué es Nano Banana 2, cómo funciona la API en la nube y dónde están las guías de configuración. No hay descarga oficial ni aplicación sin conexión.',
+      title: 'Nano Banana: API en la nube, modelos locales y comparativas',
+      description: 'Nano Banana es el modelo de imagen de Gemini alojado por Google sin descarga oficial sin conexión. Elige tu ruta: API en la nube, modelos locales de pesos abiertos o comparativas semanales.',
       locale: 'es_ES',
       breadcrumbAria: 'Ruta de navegación',
       breadcrumbHome: 'Inicio en inglés',

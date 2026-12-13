@@ -71,10 +71,15 @@
             <div class="article-content">
                 <p class="source-note">Selección de modelo comprobada <time datetime="2026-10-09">9 de octubre de 2026</time>: Google recomienda <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Nano Banana 2.1 para proyectos nuevos</a>. El tutorial enlazado de Nano Banana 2 sigue fijado a <code>gemini-3.1-flash-image</code>. Esta página explica la configuración del cliente, no una conversión del modelo de Google en pesos locales.</p>
                 <div
-                    style="background: rgba(255, 0, 0, 0.1); border-left: 4px solid #f87171; padding: 20px; margin-bottom: 30px; border-radius: 0 8px 8px 0;">
-                    <h3 style="margin-top: 0; color: #f87171;">La realidad del «código cerrado»</h3>
-                    <p>Antes de empezar, una aclaración crucial: <strong>Nano Banana 2 no puede ejecutarse realmente sin conexión.</strong></p>
-                    <p>¿Por qué? Porque el modelo central es <strong>de código cerrado</strong>. Se ejecuta en la infraestructura actual de imágenes Gemini de Google, mientras que tu equipo solo actúa como controlador local. Cuando «lo ejecutas localmente», en realidad ejecutas un <strong>cliente local</strong> que envía instrucciones al modelo en la nube.</p>
+                    style="background: rgba(192, 235, 117, 0.06); border: 1px solid rgba(192, 235, 117, 0.32); padding: 20px; margin-bottom: 30px; border-radius: 12px;">
+                    <h2 style="margin-top: 0; font-size: 1.25rem; color: #fff;">Elige tu ruta antes de instalar</h2>
+                    <p style="margin-bottom: 14px;"><strong>Nano Banana 2 no puede ejecutarse sin conexión</strong> porque sus pesos permanecen en los servidores Gemini de Google. Elige la configuración que encaje con lo que realmente quieres ejecutar:</p>
+                    <ul style="margin: 0 0 14px 0; padding-left: 20px;">
+                        <li><strong>1. Llamar a la API alojada de Google desde Python (sin necesidad de GPU):</strong> continúa con los pasos 1–5 más abajo.</li>
+                        <li><strong>2. Ejecutar modelos reales de pesos abiertos en tu propia GPU:</strong> elige una versión verificada según tu VRAM en el <a href="../guides/quickstart.html#gpu-model-picker">selector de GPU de Inicio rápido</a> (<a href="../guides/quickstart.html#z-image">Z-Image Turbo</a>, <a href="../guides/quickstart.html#glm-image">GLM-Image</a>, <a href="../guides/quickstart.html#hidream-o1-image">HiDream-O1-Image</a>, o <a href="../guides/quickstart.html#qwen-image">Qwen-Image-Edit-2511</a>).</li>
+                        <li><strong>3. ¿Necesitas 24 GB–80 GB+ de VRAM sin comprar hardware?</strong> <a href="run-without-gpu.html">Compara opciones de GPU en la nube</a> o <a href="https://runpod.io?ref=jcni0c53" target="_blank" rel="sponsored noopener noreferrer" data-track="runpod_signup">inicia una GPU de RunPod por horas</a>.</li>
+                    </ul>
+                    <p style="margin: 0; font-size: 0.85rem; color: var(--text-muted);">Aviso de referido: el enlace a RunPod incluye un parámetro de referido que puede apoyar este sitio sin coste adicional para ti.</p>
                 </div>
 
                 <h2>Paso 1: obtén tu clave de API</h2>
