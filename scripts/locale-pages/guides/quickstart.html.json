@@ -1348,7 +1348,7 @@
     "es": "Hasta 20 segundos con audio nativo, incluidos texto a video, imagen a video, video a video, fotogramas clave, diálogo multilingüe y encadenado de clips."
   },
   "Local status:": {
-    "ar": "الوضع المحلي:",
+    "ar": "حالة التشغيل المحلي:",
     "es": "Estado local:"
   },
   "Public weights and local deployment are not available yet. The launch plan mentions private/API access first and a future open-weight FLUX 3 Dev release.": {
@@ -2646,5 +2646,49 @@
   "Python SDK quick start": {
     "ar": "البدء السريع لحزمة Python SDK",
     "es": "Inicio rápido con el SDK de Python"
+  },
+  "Auto-detected Open": {
+    "ar": "مفتوح (مُكتشف تلقائياً)",
+    "es": "Abierto (automático)"
+  },
+  "Synced automatically from official Hugging Face repository": {
+    "ar": "مُزامَن تلقائياً من المستودع الرسمي على Hugging Face",
+    "es": "Sincronizado automáticamente desde el repositorio oficial de Hugging Face"
+  },
+  "Official Model Card": {
+    "ar": "بطاقة النموذج الرسمية",
+    "es": "Ficha oficial del modelo"
+  },
+  "Official README Snippet": {
+    "ar": "مقتطف التثبيت من التوثيق الرسمي",
+    "es": "Fragmento del README oficial"
+  },
+  "Auto-extracted from official Hugging Face model card": {
+    "ar": "مقتبس تلقائياً من بطاقة النموذج الرسمية على Hugging Face",
+    "es": "Extraído automáticamente de la ficha oficial en Hugging Face"
+  },
+  "No local VRAM minimum verified yet — check the official model card before downloading.": {
+    "ar": "لم يُتحقق من الحد الأدنى لذاكرة VRAM محلياً بعد — راجع بطاقة النموذج الرسمية قبل التنزيل.",
+    "es": "Aún no se ha verificado un mínimo oficial de VRAM local: revisa la ficha del modelo antes de descargar."
+  },
+  "Check HF License": {
+    "ar": "تحقق من ترخيص HF",
+    "es": "Revisar licencia en HF"
+  },
+  "Check official HF model card": {
+    "ar": "راجع بطاقة النموذج الرسمية على HF",
+    "es": "Consultar ficha oficial en HF"
+  },
+  "Auto-detected open-weight leaderboard model": {
+    "ar": "نموذج مفتوح الأوزان مُكتشف تلقائياً في التصنيف",
+    "es": "Modelo de pesos abiertos detectado automáticamente en el ranking"
+  },
+  "Official model showcase preview": {
+    "ar": "معاينة رسمية لمخرجات النموذج",
+    "es": "Vista previa oficial del modelo"
+  },
+  "Synced on:": {
+    "ar": "تاريخ المزامنة:",
+    "es": "Sincronizado el:"
   }
 }

@@ -1,5 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
+const { AUTO_LOCALE_STRINGS } = require('./auto-onboard-model.cjs');
 
 const RANKING_START = '<!-- MODEL-RANKING:START -->';
 const RANKING_END = '<!-- MODEL-RANKING:END -->';
@@ -211,6 +212,7 @@ const FIXED_LOCALE_STRINGS = {
     ar: 'توليد صور وصوت/فيديو أصلي (حوالي 108 GB أوزان)',
     es: 'Generación nativa T2I y T2VA (~108 GB de pesos)',
   },
+  ...AUTO_LOCALE_STRINGS,
 };
 
 function cleanModelText(value) {
@@ -528,13 +530,14 @@ function updateQuickstartLocaleJson({
   textToImage = [],
   editing = [],
   registry = [],
+  extraLocaleStrings = {},
   localeJsonPath = path.join(__dirname, 'locale-pages', 'guides', 'quickstart.html.json'),
   write = fs.writeFileSync,
 } = {}) {
   const dict = JSON.parse(fs.readFileSync(localeJsonPath, 'utf8'));
   let changed = false;
 
-  for (const [key, translations] of Object.entries(FIXED_LOCALE_STRINGS)) {
+  for (const [key, translations] of Object.entries({ ...FIXED_LOCALE_STRINGS, ...extraLocaleStrings })) {
     if (!dict[key] || dict[key].ar !== translations.ar || dict[key].es !== translations.es) {
       dict[key] = translations;
       changed = true;
@@ -550,6 +553,7 @@ function updateQuickstartLocaleJson({
   }
   for (const entry of registry) {
     if (entry.name) identityKeys.add(cleanModelText(entry.name));
+    if (entry.license) identityKeys.add(cleanModelText(entry.license));
   }
   for (const key of identityKeys) {
     if (!/[A-Za-z\u00C0-\u024F]/.test(key)) continue;

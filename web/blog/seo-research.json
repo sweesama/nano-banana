@@ -31,9 +31,9 @@
       "categories": ["Local Models"],
       "priority": "high",
       "intent": "compare, choose, and install",
-      "primaryTerms": ["local AI image model", "AI image model VRAM requirements", "HunyuanImage local", "Qwen Image local"],
-      "relatedTerms": ["HunyuanImage 3.0 VRAM", "Qwen Image VRAM", "FLUX local installation", "open weights image models", "Diffusers image model installation"],
-      "evidenceUrls": ["https://huggingface.co/tencent/HunyuanImage-3.0-Instruct", "https://huggingface.co/Qwen/Qwen-Image-Edit-2511", "https://huggingface.co/docs/diffusers/index"],
+      "primaryTerms": ["local AI image model", "AI image model VRAM requirements", "best open source image model 16gb vram", "best open source image model 24gb vram", "HunyuanImage local", "Qwen Image local"],
+      "relatedTerms": ["HunyuanImage 3.0 VRAM", "Qwen Image VRAM", "FLUX local installation", "open weights image models", "Diffusers image model installation", "z-image turbo local", "glm-image cpu offload", "hidream vs qwen image", "self host diffusers image api"],
+      "evidenceUrls": ["https://huggingface.co/tencent/HunyuanImage-3.0-Instruct", "https://huggingface.co/Qwen/Qwen-Image-Edit-2511", "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo", "https://huggingface.co/zai-org/GLM-Image", "https://huggingface.co/HiDream-ai/HiDream-O1-Image", "https://huggingface.co/docs/diffusers/index"],
       "internalLinks": ["https://www.nano-banana.live/guides/quickstart.html", "https://www.nano-banana.live/blog/hardware-requirements.html", "https://www.nano-banana.live/benchmarks/"]
     },
     {
@@ -41,8 +41,8 @@
       "categories": ["Cloud GPU"],
       "priority": "medium",
       "intent": "compare cost, setup, and reliability",
-      "primaryTerms": ["cloud GPU for AI image generation", "RunPod AI image generation", "RunPod vs Vast.ai"],
-      "relatedTerms": ["rent GPU for AI image generation", "RunPod GPU pricing", "Vast.ai GPU pricing", "cloud GPU security", "stop cloud GPU charges"],
+      "primaryTerms": ["cloud GPU for AI image generation", "RunPod AI image generation", "RunPod vs Vast.ai", "comfyui cloud gpu rental"],
+      "relatedTerms": ["rent GPU for AI image generation", "RunPod GPU pricing", "Vast.ai GPU pricing", "cloud GPU security", "stop cloud GPU charges", "vastai vs runpod 24gb gpu"],
       "evidenceUrls": ["https://www.runpod.io/gpu-instance/pricing", "https://vast.ai/pricing", "https://www.nano-banana.live/guides/cloud-deployment.html"],
       "internalLinks": ["https://www.nano-banana.live/guides/cloud-deployment.html", "https://www.nano-banana.live/blog/run-without-gpu.html", "https://www.nano-banana.live/guides/quickstart.html"]
     },

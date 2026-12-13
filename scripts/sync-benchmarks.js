@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const { SITE_URL, updateSitemapDates } = require('./content-metadata.cjs');
 const { syncPageSeo } = require('./sync-page-seo.cjs');
+const { onboardOpenModels } = require('./auto-onboard-model.cjs');
 const {
   cleanModelText,
   matchRegistryEntry,
@@ -310,6 +311,8 @@ function writeQuickstartSnapshot({
   registryPath = path.join(ROOT, 'scripts', 'model-registry.json'),
   localeJsonPath = path.join(ROOT, 'scripts', 'locale-pages', 'guides', 'quickstart.html.json'),
   detections = null,
+  extraLocaleStrings = {},
+  forceSyncQuickstart = false,
   write = fs.writeFileSync,
 } = {}) {
   const registry = JSON.parse(fs.readFileSync(registryPath, 'utf8'));
@@ -326,7 +329,14 @@ function writeQuickstartSnapshot({
   );
 
   try {
-    updateQuickstartLocaleJson({ textToImage, editing: imageEditing, registry, localeJsonPath, write });
+    updateQuickstartLocaleJson({
+      textToImage,
+      editing: imageEditing,
+      registry,
+      extraLocaleStrings,
+      localeJsonPath,
+      write,
+    });
     const original = fs.readFileSync(quickstartPath, 'utf8').replace(/\r\n/g, '\n');
     const block = renderQuickstartRanking({ textToImage, editing: imageEditing, registry, detections, date });
     let updated = replaceQuickstartRankingBlock(original, block);
@@ -338,7 +348,7 @@ function writeQuickstartSnapshot({
     syncPageSeo({
       webDir,
       date,
-      modifiedFiles: changed ? ['guides/quickstart.html'] : [],
+      modifiedFiles: (changed || forceSyncQuickstart) ? ['guides/quickstart.html'] : [],
       write,
     });
   } catch (error) {
@@ -357,16 +367,51 @@ async function main() {
   ]);
   const now = new Date();
   const isoDate = now.toISOString().slice(0, 10);
-  const registry = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'model-registry.json'), 'utf8'));
+  const registryPath = path.join(ROOT, 'scripts', 'model-registry.json');
+  const quickstartPath = path.join(ROOT, 'web', 'guides', 'quickstart.html');
+  const registry = JSON.parse(fs.readFileSync(registryPath, 'utf8'));
   const candidates = [...textToImage.slice(0, 10), ...imageEditing.slice(0, 10)].filter(item => {
     const entry = matchRegistryEntry(item, registry);
     return !entry || entry.openWeights === null || entry.openWeights === undefined;
   });
   const detections = await detectHuggingFaceWeights(candidates, { date: isoDate });
 
+  const r2Config = {
+    accountId: process.env.R2_ACCOUNT_ID || '',
+    accessKeyId: process.env.R2_ACCESS_KEY_ID || '',
+    secretAccessKey: process.env.R2_SECRET_ACCESS_KEY || '',
+    bucket: process.env.R2_BUCKET || '',
+    publicBaseUrl: process.env.R2_PUBLIC_URL || '',
+  };
+  const originalQuickstart = fs.readFileSync(quickstartPath, 'utf8').replace(/\r\n/g, '\n');
+  const onboardResult = await onboardOpenModels({
+    detections,
+    textToImage,
+    editing: imageEditing,
+    registry,
+    quickstartHtml: originalQuickstart,
+    date: isoDate,
+    r2Config,
+  });
+  let onboardedChanged = false;
+  if (onboardResult.onboarded.length > 0) {
+    fs.writeFileSync(registryPath, JSON.stringify(onboardResult.registry, null, 2) + '\n', 'utf8');
+    if (onboardResult.quickstartHtml !== originalQuickstart) {
+      fs.writeFileSync(quickstartPath, onboardResult.quickstartHtml, 'utf8');
+      onboardedChanged = true;
+    }
+  }
+
   const html = refreshBenchmarkHtml(fs.readFileSync(HTML_PATH, 'utf8'), textToImage, imageEditing, now);
   writeBenchmarkSnapshot(html, isoDate);
-  const unreviewed = writeQuickstartSnapshot({ textToImage, imageEditing, date: isoDate, detections });
+  const unreviewed = writeQuickstartSnapshot({
+    textToImage,
+    imageEditing,
+    date: isoDate,
+    detections,
+    extraLocaleStrings: onboardResult.localeAdditions,
+    forceSyncQuickstart: onboardedChanged,
+  });
 
   console.log('Updated ' + textToImage.length + ' text-to-image and ' + imageEditing.length + ' image-editing models.');
   console.log('Top 5 Text-to-Image:', textToImage.slice(0, 5).map(m => `${cleanModelText(m.name)} (${m.elo})`).join(', '));
@@ -374,6 +419,7 @@ async function main() {
   if (detections.size) {
     console.log('HF weight checks:', [...detections.entries()].map(([k, v]) => `${k}=${v.status}${v.repoId ? `(${v.repoId})` : ''}`).join(', '));
   }
+  console.log(`Auto-onboarded open models (${onboardResult.onboarded.length}):`, onboardResult.onboarded.map(m => `${m.name} [R2=${m.r2Urls.length}]`).join(', ') || 'none');
   console.log(`Unreviewed top-10 models (${unreviewed.length}):`, unreviewed.map(m => `${m.name} [${m.board}]`).join(', ') || 'none');
   console.log('Snapshot date: ' + isoDate);
 
@@ -384,6 +430,7 @@ async function main() {
       `- Text-to-Image Top 5: ${textToImage.slice(0, 5).map(m => `${cleanModelText(m.name)} (${m.elo})`).join(', ')}`,
       `- Image Editing Top 5: ${imageEditing.slice(0, 5).map(m => `${cleanModelText(m.name)} (${m.elo})`).join(', ')}`,
       `- Hugging Face checks (${detections.size}): ${detections.size ? [...detections.entries()].map(([k, v]) => `${k} -> ${v.status}${v.repoId ? ` (${v.repoId})` : ''}`).join('; ') : 'None'}`,
+      `- Auto-onboarded Open Models (${onboardResult.onboarded.length}): ${onboardResult.onboarded.length ? onboardResult.onboarded.map(m => `${m.name} (${m.repoId}, R2 imgs: ${m.r2Urls.length})`).join('; ') : 'None'}`,
       `- Unreviewed Top-10 Models (${unreviewed.length}): ${unreviewed.length ? unreviewed.map(m => `${m.name} (${m.creator}, ${m.board})`).join('; ') : 'None'}`,
       '',
     ];
