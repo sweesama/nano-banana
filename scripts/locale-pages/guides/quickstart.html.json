@@ -2690,5 +2690,21 @@
   "Synced on:": {
     "ar": "تاريخ المزامنة:",
     "es": "Sincronizado el:"
+  },
+  "Browse Vast.ai →": {
+    "ar": "تصفح Vast.ai ←",
+    "es": "Explorar Vast.ai →"
+  },
+  "Referral links: qualifying usage may support this site at no extra cost to you. Check": {
+    "ar": "روابط إحالة: الاستخدام المؤهل قد يدعم هذا الموقع دون أي تكلفة إضافية عليك. راجع",
+    "es": "Enlaces de referido: el uso válido puede apoyar este sitio sin coste adicional para ti. Consulta"
+  },
+  "cloud GPU costs": {
+    "ar": "تكاليف GPU السحابية",
+    "es": "los costes de GPU en la nube"
+  },
+  "before renting.": {
+    "ar": "قبل الاستئجار.",
+    "es": "antes de alquilar."
   }
 }

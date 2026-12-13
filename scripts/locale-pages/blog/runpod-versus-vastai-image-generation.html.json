@@ -294,5 +294,21 @@
   "Breadcrumb": {
     "ar": "مسار التنقل",
     "es": "Ruta de navegación"
+  },
+  "Check RunPod GPUs →": {
+    "ar": "تحقق من بطاقات RunPod ←",
+    "es": "Ver GPU en RunPod →"
+  },
+  "Browse Vast.ai GPUs →": {
+    "ar": "تصفح بطاقات Vast.ai ←",
+    "es": "Explorar GPU en Vast.ai →"
+  },
+  "Disclosure:": {
+    "ar": "إفصاح:",
+    "es": "Aviso:"
+  },
+  "the RunPod and Vast.ai buttons above are referral links; qualifying usage may support this site at no extra cost to you.": {
+    "ar": "أزرار RunPod وVast.ai أعلاه هي روابط إحالة؛ الاستخدام المؤهل قد يدعم هذا الموقع دون أي تكلفة إضافية عليك.",
+    "es": "los botones de RunPod y Vast.ai anteriores son enlaces de referido; el uso válido puede apoyar este sitio sin coste adicional para ti."
   }
 }

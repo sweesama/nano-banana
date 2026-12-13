@@ -1138,5 +1138,17 @@
   "Referral link disclosure: qualifying usage via the RunPod link may support this site at no extra cost to you.": {
     "ar": "إفصاح رابط الإحالة: الاستخدام المؤهل عبر رابط RunPod قد يدعم هذا الموقع دون أي تكلفة إضافية عليك.",
     "es": "Aviso de enlace de referido: el uso válido a través de RunPod puede apoyar este sitio sin coste adicional para ti."
+  },
+  ", or": {
+    "ar": "، أو",
+    "es": ", o"
+  },
+  "browse Vast.ai GPUs →": {
+    "ar": "تصفّح بطاقات Vast.ai ←",
+    "es": "explora las GPU de Vast.ai →"
+  },
+  "Referral links disclosure: qualifying usage via the RunPod and Vast.ai links may support this site at no extra cost to you.": {
+    "ar": "إفصاح روابط الإحالة: الاستخدام المؤهل عبر روابط RunPod وVast.ai قد يدعم هذا الموقع دون أي تكلفة إضافية عليك.",
+    "es": "Aviso de enlaces de referido: el uso válido mediante RunPod y Vast.ai puede apoyar este sitio sin coste adicional para ti."
   }
 }

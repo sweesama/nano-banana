@@ -494,5 +494,13 @@
   "Can you download or run Nano Banana offline? Compare Google’s hosted Gemini API, free and paid tiers, and open-weight local alternatives.": {
     "ar": "هل يمكنك تنزيل نانو بنانا أو تشغيله دون اتصال؟ قارن واجهة Gemini السحابية والباقات المجانية والمدفوعة والبدائل المحلية مفتوحة الأوزان.",
     "es": "¿Puedes descargar o usar Nano Banana sin conexión? Compara la API alojada de Gemini de Google, planes gratuitos y de pago y alternativas locales abiertas."
+  },
+  "Browse Vast.ai →": {
+    "ar": "تصفح Vast.ai ←",
+    "es": "Explorar Vast.ai →"
+  },
+  "Referral links: qualifying usage may support this site at no extra cost to you.": {
+    "ar": "روابط إحالة: الاستخدام المؤهل قد يدعم هذا الموقع دون أي تكلفة إضافية عليك.",
+    "es": "Enlaces de referido: el uso válido puede apoyar este sitio sin coste adicional para ti."
   }
 }
