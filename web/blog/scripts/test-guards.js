@@ -22,6 +22,7 @@ import {
   parseModelList,
   parseModelRoute,
   sanitizeHtml,
+  scoreArticle,
   validateArticle,
   verifierModelsForAuthor,
   resolveMaxTokens,
@@ -160,6 +161,25 @@ assert.throws(
   () => validateArticle({ ...baseArticle, content: `${baseArticle.content}<p>Use the free tier.</p>` }, item, cluster),
   /pricing page/,
 );
+assert.doesNotThrow(() => validateArticle({
+  ...baseArticle,
+  title: 'Can you run Nano Banana 2 offline on a PC?',
+}, { ...item, titleTerm: 'run Nano Banana 2 offline' }, cluster));
+assert.throws(() => validateArticle({
+  ...baseArticle,
+  title: 'Unrelated image editing thoughts for creators',
+}, { ...item, titleTerm: 'run Nano Banana 2 offline' }, cluster), /primary keyword/);
+const faqScoreWithout = scoreArticle({
+  ...baseArticle,
+  description: 'A source-backed explanation of hosted image inference and local clients.',
+  content: `<p>Read <a href="${sourceUrl}">docs</a> and <a href="${internalOne}">FAQ</a>.</p><p><a href="${internalTwo}">Quickstart</a></p>`,
+}, { depth: 'brief', titleTerm: 'Gemini image API' }, cluster);
+const faqScoreWith = scoreArticle({
+  ...baseArticle,
+  description: 'A source-backed explanation of hosted image inference and local clients.',
+  content: `<p>Read <a href="${sourceUrl}">docs</a> and <a href="${internalOne}">FAQ</a>.</p><h2>FAQ</h2><h3>Question?</h3><p>Answer via <a href="${internalTwo}">Quickstart</a>.</p>`,
+}, { depth: 'brief', titleTerm: 'Gemini image API' }, cluster);
+assert.equal(faqScoreWith - faqScoreWithout, 5);
 assert.throws(
   () => validateArticle({ ...baseArticle, content: `<h2>Cloud route</h2><p>Read <a href="${sourceUrl}">Google's documentation</a>, <a href="${internalOne}">the FAQ</a>, and <a href="${internalTwo}">the quickstart</a>.</p>` }, item, cluster),
   /quickstart\.html/,

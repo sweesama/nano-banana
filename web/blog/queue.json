@@ -484,6 +484,14 @@
   },
   {
     "keyword": "Nano Banana 2 and Pro local open-weight alternatives",
+    "titleTerm": "Nano Banana 2",
+    "searchQueries": [
+      "nano banana 2 local",
+      "nano banana pro local",
+      "nano banana 2 offline",
+      "nano banana alternative open source",
+      "is nano banana 2 open source"
+    ],
     "slug": "nano-banana-2-pro-offline-alternatives",
     "category": "Local Models",
     "emoji": "🧩",
@@ -498,6 +506,14 @@
   },
   {
     "keyword": "can MiniMax H3 run on 8GB VRAM locally",
+    "titleTerm": "MiniMax H3",
+    "searchQueries": [
+      "minimax h3 local",
+      "will minimax h3 work on my pc with 8gb vram and 16gb ram if it shows a yellow diamond in cubric studio",
+      "minimax h3 local requirements",
+      "minimax h3 memory requirements",
+      "minimax h3 self host"
+    ],
     "slug": "minimax-h3-8gb-vram-requirements",
     "category": "Local Models",
     "emoji": "💾",
@@ -512,6 +528,14 @@
   },
   {
     "keyword": "rent a cloud GPU for Stable Diffusion and ComfyUI",
+    "titleTerm": "rent a cloud GPU",
+    "searchQueries": [
+      "rent gpu for stable diffusion",
+      "rent gpu for ai",
+      "cloud gpu rental",
+      "comfyui local image generation",
+      "runpod pricing"
+    ],
     "slug": "rent-cloud-gpu-for-stable-diffusion-comfyui",
     "category": "Cloud GPU",
     "emoji": "☁️",
@@ -526,6 +550,14 @@
   },
   {
     "keyword": "Nano Banana download for PC and unofficial installer risks",
+    "titleTerm": "Nano Banana download",
+    "searchQueries": [
+      "nano banana download",
+      "nano banana download for pc",
+      "download nano banana",
+      "how to download nano banana",
+      "installer nano banana"
+    ],
     "slug": "unofficial-nano-banana-exe-apk-download-risks",
     "category": "Troubleshooting",
     "emoji": "🛡️",
@@ -539,7 +571,36 @@
     ]
   },
   {
+    "keyword": "Nano Banana GitHub official SDK versus unofficial clones",
+    "titleTerm": "Nano Banana GitHub",
+    "searchQueries": [
+      "nano banana github",
+      "nano banana 2 github",
+      "github nano banana",
+      "banana native github",
+      "nano banana open source"
+    ],
+    "slug": "nano-banana-github-official-sdk-vs-unofficial-repos",
+    "category": "API Guide",
+    "emoji": "🐙",
+    "depth": "standard",
+    "status": "pending",
+    "sourceUrls": [
+      "https://github.com/googleapis/python-genai",
+      "https://ai.google.dev/gemini-api/docs/quickstart",
+      "https://www.nano-banana.live/guides/quickstart.html",
+      "https://www.nano-banana.live/faq.html"
+    ]
+  },
+  {
     "keyword": "can Ollama run Nano Banana or local image models",
+    "titleTerm": "Ollama",
+    "searchQueries": [
+      "ollama nano banana",
+      "nano banana ollama",
+      "run nano banana locally",
+      "local ai image generator"
+    ],
     "slug": "can-you-run-nano-banana-with-ollama",
     "category": "Local Models",
     "emoji": "🦙",
@@ -554,6 +615,13 @@
   },
   {
     "keyword": "Qwen-Image-Edit-2511 BF16 VRAM and Diffusers setup",
+    "titleTerm": "Qwen-Image-Edit-2511 BF16",
+    "searchQueries": [
+      "qwen image edit 2511 bf16",
+      "qwen image edit 2511 bf16 minimum requirements",
+      "qwen_image_edit_2511_bf16",
+      "how to run qwen image edit locally"
+    ],
     "slug": "qwen-image-edit-2511-bf16-requirements",
     "category": "Local Models",
     "emoji": "🎛️",
@@ -568,6 +636,13 @@
   },
   {
     "keyword": "cost per image on a rented cloud GPU vs API",
+    "titleTerm": "rented cloud GPU",
+    "searchQueries": [
+      "what does it cost per image to generate on a rented cloud gpu?",
+      "runpod pricing",
+      "rent gpu for ai",
+      "\"vast.ai\""
+    ],
     "slug": "cost-per-image-rented-cloud-gpu",
     "category": "Cloud GPU",
     "emoji": "💵",
@@ -583,6 +658,13 @@
   },
   {
     "keyword": "fix CUDA out of memory errors when running local image models",
+    "titleTerm": "out of memory",
+    "searchQueries": [
+      "what hardware do you need",
+      "what are the system requirements for running nano banana software?",
+      "nano banana not working",
+      "rent cloud gpu"
+    ],
     "slug": "fix-cuda-out-of-memory-local-image-models",
     "category": "Troubleshooting",
     "emoji": "🧯",
@@ -598,6 +680,13 @@
   },
   {
     "keyword": "HiDream-O1-Image local installation and VRAM guide",
+    "titleTerm": "HiDream-O1-Image",
+    "searchQueries": [
+      "hidream o1",
+      "hidream-o1-image",
+      "hidream-o1-image 8b",
+      "hidream-o1-image github"
+    ],
     "slug": "hidream-o1-image-local-setup-vram",
     "category": "Local Models",
     "emoji": "⚡",
@@ -612,6 +701,13 @@
   },
   {
     "keyword": "FLUX.1-dev local VRAM requirements and offloading",
+    "titleTerm": "FLUX.1-dev",
+    "searchQueries": [
+      "flux ai local",
+      "flux ai image generator local",
+      "local flux ai image generator",
+      "flux local image generation"
+    ],
     "slug": "flux-dev-vram-quantization-local-pc",
     "category": "Local Models",
     "emoji": "🖥️",
@@ -626,6 +722,13 @@
   },
   {
     "keyword": "batch generate AI images on a cloud GPU safely",
+    "titleTerm": "cloud GPU",
+    "searchQueries": [
+      "how do i batch-generate images on a cloud gpu overnight?",
+      "runpod stop vs terminate",
+      "runpod network volume pricing",
+      "runpod secure cloud"
+    ],
     "slug": "batch-generate-images-cloud-gpu-overnight",
     "category": "Cloud GPU",
     "emoji": "🌙",
@@ -640,6 +743,12 @@
   },
   {
     "keyword": "cloud GPU rental versus API credits for image generation",
+    "titleTerm": "GPU rental vs",
+    "searchQueries": [
+      "gpu rental vs credits for image generation",
+      "which provider is the best choice for monthly gpu rental to self host an open source model instead of paying for an ai api?",
+      "what is the most cost effective way to rent a gpu, install an open source model, and expose it through an api for a local application?"
+    ],
     "slug": "gpu-rental-versus-api-credits-image-generation",
     "category": "Cloud GPU",
     "emoji": "⚖️",
@@ -654,6 +763,13 @@
   },
   {
     "keyword": "Gemini image API failed requests billing and safety filters",
+    "titleTerm": "Gemini image API",
+    "searchQueries": [
+      "which image api providers charge for failed or content-filtered requests?",
+      "why is nano banana not working",
+      "an internal error has occurred. nano banana",
+      "does nano banana have restrictions"
+    ],
     "slug": "gemini-image-api-failed-filtered-request-billing",
     "category": "API Guide",
     "emoji": "🧾",
@@ -668,6 +784,14 @@
   },
   {
     "keyword": "Nano Banana free access in Google AI Studio vs API billing",
+    "titleTerm": "Nano Banana free",
+    "searchQueries": [
+      "nano banana 2.1 free",
+      "how to use nano banana for free",
+      "how to use nano banana pro for free",
+      "nano banana ai image editor free no sign up",
+      "is nano banana free"
+    ],
     "slug": "nano-banana-free-access-google-ai-studio-limits",
     "category": "API Guide",
     "emoji": "🔑",
@@ -681,7 +805,35 @@
     ]
   },
   {
+    "keyword": "Nano Banana restrictions and safety filters vs open-weight models",
+    "titleTerm": "Nano Banana",
+    "searchQueries": [
+      "nano banana without restrictions",
+      "does nano banana have restrictions",
+      "nano banana vs qwen image edit",
+      "nano banana alternative open source"
+    ],
+    "slug": "nano-banana-restrictions-safety-filters-vs-open-models",
+    "category": "Comparisons",
+    "emoji": "🔓",
+    "depth": "standard",
+    "status": "pending",
+    "sourceUrls": [
+      "https://ai.google.dev/gemini-api/docs/image-generation",
+      "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+      "https://www.nano-banana.live/guides/quickstart.html",
+      "https://www.nano-banana.live/guides/cloud-deployment.html"
+    ]
+  },
+  {
     "keyword": "fix Python package and API proxy errors for image models",
+    "titleTerm": "Gemini 403",
+    "searchQueries": [
+      "gemini 403 error",
+      "gemini error 403",
+      "error 403 gemini",
+      "why is nano banana not working"
+    ],
     "slug": "fix-python-package-api-proxy-errors-image-models",
     "category": "Troubleshooting",
     "emoji": "🔧",
@@ -697,6 +849,13 @@
   },
   {
     "keyword": "AI image editing workflow for product photography",
+    "titleTerm": "background change prompt",
+    "searchQueries": [
+      "ai background change prompt",
+      "studio background change prompt",
+      "is it cheaper to build an in-house image processing tool or use photoroom's api?",
+      "what platforms support text-prompted photo edits while preserving original lighting and shadows?"
+    ],
     "slug": "ai-image-editing-workflow-product-photography",
     "category": "Workflows",
     "emoji": "📸",
@@ -711,6 +870,13 @@
   },
   {
     "keyword": "when to use an AI image API instead of a local model",
+    "titleTerm": "AI image API",
+    "searchQueries": [
+      "cloud vs local ai image generator",
+      "local ai image generator",
+      "run nano banana locally",
+      "nano banana vs qwen image edit"
+    ],
     "slug": "when-to-use-ai-image-api-instead-of-local-model",
     "category": "Comparisons",
     "emoji": "🧭",
