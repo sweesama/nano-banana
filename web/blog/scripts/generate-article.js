@@ -474,13 +474,21 @@ function countQuickstartLinks(content) {
   return (String(content || '').match(/<a\b[^>]*href=["'][^"']*\/guides\/quickstart\.html(?:[#?][^"']*)?["']/gi) || []).length;
 }
 
+function hasTitleKeyword(title, item, cluster) {
+  const lower = String(title || '').toLowerCase();
+  if (item?.titleTerm && lower.includes(item.titleTerm.toLowerCase())) return true;
+  return cluster.primaryTerms.some(term => lower.includes(term.toLowerCase()));
+}
+
 function scoreArticle(article, item, cluster) {
   const text = `${article.title} ${article.description} ${article.content}`.toLowerCase();
   const [minWords] = DEPTHS[item.depth] || DEPTHS.standard;
-  const primaryTermInTitle = cluster.primaryTerms.some(term => article.title.toLowerCase().includes(term.toLowerCase()));
-  const primaryTermInBody = cluster.primaryTerms.some(term => article.content.toLowerCase().includes(term.toLowerCase()));
+  const primaryTermInTitle = hasTitleKeyword(article.title, item, cluster);
+  const primaryTermInBody = (item?.titleTerm && article.content.toLowerCase().includes(item.titleTerm.toLowerCase()))
+    || cluster.primaryTerms.some(term => article.content.toLowerCase().includes(term.toLowerCase()));
   const internalLinkCount = (article.content.match(/href=["'](?:\.\.\/|\/|https:\/\/www\.nano-banana\.live)/gi) || []).length;
   const quickstartLinkCount = countQuickstartLinks(article.content);
+  const hasFaqSection = /<h2\b[^>]*>\s*FAQ\s*<\/h2>/i.test(article.content);
   let score = 0;
   if (article.title.length >= 35 && article.title.length <= 70) score += 15;
   if (article.description.length >= 100 && article.description.length <= 170) score += 10;
@@ -492,6 +500,7 @@ function scoreArticle(article, item, cluster) {
   if (primaryTermInBody) score += 5;
   if (internalLinkCount >= 2) score += 5;
   if (quickstartLinkCount >= 2) score += 5;
+  if (hasFaqSection) score += 5;
   if (!BANNED_PHRASES.some(phrase => text.includes(phrase))) score += 5;
   return Math.min(score, 100);
 }
@@ -513,7 +522,7 @@ function validateArticle(article, item, cluster) {
     const closes = (article.content.match(new RegExp(`</${tag}>`, 'gi')) || []).length;
     if (opens !== closes) throw new Error(`Unbalanced <${tag}> tags.`);
   }
-  if (!cluster.primaryTerms.some(term => article.title.toLowerCase().includes(term.toLowerCase()))) throw new Error('Title does not contain a researched primary keyword.');
+  if (!hasTitleKeyword(article.title, item, cluster)) throw new Error('Title does not contain a researched primary keyword.');
   if (cluster.internalLinks.filter(url => article.content.includes(url)).length < 2) throw new Error('Article does not contain at least two researched internal links.');
   if (countQuickstartLinks(article.content) < 2) throw new Error('Article must link to /guides/quickstart.html in both the intro and conclusion.');
   if (item.sourceUrls.filter(url => article.content.includes(url)).length !== item.sourceUrls.length) throw new Error('Article does not cite every required source near the relevant claim.');
@@ -630,9 +639,17 @@ function promptFor(item, existingArticles, sourceRecords, cluster, requiredTerm)
   const [minWords, maxWords] = DEPTHS[item.depth] || DEPTHS.standard;
   const existingTitles = existingArticles.map(article => article.title).join(' | ');
   const sourceNotes = sourceRecords.map(source => `[SOURCE ${source.index}] ${source.url}\n${source.text}`).join('\n\n');
+  const searchQueries = Array.isArray(item.searchQueries) && item.searchQueries.length
+    ? item.searchQueries
+    : [item.keyword];
+  const needsCloudStep = ['Local Models', 'Cloud GPU', 'Troubleshooting'].includes(item.category);
+  const cloudStepRule = needsCloudStep
+    ? `\n- End the article with a "Next step" paragraph linking https://www.nano-banana.live/guides/cloud-deployment.html for readers whose local VRAM is insufficient, together with the required https://www.nano-banana.live/guides/quickstart.html conclusion link.`
+    : '';
   return `You write an accurate English-first technical article for Nano Banana, a site about Gemini image APIs and open-weight local image models.
 
 Topic keyword: ${item.keyword}
+Real search queries this page must answer: ${searchQueries.join(' | ')}
 Category: ${item.category}
 Target length: ${minWords}-${maxWords} words
 Required sources: ${item.sourceUrls.join(', ')}
@@ -652,10 +669,11 @@ Content rules:
 - Return article body HTML only, without h1, html, head, body, style, script, or markdown fences.
 - Use h2, h3, p, ul, ol, li, pre, code, strong, em, blockquote, and a tags only.
 - Include at least two h2 headings, one practical list, and concrete steps or comparisons.
-- The title MUST contain the required title phrase above, word-for-word (case-insensitive), and use related terms only where they help the reader.
+- The title MUST contain the required title phrase above, word-for-word (case-insensitive), and should read naturally as the searcher's question or task. Do not append generic category phrases; use related terms only where they help the reader.
 - Write a complete, concise title of 35-70 characters. Do not leave an unfinished question or cut off a phrase to meet the length.
-- Answer the search intent directly in the opening paragraph; never stuff keywords or write a generic introduction.
-- Include at least two links from the preferred internal-link list with descriptive anchor text, and link to https://www.nano-banana.live/guides/quickstart.html both in the opening section (intro) and again in the closing section (conclusion).
+- Make the opening paragraph a direct 40-60 word answer that names the main query (featured-snippet / AI-overview friendly); never stuff keywords or write a generic introduction.
+- Add a closing <h2>FAQ</h2> section answering 2-3 of the real search queries above as <h3>Question?</h3> followed by <p>Answer</p>, using only evidence already present in the supplied sources.
+- Include at least two links from the preferred internal-link list with descriptive anchor text, and link to https://www.nano-banana.live/guides/quickstart.html both in the opening section (intro) and again in the closing section (conclusion).${cloudStepRule}
 - Cite claims by linking to source URLs near the relevant discussion. Do not add a Sources section — the publishing script generates one automatically.
 - Treat the supplied source text as the complete evidence boundary. A fact absent from it must be omitted or explicitly labeled unknown.
 - Keep volatile prices, quotas, rankings, and availability dated and linked to the source that states them.
@@ -746,8 +764,16 @@ function prepareArticle(article, item, cluster, requiredTerm) {
   return article;
 }
 
-async function repairArticleAfterAudit(article, item, sourceRecords, cluster, requiredTerm, audit) {
+function repairArticleAfterAudit(article, item, sourceRecords, cluster, requiredTerm, audit) {
   const evidence = sourceRecords.map(source => `[SOURCE ${source.index}] ${source.url}\n${source.text}`).join('\n\n');
+  const searchQueries = Array.isArray(item.searchQueries) && item.searchQueries.length
+    ? item.searchQueries
+    : [item.keyword];
+  const needsCloudStep = ['Local Models', 'Cloud GPU', 'Troubleshooting'].includes(item.category);
+  return repairArticleAfterAuditLoop(article, item, sourceRecords, cluster, requiredTerm, audit, evidence, searchQueries, needsCloudStep);
+}
+
+async function repairArticleAfterAuditLoop(article, item, sourceRecords, cluster, requiredTerm, audit, evidence, searchQueries, needsCloudStep) {
   let currentArticle = article;
   let currentAudit = audit;
   let lastError;
@@ -764,6 +790,7 @@ async function repairArticleAfterAudit(article, item, sourceRecords, cluster, re
         content: `Revise this article after a failed source audit.
 
 Topic: ${item.keyword}
+Real search queries this page must answer: ${searchQueries.join(' | ')}
 Required title phrase: ${requiredTerm}
 Required source URLs: ${item.sourceUrls.join(', ')}
 Required internal links: ${cluster.internalLinks.join(', ')}
@@ -776,7 +803,8 @@ Allowed evidence:
 ${evidence}
 
 Return exactly {"title":"...","description":"...","content":"..."}.
-Write a complete title of 35-70 characters; rewrite it concisely instead of truncating words.
+Write a natural title of 35-70 characters that reads like the searcher's question or task without generic category suffixes; rewrite it concisely instead of truncating words.
+Keep a direct 40-60 word opening answer naming the query, a closing <h2>FAQ</h2> answering 2-3 search queries from supplied evidence only, and links to https://www.nano-banana.live/guides/quickstart.html in both the intro and conclusion.${needsCloudStep ? ' Preserve a closing Next step paragraph linking https://www.nano-banana.live/guides/cloud-deployment.html for insufficient VRAM.' : ''}
 Avoid repeating an absolute-product phrase flagged in the findings, including in a negation or heading. Use neutral wording about documented commitments or unknown limitations instead.
 Treat every audit finding as a deletion or correction instruction. Do not retain a disputed claim merely because it is generally plausible, and do not replace it with a nearby unsupported detail. Remove unsupported or conflicting ranks, scores, prices, sample counts, open-weight labels, and model status claims. Do not mention prices, costs, free tiers, quotas, regional availability, environment auto-loading, request-size limits, rate-limit advice, retry policy, model compatibility, alternative API names, or extra allowed values unless an official supplied source explicitly states them. For API code, preserve only the exact documented API surface and field names. If exact executable syntax is absent from the evidence, omit the code rather than guessing. When relevant evidence documents provenance labels or breaking API changes, include the practical implication with a nearby citation. For benchmark topics, explain the interpretation method and snapshot drift without copying a current leaderboard table. Preserve every required source URL, at least two required internal links in relevant anchor tags, and links to https://www.nano-banana.live/guides/quickstart.html in both the intro and conclusion. Keep the title phrase verbatim. Use valid article-body HTML only.`,
       },
@@ -814,7 +842,7 @@ Treat every audit finding as a deletion or correction instruction. Do not retain
 
 async function generateArticle(item, existingArticles, cluster) {
   const sourceRecords = await fetchSourceNotes(item.sourceUrls, item.keyword);
-  const requiredTerm = cluster.primaryTerms[0];
+  const requiredTerm = item.titleTerm || cluster.primaryTerms[0];
   let lastError;
   for (const model of modelsForItem(item)) {
     if (disabledModels.has(model)) continue;
@@ -1083,6 +1111,7 @@ export {
   parseModelRoute,
   findAbsoluteProductClaim,
   sanitizeHtml,
+  scoreArticle,
   validateArticle,
   verifierModelsForAuthor,
   resolveMaxTokens,
