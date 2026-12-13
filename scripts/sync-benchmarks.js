@@ -156,7 +156,6 @@ async function fetchLeaderboard(endpoint) {
       const payload = await response.json();
       if (!Array.isArray(payload.data) || payload.data.length === 0) throw new Error(`${url} returned no models`);
       console.log(`${endpoint}: using ${payload.tier || (url.endsWith('/free') ? 'free' : 'pro')} response`);
-      console.log(`${endpoint} item keys: ${Object.keys(payload.data[0]).join(', ')}`);
       return payload.data.slice(0, 10);
     } catch (error) {
       lastError = error;
