@@ -9,9 +9,9 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="theme-color" content="#0b0f14" />
   <meta name="color-scheme" content="dark" />
-  <title>Nano Banana Open Source? No — FAQ</title>
+  <title>Nano Banana FAQ: Local Download, Open Source, Pricing, API</title>
   <meta name="description"
-    content="Nano Banana is not open source. Google has not released weights or training code. Short answers on the API, pricing, and commercial use, with a link to the local client guide. No official PC download or offline mode." />
+    content="Can you download or run Nano Banana offline? Compare Google’s hosted Gemini API, free and paid tiers, and open-weight local alternatives." />
   <meta name="keywords"
     content="nano banana open source, is nano banana open source, nano banana FAQ, nano banana API, nano banana pricing, commercial use" />
   <meta name="robots" content="index, follow" />
@@ -90,10 +90,60 @@
       font-size: .92rem;
       opacity: .85
     }
+
+    .faq-quick-routes {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: 1fr;
+      margin: 20px 0 22px;
+    }
+
+    @media(min-width:900px) {
+      .faq-quick-routes {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .faq-route-card {
+      border: 1px solid #233244;
+      border-radius: 12px;
+      padding: 16px;
+      background: #0e141b;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .faq-route-card h2 {
+      margin: 0;
+      font-size: 1.05rem;
+      color: #fff;
+    }
+
+    .faq-route-card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .faq-route-actions {
+      margin-top: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 6px;
+    }
+
+    .faq-route-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      opacity: 0.85;
+    }
   </style>
 <!-- PAGE-METADATA:START -->
-<meta property="og:title" content="Nano Banana Open Source? No — FAQ">
-<meta property="og:description" content="Nano Banana is not open source. Google has not released weights or training code. Short answers on the API, pricing, and commercial use, with a link to the local client guide. No official PC download or offline mode.">
+<meta property="og:title" content="Nano Banana FAQ: Local Download, Open Source, Pricing, API">
+<meta property="og:description" content="Can you download or run Nano Banana offline? Compare Google’s hosted Gemini API, free and paid tiers, and open-weight local alternatives.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.nano-banana.live/faq.html">
 <meta property="og:image" content="https://www.nano-banana.live/og.png">
@@ -102,8 +152,8 @@
 <meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
 <meta property="og:site_name" content="Nano Banana">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Nano Banana Open Source? No — FAQ">
-<meta name="twitter:description" content="Nano Banana is not open source. Google has not released weights or training code. Short answers on the API, pricing, and commercial use, with a link to the local client guide. No official PC download or offline mode.">
+<meta name="twitter:title" content="Nano Banana FAQ: Local Download, Open Source, Pricing, API">
+<meta name="twitter:description" content="Can you download or run Nano Banana offline? Compare Google’s hosted Gemini API, free and paid tiers, and open-weight local alternatives.">
 <meta name="twitter:image" content="https://www.nano-banana.live/og.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"WebPage","name":"Nano Banana FAQ","url":"https://www.nano-banana.live/faq.html","inLanguage":"en","description":"Nano Banana is not open source. Google has not released weights or training code. Short answers on the API, pricing, and commercial use, with a link to the local client guide. No official PC download or offline mode.","isPartOf":{"@type":"WebSite","name":"Nano Banana","url":"https://www.nano-banana.live/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Nano Banana 2?","acceptedAnswer":{"@type":"Answer","text":"Nano Banana 2 is Google's name for Gemini 3.1 Flash Image, a hosted image generation and editing model available through Google products and the Gemini API."}},{"@type":"Question","name":"Can I run Nano Banana 2 locally?","acceptedAnswer":{"@type":"Answer","text":"No. The model weights are not available for local or offline inference. You can run a Python client locally, but it sends the prompt and image to Google's hosted Gemini API. The step-by-step install is the Nano Banana 2 local model guide. For a separate open-weight local AI image generator, see the local AI image generator guide."}},{"@type":"Question","name":"Can I download Nano Banana for PC/Windows?","acceptedAnswer":{"@type":"Answer","text":"No. There is no official Nano Banana desktop app, Windows installer, or .exe. Nano Banana is Google's hosted Gemini image model. Use it in the Gemini app or on the web, in Google AI Studio, or call the Gemini API from a script on your PC. Unofficial Nano Banana .exe or APK downloads are not from Google and can be malware."}},{"@type":"Question","name":"Does Nano Banana work offline?","acceptedAnswer":{"@type":"Answer","text":"No. Nano Banana cannot run offline. Generation happens on Google's servers and needs an internet connection. A local script still sends the prompt and images to the Gemini API. You can save the images you generate, but the model itself does not run on your computer."}},{"@type":"Question","name":"Can I download Nano Banana 2 model weights?","acceptedAnswer":{"@type":"Answer","text":"No. Google has not released Nano Banana 2 (Gemini 3.1 Flash Image) model weights. There is no checkpoint to download. The local guide installs an API client only; inference stays in Google's cloud."}},{"@type":"Question","name":"Is Nano Banana open source?","acceptedAnswer":{"@type":"Answer","text":"No. Nano Banana and Nano Banana 2 are Google's hosted Gemini image models. Google has not released the weights or training code, so they cannot be installed or self-hosted. Open-weight models such as Qwen-Image or FLUX are the local alternatives."}},{"@type":"Question","name":"Is Nano Banana 2 free?","acceptedAnswer":{"@type":"Answer","text":"Not through the standard Gemini Developer API tier. Google currently lists no free tier for Gemini 3.1 Flash Image; pricing and account availability can change, so check Google's live pricing page."}},{"@type":"Question","name":"How fast is Nano Banana 2?","acceptedAnswer":{"@type":"Answer","text":"Latency varies with request complexity, output settings, network conditions, service load, and account limits. This site does not promise a fixed completion time."}},{"@type":"Question","name":"Can it keep character consistency?","acceptedAnswer":{"@type":"Answer","text":"Google documents support for reference images and subject consistency, but results vary by input, prompt, and edit. Compare outputs rather than treating consistency as guaranteed."}},{"@type":"Question","name":"Can GPT Image 2 run locally?","acceptedAnswer":{"@type":"Answer","text":"No public GPT Image 2 model weights are available for local inference. OpenAI documents GPT Image 2 as an API image generation and editing model."}},{"@type":"Question","name":"Can I use generated images commercially?","acceptedAnswer":{"@type":"Answer","text":"Commercial use depends on the current terms of the service or the license of the exact open-weight checkpoint. Check the applicable provider terms and model license before use."}},{"@type":"Question","name":"Where is the Nano Banana API?","acceptedAnswer":{"@type":"Answer","text":"Nano Banana 2 is available as Gemini 3.1 Flash Image through the Gemini API. Google's current image-generation documentation contains the supported model ID and request format."}},{"@type":"Question","name":"How do I reproduce benchmark results?","acceptedAnswer":{"@type":"Answer","text":"Use the same disclosed input, prompt, model version, and settings where available. Hosted model updates and nondeterministic execution can still produce different outputs."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.nano-banana.live/"},{"@type":"ListItem","position":2,"name":"Nano Banana FAQ","item":"https://www.nano-banana.live/faq.html"}]}]}</script>
 <!-- PAGE-METADATA:END -->
@@ -131,15 +181,15 @@
 <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><span aria-current="page">Nano Banana FAQ</span></li></ol></nav>
 <!-- BREADCRUMBS:END -->
     <div class="tags" role="navigation" aria-label="Quick jump">
-      <a class="tag" href="#what">What</a>
       <a class="tag" href="#local">How it works</a>
       <a class="tag" href="#download-pc">PC download</a>
+      <a class="tag" href="#open-source">Open source</a>
       <a class="tag" href="#offline">Offline</a>
       <a class="tag" href="#weights">Model weights</a>
+      <a class="tag" href="#what">What</a>
+      <a class="tag" href="#cost">Pricing</a>
       <a class="tag" href="#speed">Speed</a>
       <a class="tag" href="#consistency">Consistency</a>
-      <a class="tag" href="#what">Use cases</a>
-      <a class="tag" href="#consistency">Compared</a>
       <a class="tag" href="#commercial">Commercial</a>
       <a class="tag" href="#api">API</a>
       <a class="tag" href="#chatgpt">ChatGPT Image 2</a>
@@ -152,17 +202,43 @@
           href="./blog/how-to-run-locally.html">local install guide</a>. Getting-started steps are on the <a
           href="./guides/quickstart.html">Quickstart</a>. Comparisons are in <a href="./benchmarks/">Benchmarks</a>.</p>
 
+      <div class="faq-quick-routes">
+        <div class="faq-route-card">
+          <h2>Want offline weights?</h2>
+          <p>Compare real open-weight alternatives such as Qwen-Image-Edit-2511, Z-Image Turbo, GLM-Image, and HiDream-O1-Image by GPU VRAM.</p>
+          <div class="faq-route-actions">
+            <a class="tag" href="./guides/quickstart.html#gpu-model-picker">Match open models to your GPU →</a>
+          </div>
+        </div>
+        <div class="faq-route-card">
+          <h2>Want Google’s API in Python?</h2>
+          <p>Run a lightweight client on your computer without a GPU while image generation stays on Google’s servers.</p>
+          <div class="faq-route-actions">
+            <a class="tag" href="./blog/how-to-run-locally.html">Follow the Python setup guide →</a>
+          </div>
+        </div>
+        <div class="faq-route-card">
+          <h2>No 16 GB+ GPU?</h2>
+          <p>Compare hourly cloud GPU pricing or launch an on-demand Pod instead of buying expensive hardware.</p>
+          <div class="faq-route-actions">
+            <a class="tag" href="./blog/run-without-gpu.html">Compare cloud routes</a>
+            <a class="tag" href="https://runpod.io?ref=jcni0c53" target="_blank" rel="sponsored noopener noreferrer" data-track="runpod_signup">Launch RunPod →</a>
+          </div>
+          <div class="faq-route-note">Referral link: qualifying usage may support this site at no extra cost to you.</div>
+        </div>
+      </div>
+
       <div class="toc hint">
         Jump to:
-        <a href="#what">What is it</a>
         <a href="#local">How it works</a>
         <a href="#download-pc">PC download</a>
+        <a href="#open-source">Is it open source</a>
         <a href="#offline">Offline</a>
         <a href="#weights">Model weights</a>
+        <a href="#what">What is it</a>
+        <a href="#cost">Pricing</a>
         <a href="#speed">Speed</a>
         <a href="#consistency">Character consistency</a>
-        <a href="#what">What to create</a>
-        <a href="#consistency">Compared to others</a>
         <a href="#commercial">Commercial use</a>
         <a href="#api">API</a>
         <a href="#chatgpt">ChatGPT Image 2</a>
@@ -171,17 +247,7 @@
     </section>
 
     <section class="section faq-grid">
-      <details id="what" open>
-        <summary>What is Nano Banana 2?</summary>
-        <div>
-          <strong>Nano Banana 2 is Google's name for Gemini 3.1 Flash Image.</strong> It is a hosted image generation
-          and editing model that accepts text and image inputs. See Google's <a
-            href="https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-image" target="_blank"
-            rel="noopener">current model page</a> for the supported capabilities and model ID.
-        </div>
-      </details>
-
-      <details id="local">
+      <details id="local" open>
         <summary>Can I run Nano Banana locally?</summary>
         <div>
           <strong>No—the Nano Banana 2 model itself cannot be downloaded or run offline.</strong>
@@ -195,7 +261,7 @@
         </div>
       </details>
 
-      <details id="download-pc">
+      <details id="download-pc" open>
         <summary>Can I download Nano Banana for PC/Windows?</summary>
         <div>
           <strong>No.</strong> There is no official Nano Banana desktop app, Windows installer, or .exe. Nano Banana is
@@ -204,6 +270,17 @@
           API from a script on your PC. The <a href="./guides/quickstart.html">quickstart</a> is the getting-started
           path, and the <a href="./blog/how-to-run-locally.html">local guide</a> covers that API client only.
           Unofficial “Nano Banana” .exe or APK downloads are not from Google and can be malware.
+        </div>
+      </details>
+
+      <details id="open-source">
+        <summary>Is Nano Banana open source?</summary>
+        <div>
+          <strong>No.</strong> Nano Banana and Nano Banana 2 are Google's hosted Gemini image models. Google has not
+          released the weights or the training code, so there is nothing to install or self-host. If you need an
+          open-weight model you can run yourself, see <a href="./blog/open-weights-versus-open-source-image-models.html">Open
+          Weights vs Open Source</a>. The <a href="./blog/how-to-run-locally.html">local install guide</a> covers the API
+          client, and the <a href="./guides/quickstart.html">quickstart</a> is the getting-started checklist.
         </div>
       </details>
 
@@ -226,14 +303,13 @@
         </div>
       </details>
 
-      <details id="open-source">
-        <summary>Is Nano Banana open source?</summary>
+      <details id="what">
+        <summary>What is Nano Banana 2?</summary>
         <div>
-          <strong>No.</strong> Nano Banana and Nano Banana 2 are Google's hosted Gemini image models. Google has not
-          released the weights or the training code, so there is nothing to install or self-host. If you need an
-          open-weight model you can run yourself, see <a href="./blog/open-weights-versus-open-source-image-models.html">Open
-          Weights vs Open Source</a>. The <a href="./blog/how-to-run-locally.html">local install guide</a> covers the API
-          client, and the <a href="./guides/quickstart.html">quickstart</a> is the getting-started checklist.
+          <strong>Nano Banana 2 is Google's name for Gemini 3.1 Flash Image.</strong> It is a hosted image generation
+          and editing model that accepts text and image inputs. See Google's <a
+            href="https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-image" target="_blank"
+            rel="noopener">current model page</a> for the supported capabilities and model ID.
         </div>
       </details>
 

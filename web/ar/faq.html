@@ -9,9 +9,9 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="theme-color" content="#0b0f14" />
   <meta name="color-scheme" content="dark" />
-  <title>هل Nano Banana مفتوح المصدر؟ لا — الأسئلة الشائعة</title>
+  <title>الأسئلة الشائعة لنانو بنانا: التنزيل المحلي، المصدر المفتوح، التسعير والواجهة</title>
   <meta name="description"
-    content="Nano Banana ليس مفتوح المصدر. لم تنشر Google الأوزان ولا كود التدريب. إجابات قصيرة عن API والتسعير والاستخدام التجاري، مع رابط إلى دليل العميل المحلي. لا يوجد تنزيل رسمي للحاسوب ولا وضع دون اتصال." />
+    content="هل يمكنك تنزيل نانو بنانا أو تشغيله دون اتصال؟ قارن واجهة Gemini السحابية والباقات المجانية والمدفوعة والبدائل المحلية مفتوحة الأوزان." />
   <meta name="keywords"
     content="nano banana open source, is nano banana open source, nano banana FAQ, nano banana API, nano banana pricing, commercial use" />
   <meta name="robots" content="index, follow" />
@@ -90,10 +90,60 @@
       font-size: .92rem;
       opacity: .85
     }
+
+    .faq-quick-routes {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: 1fr;
+      margin: 20px 0 22px;
+    }
+
+    @media(min-width:900px) {
+      .faq-quick-routes {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .faq-route-card {
+      border: 1px solid #233244;
+      border-radius: 12px;
+      padding: 16px;
+      background: #0e141b;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .faq-route-card h2 {
+      margin: 0;
+      font-size: 1.05rem;
+      color: #fff;
+    }
+
+    .faq-route-card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .faq-route-actions {
+      margin-top: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 6px;
+    }
+
+    .faq-route-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      opacity: 0.85;
+    }
   </style>
 <!-- PAGE-METADATA:START -->
-<meta property="og:title" content="هل Nano Banana مفتوح المصدر؟ لا — الأسئلة الشائعة">
-<meta property="og:description" content="Nano Banana ليس مفتوح المصدر. لم تنشر Google الأوزان ولا كود التدريب. إجابات قصيرة عن API والتسعير والاستخدام التجاري، مع رابط إلى دليل العميل المحلي. لا يوجد تنزيل رسمي للحاسوب ولا وضع دون اتصال.">
+<meta property="og:title" content="الأسئلة الشائعة لنانو بنانا: التنزيل المحلي، المصدر المفتوح، التسعير والواجهة">
+<meta property="og:description" content="هل يمكنك تنزيل نانو بنانا أو تشغيله دون اتصال؟ قارن واجهة Gemini السحابية والباقات المجانية والمدفوعة والبدائل المحلية مفتوحة الأوزان.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.nano-banana.live/ar/faq.html">
 <meta property="og:locale" content="ar_AR">
@@ -103,8 +153,8 @@
 <meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
 <meta property="og:site_name" content="Nano Banana">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="هل Nano Banana مفتوح المصدر؟ لا — الأسئلة الشائعة">
-<meta name="twitter:description" content="Nano Banana ليس مفتوح المصدر. لم تنشر Google الأوزان ولا كود التدريب. إجابات قصيرة عن API والتسعير والاستخدام التجاري، مع رابط إلى دليل العميل المحلي. لا يوجد تنزيل رسمي للحاسوب ولا وضع دون اتصال.">
+<meta name="twitter:title" content="الأسئلة الشائعة لنانو بنانا: التنزيل المحلي، المصدر المفتوح، التسعير والواجهة">
+<meta name="twitter:description" content="هل يمكنك تنزيل نانو بنانا أو تشغيله دون اتصال؟ قارن واجهة Gemini السحابية والباقات المجانية والمدفوعة والبدائل المحلية مفتوحة الأوزان.">
 <meta name="twitter:image" content="https://www.nano-banana.live/og.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"WebPage","name":"Nano Banana FAQ","url":"https://www.nano-banana.live/faq.html","inLanguage":"en","description":"Nano Banana is not open source. Google has not released weights or training code. Short answers on the API, pricing, and commercial use, with a link to the local client guide. No official PC download or offline mode.","isPartOf":{"@type":"WebSite","name":"Nano Banana","url":"https://www.nano-banana.live/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Nano Banana 2?","acceptedAnswer":{"@type":"Answer","text":"Nano Banana 2 is Google's name for Gemini 3.1 Flash Image, a hosted image generation and editing model available through Google products and the Gemini API."}},{"@type":"Question","name":"Can I run Nano Banana 2 locally?","acceptedAnswer":{"@type":"Answer","text":"No. The model weights are not available for local or offline inference. You can run a Python client locally, but it sends the prompt and image to Google's hosted Gemini API. The step-by-step install is the Nano Banana 2 local model guide. For a separate open-weight local AI image generator, see the local AI image generator guide."}},{"@type":"Question","name":"Can I download Nano Banana for PC/Windows?","acceptedAnswer":{"@type":"Answer","text":"No. There is no official Nano Banana desktop app, Windows installer, or .exe. Nano Banana is Google's hosted Gemini image model. Use it in the Gemini app or on the web, in Google AI Studio, or call the Gemini API from a script on your PC. Unofficial Nano Banana .exe or APK downloads are not from Google and can be malware."}},{"@type":"Question","name":"Does Nano Banana work offline?","acceptedAnswer":{"@type":"Answer","text":"No. Nano Banana cannot run offline. Generation happens on Google's servers and needs an internet connection. A local script still sends the prompt and images to the Gemini API. You can save the images you generate, but the model itself does not run on your computer."}},{"@type":"Question","name":"Can I download Nano Banana 2 model weights?","acceptedAnswer":{"@type":"Answer","text":"No. Google has not released Nano Banana 2 (Gemini 3.1 Flash Image) model weights. There is no checkpoint to download. The local guide installs an API client only; inference stays in Google's cloud."}},{"@type":"Question","name":"Is Nano Banana open source?","acceptedAnswer":{"@type":"Answer","text":"No. Nano Banana and Nano Banana 2 are Google's hosted Gemini image models. Google has not released the weights or training code, so they cannot be installed or self-hosted. Open-weight models such as Qwen-Image or FLUX are the local alternatives."}},{"@type":"Question","name":"Is Nano Banana 2 free?","acceptedAnswer":{"@type":"Answer","text":"Not through the standard Gemini Developer API tier. Google currently lists no free tier for Gemini 3.1 Flash Image; pricing and account availability can change, so check Google's live pricing page."}},{"@type":"Question","name":"How fast is Nano Banana 2?","acceptedAnswer":{"@type":"Answer","text":"Latency varies with request complexity, output settings, network conditions, service load, and account limits. This site does not promise a fixed completion time."}},{"@type":"Question","name":"Can it keep character consistency?","acceptedAnswer":{"@type":"Answer","text":"Google documents support for reference images and subject consistency, but results vary by input, prompt, and edit. Compare outputs rather than treating consistency as guaranteed."}},{"@type":"Question","name":"Can GPT Image 2 run locally?","acceptedAnswer":{"@type":"Answer","text":"No public GPT Image 2 model weights are available for local inference. OpenAI documents GPT Image 2 as an API image generation and editing model."}},{"@type":"Question","name":"Can I use generated images commercially?","acceptedAnswer":{"@type":"Answer","text":"Commercial use depends on the current terms of the service or the license of the exact open-weight checkpoint. Check the applicable provider terms and model license before use."}},{"@type":"Question","name":"Where is the Nano Banana API?","acceptedAnswer":{"@type":"Answer","text":"Nano Banana 2 is available as Gemini 3.1 Flash Image through the Gemini API. Google's current image-generation documentation contains the supported model ID and request format."}},{"@type":"Question","name":"How do I reproduce benchmark results?","acceptedAnswer":{"@type":"Answer","text":"Use the same disclosed input, prompt, model version, and settings where available. Hosted model updates and nondeterministic execution can still produce different outputs."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"أسئلة Nano Banana الشائعة","item":"https://www.nano-banana.live/ar/faq.html"}]}]}</script>
 <!-- PAGE-METADATA:END -->
@@ -130,15 +180,15 @@
     </p>
     <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="index.html">الرئيسية</a></li><li><span aria-current="page">أسئلة Nano Banana الشائعة</span></li></ol></nav>
     <div class="tags" role="navigation" aria-label="انتقال سريع">
-      <a class="tag" href="#what">ما هو</a>
       <a class="tag" href="#local">كيف يعمل</a>
       <a class="tag" href="#download-pc">تنزيل للحاسوب</a>
+      <a class="tag" href="#open-source">مفتوح المصدر</a>
       <a class="tag" href="#offline">دون اتصال</a>
       <a class="tag" href="#weights">أوزان النموذج</a>
+      <a class="tag" href="#what">ما هو</a>
+      <a class="tag" href="#cost">التسعير</a>
       <a class="tag" href="#speed">السرعة</a>
       <a class="tag" href="#consistency">الاتساق</a>
-      <a class="tag" href="#what">حالات الاستخدام</a>
-      <a class="tag" href="#consistency">المقارنة</a>
       <a class="tag" href="#commercial">تجاري</a>
       <a class="tag" href="#api">API</a>
       <a class="tag" href="#chatgpt">ChatGPT Image 2</a>
@@ -151,17 +201,43 @@
           href="./blog/how-to-run-locally.html">دليل التثبيت المحلي</a>. خطوات البدء في <a
           href="./guides/quickstart.html">البداية السريعة</a>. انظر صفحة <a href="./benchmarks/">المقارنات</a>.</p>
 
+      <div class="faq-quick-routes">
+        <div class="faq-route-card">
+          <h2>هل تريد أوزاناً تعمل دون اتصال؟</h2>
+          <p>قارن بدائل حقيقية مفتوحة الأوزان مثل Qwen-Image-Edit-2511 وZ-Image Turbo وGLM-Image وHiDream-O1-Image حسب سعة VRAM.</p>
+          <div class="faq-route-actions">
+            <a class="tag" href="./guides/quickstart.html#gpu-model-picker">طابق النماذج المفتوحة مع بطاقتك ←</a>
+          </div>
+        </div>
+        <div class="faq-route-card">
+          <h2>هل تريد استخدام واجهة Google في بايثون؟</h2>
+          <p>شغّل عميلاً خفيفاً على حاسوبك دون الحاجة لبطاقة GPU بينما يبقى التوليد على خوادم Google.</p>
+          <div class="faq-route-actions">
+            <a class="tag" href="./blog/how-to-run-locally.html">اتبع دليل إعداد بايثون ←</a>
+          </div>
+        </div>
+        <div class="faq-route-card">
+          <h2>لا تملك بطاقة 16 GB+؟</h2>
+          <p>قارن أسعار بطاقات GPU السحابية بالساعة أو شغّل Pod عند الطلب بدلاً من شراء عتاد باهظ.</p>
+          <div class="faq-route-actions">
+            <a class="tag" href="./blog/run-without-gpu.html">قارن المسارات السحابية</a>
+            <a class="tag" href="https://runpod.io?ref=jcni0c53" target="_blank" rel="sponsored noopener noreferrer" data-track="runpod_signup">افتح RunPod ←</a>
+          </div>
+          <div class="faq-route-note">رابط إحالة: الاستخدام المؤهل قد يدعم هذا الموقع دون أي تكلفة إضافية عليك.</div>
+        </div>
+      </div>
+
       <div class="toc hint">
         انتقل إلى:
-        <a href="#what">ما هو</a>
         <a href="#local">كيف يعمل</a>
         <a href="#download-pc">تنزيل للحاسوب</a>
+        <a href="#open-source">هل هو مفتوح المصدر</a>
         <a href="#offline">دون اتصال</a>
         <a href="#weights">أوزان النموذج</a>
+        <a href="#what">ما هو</a>
+        <a href="#cost">التسعير</a>
         <a href="#speed">السرعة</a>
         <a href="#consistency">اتساق الشخصية</a>
-        <a href="#what">ماذا تُنشئ</a>
-        <a href="#consistency">مقارنة بغيره</a>
         <a href="#commercial">الاستخدام التجاري</a>
         <a href="#api">API</a>
         <a href="#chatgpt">ChatGPT Image 2</a>
@@ -170,16 +246,7 @@
     </section>
 
     <section class="section faq-grid">
-      <details id="what" open>
-        <summary>ما هو Nano Banana 2؟</summary>
-        <div>
-          <strong>Nano Banana 2 هو الاسم الذي تستخدمه Google لـ Gemini 3.1 Flash Image.</strong> هو نموذج مستضاف لتوليد الصور وتحريرها، ويقبل مدخلات من النص والصورة. اطلع لدى Google على <a
-            href="https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-image" target="_blank"
-            rel="noopener">صفحة النموذج الحالية</a> لمعرفة القدرات المدعومة ومعرّف النموذج.
-        </div>
-      </details>
-
-      <details id="local">
+      <details id="local" open>
         <summary>هل يمكنني تشغيل Nano Banana محلياً؟</summary>
         <div>
           <strong>لا، فنموذج Nano Banana 2 نفسه لا يمكن تنزيله ولا تشغيله دون اتصال.</strong>
@@ -190,11 +257,18 @@
         </div>
       </details>
 
-      <details id="download-pc">
+      <details id="download-pc" open>
         <summary>هل يمكنني تنزيل Nano Banana للحاسوب أو لـ Windows؟</summary>
         <div>
           <strong>لا.</strong> لا يوجد تطبيق سطح مكتب رسمي لـ Nano Banana، ولا مثبّت لـ Windows، ولا ملف ‎.exe. Nano Banana هو نموذج صور Gemini المستضاف لدى Google. استخدمه في تطبيق Gemini أو على الويب، في <a
             href="https://aistudio.google.com/" target="_blank" rel="noopener">Google AI Studio</a>، أو استدعِ Gemini API من سكربت على حاسوبك.  <a href="./guides/quickstart.html">البداية السريعة</a> هي مسار البدء، و <a href="./blog/how-to-run-locally.html">الدليل المحلي</a> يغطي عميل API هذا فقط. تنزيلات ‎.exe أو APK غير الرسمية التي تحمل اسم «Nano Banana» ليست من Google، وقد تكون برمجيات خبيثة.
+        </div>
+      </details>
+
+      <details id="open-source">
+        <summary>هل Nano Banana مفتوح المصدر؟</summary>
+        <div>
+          <strong>لا.</strong> Nano Banana وNano Banana 2 هما نموذجا صور Gemini المستضافان لدى Google. لم تنشر Google الأوزان ولا كود التدريب، فلا يوجد ما يُثبَّت أو يُستضاف ذاتياً. إذا كنت تحتاج نموذجاً بأوزان مفتوحة تشغّله بنفسك، فانظر <a href="./blog/open-weights-versus-open-source-image-models.html">الأوزان المفتوحة مقابل المصدر المفتوح</a>. أما <a href="./blog/how-to-run-locally.html">دليل التثبيت المحلي</a> فيغطي عميل API، و <a href="./guides/quickstart.html">البداية السريعة</a> هي قائمة التحقق للبدء.
         </div>
       </details>
 
@@ -212,10 +286,12 @@
         </div>
       </details>
 
-      <details id="open-source">
-        <summary>هل Nano Banana مفتوح المصدر؟</summary>
+      <details id="what">
+        <summary>ما هو Nano Banana 2؟</summary>
         <div>
-          <strong>لا.</strong> Nano Banana وNano Banana 2 هما نموذجا صور Gemini المستضافان لدى Google. لم تنشر Google الأوزان ولا كود التدريب، فلا يوجد ما يُثبَّت أو يُستضاف ذاتياً. إذا كنت تحتاج نموذجاً بأوزان مفتوحة تشغّله بنفسك، فانظر <a href="./blog/open-weights-versus-open-source-image-models.html">الأوزان المفتوحة مقابل المصدر المفتوح</a>. أما <a href="./blog/how-to-run-locally.html">دليل التثبيت المحلي</a> فيغطي عميل API، و <a href="./guides/quickstart.html">البداية السريعة</a> هي قائمة التحقق للبدء.
+          <strong>Nano Banana 2 هو الاسم الذي تستخدمه Google لـ Gemini 3.1 Flash Image.</strong> هو نموذج مستضاف لتوليد الصور وتحريرها، ويقبل مدخلات من النص والصورة. اطلع لدى Google على <a
+            href="https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-image" target="_blank"
+            rel="noopener">صفحة النموذج الحالية</a> لمعرفة القدرات المدعومة ومعرّف النموذج.
         </div>
       </details>
 

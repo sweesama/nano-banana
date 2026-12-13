@@ -26,6 +26,7 @@
     .table-wrap table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
     .table-wrap th, .table-wrap td { border-bottom: 1px solid var(--glass-border); text-align: left; vertical-align: top; padding: 12px; color: var(--text-muted); }
     .table-wrap th { color: #fff; }
+    .article-content li code, .article-content p code { overflow-wrap: anywhere; word-break: break-word; }
   </style>
 <!-- PAGE-METADATA:START -->
 <meta property="og:title" content="تشغيل MiniMax H3 محلياً: العتاد وحد API">
@@ -42,7 +43,7 @@
 <meta name="twitter:title" content="تشغيل MiniMax H3 محلياً: العتاد وحد API">
 <meta name="twitter:description" content="كيف تشغّل MiniMax H3 محلياً، مع ملاحظات العتاد وأسعار الصور الثابتة المنشورة لـ API لدى MiniMax وfal.ai وOpenRouter وReplicate وNano Banana.">
 <meta name="twitter:image" content="https://www.nano-banana.live/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"How to Run MiniMax H3 Locally","description":"كيف تشغّل MiniMax H3 محلياً، مع ملاحظات العتاد وأسعار الصور الثابتة المنشورة لـ API لدى MiniMax وfal.ai وOpenRouter وReplicate وNano Banana.","url":"https://www.nano-banana.live/guides/minimax-h3-locally.html","headline":"كيف تشغّل MiniMax H3 محلياً","dateModified":"2026-11-13","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/guides/minimax-h3-locally.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"البداية السريعة","item":"https://www.nano-banana.live/ar/guides/quickstart.html"},{"@type":"ListItem","position":3,"name":"كيف تشغّل MiniMax H3 محلياً","item":"https://www.nano-banana.live/ar/guides/minimax-h3-locally.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"How to Run MiniMax H3 Locally","description":"كيف تشغّل MiniMax H3 محلياً، مع ملاحظات العتاد وأسعار الصور الثابتة المنشورة لـ API لدى MiniMax وfal.ai وOpenRouter وReplicate وNano Banana.","url":"https://www.nano-banana.live/guides/minimax-h3-locally.html","headline":"كيف تشغّل MiniMax H3 محلياً","dateModified":"2026-12-13","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/guides/minimax-h3-locally.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"البداية السريعة","item":"https://www.nano-banana.live/ar/guides/quickstart.html"},{"@type":"ListItem","position":3,"name":"كيف تشغّل MiniMax H3 محلياً","item":"https://www.nano-banana.live/ar/guides/minimax-h3-locally.html"}]}]}</script>
 <!-- PAGE-METADATA:END -->
 </head>
 <body>
@@ -73,6 +74,17 @@
         <p class="lead" style="margin:20px auto;">يمكن تشغيل MiniMax H3 كأوزان فيديو مفتوحة من H3-Base على عتاد تتحكم فيه، أو كـ API مستضافة لدى MiniMax. هذان نظامان مختلفان. ملاحظات العتاد أدناه تبقى على حد الفيديو ذاك. قسم لاحق يغطي نموذج الصور الثابتة المنفصل، MiniMax-H3-Image، عبر API المستضافة. هذا الموقع لم يقارن أياً منهما.</p>
       </header>
       <div class="article-content">
+        <div style="background: rgba(248, 113, 113, 0.08); border: 1px solid rgba(248, 113, 113, 0.35); padding: 20px; margin-bottom: 28px; border-radius: 12px;">
+          <h2 style="margin-top: 0; font-size: 1.25rem; color: #fff;">حقيقة تشغيله على بطاقات 8 GB و16 GB</h2>
+          <p style="margin-bottom: 12px;"><strong>لا تستطيع البطاقات الاستهلاكية بسعة 8 GB و16 GB تشغيل MiniMax H3-Base محلياً بشكل أصلي.</strong> يبلغ إجمالي التنزيلات الرسمية للمكونات حوالي 108 GB، وتتطلب الجداول المنشورة للعتاد الاستهلاكي إما <code>2× RTX 5090 32 GB</code> (TP2 مع تفريغ طبقي) أو <code>1× RTX 4090 24 GB</code> مع <code>kitchen_int8</code> تفريغ الذاكرة.</p>
+          <p style="margin-bottom: 10px;">اختر أسرع بديل عملي لك:</p>
+          <ul style="margin: 0 0 12px 0; padding-left: 20px;">
+            <li><strong>هل تملك بطاقة 16 GB؟</strong> جرّب <a href="quickstart.html#z-image">Z-Image Turbo (لبطاقات 16 GB الاستهلاكية)</a> أو <a href="quickstart.html#gpu-model-picker">طابق نموذجاً مفتوح الأوزان مع سعة VRAM لديك</a>.</li>
+            <li><strong>هل تحتاج 24 GB–80 GB+ VRAM بالساعة؟</strong> <a href="../blog/runpod-versus-vastai-image-generation.html">قارن أسعار RunPod وVast.ai</a> أو <a href="https://runpod.io?ref=jcni0c53" target="_blank" rel="sponsored noopener noreferrer" data-track="runpod_signup">شغّل بطاقات RunPod عند الطلب ←</a></li>
+          </ul>
+          <p style="margin: 0; font-size: 0.85rem; color: var(--text-muted);">إفصاح رابط الإحالة: الاستخدام المؤهل عبر رابط RunPod قد يدعم هذا الموقع دون أي تكلفة إضافية عليك.</p>
+        </div>
+
         <p>nano-banana.live ليس موقع MiniMax، ولا يوزّع أوزان H3، ولم يقارن H3. الأرقام أدناه منقولة من بطاقة نموذج MiniMax ومستودعه ودليل النشر المحلي، وأُعيدت قراءتها في 22 أكتوبر 2026. دليل النشر نفسه يقول إن آخر مراجعة له كانت في 26 أغسطس 2026. أعد فحص تلك الصفحات قبل شراء العتاد أو تثبيت التزام.</p>
 
         <h2 id="cloud-versus-local">العميل المحلي ليس استدلالاً محلياً</h2>

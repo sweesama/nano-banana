@@ -430,5 +430,69 @@
   "Breadcrumb": {
     "ar": "مسار الصفحة",
     "es": "Ruta de navegación"
+  },
+  "Nano Banana FAQ: Local Download, Open Source, Pricing, API": {
+    "ar": "الأسئلة الشائعة لنانو بنانا: التنزيل المحلي، المصدر المفتوح، التسعير والواجهة",
+    "es": "Preguntas frecuentes de Nano Banana: descarga local, código abierto, precios y API"
+  },
+  "Open source": {
+    "ar": "مفتوح المصدر",
+    "es": "Código abierto"
+  },
+  "Pricing": {
+    "ar": "التسعير",
+    "es": "Precios"
+  },
+  "Want offline weights?": {
+    "ar": "هل تريد أوزاناً تعمل دون اتصال؟",
+    "es": "¿Buscas pesos sin conexión?"
+  },
+  "Compare real open-weight alternatives such as Qwen-Image-Edit-2511, Z-Image Turbo, GLM-Image, and HiDream-O1-Image by GPU VRAM.": {
+    "ar": "قارن بدائل حقيقية مفتوحة الأوزان مثل Qwen-Image-Edit-2511 وZ-Image Turbo وGLM-Image وHiDream-O1-Image حسب سعة VRAM.",
+    "es": "Compara alternativas reales de pesos abiertos como Qwen-Image-Edit-2511, Z-Image Turbo, GLM-Image y HiDream-O1-Image según tu VRAM."
+  },
+  "Match open models to your GPU →": {
+    "ar": "طابق النماذج المفتوحة مع بطاقتك ←",
+    "es": "Elige modelos abiertos para tu GPU →"
+  },
+  "Want Google’s API in Python?": {
+    "ar": "هل تريد استخدام واجهة Google في بايثون؟",
+    "es": "¿Quieres usar la API de Google en Python?"
+  },
+  "Run a lightweight client on your computer without a GPU while image generation stays on Google’s servers.": {
+    "ar": "شغّل عميلاً خفيفاً على حاسوبك دون الحاجة لبطاقة GPU بينما يبقى التوليد على خوادم Google.",
+    "es": "Ejecuta un cliente ligero en tu ordenador sin necesitar GPU mientras la generación sigue en los servidores de Google."
+  },
+  "Follow the Python setup guide →": {
+    "ar": "اتبع دليل إعداد بايثون ←",
+    "es": "Sigue la guía de Python →"
+  },
+  "No 16 GB+ GPU?": {
+    "ar": "لا تملك بطاقة 16 GB+؟",
+    "es": "¿Sin GPU de 16 GB+?"
+  },
+  "Compare hourly cloud GPU pricing or launch an on-demand Pod instead of buying expensive hardware.": {
+    "ar": "قارن أسعار بطاقات GPU السحابية بالساعة أو شغّل Pod عند الطلب بدلاً من شراء عتاد باهظ.",
+    "es": "Compara precios por hora de GPU en la nube o inicia un Pod bajo demanda en lugar de comprar hardware caro."
+  },
+  "Compare cloud routes": {
+    "ar": "قارن المسارات السحابية",
+    "es": "Comparar opciones en la nube"
+  },
+  "Launch RunPod →": {
+    "ar": "افتح RunPod ←",
+    "es": "Abrir RunPod →"
+  },
+  "Referral link: qualifying usage may support this site at no extra cost to you.": {
+    "ar": "رابط إحالة: الاستخدام المؤهل قد يدعم هذا الموقع دون أي تكلفة إضافية عليك.",
+    "es": "Enlace de referido: el uso válido puede apoyar este sitio sin coste adicional para ti."
+  },
+  "Is it open source": {
+    "ar": "هل هو مفتوح المصدر",
+    "es": "¿Es código abierto?"
+  },
+  "Can you download or run Nano Banana offline? Compare Google’s hosted Gemini API, free and paid tiers, and open-weight local alternatives.": {
+    "ar": "هل يمكنك تنزيل نانو بنانا أو تشغيله دون اتصال؟ قارن واجهة Gemini السحابية والباقات المجانية والمدفوعة والبدائل المحلية مفتوحة الأوزان.",
+    "es": "¿Puedes descargar o usar Nano Banana sin conexión? Compara la API alojada de Gemini de Google, planes gratuitos y de pago y alternativas locales abiertas."
   }
 }

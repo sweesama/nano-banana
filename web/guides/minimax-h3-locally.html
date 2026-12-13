@@ -26,6 +26,7 @@
     .table-wrap table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
     .table-wrap th, .table-wrap td { border-bottom: 1px solid var(--glass-border); text-align: left; vertical-align: top; padding: 12px; color: var(--text-muted); }
     .table-wrap th { color: #fff; }
+    .article-content li code, .article-content p code { overflow-wrap: anywhere; word-break: break-word; }
   </style>
 <!-- PAGE-METADATA:START -->
 <meta property="og:title" content="Run MiniMax H3 Locally: Hardware and the API Boundary">
@@ -41,7 +42,7 @@
 <meta name="twitter:title" content="Run MiniMax H3 Locally: Hardware and the API Boundary">
 <meta name="twitter:description" content="How to run MiniMax H3 locally, with hardware notes and published still-image prices for the MiniMax API, fal.ai, OpenRouter, Replicate, and Nano Banana.">
 <meta name="twitter:image" content="https://www.nano-banana.live/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"How to Run MiniMax H3 Locally","description":"How to run MiniMax H3 locally, with hardware notes and published still-image prices for the MiniMax API, fal.ai, OpenRouter, Replicate, and Nano Banana.","url":"https://www.nano-banana.live/guides/minimax-h3-locally.html","headline":"How to Run MiniMax H3 Locally","dateModified":"2026-11-13","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/guides/minimax-h3-locally.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.nano-banana.live/"},{"@type":"ListItem","position":2,"name":"Quickstart","item":"https://www.nano-banana.live/guides/quickstart.html"},{"@type":"ListItem","position":3,"name":"How to Run MiniMax H3 Locally","item":"https://www.nano-banana.live/guides/minimax-h3-locally.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"How to Run MiniMax H3 Locally","description":"How to run MiniMax H3 locally, with hardware notes and published still-image prices for the MiniMax API, fal.ai, OpenRouter, Replicate, and Nano Banana.","url":"https://www.nano-banana.live/guides/minimax-h3-locally.html","headline":"How to Run MiniMax H3 Locally","dateModified":"2026-12-13","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/guides/minimax-h3-locally.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.nano-banana.live/"},{"@type":"ListItem","position":2,"name":"Quickstart","item":"https://www.nano-banana.live/guides/quickstart.html"},{"@type":"ListItem","position":3,"name":"How to Run MiniMax H3 Locally","item":"https://www.nano-banana.live/guides/minimax-h3-locally.html"}]}]}</script>
 <!-- PAGE-METADATA:END -->
 </head>
 <body>
@@ -74,6 +75,17 @@
         <p class="lead" style="margin:20px auto;">MiniMax H3 can run as open H3-Base video weights on hardware you control, or as a hosted MiniMax API. Those are different systems. The hardware notes below stay on that video boundary. A later section covers the separate still-image model, MiniMax-H3-Image, through the hosted API. This site has not benchmarked either one.</p>
       </header>
       <div class="article-content">
+        <div style="background: rgba(248, 113, 113, 0.08); border: 1px solid rgba(248, 113, 113, 0.35); padding: 20px; margin-bottom: 28px; border-radius: 12px;">
+          <h2 style="margin-top: 0; font-size: 1.25rem; color: #fff;">8 GB and 16 GB GPU Reality Check</h2>
+          <p style="margin-bottom: 12px;"><strong>8 GB and 16 GB consumer GPUs cannot run MiniMax H3-Base natively.</strong> Official component downloads total roughly 108 GB, and the published consumer hardware rows require either <code>2× RTX 5090 32 GB</code> (TP2 with layerwise offload) or <code>1× RTX 4090 24 GB</code> with <code>kitchen_int8</code> offloading.</p>
+          <p style="margin-bottom: 10px;">Choose your fastest practical exit:</p>
+          <ul style="margin: 0 0 12px 0; padding-left: 20px;">
+            <li><strong>Own a 16 GB GPU?</strong> Try <a href="quickstart.html#z-image">Z-Image Turbo (16 GB consumer GPU)</a> or <a href="quickstart.html#gpu-model-picker">match an open-weight model to your VRAM tier</a>.</li>
+            <li><strong>Need 24 GB–80 GB+ VRAM per hour?</strong> <a href="../blog/runpod-versus-vastai-image-generation.html">Compare RunPod vs Vast.ai pricing</a> or <a href="https://runpod.io?ref=jcni0c53" target="_blank" rel="sponsored noopener noreferrer" data-track="runpod_signup">launch RunPod on-demand GPUs →</a></li>
+          </ul>
+          <p style="margin: 0; font-size: 0.85rem; color: var(--text-muted);">Referral link disclosure: qualifying usage via the RunPod link may support this site at no extra cost to you.</p>
+        </div>
+
         <p>nano-banana.live is not a MiniMax site, does not distribute H3 weights, and has not benchmarked H3. Figures below are transcribed from MiniMax's model card, repository, and local-deploy guide, re-read on October 22, 2026. The deploy guide itself says it was last reviewed on August 26, 2026. Re-check those pages before you buy hardware or pin a commit.</p>
 
         <h2 id="cloud-versus-local">A local client is not local inference</h2>

@@ -1078,5 +1078,65 @@
   "Breadcrumb": {
     "ar": "مسار الصفحة",
     "es": "Ruta de navegación"
+  },
+  "8 GB and 16 GB GPU Reality Check": {
+    "ar": "حقيقة تشغيله على بطاقات 8 GB و16 GB",
+    "es": "Realidad en GPUs de 8 GB y 16 GB"
+  },
+  "8 GB and 16 GB consumer GPUs cannot run MiniMax H3-Base natively.": {
+    "ar": "لا تستطيع البطاقات الاستهلاكية بسعة 8 GB و16 GB تشغيل MiniMax H3-Base محلياً بشكل أصلي.",
+    "es": "Las GPUs de consumo de 8 GB y 16 GB no pueden ejecutar MiniMax H3-Base de forma nativa."
+  },
+  "Official component downloads total roughly 108 GB, and the published consumer hardware rows require either": {
+    "ar": "يبلغ إجمالي التنزيلات الرسمية للمكونات حوالي 108 GB، وتتطلب الجداول المنشورة للعتاد الاستهلاكي إما",
+    "es": "Las descargas oficiales suman unos 108 GB y las filas de hardware de consumo publicadas requieren"
+  },
+  "(TP2 with layerwise offload) or": {
+    "ar": "(TP2 مع تفريغ طبقي) أو",
+    "es": "(TP2 con offload por capas) o"
+  },
+  "with": {
+    "ar": "مع",
+    "es": "con"
+  },
+  "offloading.": {
+    "ar": "تفريغ الذاكرة.",
+    "es": "offloading."
+  },
+  "Choose your fastest practical exit:": {
+    "ar": "اختر أسرع بديل عملي لك:",
+    "es": "Elige tu salida práctica más rápida:"
+  },
+  "Own a 16 GB GPU?": {
+    "ar": "هل تملك بطاقة 16 GB؟",
+    "es": "¿Tienes una GPU de 16 GB?"
+  },
+  "Try": {
+    "ar": "جرّب",
+    "es": "Prueba"
+  },
+  "Z-Image Turbo (16 GB consumer GPU)": {
+    "ar": "Z-Image Turbo (لبطاقات 16 GB الاستهلاكية)",
+    "es": "Z-Image Turbo (GPU de consumo de 16 GB)"
+  },
+  "match an open-weight model to your VRAM tier": {
+    "ar": "طابق نموذجاً مفتوح الأوزان مع سعة VRAM لديك",
+    "es": "elige un modelo abierto acorde a tu nivel de VRAM"
+  },
+  "Need 24 GB–80 GB+ VRAM per hour?": {
+    "ar": "هل تحتاج 24 GB–80 GB+ VRAM بالساعة؟",
+    "es": "¿Necesitas 24 GB–80 GB+ de VRAM por hora?"
+  },
+  "Compare RunPod vs Vast.ai pricing": {
+    "ar": "قارن أسعار RunPod وVast.ai",
+    "es": "Compara precios de RunPod y Vast.ai"
+  },
+  "launch RunPod on-demand GPUs →": {
+    "ar": "شغّل بطاقات RunPod عند الطلب ←",
+    "es": "inicia GPUs de RunPod bajo demanda →"
+  },
+  "Referral link disclosure: qualifying usage via the RunPod link may support this site at no extra cost to you.": {
+    "ar": "إفصاح رابط الإحالة: الاستخدام المؤهل عبر رابط RunPod قد يدعم هذا الموقع دون أي تكلفة إضافية عليك.",
+    "es": "Aviso de enlace de referido: el uso válido a través de RunPod puede apoyar este sitio sin coste adicional para ti."
   }
 }
