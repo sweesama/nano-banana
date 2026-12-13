@@ -15,11 +15,6 @@ on:
         required: false
         default: ''
         type: string
-      probe_nvidia:
-        description: Temporary - probe NVIDIA NIM chat completions latency
-        required: false
-        default: false
-        type: boolean
 
 permissions:
   contents: write
@@ -61,43 +56,16 @@ jobs:
         working-directory: web/blog/scripts
         run: npm test
 
-      - name: Probe NVIDIA NIM chat completions
-        if: github.event_name == 'workflow_dispatch' && inputs.probe_nvidia == true
-        env:
-          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
-        run: |
-          FIRST_OK=""
-          for M in nvidia/nemotron-3.5-lightning-30b-a3b google/gemma-3-12b-it z-ai/glm-5.3-flash; do
-            echo "=== Probing $M ==="
-            BODY=$(jq -nc --arg m "$M" '{model:$m,messages:[{role:"user",content:"Reply with the JSON {\"ok\":true}"}],max_tokens:64}')
-            OUT=$(curl -sS -m 60 -w "\nMETA:%{http_code} %{time_total}" -H "Authorization: Bearer $NVIDIA_API_KEY" -H "Content-Type: application/json" -d "$BODY" https://integrate.api.nvidia.com/v1/chat/completions || echo "CURL_ERR:$?")
-            META=$(printf '%s\n' "$OUT" | grep -E '^(META:|CURL_ERR:)' | tail -n 1)
-            echo "$META"
-            RESP=$(printf '%s\n' "$OUT" | grep -v -E '^(META:|CURL_ERR:)' | tr '\n' ' ' | head -c 200)
-            echo "BODY: $RESP"
-            if [ -z "$FIRST_OK" ] && echo "$META" | grep -q '^META:200 '; then
-              FIRST_OK="$M"
-            fi
-          done
-          if [ -n "$FIRST_OK" ]; then
-            echo "=== Probing $FIRST_OK with response_format=json_object ==="
-            BODY=$(jq -nc --arg m "$FIRST_OK" '{model:$m,messages:[{role:"user",content:"Reply with the JSON {\"ok\":true}"}],max_tokens:64,response_format:{type:"json_object"}}')
-            OUT=$(curl -sS -m 60 -w "\nMETA:%{http_code} %{time_total}" -H "Authorization: Bearer $NVIDIA_API_KEY" -H "Content-Type: application/json" -d "$BODY" https://integrate.api.nvidia.com/v1/chat/completions || echo "CURL_ERR:$?")
-            echo "$(printf '%s\n' "$OUT" | grep -E '^(META:|CURL_ERR:)' | tail -n 1)"
-            echo "BODY: $(printf '%s\n' "$OUT" | grep -v -E '^(META:|CURL_ERR:)' | tr '\n' ' ' | head -c 200)"
-          fi
-
       - name: Generate and source-audit one article
         id: generate
-        if: inputs.probe_nvidia != true
         continue-on-error: true
         working-directory: web/blog/scripts
         env:
           MINIMAX_API_KEY: ${{ secrets.MINIMAX_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
-          BLOG_MODEL_LIST: ${{ inputs.model_list_override || 'minimax:MiniMax-M3,deepseek:deepseek-v4-flash,nvidia:z-ai/glm-5.3-flash' }}
-          BLOG_VERIFIER_MODEL_LIST: 'deepseek:deepseek-v4-flash,minimax:MiniMax-M3,nvidia:z-ai/glm-5.3-flash'
+          BLOG_MODEL_LIST: ${{ inputs.model_list_override || 'minimax:MiniMax-M3,deepseek:deepseek-v4-flash,nvidia:nvidia/nemotron-3.5-lightning-30b-a3b' }}
+          BLOG_VERIFIER_MODEL_LIST: 'deepseek:deepseek-v4-flash,minimax:MiniMax-M3,nvidia:nvidia/nemotron-3.5-lightning-30b-a3b'
           BLOG_API_TIMEOUT_MS: '300000'
           BLOG_DIAGNOSTICS_DIR: ${{ runner.temp }}/nano-banana-blog-diagnostics
         run: node generate-article.js
