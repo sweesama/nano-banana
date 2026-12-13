@@ -522,5 +522,22 @@
       "https://artificialanalysis.ai/image/providers",
       "https://www.nano-banana.live/benchmarks/"
     ]
+  },
+  {
+    "slug": "nano-banana-local-vs-self-hosted-open-models",
+    "publishDate": "2026-12-13",
+    "title": "Can You Run Nano Banana as a Local AI Image Model?",
+    "description": "Nano Banana is a hosted API, not a downloadable model. Compare cloud and local open-weight options, check VRAM constraints, and install Qwen Image with Diffusers.",
+    "category": "Local Models",
+    "emoji": "🔒",
+    "keyword": "can you run Nano Banana self hosted or offline",
+    "structuralScore": 100,
+    "sourceAudit": "automated-pass",
+    "sourceUrls": [
+      "https://ai.google.dev/gemini-api/docs/image-generation",
+      "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+      "https://www.nano-banana.live/guides/quickstart.html",
+      "https://www.nano-banana.live/faq.html"
+    ]
   }
 ]
