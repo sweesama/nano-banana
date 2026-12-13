@@ -10,6 +10,11 @@ on:
         required: false
         default: false
         type: boolean
+      list_nvidia_models:
+        description: Temporary - list available NVIDIA NIM model IDs
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -51,8 +56,20 @@ jobs:
         working-directory: web/blog/scripts
         run: npm test
 
+      - name: List NVIDIA NIM models
+        if: github.event_name == 'workflow_dispatch' && inputs.list_nvidia_models == true
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: |
+          RESP=$(curl -s -w "\nHTTP_STATUS:%{http_code}" -H "Authorization: Bearer $NVIDIA_API_KEY" https://integrate.api.nvidia.com/v1/models)
+          STATUS=$(printf '%s\n' "$RESP" | sed -n 's/^HTTP_STATUS://p')
+          echo "NVIDIA /v1/models HTTP status: $STATUS"
+          BODY=$(printf '%s\n' "$RESP" | sed '/^HTTP_STATUS:/d')
+          printf '%s' "$BODY" | jq -r '.data[]?.id' | sort
+
       - name: Generate and source-audit one article
         id: generate
+        if: inputs.list_nvidia_models != true
         continue-on-error: true
         working-directory: web/blog/scripts
         env:
