@@ -1,6 +1,13 @@
 const fs = require('fs');
 const path = require('path');
 const { SITE_URL, updateSitemapDates } = require('./content-metadata.cjs');
+const { syncPageSeo } = require('./sync-page-seo.cjs');
+const {
+  renderQuickstartRanking,
+  replaceQuickstartRankingBlock,
+  unreviewedModels,
+  updateQuickstartLocaleJson,
+} = require('./quickstart-ranking.cjs');
 
 const API_KEY = process.env.AA_API_KEY;
 const ROOT = path.resolve(__dirname, '..');
@@ -149,6 +156,7 @@ async function fetchLeaderboard(endpoint) {
       const payload = await response.json();
       if (!Array.isArray(payload.data) || payload.data.length === 0) throw new Error(`${url} returned no models`);
       console.log(`${endpoint}: using ${payload.tier || (url.endsWith('/free') ? 'free' : 'pro')} response`);
+      console.log(`${endpoint} item keys: ${Object.keys(payload.data[0]).join(', ')}`);
       return payload.data.slice(0, 10);
     } catch (error) {
       lastError = error;
@@ -191,6 +199,49 @@ function writeBenchmarkSnapshot(html, date, webDir = path.join(ROOT, 'web'), wri
   }
 }
 
+function writeQuickstartSnapshot({
+  textToImage,
+  imageEditing,
+  date,
+  webDir = path.join(ROOT, 'web'),
+  registryPath = path.join(ROOT, 'scripts', 'model-registry.json'),
+  localeJsonPath = path.join(ROOT, 'scripts', 'locale-pages', 'guides', 'quickstart.html.json'),
+  write = fs.writeFileSync,
+} = {}) {
+  const registry = JSON.parse(fs.readFileSync(registryPath, 'utf8'));
+  const quickstartPath = path.join(webDir, 'guides', 'quickstart.html');
+  const backupTargets = [
+    quickstartPath,
+    path.join(webDir, 'ar', 'guides', 'quickstart.html'),
+    path.join(webDir, 'es', 'guides', 'quickstart.html'),
+    path.join(webDir, 'sitemap.xml'),
+    localeJsonPath,
+  ];
+  const backups = new Map(
+    backupTargets.filter(file => fs.existsSync(file)).map(file => [file, fs.readFileSync(file, 'utf8')])
+  );
+
+  try {
+    updateQuickstartLocaleJson({ textToImage, editing: imageEditing, registry, localeJsonPath, write });
+    const original = fs.readFileSync(quickstartPath, 'utf8').replace(/\r\n/g, '\n');
+    const block = renderQuickstartRanking({ textToImage, editing: imageEditing, registry, date });
+    const updated = replaceQuickstartRankingBlock(original, block);
+    const changed = updated !== original;
+    if (changed) write(quickstartPath, updated, 'utf8');
+    syncPageSeo({
+      webDir,
+      date,
+      modifiedFiles: changed ? ['guides/quickstart.html'] : [],
+      write,
+    });
+  } catch (error) {
+    for (const [file, content] of backups) fs.writeFileSync(file, content, 'utf8');
+    throw error;
+  }
+
+  return unreviewedModels({ textToImage, editing: imageEditing, registry });
+}
+
 async function main() {
   if (!API_KEY) throw new Error('Missing AA_API_KEY. Create an Artificial Analysis API key and expose it only as a server-side secret.');
   const [textToImage, imageEditing] = await Promise.all([
@@ -198,10 +249,35 @@ async function main() {
     fetchLeaderboard('image-editing'),
   ]);
   const now = new Date();
+  const isoDate = now.toISOString().slice(0, 10);
   const html = refreshBenchmarkHtml(fs.readFileSync(HTML_PATH, 'utf8'), textToImage, imageEditing, now);
-  writeBenchmarkSnapshot(html, now.toISOString().slice(0, 10));
+  writeBenchmarkSnapshot(html, isoDate);
+  const unreviewed = writeQuickstartSnapshot({ textToImage, imageEditing, date: isoDate });
+
   console.log('Updated ' + textToImage.length + ' text-to-image and ' + imageEditing.length + ' image-editing models.');
-  console.log('Snapshot date: ' + now.toISOString().slice(0, 10));
+  console.log('Top 5 Text-to-Image:', textToImage.slice(0, 5).map(m => `${m.name} (${m.elo})`).join(', '));
+  console.log('Top 5 Image Editing:', imageEditing.slice(0, 5).map(m => `${m.name} (${m.elo})`).join(', '));
+  console.log(`Unreviewed top-10 models (${unreviewed.length}):`, unreviewed.map(m => `${m.name} [${m.board}]`).join(', ') || 'none');
+  console.log('Snapshot date: ' + isoDate);
+
+  if (process.env.GITHUB_STEP_SUMMARY) {
+    const lines = [
+      `## Benchmark & Quick Start Ranking Sync (${isoDate})`,
+      '',
+      `- Text-to-Image Top 5: ${textToImage.slice(0, 5).map(m => `${m.name} (${m.elo})`).join(', ')}`,
+      `- Image Editing Top 5: ${imageEditing.slice(0, 5).map(m => `${m.name} (${m.elo})`).join(', ')}`,
+      `- Unreviewed Top-10 Models (${unreviewed.length}): ${unreviewed.length ? unreviewed.map(m => `${m.name} (${m.creator}, ${m.board})`).join('; ') : 'None'}`,
+      '',
+    ];
+    fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join('\n'), 'utf8');
+  }
+
+  const unreviewedOut = process.env.UNREVIEWED_MODELS_PATH
+    || (process.env.RUNNER_TEMP ? path.join(process.env.RUNNER_TEMP, 'unreviewed-models.json') : '');
+  if (unreviewedOut) {
+    fs.mkdirSync(path.dirname(unreviewedOut), { recursive: true });
+    fs.writeFileSync(unreviewedOut, JSON.stringify(unreviewed, null, 2) + '\n', 'utf8');
+  }
 }
 
 if (require.main === module) {
@@ -211,4 +287,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { refreshBenchmarkHtml, writeBenchmarkSnapshot };
+module.exports = { refreshBenchmarkHtml, writeBenchmarkSnapshot, writeQuickstartSnapshot };

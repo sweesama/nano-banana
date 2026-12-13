@@ -4,9 +4,16 @@ on:
   schedule:
     - cron: '30 0 * * 1'
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Sync and validate without committing or opening review issues
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: nano-banana-content-publisher
@@ -28,8 +35,10 @@ jobs:
           node-version: '22'
 
       - name: Sync benchmark snapshot
+        id: sync
         env:
           AA_API_KEY: ${{ secrets.AA_API_KEY }}
+          UNREVIEWED_MODELS_PATH: ${{ runner.temp }}/unreviewed-models.json
         run: node scripts/sync-benchmarks.js
 
       - name: Validate the generated site
@@ -38,16 +47,18 @@ jobs:
       - name: Test content metadata
         run: |
           node scripts/test-content-metadata.cjs
+          node scripts/test-quickstart-ranking.cjs
           node scripts/test-page-seo.cjs
           node scripts/test-host-guard.cjs
 
       - name: Commit changes
+        if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_dispatch' || inputs.dry_run != true)
         shell: bash
         run: |
           set -euo pipefail
           git config user.name "Benchmark Bot"
           git config user.email "bot@nano-banana.live"
-          git add web/benchmarks/index.html web/sitemap.xml
+          git add web/benchmarks/index.html web/sitemap.xml web/guides/quickstart.html web/ar web/es scripts/locale-pages/guides/quickstart.html.json
           if git diff --staged --quiet; then
             echo "No benchmark changes detected."
           else
@@ -56,4 +67,37 @@ jobs:
             node scripts/validate-site.js
             node scripts/test-page-seo.cjs
             git push origin HEAD:main
+          fi
+
+      - name: Alert on new unreviewed leaderboard models
+        if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_dispatch' || inputs.dry_run != true)
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          UNREVIEWED_MODELS_PATH: ${{ runner.temp }}/unreviewed-models.json
+        run: |
+          set -euo pipefail
+          if [ ! -f "$UNREVIEWED_MODELS_PATH" ]; then
+            exit 0
+          fi
+          BODY=$(node -e '
+            const fs = require("fs");
+            const items = JSON.parse(fs.readFileSync(process.env.UNREVIEWED_MODELS_PATH, "utf8"));
+            if (!items.length) process.exit(0);
+            console.log("New Artificial Analysis top-10 models have no entry in `scripts/model-registry.json` and need human review (license, open-weights status, install route):");
+            console.log("");
+            for (const m of items) {
+              console.log(`- **${m.name}** (${m.creator || "Unknown"}) — ${m.board}, Elo: ${m.elo ?? "n/a"}`);
+            }
+          ')
+          if [ -z "$BODY" ]; then
+            echo "No unreviewed models."
+            exit 0
+          fi
+          TITLE="Quick Start: new leaderboard models need review"
+          ISSUE_NUM=$(gh issue list --search "$TITLE in:title" --state open --json number,title --jq '.[] | select(.title == "'"$TITLE"'") | .number' | head -n 1)
+          if [ -n "$ISSUE_NUM" ]; then
+            gh issue comment "$ISSUE_NUM" --body "$BODY"
+          else
+            gh issue create --title "$TITLE" --body "$BODY"
           fi
