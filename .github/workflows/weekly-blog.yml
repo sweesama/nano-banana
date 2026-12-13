@@ -45,6 +45,7 @@ jobs:
         run: |
           node scripts/test-content-metadata.cjs
           node scripts/test-quickstart-ranking.cjs
+          node scripts/test-indexnow.cjs
           node scripts/test-page-seo.cjs
           node scripts/test-host-guard.cjs
 
@@ -86,6 +87,7 @@ jobs:
           node scripts/test-page-seo.cjs
 
       - name: Commit, rebase, revalidate, and publish
+        id: publish_changes
         if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_dispatch' || inputs.dry_run != true)
         shell: bash
         env:
@@ -97,6 +99,7 @@ jobs:
           git add web/blog.html web/blog web/sitemap.xml web/llms.txt web/llms-full.txt web/index.html web/guides/quickstart.html web/guides/cloud-deployment.html web/benchmarks/index.html web/faq.html web/ar web/es
           if git diff --staged --quiet; then
             echo "No article changes detected."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           if [[ "$GENERATION_OUTCOME" == "success" ]]; then
@@ -108,6 +111,14 @@ jobs:
           node scripts/validate-site.js
           node scripts/test-page-seo.cjs
           git push origin HEAD:main
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Notify IndexNow
+        if: steps.publish_changes.outputs.pushed == 'true' && steps.generate.outcome == 'success'
+        continue-on-error: true
+        run: |
+          sleep 30
+          node scripts/indexnow-ping.cjs --from-git --best-effort
 
       - name: Confirm dry-run validation
         if: github.event_name == 'workflow_dispatch' && inputs.dry_run == true && steps.generate.outcome == 'success'

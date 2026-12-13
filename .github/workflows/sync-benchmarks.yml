@@ -54,10 +54,12 @@ jobs:
           node scripts/test-content-metadata.cjs
           node scripts/test-quickstart-ranking.cjs
           node scripts/test-auto-onboard.cjs
+          node scripts/test-indexnow.cjs
           node scripts/test-page-seo.cjs
           node scripts/test-host-guard.cjs
 
       - name: Commit changes
+        id: commit_changes
         if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_dispatch' || inputs.dry_run != true)
         shell: bash
         run: |
@@ -67,13 +69,22 @@ jobs:
           git add web/benchmarks/index.html web/sitemap.xml web/guides/quickstart.html web/ar web/es scripts/locale-pages/guides/quickstart.html.json scripts/model-registry.json
           if git diff --staged --quiet; then
             echo "No benchmark changes detected."
+            echo "pushed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "chore: sync Artificial Analysis benchmarks"
             git pull --rebase origin main
             node scripts/validate-site.js
             node scripts/test-page-seo.cjs
             git push origin HEAD:main
+            echo "pushed=true" >> "$GITHUB_OUTPUT"
           fi
+
+      - name: Notify IndexNow
+        if: steps.commit_changes.outputs.pushed == 'true'
+        continue-on-error: true
+        run: |
+          sleep 30
+          node scripts/indexnow-ping.cjs --from-git --best-effort
 
       - name: Alert on new unreviewed leaderboard models
         if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_dispatch' || inputs.dry_run != true)
