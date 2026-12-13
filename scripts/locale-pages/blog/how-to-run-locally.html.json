@@ -414,5 +414,13 @@
   "Referral disclosure: the RunPod link includes a referral parameter that may support this site at no extra cost to you.": {
     "ar": "إفصاح الإحالة: يتضمن رابط RunPod معرّف إحالة قد يدعم هذا الموقع دون تكلفة إضافية عليك.",
     "es": "Aviso de referido: el enlace a RunPod incluye un parámetro de referido que puede apoyar este sitio sin coste adicional para ti."
+  },
+  "browse Vast.ai GPUs": {
+    "ar": "تصفّح بطاقات Vast.ai",
+    "es": "explora las GPU de Vast.ai"
+  },
+  "Referral disclosure: the RunPod and Vast.ai links include referral parameters that may support this site at no extra cost to you.": {
+    "ar": "إفصاح الإحالة: تتضمن روابط RunPod وVast.ai معرّفات إحالة قد تدعم هذا الموقع دون تكلفة إضافية عليك.",
+    "es": "Aviso de referido: los enlaces de RunPod y Vast.ai incluyen parámetros de referido que pueden apoyar este sitio sin coste adicional para ti."
   }
 }

@@ -246,5 +246,13 @@
   "Breadcrumb": {
     "ar": "مسار التنقل",
     "es": "Ruta de navegación"
+  },
+  "Check Vast.ai GPUs →": {
+    "ar": "تحقق من بطاقات Vast.ai ←",
+    "es": "Ver GPU en Vast.ai →"
+  },
+  "these are referral links, so qualifying usage may support the site at no extra cost to you. Recommendations are conditional on model fit; current pricing and terms should be verified before purchase.": {
+    "ar": "هذه روابط إحالة، لذا فإن الاستخدام المؤهل قد يدعم الموقع دون تكلفة إضافية عليك. التوصيات مشروطة بملاءمة النموذج؛ ويجب التحقق من الأسعار والشروط الحالية قبل الشراء.",
+    "es": "estos son enlaces de referido, por lo que el uso válido puede apoyar el sitio sin coste adicional para ti. Las recomendaciones dependen del ajuste del modelo; conviene verificar precios y condiciones vigentes antes de comprar."
   }
 }
