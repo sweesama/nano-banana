@@ -615,9 +615,168 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
-      .featured-model-strip {
+      .featured-model-strip,
+      .open-picks-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
+    }
+
+
+    .route-cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin: 22px 0 8px;
+    }
+
+    .route-card {
+      display: flex;
+      flex-direction: column;
+      padding: 20px;
+      border-radius: 16px;
+      border: 1px solid var(--glass-border);
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015));
+    }
+
+    .route-card-cloud {
+      border-color: rgba(96, 165, 250, 0.35);
+      background: linear-gradient(155deg, rgba(59, 130, 246, 0.09), rgba(34, 197, 94, 0.04));
+    }
+
+    .route-card-badge {
+      align-self: flex-start;
+      margin-bottom: 10px;
+    }
+
+    .route-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.15rem;
+      color: #fff;
+    }
+
+    .route-card p {
+      margin: 0 0 14px;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      line-height: 1.55;
+    }
+
+    .route-card-actions {
+      margin-top: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .route-card-actions .btn {
+      padding: 10px 16px;
+      font-size: 0.9rem;
+    }
+
+    .route-disclosure {
+      margin: 10px 0 0;
+      font-size: 0.78rem;
+      line-height: 1.45;
+      color: var(--text-muted);
+    }
+
+    .ranking-featured-panel {
+      border-color: rgba(192, 235, 117, 0.38);
+      background: linear-gradient(180deg, rgba(192, 235, 117, 0.06) 0%, rgba(255, 255, 255, 0.025) 100%);
+      box-shadow: 0 18px 40px -24px rgba(192, 235, 117, 0.25);
+    }
+
+    .ranking-heading-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+
+    .ranking-board-card {
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    .ranking-board-card h4 {
+      padding: 12px 14px 8px;
+      margin: 0;
+      color: #fff;
+      font-size: 1rem;
+    }
+
+    .open-picks-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .open-pick-card {
+      display: flex;
+      min-width: 0;
+      flex-direction: column;
+      gap: 8px;
+      padding: 14px;
+      border-radius: 14px;
+      border: 1px solid var(--glass-border);
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .open-pick-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .open-pick-top .badge {
+      white-space: normal;
+      max-width: 100%;
+      line-height: 1.25;
+      overflow-wrap: anywhere;
+    }
+
+    .open-pick-top strong {
+      color: #fff;
+      font-size: 0.96rem;
+      line-height: 1.3;
+    }
+
+    .open-pick-meta {
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      line-height: 1.4;
+    }
+
+    .open-pick-link {
+      margin-top: auto;
+      padding-top: 4px;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.88rem;
+      text-decoration: none;
+    }
+
+    .directory-group-heading {
+      margin: 40px 0 8px;
+      font-size: 1.45rem;
+      color: #fff;
+      border-bottom: 1px solid var(--glass-border);
+      padding-bottom: 10px;
+    }
+
+    .directory-group-sub {
+      color: var(--text-muted);
+      margin: 0 0 22px;
+      font-size: 0.95rem;
+    }
+
+    .model-details {
+      margin-top: 16px;
     }
 
     @media (max-width: 760px) {
@@ -628,6 +787,36 @@
       .ranking-boards,
       .featured-model-strip {
         grid-template-columns: 1fr;
+      }
+
+      .route-cards,
+      .open-picks-grid,
+      .responsive-showcase-grid {
+        grid-template-columns: 1fr !important;
+      }
+
+      .overview-panel {
+        padding: 16px;
+      }
+
+      .ranking-table th,
+      .ranking-table td {
+        padding: 8px 5px;
+        font-size: 0.78rem;
+      }
+
+      .ranking-table th:nth-child(1),
+      .ranking-table td:nth-child(1),
+      .ranking-table th:nth-child(4),
+      .ranking-table td:nth-child(4),
+      .ranking-table th:nth-child(5),
+      .ranking-table td:nth-child(5) {
+        white-space: nowrap;
+      }
+
+      .ranking-table .badge {
+        padding: 3px 7px;
+        font-size: 0.68em;
       }
     }
   </style>
@@ -670,102 +859,66 @@
     </p>
     <nav class="breadcrumbs" aria-label="Miga de pan"><ol><li><a href="../index.html">Inicio</a></li><li><span aria-current="page">Inicio rápido</span></li></ol></nav>
 
-    <div style="text-align:center; padding: 40px 0 20px;">
+    <div style="text-align:center; padding: 36px 0 18px;">
       <h1 class="route-heading">Inicio rápido de Nano Banana</h1>
-
       <p class="lead" style="margin: 0 auto; max-width: 800px;">
-        <strong>La inferencia de Nano Banana está alojada en Google; no se instala en tu PC.</strong> Un cliente local de Python necesita conexión a internet. La inferencia sin conexión requiere un modelo aparte de pesos abiertos y un entorno local preparado; alquilar una GPU es una tercera vía, en remoto.
-      </p>
-      <p class="lead" style="margin: 16px auto 0; max-width: 800px;">
-        Estos son los pasos para empezar: elige una vía y sigue la lista de comprobación correspondiente más abajo. Para instalar el cliente de la API en tu computadora, usa <a href="../blog/how-to-run-locally.html">la guía del modelo local Nano Banana 2</a> (ejecución local / cliente local). Si Nano Banana es de código abierto, la respuesta breve está en <a href="../faq.html">Preguntas</a>.
+        <strong>La inferencia de Nano Banana está alojada en Google; no se instala en tu PC.</strong> Elige primero tu ruta: usa la API alojada, ejecuta un modelo real de pesos abiertos en tu GPU o alquila una GPU en la nube por horas.
       </p>
     </div>
 
     <section class="section" id="download-offline">
-      <h2>¿Puedes ejecutar Nano Banana en local? Estado de descarga y modo sin conexión</h2>
-      <p><strong>No puedes descargar Nano Banana, y no funciona sin conexión.</strong> Es el modelo de imagen Gemini alojado por Google. Google no ha publicado los pesos del modelo, y no hay una aplicación de escritorio oficial ni un .exe de Windows.</p>
-      <p>Para empezar, úsalo en la aplicación de Gemini o en la web; abre <a href="https://aistudio.google.com/" target="_blank" rel="noopener">Google AI Studio</a>, o llama a la API de Gemini desde un script en tu computadora. La <a href="../blog/how-to-run-locally.html">guía local</a> instala ese cliente de la API. La generación sigue necesitando conexión a internet. Puedes descargar las imágenes que devuelve la API.</p>
-      <p>No instales archivos .exe o APK no oficiales de “Nano Banana”. No son publicaciones de Google y pueden ser software malicioso. Si necesitas un modelo que se ejecute en tu propio equipo, usa un modelo aparte de pesos abiertos de la lista de comprobación de abajo. Esa descarga no es Nano Banana.</p>
+      <h2>¿Se puede ejecutar Nano Banana en local? Descarga y estado sin conexión</h2>
+      <p><strong>No puedes descargar Nano Banana, y no funciona sin conexión.</strong> Es el modelo de imágenes Gemini alojado por Google, sin pesos públicos ni instalador oficial .exe para Windows. Un script de Python en local funciona solo como cliente API y sigue necesitando internet; no instales archivos .exe ni APK no oficiales.</p>
     </section>
 
-    <section class="section deployment-check" id="installation-guides">
-      <h2>Antes de instalar</h2>
-      <ol>
-        <li><strong>Elige el límite:</strong> la API de Google, tu propio equipo o GPU alquiladas. Empieza por <a href="../blog/cloud-api-versus-local-ai-image-models.html">la comparación entre la nube y el entorno local</a>.</li>
-        <li><strong>Anota el punto de control exacto:</strong> las variantes de generación y de edición pueden tener dependencias, licencias y uso de memoria distintos.</li>
-        <li><strong>Comprueba el hardware antes de descargar:</strong> usa la ficha oficial del modelo en lugar de una sola cifra genérica de VRAM. Lee <a href="../blog/local-ai-image-model-vram-requirements.html">qué cambia los requisitos de VRAM de un modelo de imagen</a>.</li>
-        <li><strong>Separa la instalación de la validación:</strong> una importación correcta no es una generación de imagen correcta. Guarda la versión, los ajustes y los errores de una ejecución de referencia.</li>
-        <li><strong>Para el uso sin conexión:</strong> prepara los pesos y las dependencias mientras haya conexión y, después, prueba el flujo exacto sin acceso a la red antes de darlo por listo sin conexión.</li>
-      </ol>
-      <p class="source-note">Notas de ruta revisadas el <time datetime="2026-10-09">October 9, 2026</time>. Google recomienda <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Nano Banana 2.1</a> para proyectos nuevos de API. Los ejemplos actuales de Nano Banana 2 usan <code>gemini-3.1-flash-image</code>; selecciona el modelo de forma explícita en lugar de suponer que un tutorial usa siempre la versión más reciente.</p>
-      <p>Para la edición abierta, empieza por <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">la ficha oficial del modelo Qwen</a>. Para HunyuanImage 3.0, consulta <a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">la tabla de hardware de Tencent según la variante</a>. Los ejemplos de abajo son material de referencia, no una afirmación de que este sitio haya probado cada modelo en tu hardware.</p>
-    </section>
-
-    <!-- TOPIC-LINKS:START -->
-<details class="section guide-index" id="related-guides"><summary><h2>Guías por tarea</h2></summary><div class="guide-index-grid">
-<div><h3>API en la nube y resolución de problemas</h3><ul><li><a href="../blog/batch-ai-image-editing-workflow-creators.html">Flujo de edición de imágenes con IA por lotes: una guía práctica de Python</a></li><li><a href="../blog/gemini-image-api-privacy-cloud-processing.html">Privacidad de la API de imagen de Gemini y el procesamiento en la nube, explicados</a></li><li><a href="../blog/gemini-image-api-403-quota-model-errors.html">Flujo de edición de imágenes con IA: corregir los errores 403 y 429 de la API de imagen de Gemini</a></li><li><a href="../blog/gemini-image-api-aspect-ratio-resolution.html">API de imagen de Gemini: relación de aspecto y resolución 4K</a></li><li><a href="../blog/gemini-image-api-environment-variables-windows.html">API de imagen de Gemini: configurar variables de entorno en Windows</a></li><li><a href="../blog/gemini-image-editing-api-input-image-workflow.html">API de imagen de Gemini: flujo de la imagen de entrada para editar imágenes</a></li><li><a href="../blog/nano-banana-api-image-editing-python.html">Editar imágenes con Nano Banana 2 en Python</a></li><li><a href="../blog/how-to-run-locally.html">Modelo local Nano Banana 2: guía de instalación del cliente de la API</a></li><li><a href="../blog/troubleshooting-install.html">Solucionar problemas de la instalación</a></li></ul></div>
-<div><h3>Modelos sin conexión y hardware</h3><ul><li><a href="../../blog/nano-banana-local-vs-self-hosted-open-models.html">¿Puedes ejecutar Nano Banana como un modelo de imagen local?</a></li><li><a href="../blog/open-weights-versus-open-source-image-models.html">Pesos abiertos frente a código abierto: elegir un modelo local de imagen con IA</a></li><li><a href="../blog/install-local-ai-image-model-diffusers.html">Cómo instalar un modelo local de imagen con IA con Diffusers</a></li><li><a href="../blog/flux-hunyuanimage-qwen-image-comparison.html">Comparación de modelos locales de imagen con IA: VRAM, velocidad y licencia</a></li><li><a href="../blog/local-ai-image-model-vram-requirements.html">¿Cuánta VRAM necesita un modelo local de imagen con IA? HunyuanImage, Qwen</a></li><li><a href="../blog/hunyuanimage-versus-qwen-image-local-editing.html">HunyuanImage frente a Qwen Image: elegir un modelo local de imagen con IA</a></li><li><a href="../blog/qwen-image-local-image-editing-guide.html">Ejecutar Qwen-Image-Edit-2511 en local con Diffusers</a></li><li><a href="../blog/hunyuanimage-local-deployment-requirements.html">Requisitos de hardware de HunyuanImage 3.0</a></li><li><a href="../blog/hardware-requirements.html">¿Puede ejecutarlo mi PC? Verdades sobre el hardware</a></li><li><a href="local-ai-image-generator.html">Guía del generador local de imágenes con IA</a></li><li><a href="hidream-o1-image.html">Guía de instalación de HiDream-O1-Image</a></li><li><a href="z-image.html">Guía del modelo Z-Image</a></li><li><a href="minimax-h3-locally.html">Ejecutar MiniMax H3 en local</a></li><li><a href="first-last-frame-video.html">Video del primer y del último fotograma</a></li></ul></div>
-<div><h3>GPU en la nube y opciones de despliegue</h3><ul><li><a href="../blog/stop-cloud-gpu-avoid-charges.html">Cómo detener una GPU en la nube para generar imágenes con IA y evitar cargos</a></li><li><a href="../blog/local-gpu-versus-api-cost-image-editing.html">GPU en la nube para generar imágenes con IA: costo local frente a la API</a></li><li><a href="../blog/cloud-gpu-security-checklist-ai-images.html">GPU en la nube para generar imágenes con IA: lista de comprobación de seguridad</a></li><li><a href="../blog/rent-gpu-for-one-ai-image-project.html">Alquilar una GPU en la nube para generar imágenes con IA: configuración y fiabilidad</a></li><li><a href="../blog/runpod-versus-vastai-image-generation.html">RunPod frente a Vast.ai: elegir una GPU en la nube para generar imágenes con IA</a></li><li><a href="../blog/runpod-gpu-choice-ai-image-models.html">Precios de GPU en RunPod: elegir una GPU en la nube para generar imágenes con IA</a></li><li><a href="../blog/cloud-api-versus-local-ai-image-models.html">API en la nube frente a modelos locales de imagen con IA: una guía práctica</a></li><li><a href="../blog/run-without-gpu.html">Ejecutar modelos de imagen con IA sin tener una GPU</a></li></ul></div>
-<div><h3>Pruebas de referencia y evidencia</h3><ul><li><a href="../blog/image-model-price-per-1000-images-explained.html">Prueba de referencia de modelos de imagen con IA: precio en la nube por 1000 imágenes</a></li><li><a href="../blog/read-confidence-intervals-ai-leaderboards.html">Cómo leer los intervalos de confianza en las pruebas de referencia de modelos de imagen con IA</a></li><li><a href="../blog/elo-score-versus-image-quality-benchmark.html">Prueba de referencia de modelos de imagen con IA: Elo frente a las puntuaciones de calidad de imagen</a></li><li><a href="../blog/how-artificial-analysis-image-rankings-work.html">Cómo funciona una prueba de referencia de un modelo de imagen con IA: Elo y la confianza</a></li><li><a href="../blog/ai-image-model-benchmark-elo-explained.html">El Elo de las pruebas de referencia de modelos de imagen con IA, explicado</a></li><li><a href="../benchmarks/portrait-editing.html">Inspecciona un ejemplo divulgado de edición de imágenes</a></li></ul></div>
-<div><h3>Indicaciones y recetas de edición</h3><ul><li><a href="../blog/fix-misspelled-text-ai-images.html">Indicaciones para editar imágenes con IA: corregir texto mal escrito y logotipos</a></li><li><a href="../blog/ai-image-editing-prompts-text-logos.html">Indicaciones de edición de imágenes con IA para cambios de texto y logotipo</a></li><li><a href="../blog/ai-image-prompt-recipes-background-replacement.html">Indicaciones de edición de imágenes con IA para sustituir el fondo</a></li><li><a href="../blog/preserve-identity-lighting-ai-image-edits.html">Indicaciones para editar imágenes con IA: conservar la identidad y la iluminación</a></li><li><a href="../blog/prompt-structure-precise-ai-image-editing.html">Indicaciones para editar imágenes con IA: una estructura de cuatro cláusulas</a></li><li><a href="../blog/top-prompt-recipes.html">Las 5 mejores recetas de Nano Banana</a></li></ul></div>
-</div></details>
-<!-- TOPIC-LINKS:END -->
-
-    <div class="overview-panel">
-      <div class="overview-top">
-        <div>
-          <h3>Elige rápido la vía adecuada</h3>
-          <p>Haz coincidir el modelo con la tarea, el límite de despliegue y el hardware que de verdad tienes.</p>
+    <div class="route-cards" id="choose-route">
+      <div class="route-card" id="route-api">
+        <span class="badge badge-gray route-card-badge">Sin GPU local</span>
+        <h3>1. Usa la API oficial</h3>
+        <p>Invoca el modelo Nano Banana 2.1 o Gemini 3.1 Flash Image alojado por Google desde Gemini App, AI Studio o un script local en Python.</p>
+        <div class="route-card-actions">
+          <a href="#nano-banana" class="btn btn-primary">Configurar cliente API</a>
+          <a href="../blog/how-to-run-locally.html" class="btn btn-glass">Guía de Python</a>
         </div>
       </div>
 
-      <div class="decision-grid">
-        <a class="decision-link" href="#nano-banana">API en la nube sobre CPU<span>La mejor opción si no tienes una GPU.</span></a>
-        <a class="decision-link" href="../blog/run-without-gpu.html">¿Sin GPU? Compara las vías en la nube<span>Ajusta el modelo exacto a los requisitos actuales de la API o del alquiler.</span></a>
-        <a class="decision-link" href="#hunyuan-image">Vía abierta de edición de gran tamaño<span>HunyuanImage 3.0, pero con mucha VRAM.</span></a>
-        <a class="decision-link" href="#hidream-o1-image">Vía T2I abierta de 8B<span>HiDream-O1-Image, MIT, 8B UiT.</span></a>
-        <a class="decision-link" href="#flux-3">La vista previa multimodal más reciente<span>FLUX 3 para imagen, video, audio y generación consciente de la acción.</span></a>
-        <a class="decision-link" href="#qwen-image-3">Vía alojada de composición densa<span>Qwen-Image 3.0 para indicaciones largas e imágenes ricas en información.</span></a>
-        <a class="decision-link" href="#qwen-image">Edición local y abierta de imágenes<span>Qwen-Image-Edit-2511 con un flujo oficial de Diffusers.</span></a>
-        <a class="decision-link" href="#z-image">Generación local rápida<span>Z-Image Turbo para ejecuciones locales eficientes.</span></a>
-        <a class="decision-link" href="hidream-o1-image.html">Guía completa de HiDream<span>Página dedicada a la instalación y la comparación.</span></a>
-      </div>
-
-      <div class="overview-top">
-        <div>
-          <h3>Modelos destacados con ejemplos visuales</h3>
-          <p>Usa esta vista previa para comparar las versiones solo alojadas con los modelos abiertos antes de pasar a los comandos de configuración.</p>
+      <div class="route-card" id="route-local">
+        <span class="badge badge-primary route-card-badge">GPU de 16 GB+</span>
+        <h3>2. Ejecuta modelos abiertos en local</h3>
+        <p>Descarga alternativas reales de pesos abiertos como Z-Image Turbo, GLM-Image, HiDream-O1-Image o Qwen-Image-Edit-2511.</p>
+        <div class="route-card-actions">
+          <a href="#gpu-model-picker" class="btn btn-primary">Elige según tu GPU</a>
+          <a href="#open-models-heading" class="btn btn-glass">Modelos abiertos</a>
         </div>
       </div>
 
-      <div class="featured-model-strip">
-        <a class="featured-model-card" href="#hidream-o1-image">
-          <img src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/HiDream/general.webp" alt="Ejemplos visuales de HiDream-O1-Image" loading="lazy" />
-          <div>HiDream-O1-Image<span>Modelo abierto de 8B con licencia MIT y generación nativa a 2048px.</span></div>
-        </a>
-        <a class="featured-model-card" href="#hunyuan-image">
-          <img src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/hunyuan%203.0%20instruct/d9c4f6f7f800a9b4c905.png" alt="Ejemplo visual de HunyuanImage 3.0" loading="lazy" />
-          <div>HunyuanImage 3.0<span>MoE de pesos abiertos de 80B con soporte de edición.</span></div>
-        </a>
-        <a class="featured-model-card" href="#qwen-image-3">
-          <img src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/qwen-image-3/compressed_1.webp" alt="Ejemplos de infografías de conocimiento denso de Qwen-Image 3.0" loading="lazy" />
-          <div>Qwen-Image 3.0<span>Indicaciones de 4.5K tokens, composiciones densas y texto renderizado a 10px.</span></div>
-        </a>
+      <div class="route-card route-card-cloud" id="route-cloud">
+        <span class="badge badge-blue route-card-badge">Pago por hora</span>
+        <h3>3. Alquila una GPU en la nube</h3>
+        <p>¿Necesitas entre 24 GB y 80 GB+ de VRAM para HunyuanImage 3.0, GLM-Image o MiniMax H3 sin comprar hardware? Inicia un Pod bajo demanda y detenlo al terminar.</p>
+        <div class="route-card-actions">
+          <a href="https://runpod.io?ref=jcni0c53" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-primary" data-track="runpod_signup">Abrir RunPod →</a>
+          <a href="../blog/run-without-gpu.html" class="btn btn-glass">Comparar costes</a>
+        </div>
+        <p class="route-disclosure">Enlace de referido: el uso válido puede apoyar este sitio sin coste adicional para ti. Consulta los precios actuales de <a href="../blog/runpod-versus-vastai-image-generation.html">RunPod frente a Vast.ai</a> antes de alquilar.</p>
       </div>
     </div>
 
     <!-- MODEL-RANKING:START -->
-    <div class="overview-panel" id="live-model-ranking" style="margin-top: 24px;">
+    <div class="overview-panel ranking-featured-panel" id="live-model-ranking" style="margin-top: 24px;">
       <div class="overview-top">
         <div>
-          <h3>Clasificación actual de modelos</h3>
+          <div class="ranking-heading-row">
+            <span class="badge badge-primary">Actualizado semanalmente</span>
+            <h3>Clasificación actual de modelos</h3>
+          </div>
           <p>Los 5 mejores modelos en Artificial Analysis junto con su estado de despliegue local.</p>
         </div>
       </div>
       <div class="ranking-boards">
-        <div class="table-wrapper" style="margin-top: 14px;">
+        <div class="table-wrapper ranking-board-card" style="margin-top: 14px;">
           <h4>Top 5 de texto a imagen</h4>
-          <table class="data-table">
+          <table class="data-table ranking-table">
             <thead>
               <tr>
                 <th>#</th>
@@ -814,9 +967,9 @@
             </tbody>
           </table>
         </div>
-        <div class="table-wrapper" style="margin-top: 14px;">
+        <div class="table-wrapper ranking-board-card" style="margin-top: 14px;">
           <h4>Top 5 de edición de imágenes</h4>
-          <table class="data-table">
+          <table class="data-table ranking-table">
             <thead>
               <tr>
                 <th>#</th>
@@ -866,301 +1019,191 @@
           </table>
         </div>
       </div>
-      <div style="margin-top: 18px;">
+      <div style="margin-top: 20px;">
         <h4>Principales modelos de pesos abiertos que puedes ejecutar en local</h4>
-        <ul>
-          <li><a href="#qwen-image">Qwen-Image-Edit-2511</a> (<span>Guía local verificada</span>)</li>
-          <li><a href="#hunyuan-image">HunyuanImage 3.0</a> (<span>Guía local verificada</span>)</li>
-          <li><a href="#hidream-o1-image">HiDream-O1-Image</a> (<span>Guía local verificada</span>)</li>
-          <li><a href="#z-image">Z-Image / Turbo</a> (<span>Guía local verificada</span>)</li>
-          <li><a href="#glm-image">GLM-Image</a> (<span>Guía local verificada</span>)</li>
-        </ul>
+        <div class="open-picks-grid">
+          <div class="open-pick-card">
+            <div class="open-pick-top">
+              <strong>Qwen-Image-Edit-2511</strong>
+              <span class="badge badge-primary">Apache-2.0</span>
+            </div>
+            <div class="open-pick-meta"><span>Guía local verificada</span> · <span>20B BF16 · verifica offload o multi-GPU</span></div>
+            <a class="open-pick-link" href="#qwen-image">Guía de instalación →</a>
+          </div>
+          <div class="open-pick-card">
+            <div class="open-pick-top">
+              <strong>HunyuanImage 3.0</strong>
+              <span class="badge badge-primary">Licencia comunitaria Tencent Hunyuan</span>
+            </div>
+            <div class="open-pick-meta"><span>Guía local verificada</span> · <span>Base ≥ 3×80 GB, Instruct ≥ 8×80 GB</span></div>
+            <a class="open-pick-link" href="#hunyuan-image">Guía de instalación →</a>
+          </div>
+          <div class="open-pick-card">
+            <div class="open-pick-top">
+              <strong>HiDream-O1-Image</strong>
+              <span class="badge badge-primary">MIT</span>
+            </div>
+            <div class="open-pick-meta"><span>Guía local verificada</span> · <span>8B UiT · verifica la variante completa o Dev</span></div>
+            <a class="open-pick-link" href="#hidream-o1-image">Guía de instalación →</a>
+          </div>
+          <div class="open-pick-card">
+            <div class="open-pick-top">
+              <strong>Z-Image / Turbo</strong>
+              <span class="badge badge-primary">Pesos abiertos</span>
+            </div>
+            <div class="open-pick-meta"><span>Guía local verificada</span> · <span>Cabe en tarjetas gráficas de consumo de 16 GB</span></div>
+            <a class="open-pick-link" href="#z-image">Guía de instalación →</a>
+          </div>
+          <div class="open-pick-card">
+            <div class="open-pick-top">
+              <strong>GLM-Image</strong>
+              <span class="badge badge-primary">Pesos abiertos</span>
+            </div>
+            <div class="open-pick-meta"><span>Guía local verificada</span> · <span>~23 GB con CPU offload (34–45 GB nativo)</span></div>
+            <a class="open-pick-link" href="#glm-image">Guía de instalación →</a>
+          </div>
+        </div>
       </div>
-      <p class="overview-note">Instantánea <time datetime="2026-12-13">2026-12-13</time> · <span>fuente: Artificial Analysis</span></p>
+      <p class="overview-note"><span>Instantánea</span> <time datetime="2026-12-13">2026-12-13</time> · <span>fuente: Artificial Analysis</span></p>
     </div>
     <!-- MODEL-RANKING:END -->
 
-    <div class="overview-panel" style="margin-top: 24px;">
+    <!-- MODEL-DIRECTORY:START -->
+    <div class="overview-panel" id="gpu-model-picker" style="margin-top: 24px;">
       <div class="overview-top">
         <div>
-          <h3>Resumen rápido de modelos</h3>
-          <p>Vías habituales entre API en la nube cerradas y modelos abiertos que puedes alojar tú mismo.</p>
-        </div>
-        <div class="overview-actions">
-          <a href="https://artificialanalysis.ai/image/leaderboard/text-to-image" target="_blank" rel="noopener"
-            class="btn-glass-subtle">Elo de texto a imagen ↗</a>
-          <a href="https://artificialanalysis.ai/image/leaderboard/editing" target="_blank" rel="noopener"
-            class="btn-glass-subtle">Elo de edición de imágenes ↗</a>
+          <h3>Elige un modelo abierto según tu GPU</h3>
+          <p>Compara la VRAM de tu tarjeta gráfica con una versión verificada de pesos abiertos antes de pasar a la instalación.</p>
         </div>
       </div>
-
-      <div class="overview-grid">
-        <div class="overview-card">
-          <div class="overview-card-header">
-            <h4 class="overview-card-title">Nano Banana 2</h4>
-            <span class="badge badge-gray">Cerrado</span>
-          </div>
-          <p class="overview-card-desc">Vía en la nube de Google con versión fija (Gemini 3.1 Flash Image). No se puede ejecutar en local.</p>
-          <div class="overview-card-meta"><a href="../benchmarks/index.html">Ver la instantánea fechada de la clasificación</a></div>
-        </div>
-
-        <div class="overview-card">
-          <div class="overview-card-header">
-            <h4 class="overview-card-title">ChatGPT Image 2</h4>
-            <span class="badge badge-gray">Cerrado</span>
-          </div>
-          <p class="overview-card-desc">Modelo propietario de OpenAI. No se puede ejecutar en local.</p>
-          <div class="overview-card-meta"><a href="../benchmarks/index.html">Ver la instantánea fechada de la clasificación</a></div>
-        </div>
-
-        <div class="overview-card">
-          <div class="overview-card-header">
-            <h4 class="overview-card-title">Seedream 4.5</h4>
-            <span class="badge badge-gray">Cerrado</span>
-          </div>
-          <p class="overview-card-desc">Alternativa en la nube. No se puede ejecutar en local.</p>
-          <div class="overview-card-meta">Úsalo cuando quieras otra vía propietaria centrada en la calidad.</div>
-        </div>
-
-        <div class="overview-card">
-          <div class="overview-card-header">
-            <h4 class="overview-card-title">FLUX 3</h4>
-            <span class="badge badge-gray">Acceso anticipado</span>
-          </div>
-          <p class="overview-card-desc">Modelo fundacional multimodal de imagen, video y audio, con investigación consciente de la acción.</p>
-          <div class="overview-card-meta">El acceso a imagen llegará pronto · aún no hay pesos públicos ni despliegue local</div>
-        </div>
-
-        <div class="overview-card">
-          <div class="overview-card-header">
-            <h4 class="overview-card-title">Qwen-Image 3.0</h4>
-            <span class="badge badge-gray">Solo alojado</span>
-          </div>
-          <p class="overview-card-desc">Indicaciones de 4.5K tokens, composiciones densas de conocimiento, texto a 10px y generación de interfaces complejas.</p>
-          <div class="overview-card-meta">Hay ejemplos oficiales · los pesos y el despliegue local no se han publicado</div>
-        </div>
-
-        <div class="overview-card">
-          <div class="overview-card-header">
-            <h4 class="overview-card-title">Qwen-Image-Edit-2511</h4>
-            <span class="badge badge-primary">Abierto</span>
-          </div>
-          <p class="overview-card-desc">Modelo de edición de imágenes de 20B en BF16, con licencia Apache-2.0 y soporte oficial de Diffusers.</p>
-          <div class="overview-card-meta">La ficha oficial del modelo no indica una sola cifra mínima universal de VRAM.</div>
-        </div>
-
-        <div class="overview-card">
-          <div class="overview-card-header">
-            <h4 class="overview-card-title">Z-Image / Turbo</h4>
-            <span class="badge badge-primary">Abierto</span>
-          </div>
-          <p class="overview-card-desc">Vía de generación local rápida. Puede ejecutarse en local.</p>
-          <div class="overview-card-meta"><a href="../benchmarks/index.html">Ver la instantánea fechada de la clasificación</a></div>
-        </div>
-
-        <div class="overview-card">
-          <div class="overview-card-header">
-            <h4 class="overview-card-title">GLM-Image</h4>
-            <span class="badge badge-primary">Abierto</span>
-          </div>
-          <p class="overview-card-desc">Composiciones con mucha información y renderizado de texto. Puede ejecutarse en local.</p>
-          <div class="overview-card-meta"><a href="../benchmarks/index.html">Ver la instantánea fechada de la clasificación</a></div>
-        </div>
-
-        <div class="overview-card">
-          <div class="overview-card-header">
-            <h4 class="overview-card-title">HunyuanImage 3.0</h4>
-            <span class="badge badge-primary">Abierto</span>
-          </div>
-          <p class="overview-card-desc">MoE de 80B con razonamiento CoT y edición de varias imágenes. Puede ejecutarse en local.</p>
-          <div class="overview-card-meta"><a href="../benchmarks/index.html">Ver la instantánea fechada de la clasificación</a></div>
-        </div>
-
-        <div class="overview-card">
-          <div class="overview-card-header">
-            <h4 class="overview-card-title">HiDream-O1-Image</h4>
-            <span class="badge badge-primary">Abierto</span>
-          </div>
-          <p class="overview-card-desc">Transformer unificado a nivel de píxel de 8B (sin VAE). Licencia MIT. Puede ejecutarse en local.</p>
-          <div class="overview-card-meta"><a href="../benchmarks/index.html">Ver la instantánea fechada de la clasificación</a></div>
-        </div>
+      <div class="table-wrapper" style="margin-top: 14px;">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Nivel de VRAM</th>
+              <th>Modelo</th>
+              <th>Ideal para</th>
+              <th>Licencia</th>
+              <th>Guía</th>
+            </tr>
+          </thead>
+          <tbody>
+              <tr>
+                <td><strong>≤ 8 GB VRAM</strong></td>
+                <td><a href="../blog/hardware-requirements.html">Guía de hardware y VRAM</a></td>
+                <td>Ningún modelo abierto del top 10 de 2026 está verificado para 8 GB todavía</td>
+                <td><span class="badge badge-gray">API en la nube o alquiler de GPU</span></td>
+                <td><a href="#route-cloud">Opciones en nube o GPU →</a></td>
+              </tr>
+              <tr>
+                <td><strong>12–16 GB VRAM</strong></td>
+                <td><a href="#z-image">Z-Image / Turbo</a></td>
+                <td>Generación local rápida en 8 pasos en una sola GPU</td>
+                <td><span class="badge badge-primary">Pesos abiertos</span></td>
+                <td><a href="#z-image">Guía de instalación →</a></td>
+              </tr>
+              <tr>
+                <td><strong>24 GB VRAM</strong></td>
+                <td><a href="#glm-image">GLM-Image</a></td>
+                <td>Diseños densos de conocimiento y renderizado de texto</td>
+                <td><span class="badge badge-primary">Pesos abiertos</span></td>
+                <td><a href="#glm-image">Guía de instalación →</a></td>
+              </tr>
+              <tr>
+                <td><strong>Multi-GPU / Nube</strong></td>
+                <td><a href="#qwen-image">Qwen-Image-Edit-2511</a></td>
+                <td>Edición de imágenes, consistencia de sujeto y flujos LoRA</td>
+                <td><span class="badge badge-primary">Apache-2.0</span></td>
+                <td><a href="#qwen-image">Guía de instalación →</a></td>
+              </tr>
+              <tr>
+                <td><strong>Multi-GPU / Nube</strong></td>
+                <td><a href="#hunyuan-image">HunyuanImage 3.0</a></td>
+                <td>Razonamiento CoT, edición y fusión de hasta 3 imágenes</td>
+                <td><span class="badge badge-primary">Licencia comunitaria Tencent Hunyuan</span></td>
+                <td><a href="#hunyuan-image">Guía de instalación →</a></td>
+              </tr>
+              <tr>
+                <td><strong>Multi-GPU / Nube</strong></td>
+                <td><a href="minimax-h3-locally.html">MiniMax H3</a></td>
+                <td>Generación nativa T2I y T2VA (~108 GB de pesos)</td>
+                <td><span class="badge badge-primary">Pesos abiertos</span></td>
+                <td><a href="minimax-h3-locally.html">Guía de instalación →</a></td>
+              </tr>
+              <tr>
+                <td><strong>Verificar variante exacta</strong></td>
+                <td><a href="#hidream-o1-image">HiDream-O1-Image</a></td>
+                <td>Texto largo, edición por instrucciones y hasta 2048px</td>
+                <td><span class="badge badge-primary">MIT</span></td>
+                <td><a href="#hidream-o1-image">Guía de instalación →</a></td>
+              </tr>
+          </tbody>
+        </table>
       </div>
-
-      <p class="overview-note">
-        Usamos Artificial Analysis como referencia práctica de preferencias de un tercero. En esta página, la distinción más importante es si una vía es <strong>cerrada y solo en la nube</strong> o <strong>abierta y desplegable en local</strong>.
-      </p>
     </div>
+    <!-- MODEL-DIRECTORY:END -->
 
-    <div class="table-wrapper summary-table" style="margin-top: 24px;">
-      <table class="data-table">
-        <thead>
-          <tr>
-            <th>Modelo</th>
-            <th>Tipo</th>
-            <th>Mejor para</th>
-            <th>Requisito de GPU</th>
-            <th>Nota de despliegue / clasificación</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Nano Banana 2</td>
-            <td><span class="badge badge-gray">Cerrado</span></td>
-            <td>La vía de imagen en la nube más reciente, con generación guiada por el razonamiento</td>
-            <td>—</td>
-            <td>Solo en la nube · no se puede ejecutar en local · <a href="../benchmarks/index.html">consulta la clasificación fechada</a></td>
-          </tr>
-          <tr>
-            <td>ChatGPT Image 2</td>
-            <td><span class="badge badge-gray">Cerrado</span></td>
-            <td>Modelo propietario de generación de imágenes de OpenAI</td>
-            <td>—</td>
-            <td>Solo en la nube · no se puede ejecutar en local · <a href="../benchmarks/index.html">consulta la clasificación fechada</a></td>
-          </tr>
-          <tr>
-            <td>Seedream 4.5</td>
-            <td><span class="badge badge-gray">Cerrado</span></td>
-            <td>Vía de imagen propietaria alternativa</td>
-            <td>—</td>
-            <td>Solo en la nube · no se puede ejecutar en local</td>
-          </tr>
-          <tr>
-            <td>FLUX 3</td>
-            <td><span class="badge badge-gray">Acceso anticipado</span></td>
-            <td>Generación multimodal de imagen, video, audio y consciente de la acción</td>
-            <td>—</td>
-            <td>Acceso a imagen próximamente · acceso privado o por API y una hoja de ruta futura del FLUX 3 Dev de pesos abiertos</td>
-          </tr>
-          <tr>
-            <td>Qwen-Image 3.0</td>
-            <td><span class="badge badge-gray">Solo alojado</span></td>
-            <td>Composiciones densas, indicaciones de 4.5K tokens, texto a 10px e interfaces complejas</td>
-            <td>—</td>
-            <td>Vista previa en la nube · no se han publicado los pesos oficiales ni el despliegue local</td>
-          </tr>
-          <tr>
-            <td>Qwen-Image-Edit-2511</td>
-            <td><span class="badge badge-primary">Abierto</span></td>
-            <td>Edición de imágenes, coherencia del sujeto y flujos asistidos por LoRA</td>
-            <td>No se indica en la ficha oficial del modelo</td>
-            <td>20B BF16 · Apache-2.0 · flujo oficial de Diffusers</td>
-          </tr>
-          <tr>
-            <td>Z-Image / Turbo</td>
-            <td><span class="badge badge-primary">Abierto</span></td>
-            <td>Generación local rápida, eficiencia en 8 pasos y equilibrio entre calidad y velocidad</td>
-            <td>16GB+</td>
-            <td>Desplegable en local · publicación oficial en GitHub · <a href="../benchmarks/index.html">consulta la clasificación fechada</a></td>
-          </tr>
-          <tr>
-            <td>GLM-Image</td>
-            <td><span class="badge badge-primary">Abierto</span></td>
-            <td>Renderizado de texto, composiciones con mucha información y tareas ricas de imagen a imagen</td>
-            <td>Se requiere CUDA; el repositorio oficial no indica un mínimo fijo</td>
-            <td>Desplegable en local · publicación oficial en Hugging Face · <a href="../benchmarks/index.html">consulta la clasificación fechada</a></td>
-          </tr>
-          <tr>
-            <td>HunyuanImage 3.0</td>
-            <td><span class="badge badge-primary">Abierto</span></td>
-            <td>Razonamiento CoT, edición inteligente y fusión de varias imágenes (hasta 3 entradas)</td>
-            <td>Base ≥3×80GB; Instruct ≥8×80GB</td>
-            <td>Recomendación del repositorio oficial · Tencent Community License</td>
-          </tr>
-          <tr>
-            <td>HiDream-O1-Image</td>
-            <td><span class="badge badge-primary">Abierto</span></td>
-            <td>Renderizado de texto largo, edición por instrucciones, personalización según el sujeto y guiones gráficos</td>
-            <td><a href="https://github.com/HiDream-ai/HiDream-O1-Image" target="_blank" rel="noopener">Comprueba la variante exacta</a></td>
-            <td><a href="../benchmarks/index.html">consulta la clasificación fechada</a> · Licencia MIT</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
+    <div id="model-directory">
+      <h2 class="directory-group-heading" id="open-models-heading">Modelos de pesos abiertos para autoalojamiento</h2>
+      <p class="directory-group-sub">Ordenados desde opciones prácticas de una sola GPU y edición hasta modelos multi-GPU. Despliega cualquier tarjeta para ver comandos, especificaciones y ejemplos.</p>
 
-    <hr style="border:0; border-top:1px solid var(--glass-border); margin: 60px 0;">
-
-    <!-- Important Notice -->
-    <div
-      style="background: linear-gradient(135deg, rgba(248, 113, 113, 0.15) 0%, rgba(251, 191, 36, 0.1) 100%); border: 1px solid rgba(248, 113, 113, 0.4); border-radius: 16px; padding: 24px; margin-bottom: 24px;">
-      <h3 style="color: #f87171; margin: 0 0 12px 0; font-size: 1.2rem;">⚠️ Importante: Nano Banana es de código cerrado</h3>
-      <p style="margin: 0; color: var(--text-muted); line-height: 1.7;">
-        <strong style="color: #fff;">Nano Banana 2 (Gemini 3.1 Flash Image) es una API en la nube de código cerrado</strong> y <strong
-          style="color: #fff;">no se puede desplegar en local</strong>. Si buscas generar imágenes con IA en tu propio hardware, baja hasta nuestras <strong
-          style="color: #4ade80;">Alternativas de código abierto</strong> de la sección de más abajo — ofrecemos guías detalladas de <strong>HunyuanImage 3.0</strong>, <strong>GLM-Image</strong>, <strong>Qwen-Image</strong>, y
-        <strong>Z-Image</strong>, y todos ellos pueden ejecutarse en local con la GPU y la pila de software adecuadas.
-
-      </p>
-    </div>
-
-    <!-- No GPU? Run in the cloud instead -->
-    <div
-      style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.12) 0%, rgba(34, 197, 94, 0.08) 100%); border: 1px solid rgba(59, 130, 246, 0.35); border-radius: 16px; padding: 24px; margin-bottom: 40px;">
-      <h3 style="color: #60a5fa; margin: 0 0 12px 0; font-size: 1.2rem;">💡 ¿Sin GPU? Aún puedes ejecutar modelos abiertos</h3>
-      <p style="margin: 0 0 14px 0; color: var(--text-muted); line-height: 1.7;">
-        El hardware va desde GPU de consumo hasta configuraciones de clase multinodo. Revisa la ficha oficial de cada modelo antes de alquilar un equipo; una sola GPU de 48GB o 80GB no basta para todos los modelos que aparecen aquí.
-      </p>
-      <p style="margin: 0; color: var(--text-muted); line-height: 1.7;">
-        Consulta nuestra <a href="../blog/run-without-gpu.html" style="color: #60a5fa; font-weight: 600; text-decoration: underline;">guía para ejecutar sin GPU</a> para las opciones de proveedores, las comprobaciones de configuración y un proceso para verificar los costos actuales antes de alquilar.
-      </p>
-    </div>
-
-    <!-- 1. NANO BANANA 2 -->
-    <div id="nano-banana" class="card" style="border-color: var(--primary-glow);">
+<div id="qwen-image" class="card gradient-qwen" style="border-top: 1px solid rgba(255, 165, 0, 0.3);">
       <div class="model-header">
-        <h2 class="model-title" style="color:var(--primary)">Nano Banana 2</h2>
-
-        <div class="badges"><span class="badge badge-primary">Ejemplo con versión fija</span> <span class="badge"
-            style="background: rgba(248,113,113,0.2); color: #f87171;">Código cerrado</span></div>
+        <h2 class="model-title">Qwen-Image-Edit-2511</h2>
+        <div class="badges"><span class="badge badge-primary">Pesos abiertos</span> <span class="badge badge-gray">20B BF16</span>
+          <span class="badge badge-gray">Apache-2.0</span></div>
       </div>
-      <p><strong>Solo API en la nube; la inferencia no se ejecuta en local.</strong> Esta sección se refiere a Nano Banana 2, <code>gemini-3.1-flash-image</code>. Para un proyecto nuevo, consulta <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">la selección actual de modelos de Google</a>, que recomienda Nano Banana 2.1 según la revisión del 9 de octubre de 2026.</p>
-
-      <div style="background: rgba(0,0,0,0.4); padding: 20px; border-radius: 12px; margin: 20px 0;">
-        <p>Instala el SDK en el entorno que elijas:</p>
-        <pre><code class="language-bash">python -m pip install --upgrade google-genai</code></pre>
-        <p>Después de configurar una clave de API como se describe en <a href="../blog/how-to-run-locally.html">la guía de configuración del cliente local</a>, inicialízala en Python:</p>
-        <pre><code class="language-python">from google import genai
-client = genai.Client()</code></pre>
-      </div>
-      <a href="https://aistudio.google.com/" target="_blank" rel="noopener" class="btn btn-primary" data-track="aistudio_cta">Abrir AI Studio</a>
-
-      <div style="background: rgba(96, 165, 250, 0.08); border-left: 3px solid #60a5fa; padding: 14px 16px; border-radius: 0 8px 8px 0; margin-top: 24px;">
-        <p style="margin: 0; font-size: 0.9em; color: #dbeafe;">
-          <strong>¿Prefieres modelos abiertos?</strong> Ajusta primero la configuración del alquiler a los requisitos oficiales de hardware; HunyuanImage 3.0, Qwen-Image-Edit-2511 y HiDream-O1-Image no comparten la misma huella. Consulta <a href="../blog/run-without-gpu.html" style="color: #60a5fa; text-decoration: underline; font-weight: bold;">Ejecutar sin GPU →</a>
-        </p>
-      </div>
-    </div>
-
-    <!-- 2. CHATGPT IMAGE 2 -->
-    <div id="chatgpt-image-2" class="card" style="border-color: rgba(16, 185, 129, 0.3);">
-      <div class="model-header">
-        <h2 class="model-title" style="color: #10b981;">ChatGPT Image 2</h2>
-        <div class="badges"><span class="badge" style="background: rgba(248,113,113,0.2); color: #f87171;">Código cerrado</span>
-          <span class="badge badge-primary">API en la nube</span></div>
-      </div>
-      <p>OpenAI documenta <a href="https://developers.openai.com/api/docs/models/gpt-image-2" target="_blank" rel="noopener">GPT Image 2</a> como modelo de la API para generar y editar imágenes. La página enlazada del modelo no ofrece un punto de control para autoalojarlo. Ejecutar un cliente de la API en tu computadora no es inferencia local del modelo.</p>
+      <p><strong>Qwen-Image-Edit-2511</strong> es un modelo publicado de imagen a imagen del equipo de Qwen. Su ficha oficial destaca menos deriva de la imagen, mejor coherencia de una persona y de varias, soporte integrado de LoRA, casos de diseño industrial y un razonamiento geométrico más sólido.</p>
 
       <div class="hardware-specs">
-        <div class="spec-item"><span class="dot dot-red"></span> <strong>Despliegue:</strong> API de OpenAI o ChatGPT; son servicios alojados</div>
-        <div class="spec-item"><span class="dot dot-red"></span> <strong>Instalación local:</strong> No es posible — no se han publicado los pesos</div>
+        <div class="spec-item"><span class="dot dot-yellow"></span> <strong>Tamaño oficial:</strong> 20B parámetros, pesos BF16</div>
+        <div class="spec-item"><span class="dot dot-red"></span> <strong>VRAM:</strong> la ficha oficial del modelo no indica un mínimo único; mide el flujo, la precisión y la configuración de descarga que uses</div>
+      </div>
+      <div style="display:flex; gap:16px; margin:20px 0; flex-wrap: wrap;">
+        <a href="https://chat.qwen.ai" target="_blank" rel="noopener" class="btn btn-primary">🚀 Probar Qwen Chat</a>
+        <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener" class="btn btn-glass">🤗 Ficha oficial del modelo</a>
+        <a href="https://github.com/QwenLM/Qwen-Image" target="_blank" rel="noopener" class="btn btn-glass">💻 Repositorio oficial</a>
       </div>
 
-      <a href="https://openai.com/zh-Hans-CN/index/introducing-chatgpt-images-2-0/" target="_blank" rel="noopener" class="btn btn-glass" style="margin-top: 20px;">Visitar el sitio oficial ↗</a>
+      <details class="model-details">
+        <summary>Inicio rápido oficial de Diffusers</summary>
+        <div class="details-body repo-content">
+          <div class="paper-info">
+            <span class="paper-title">Qwen-Image-Edit-2511</span>
+            <span class="paper-meta">Qwen · 20B BF16 · Apache-2.0</span>
+            <p>La estructura siguiente sigue la ficha oficial del modelo. Usa un entorno CUDA con memoria suficiente para la precisión y la estrategia de carga elegidas.</p>
+          </div>
+          <pre><code>pip install git+https://github.com/huggingface/diffusers
+
+import torch
+from PIL import Image
+from diffusers import QwenImageEditPlusPipeline
+
+pipeline = QwenImageEditPlusPipeline.from_pretrained(
+    "Qwen/Qwen-Image-Edit-2511",
+    torch_dtype=torch.bfloat16,
+)
+pipeline.to("cuda")
+
+source = Image.open("input.png")
+with torch.inference_mode():
+    result = pipeline(
+        image=[source],
+        prompt="Replace the background with a quiet library; preserve the subject.",
+        generator=torch.manual_seed(0),
+        true_cfg_scale=4.0,
+        negative_prompt=" ",
+        num_inference_steps=40,
+        guidance_scale=1.0,
+    ).images[0]
+
+result.save("qwen_edit.png")</code></pre>
+          <p>Para editar varias imágenes y ver los parámetros admitidos más recientes, usa el ejemplo completo de <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">la ficha oficial del modelo</a>.</p>
+        </div>
+      </details>
     </div>
 
-    <!-- 3. SEEDREAM -->
-    <div id="seedream" class="card">
-      <div class="model-header">
-        <h2 class="model-title">Seedream 4.5</h2>
-        <div class="badges"><span class="badge badge-blue">Alternativa</span> <span class="badge"
-            style="background: rgba(248,113,113,0.2); color: #f87171;">Código cerrado</span></div>
-      </div>
-      <p><strong style="color: #f87171;">⚠️ Solo API en la nube.</strong> Otra alternativa en la nube con una calidad excelente.
-      </p>
-      <a href="https://seed.bytedance.com/en/seedream4_5" target="_blank" rel="noopener" class="btn btn-glass">Visitar el sitio oficial ↗</a>
-    </div>
-
-    <!-- 4. HUNYUANIMAGE 3.0 INSTRUCT -->
-    <div id="hunyuan-image" class="card" style="border-top: 1px solid rgba(99, 102, 241, 0.3);">
+<div id="hunyuan-image" class="card" style="border-top: 1px solid rgba(99, 102, 241, 0.3);">
       <div class="model-header">
         <h2 class="model-title">HunyuanImage 3.0 Instruct</h2>
         <div class="badges"><span class="badge badge-primary">Pesos abiertos</span> <span class="badge badge-gray">80B MoE</span></div>
@@ -1180,13 +1223,30 @@ client = genai.Client()</code></pre>
         </p>
       </div>
 
-      <!-- ═══════════ EDITING SHOWCASE ═══════════ -->
+      <!-- ═══════════ LINKS ═══════════ -->
+      <div style="display:flex; gap:16px; margin:20px 0; flex-wrap: wrap;">
+        <a href="https://huggingface.co/tencent/HunyuanImage-3.0-Instruct" target="_blank" rel="noopener"
+          class="btn btn-glass">🤗 Hugging Face</a>
+        <a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener"
+          class="btn btn-glass">💻 GitHub</a>
+        <a href="https://huggingface.co/tencent/HunyuanImage-3.0-Instruct-Distil" target="_blank" rel="noopener"
+          class="btn btn-glass">⚡ Distil (rápido)</a>
+        <a href="https://arxiv.org/abs/2509.23951" target="_blank" rel="noopener"
+          class="btn btn-glass">📄 Artículo de arXiv</a>
+      </div>
+
+      <!-- ═══════════ TECHNICAL DETAILS ═══════════ -->
+
+      <details class="model-details">
+        <summary>Detalles técnicos</summary>
+        <div class="details-body repo-content">
+<!-- ═══════════ EDITING SHOWCASE ═══════════ -->
       <h3
         style="text-align:center; margin:40px 0 8px; font-size:1.4rem; background: linear-gradient(90deg, #818cf8, #c084fc); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">
         Edición de imágenes con razonamiento: transforma según tu orden</h3>
       <p style="text-align:center; color:var(--text-muted); margin-bottom:24px; max-width:680px; margin-inline-start:auto; margin-right:auto; line-height:1.6;">
         Los modelos multimodales nativos pueden analizar primero el contenido de las imágenes que aporta el usuario y las instrucciones de edición antes de generar un resultado editado.</p>
-      <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:16px; margin-bottom:40px;">
+      <div class="responsive-showcase-grid" style="display:grid; grid-template-columns: repeat(3, 1fr); gap:16px; margin-bottom:40px;">
         <!-- Row 1 -->
         <div style="border-radius:12px; border:1px solid rgba(255,255,255,0.05); overflow:hidden; background:rgba(0,0,0,0.5); display:flex; flex-direction:column;">
           <img src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/hunyuan%203.0%20instruct/d9c4f6f7f800a9b4c905.png"
@@ -1273,7 +1333,7 @@ client = genai.Client()</code></pre>
       <p style="text-align:center; color:var(--text-muted); margin-bottom:24px; max-width:680px; margin-inline-start:auto; margin-right:auto; line-height:1.6;">
         Permite fusionar hasta tres imágenes de entrada y genera resultados coherentes con las imágenes de referencia.</p>
 
-      <div style="display:grid; grid-template-columns: repeat(2, 1fr); gap:20px; margin-bottom:40px;">
+      <div class="responsive-showcase-grid" style="display:grid; grid-template-columns: repeat(2, 1fr); gap:20px; margin-bottom:40px;">
         <!-- Row 1 -->
         <div style="border-radius:12px; border:1px solid rgba(255,255,255,0.05); overflow:hidden; background:rgba(0,0,0,0.5); display:flex; flex-direction:column;">
           <img src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/hunyuan%203.0%20instruct/9c45c8ada177b95ca4c0.png"
@@ -1365,22 +1425,6 @@ client = genai.Client()</code></pre>
         </div>
       </div>
 
-      <!-- ═══════════ LINKS ═══════════ -->
-      <div style="display:flex; gap:16px; margin:20px 0; flex-wrap: wrap;">
-        <a href="https://huggingface.co/tencent/HunyuanImage-3.0-Instruct" target="_blank" rel="noopener"
-          class="btn btn-glass">🤗 Hugging Face</a>
-        <a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener"
-          class="btn btn-glass">💻 GitHub</a>
-        <a href="https://huggingface.co/tencent/HunyuanImage-3.0-Instruct-Distil" target="_blank" rel="noopener"
-          class="btn btn-glass">⚡ Distil (rápido)</a>
-        <a href="https://arxiv.org/abs/2509.23951" target="_blank" rel="noopener"
-          class="btn btn-glass">📄 Artículo de arXiv</a>
-      </div>
-
-      <!-- ═══════════ TECHNICAL DETAILS ═══════════ -->
-      <details>
-        <summary>Detalles técnicos</summary>
-        <div class="details-body repo-content">
           <p style="line-height:1.8; color:var(--text-muted);">
             Usamos un LLM de tipo MoE como modelo base e incorporamos capacidades de comprensión y de generación de imágenes. En las tareas de comprensión de imágenes utilizamos una característica conjunta de VAE y ViT como entrada de la imagen; en las tareas de generación incorporamos el modelado de imágenes basado en difusión a la arquitectura del LLM según el enfoque Transfusion. Con un entrenamiento mixto de distintas tareas multimodales, se puede desplegar el potencial de la arquitectura MoE y mejorar la capacidad de generalización del modelo. HunyuanImage 3.0 es el componente de generación de imágenes de este modelo.
           </p>
@@ -1494,8 +1538,251 @@ samples[0].save("output.png")</code></pre>
       </details>
     </div>
 
-    <!-- 4. GLM-IMAGE -->
-    <div id="glm-image" class="card">
+<div id="hidream-o1-image" class="card" style="border-top: 1px solid rgba(34, 197, 94, 0.3);">
+      <div class="model-header">
+        <h2 class="model-title">HiDream-O1-Image</h2>
+        <div class="badges"><span class="badge badge-primary">Abierto</span> <span class="badge badge-gray">8B unificado</span>
+          <span class="badge badge-gray">Licencia MIT</span> <span class="badge badge-gray">2026-05-08</span></div>
+      </div>
+      <p><strong>HiDream-O1-Image</strong> de <strong>HiDream.ai (智象未来)</strong> — un modelo fundacional de imagen unificado de forma nativa, de 8B, construido sobre un <strong>Transformer unificado a nivel de píxel (UiT)</strong>: un modelo de extremo a extremo sobre píxeles en bruto, <strong>sin VAE y sin un codificador de texto aparte</strong>. El repositorio oficial incluye la variante completa y las variantes Dev destiladas, y admite texto a imagen, edición y personalización según el sujeto hasta
+        <strong>2,048 × 2,048</strong>.</p>
+
+      <div class="card-grid two-col" style="margin: 20px 0;">
+        <div class="comparison-card open" style="border-color: rgba(74,222,128,0.4);">
+          <h3 style="margin:0 0 8px 0; color:#4ade80;">✅ Código abierto — HiDream-O1-Image (8B)</h3>
+          <p style="margin:0 0 12px 0; color:var(--text-secondary);"><strong>con licencia MIT</strong> y totalmente autoalojable. Clasificado <strong>en el n.º 8 de pesos abiertos</strong> en una instantánea de abril de 2026 de AA Text-to-Image Arena. Esta es la versión que cubre la guía de instalación de abajo.</p>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a href="https://huggingface.co/spaces/HiDream-ai/HiDream-O1-Image" target="_blank" rel="noopener" class="btn btn-primary">🚀 Probar en línea</a>
+            <a href="https://huggingface.co/HiDream-ai/HiDream-O1-Image" target="_blank" rel="noopener" class="btn btn-glass">🤗 Hugging Face</a>
+            <a href="https://github.com/HiDream-ai/HiDream-O1-Image" target="_blank" rel="noopener" class="btn btn-glass">💻 GitHub</a>
+          </div>
+        </div>
+        <div class="comparison-card" style="border-color: rgba(251,191,36,0.4);">
+          <h3 style="margin:0 0 8px 0; color:#fbbf24;">⭐ Comercial — HiDream-O1-Image-1.5</h3>
+          <p style="margin:0 0 12px 0; color:var(--text-secondary);">Una vía comercial aparte y de código cerrado. Solo acceso en la nube o en línea: no la trates como el modelo descargable de 8B que cubre esta guía.</p>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <a href="https://vivago.ai/" target="_blank" rel="noopener" class="btn btn-glass">🌐 Probar en vivago.ai</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hardware-specs">
+        <div class="spec-item"><span class="dot dot-green"></span> <strong>Planificación de memoria:</strong> el repositorio oficial no publica un mínimo universal; mide el punto de control completo o Dev, la resolución y la configuración de atención antes de elegir una GPU.</div>
+        <div class="spec-item"><span class="dot dot-yellow"></span> <strong>Nota:</strong> Se requiere una GPU compatible con CUDA; se recomienda mucho flash-attn. El agente de indicaciones opcional (Gemma-4-31B-it) puede descargarse a una API externa para ahorrar VRAM.</div>
+      </div>
+
+      <details class="model-details">
+        <summary>Detalles técnicos completos (espejo del repositorio)</summary>
+        <div class="details-body repo-content">
+<div class="gallery-stack" aria-label="Ejemplos visuales de HiDream-O1-Image">
+        <div>
+          <img class="gallery-item" src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/HiDream/general.webp" alt="Ejemplos de generación general de HiDream-O1-Image" loading="lazy" />
+          <div class="gallery-caption">Generación general: escenas fotorrealistas, imágenes estilizadas y síntesis nativa de alta resolución.</div>
+        </div>
+        <div>
+          <img class="gallery-item" src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/HiDream/text-layout.webp" alt="Ejemplos de renderizado de texto y composición de HiDream-O1-Image" loading="lazy" />
+          <div class="gallery-caption">Texto y composición: renderizado de texto largo, carteles, tipografía y composición estructurada.</div>
+        </div>
+        <div>
+          <img class="gallery-item" src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/HiDream/IP_2.jpg" alt="Ejemplos de coherencia de propiedad intelectual y personajes de HiDream-O1-Image" loading="lazy" />
+          <div class="gallery-caption">Propiedad intelectual y personajes: personalización según el sujeto e identidad visual coherente.</div>
+        </div>
+      </div>
+
+          <div class="paper-info">
+            <span class="paper-title">HiDream-O1-Image: un modelo fundacional generativo de imagen unificado de forma nativa con un Transformer unificado a nivel de píxel</span>
+            <span class="paper-meta">HiDream.ai · arXiv:2605.11061 · 2026 · 8B parámetros</span>
+            <p>Un modelo de extremo a extremo sobre píxeles en bruto: sin VAE y sin un codificador de texto separado.</p>
+          </div>
+
+          <h3>Actualizaciones del proyecto</h3>
+          <ul>
+            <li><strong>2026.05.08:</strong> Se publicó en código abierto HiDream-O1-Image (8B): las variantes sin destilar (completa) y destilada (Dev), además del agente de indicaciones guiado por razonamiento.</li>
+            <li><strong>2026.05.14:</strong> Se publicó en código abierto HiDream-O1-Image-Dev-2604 con su refinador de indicaciones, preparado para texto a imagen.</li>
+            <li><strong>2026.05:</strong> Dev-2604 se publicó como la variante destilada de texto a imagen.</li>
+          </ul>
+
+          <h3>Funciones principales</h3>
+          <ul>
+            <li><strong>Transformer unificado a nivel de píxel:</strong> Un modelo de extremo a extremo sobre píxeles en bruto, sin VAE y sin un codificador de texto separado.</li>
+            <li><strong>Un modelo, muchas tareas:</strong> Texto a imagen, renderizado de texto largo, edición por instrucciones, personalización según el sujeto y generación de guiones gráficos en una sola arquitectura.</li>
+            <li><strong>Agente de indicaciones guiado por razonamiento:</strong> Agente de «pensamiento» integrado que resuelve el conocimiento implícito, la composición y el renderizado de texto antes de generar.</li>
+            <li><strong>Alta resolución nativa:</strong> Síntesis directa de hasta 2,048 × 2,048 con detalle nítido.</li>
+            <li><strong>Arquitectura unificada de 8B:</strong> Una sola familia de modelos publicada cubre la generación, la edición y los flujos según el sujeto.</li>
+          </ul>
+
+          <h3>Variantes del modelo</h3>
+          <div class="table-wrapper">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Modelo</th>
+                  <th>Tipo</th>
+                  <th>Ideal para</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>HiDream-O1-Image</td>
+                  <td>Completo (sin destilar)</td>
+                  <td>La calidad más alta; recomendado para tareas de edición</td>
+                </tr>
+                <tr>
+                  <td>HiDream-O1-Image-Dev</td>
+                  <td>Destilado</td>
+                  <td>Inferencia más rápida</td>
+                </tr>
+                <tr>
+                  <td>HiDream-O1-Image-Dev-2604</td>
+                  <td>Destilado (el más reciente)</td>
+                  <td>Texto a imagen; n.º 8 de pesos abiertos en AA Arena</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Instalación</h3>
+          <pre><code>git clone https://github.com/HiDream-ai/HiDream-O1-Image.git
+cd HiDream-O1-Image
+pip install -r requirements.txt
+# flash-attn is strongly recommended. Without it, set "use_flash_attn": False
+# in models/pipeline.py (line ~341) or inference will fail to import the kernel.</code></pre>
+
+          <h3>Inicio rápido: texto a imagen</h3>
+          <pre><code># Undistilled full model (best quality)
+python inference.py --model_type full --prompt "A serene mountain lake at sunset, cinematic lighting"
+
+# Distilled dev model (faster)
+python inference.py --model_type dev --prompt "A serene mountain lake at sunset, cinematic lighting"</code></pre>
+
+          <h3>Agente de indicaciones guiado por razonamiento (opcional)</h3>
+          <pre><code># Rewrites a raw instruction into a self-contained English prompt.
+# Backend A: local Gemma-4-31B-it   Backend B: external OpenAI-compatible API
+python prompt_agent.py --backend api --instruction "做一张猫咪生日party的海报，标题写HAPPY BIRTHDAY"
+# Feed the returned "prompt" field into inference.py for best results.</code></pre>
+
+          <h3>Demostración web</h3>
+          <pre><code>python app.py --model_path /path/to/HiDream-O1-Image --model_type full
+# launches the repository's local Flask interface</code></pre>
+
+          <h3>Licencia</h3>
+          <p>El código y los modelos HiDream-O1-Image se publican bajo la <strong>Licencia MIT</strong> — gratis para uso personal y comercial.</p>
+
+          <h3>Cita</h3>
+          <pre><code>@article{hidreamolimage,
+  title={HiDream-O1-Image: A Natively Unified Image Generative Foundation Model with Pixel-level Unified Transformer},
+  author={Cai, Qi and Chen, Jingwen and Gao, Chengmin and others},
+  journal={arXiv preprint arXiv:2605.11061},
+  year={2026}
+}</code></pre>
+        </div>
+      </details>
+    </div>
+
+<div id="z-image" class="card" style="border-top: 1px solid rgba(139, 92, 246, 0.3);">
+      <div class="model-header">
+        <h2 class="model-title">Z-Image Turbo</h2>
+        <div class="badges"><span class="badge badge-primary">Velocidad</span> <span class="badge badge-gray">6B parámetros</span></div>
+      </div>
+      <p>Un modelo destilado de 6B que usa <strong>8 pasos</strong> de generación mediante Decoupled-DMD. <a href="z-image.html"
+          style="color:#a78bfa;">📖 Ver la documentación completa de Z-Image →</a></p>
+      <div class="hardware-specs">
+        <div class="spec-item"><span class="dot dot-green"></span> <strong>Referencia oficial:</strong> diseñado para caber en 16GB de memoria de una GPU de consumo</div>
+        <div class="spec-item"><span class="dot dot-yellow"></span> <strong>Compatibilidad:</strong> comprueba la compatibilidad con BF16, CUDA y el soporte actual de Diffusers para tu GPU concreta</div>
+      </div>
+
+      <div style="display:flex; gap:16px; margin:20px 0;">
+        <a href="https://huggingface.co/Tongyi-MAI/Z-Image-Turbo" target="_blank" rel="noopener"
+          class="btn btn-glass">🤗 Hugging Face</a>
+        <a href="https://modelscope.cn/models/Tongyi-MAI/Z-Image-Turbo" target="_blank" rel="noopener"
+          class="btn btn-glass">🤖 ModelScope</a>
+        <a href="z-image.html" class="btn btn-primary">📖 Leer la guía completa</a>
+      </div>
+
+      <details class="model-details">
+        <summary>Detalles técnicos completos (espejo del repositorio)</summary>
+        <div class="details-body repo-content">
+<div class="gallery-stack responsive-showcase-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;">
+        <img
+          src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/Z-Image%20-%20Efficient%20Image%20Generation%20with%20Single-Stream%20Diffusion/imgi_8_5.png"
+          class="gallery-item" loading="lazy" alt="Ejemplo de presentación del modelo Z-Image" style="height: 280px; object-fit: cover;">
+        <img
+          src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/Z-Image%20-%20Efficient%20Image%20Generation%20with%20Single-Stream%20Diffusion/imgi_11_8.png"
+          class="gallery-item" loading="lazy" alt="Ejemplo de presentación del modelo Z-Image" style="height: 280px; object-fit: cover;">
+        <img
+          src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/Z-Image%20-%20Efficient%20Image%20Generation%20with%20Single-Stream%20Diffusion/imgi_12_9.png"
+          class="gallery-item" loading="lazy" alt="Ejemplo de presentación del modelo Z-Image" style="height: 280px; object-fit: cover;">
+        <img
+          src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/Z-Image%20-%20Efficient%20Image%20Generation%20with%20Single-Stream%20Diffusion/imgi_20_3.jpg"
+          class="gallery-item" loading="lazy" alt="Ejemplo de presentación del modelo Z-Image" style="height: 280px; object-fit: cover;">
+        <img
+          src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/Z-Image%20-%20Efficient%20Image%20Generation%20with%20Single-Stream%20Diffusion/imgi_42_1.jpg"
+          class="gallery-item" loading="lazy" alt="Ejemplo de presentación del modelo Z-Image" style="height: 280px; object-fit: cover;">
+        <img
+          src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/Z-Image%20-%20Efficient%20Image%20Generation%20with%20Single-Stream%20Diffusion/imgi_47_6.jpg"
+          class="gallery-item" loading="lazy" alt="Ejemplo de presentación del modelo Z-Image" style="height: 280px; object-fit: cover;">
+      </div>
+
+          <div class="paper-info">
+            <span class="paper-title">Z-Image: un modelo fundacional eficiente para generar imágenes</span>
+            <span class="paper-meta">Tongyi-MAI · arXiv:2511.22699 · 2025</span>
+            <p>DiT de un solo flujo con destilación Decoupled-DMD.</p>
+          </div>
+
+          <h3>Colección de modelos</h3>
+          <div class="table-wrapper">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Modelo</th>
+                  <th>Pasos</th>
+                  <th>Calidad</th>
+                  <th>Apto para poca VRAM</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Z-Image-Turbo</td>
+                  <td>8</td>
+                  <td>Muy alta</td>
+                  <td>✅ Sí</td>
+                </tr>
+                <tr>
+                  <td>Z-Image-Base</td>
+                  <td>50</td>
+                  <td>Alta</td>
+                  <td>❌ No</td>
+                </tr>
+                <tr>
+                  <td>Z-Image-Edit</td>
+                  <td>50</td>
+                  <td>Edición</td>
+                  <td>⚠️ Medio</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3>Algoritmo Decoupled-DMD</h3>
+          <p><strong>Idea central:</strong> Separar el aumento de CFG (motor) de la coincidencia de distribución (escudo). Esto permite una inferencia de 8 pasos con alta fidelidad.</p>
+          <img src="https://github.com/Tongyi-MAI/Z-Image/blob/main/assets/decoupled-dmd.webp?raw=true"
+            alt="Diagrama del algoritmo Decoupled-DMD de Z-Image" style="width:100%; border-radius:8px;">
+
+          <h3>Aceleración de la comunidad (poca VRAM)</h3>
+          <ul>
+            <li><strong>stable-diffusion.cpp:</strong> Inferencia en C++ puro. Se ejecuta con 4GB de VRAM. <a href="z-image.html"
+                style="color:var(--primary)">Ver detalles →</a></li>
+            <li><strong>Cache-DiT:</strong> Aceleración de 4x en varias GPU.</li>
+            <li><strong>LeMiCa:</strong> Aceleración de los pasos de tiempo sin entrenamiento.</li>
+          </ul>
+
+          <h3>Cita</h3>
+          <pre><code>@article{team2025zimage, title={Z-Image: An Efficient Image Generation Foundation Model}, author={Z-Image Team}, year={2025}}</code></pre>
+        </div>
+      </details>
+    </div>
+
+<div id="glm-image" class="card">
       <div class="model-header">
         <h2 class="model-title">GLM-Image</h2>
         <div class="badges"><span class="badge badge-gray">Conocimiento</span> <span class="badge badge-gray">9B parámetros</span></div>
@@ -1506,20 +1793,22 @@ samples[0].save("output.png")</code></pre>
         </div>
         <div class="spec-item"><span class="dot dot-yellow"></span> <strong>Nota de planificación:</strong> mide tu resolución y tu flujo; esto no es un mínimo universal</div>
       </div>
-      <div class="gallery-stack">
-        <div><img src="https://raw.githubusercontent.com/zai-org/GLM-Image/main/resources/show_case_t2i.jpeg"
-            class="gallery-item" loading="lazy" alt="Ejemplo de presentación del modelo GLM-Image">
-          <div class="gallery-caption">Conocimiento denso T2I</div>
-        </div>
-      </div>
+
       <div style="display:flex; gap:16px; margin:20px 0;">
         <a href="https://huggingface.co/zai-org/GLM-Image" target="_blank" rel="noopener" class="btn btn-glass">🤗 Hugging Face</a>
         <a href="https://modelscope.cn/models/ZhipuAI/GLM-Image" target="_blank" rel="noopener" class="btn btn-glass">🤖 ModelScope</a>
       </div>
 
-      <details>
+      <details class="model-details">
         <summary>Detalles técnicos completos (espejo del repositorio)</summary>
         <div class="details-body repo-content">
+<div class="gallery-stack">
+        <div><img src="https://raw.githubusercontent.com/zai-org/GLM-Image/main/resources/show_case_t2i.jpeg"
+            class="gallery-item" loading="lazy" alt="Ejemplo de presentación del modelo GLM-Image">
+          <div class="gallery-caption">Conocimiento denso T2I</div>
+        </div>
+      </div>
+
           <div class="paper-info">
             <span class="paper-title">GLM-Image: autorregresivo para conocimiento denso y generación de imágenes de alta fidelidad</span>
             <span class="paper-meta">Zhipu AI Team · 2025</span>
@@ -1590,77 +1879,85 @@ curl http://localhost:30000/v1/images/generations -d '{"prompt": "hello world", 
       </details>
     </div>
 
-    <!-- 4. FLUX 3 -->
-    <div id="flux-3" class="card" style="border-top: 1px solid rgba(139, 92, 246, 0.55);">
+    <div id="minimax-h3" class="card" style="border-top: 1px solid rgba(56, 189, 248, 0.35);">
       <div class="model-header">
-        <h2 class="model-title">FLUX 3</h2>
-        <div class="badges"><span class="badge badge-gray">Acceso anticipado</span> <span class="badge badge-gray">Multimodal</span>
-          <span class="badge badge-gray">2026-07-23</span></div>
+        <h2 class="model-title">MiniMax H3</h2>
+        <div class="badges"><span class="badge badge-primary">Pesos abiertos</span> <span class="badge badge-gray">~108 GB de pesos</span></div>
       </div>
-      <p><strong>FLUX 3</strong> es el nuevo modelo fundacional multimodal de Black Forest Labs. Aprende a la vez de imágenes, video y audio en una sola arquitectura, para entender la estructura compartida del mundo físico y digital en lugar de tratar cada modalidad como una tarea aislada.</p>
-
+      <p>Generación nativa de imagen y vídeo con audio con perfiles publicados para 2x32 GB TP2 sin pérdida o ~24 GB con offload int8.</p>
       <div class="hardware-specs">
-        <div class="spec-item"><span class="dot dot-yellow"></span> <strong>Acceso:</strong> Acceso anticipado a través de Black Forest Labs; el acceso a FLUX 3 Image está previsto para las próximas semanas.
-        </div>
-        <div class="spec-item"><span class="dot dot-yellow"></span> <strong>Video:</strong> Hasta 20 segundos con audio nativo, incluidos texto a video, imagen a video, video a video, fotogramas clave, diálogo multilingüe y encadenado de clips.
-        </div>
-        <div class="spec-item"><span class="dot dot-red"></span> <strong>Estado local:</strong> Los pesos públicos y el despliegue local aún no están disponibles. El plan de lanzamiento menciona primero un acceso privado o por API y, más adelante, una publicación de FLUX 3 Dev con pesos abiertos.
-        </div>
+        <div class="spec-item"><span class="dot dot-yellow"></span> <strong>Tamaño oficial de pesos:</strong> aproximadamente 108 GB en total</div>
+        <div class="spec-item"><span class="dot dot-green"></span> <strong>Perfiles probados:</strong> 2x RTX 5090 de 32 GB (offload TP2) o 1x RTX 4090 de 24 GB (pico ~18 GB con offload int8)</div>
       </div>
-
-      <div class="highlight-box">
-        <strong>Cómo leer esta ficha:</strong> FLUX 3 se incluye como un elemento actual de la lista de seguimiento, no como una guía de instalación local ni como un resultado confirmado de prueba de referencia. Black Forest Labs describe las evaluaciones iniciales como preliminares y espera más mejoras durante el acceso anticipado.
-      </div>
-
-      <div class="gallery-stack">
-        <div>
-          <img src="https://cdn.sanity.io/images/2gpum2i6/production/67e6dbce8f40db2163330184d35c8dfe4d80bb32-3400x3659.png?fm=webp&fit=max&w=1200&q=72" class="gallery-item"
-            loading="lazy" decoding="async" width="1200" height="1291" alt="Resumen de capacidades multimodales de FLUX 3 que muestra aplicaciones de imagen, video, audio y predicción de acciones">
-          <p class="gallery-caption">Resumen oficial de capacidades: FLUX 3 se presenta como una sola base multimodal que abarca imagen, video, audio y predicción de acciones. Se sirve desde la CDN oficial de Black Forest Labs con optimización automática del formato.</p>
-        </div>
-      </div>
-
       <div style="display:flex; gap:16px; margin:20px 0; flex-wrap: wrap;">
-        <a href="https://bfl.ai/blog/flux-3" target="_blank" rel="noopener" class="btn btn-primary">📖 Anuncio oficial de FLUX 3</a>
-        <a href="https://bfl.ai/" target="_blank" rel="noopener" class="btn btn-glass">🖤 Black Forest Labs</a>
+        <a href="minimax-h3-locally.html" class="btn btn-primary">📖 Leer guía completa de MiniMax H3</a>
+        <a href="https://huggingface.co/MiniMaxAI/MiniMax-H3" target="_blank" rel="noopener" class="btn btn-glass">🤗 Hugging Face</a>
+        <a href="https://github.com/MiniMax-AI/MiniMax-H3" target="_blank" rel="noopener" class="btn btn-glass">💻 GitHub</a>
       </div>
-
-      <details>
-        <summary>Capacidades, plan de lanzamiento y estado local</summary>
-        <div class="details-body repo-content">
-          <div class="paper-info">
-            <span class="paper-title">FLUX 3 — Modelos del mundo real: hacia modelos de flujo multimodales como base de la inteligencia visual</span>
-            <span class="paper-meta">Black Forest Labs · Anunciado el 23 de julio de 2026 · Acceso anticipado</span>
-            <p>FLUX 3 está diseñado como una base compartida de emparejamiento de flujo multimodal para la creación de contenido, la percepción, la predicción de acciones y futuros flujos de IA física.</p>
-          </div>
-
-          <h3>Capacidades destacadas</h3>
-          <ul>
-            <li><strong>Video con audio:</strong> Genera clips de video de hasta 20 segundos con generación de audio nativo.</li>
-            <li><strong>Generación guiada por referencia:</strong> Admite imagen a video, video a video, referencias visuales, fotogramas clave y continuación de audio y video.</li>
-            <li><strong>Alcance multilingüe y de estilos:</strong> Maneja diálogo multilingüe, animación, cine, tomas espontáneas y distintas relaciones de aspecto.</li>
-            <li><strong>Generación y edición de imágenes:</strong> El anuncio oficial dice que el seguimiento de indicaciones complejas y el renderizado de texto multilingüe han mejorado respecto a las generaciones anteriores de FLUX.</li>
-            <li><strong>Investigación consciente de la acción:</strong> Se está explorando la misma base para la predicción de acciones y para colaboraciones en robótica como FLUX-mimic.</li>
-          </ul>
-
-          <h3>Plan de lanzamiento</h3>
-          <ul>
-            <li><strong>FLUX 3 Video:</strong> Generación y edición de video y audio mediante API y acceso privado a los pesos después del acceso anticipado.</li>
-            <li><strong>FLUX 3 Image:</strong> Síntesis y edición de imágenes mediante API y acceso privado a los pesos; el acceso anticipado a imagen se espera en las semanas siguientes.</li>
-            <li><strong>FLUX 3 Dev:</strong> Black Forest Labs menciona un acceso futuro de pesos abiertos a una base multimodal para crear contenido y predecir acciones.</li>
-          </ul>
-
-          <h3>Precaución con las pruebas de referencia</h3>
-          <p>Las comparaciones oficiales con otros modelos de video son preliminares, usan un modelo y un entorno de evaluación que siguen cambiando, y no deben tomarse como un puesto estable en la clasificación. Añadiremos resultados reproducibles solo cuando haya acceso público y detalles de evaluación fijos.</p>
-
-          <h3>Fuente oficial</h3>
-          <p><a href="https://bfl.ai/blog/flux-3" target="_blank" rel="noopener">Lee el anuncio de FLUX 3 de Black Forest Labs</a> para conocer el estado actual del acceso anticipado, la descripción de capacidades, las evaluaciones y el plan de lanzamiento.</p>
-        </div>
-      </details>
     </div>
 
-    <!-- 5. QWEN-IMAGE 3.0 -->
-    <div id="qwen-image-3" class="card" style="border-top: 1px solid rgba(251, 191, 36, 0.45);">
+      <h2 class="directory-group-heading" id="closed-models-heading">Modelos API en la nube, alojados y de acceso anticipado</h2>
+      <p class="directory-group-sub">Estos modelos no publican pesos descargables para inferencia local sin conexión.</p>
+
+<div id="nano-banana" class="card" style="border-color: var(--primary-glow);">
+      <div class="model-header">
+        <h2 class="model-title" style="color:var(--primary)">Nano Banana 2</h2>
+
+        <div class="badges"><span class="badge badge-primary">Ejemplo con versión fija</span> <span class="badge"
+            style="background: rgba(248,113,113,0.2); color: #f87171;">Código cerrado</span></div>
+      </div>
+      <p><strong>Solo API en la nube; la inferencia no se ejecuta en local.</strong> Esta sección se refiere a Nano Banana 2, <code>gemini-3.1-flash-image</code>. Para un proyecto nuevo, consulta <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">la selección actual de modelos de Google</a>, que recomienda Nano Banana 2.1 según la revisión del 9 de octubre de 2026.</p>
+
+      <a href="https://aistudio.google.com/" target="_blank" rel="noopener" class="btn btn-primary" data-track="aistudio_cta">Abrir AI Studio</a>
+
+<details class="model-details">
+        <summary>Inicio rápido con el SDK de Python</summary>
+        <div class="details-body">
+<div style="background: rgba(0,0,0,0.4); padding: 20px; border-radius: 12px; margin: 20px 0;">
+        <p>Instala el SDK en el entorno que elijas:</p>
+        <pre><code class="language-bash">python -m pip install --upgrade google-genai</code></pre>
+        <p>Después de configurar una clave de API como se describe en <a href="../blog/how-to-run-locally.html">la guía de configuración del cliente local</a>, inicialízala en Python:</p>
+        <pre><code class="language-python">from google import genai
+client = genai.Client()</code></pre>
+      </div>
+        </div>
+      </details>
+
+      <div style="background: rgba(96, 165, 250, 0.08); border-left: 3px solid #60a5fa; padding: 14px 16px; border-radius: 0 8px 8px 0; margin-top: 24px;">
+        <p style="margin: 0; font-size: 0.9em; color: #dbeafe;">
+          <strong>¿Prefieres modelos abiertos?</strong> Ajusta primero la configuración del alquiler a los requisitos oficiales de hardware; HunyuanImage 3.0, Qwen-Image-Edit-2511 y HiDream-O1-Image no comparten la misma huella. Consulta <a href="../blog/run-without-gpu.html" style="color: #60a5fa; text-decoration: underline; font-weight: bold;">Ejecutar sin GPU →</a>
+        </p>
+      </div>
+    </div>
+
+<div id="chatgpt-image-2" class="card" style="border-color: rgba(16, 185, 129, 0.3);">
+      <div class="model-header">
+        <h2 class="model-title" style="color: #10b981;">ChatGPT Image 2</h2>
+        <div class="badges"><span class="badge" style="background: rgba(248,113,113,0.2); color: #f87171;">Código cerrado</span>
+          <span class="badge badge-primary">API en la nube</span></div>
+      </div>
+      <p>OpenAI documenta <a href="https://developers.openai.com/api/docs/models/gpt-image-2" target="_blank" rel="noopener">GPT Image 2</a> como modelo de la API para generar y editar imágenes. La página enlazada del modelo no ofrece un punto de control para autoalojarlo. Ejecutar un cliente de la API en tu computadora no es inferencia local del modelo.</p>
+
+      <div class="hardware-specs">
+        <div class="spec-item"><span class="dot dot-red"></span> <strong>Despliegue:</strong> API de OpenAI o ChatGPT; son servicios alojados</div>
+        <div class="spec-item"><span class="dot dot-red"></span> <strong>Instalación local:</strong> No es posible — no se han publicado los pesos</div>
+      </div>
+
+      <a href="https://openai.com/zh-Hans-CN/index/introducing-chatgpt-images-2-0/" target="_blank" rel="noopener" class="btn btn-glass" style="margin-top: 20px;">Visitar el sitio oficial ↗</a>
+    </div>
+
+<div id="seedream" class="card">
+      <div class="model-header">
+        <h2 class="model-title">Seedream 4.5</h2>
+        <div class="badges"><span class="badge badge-blue">Alternativa</span> <span class="badge"
+            style="background: rgba(248,113,113,0.2); color: #f87171;">Código cerrado</span></div>
+      </div>
+      <p><strong style="color: #f87171;">⚠️ Solo API en la nube.</strong> Otra alternativa en la nube con una calidad excelente.
+      </p>
+      <a href="https://seed.bytedance.com/en/seedream4_5" target="_blank" rel="noopener" class="btn btn-glass">Visitar el sitio oficial ↗</a>
+    </div>
+
+<div id="qwen-image-3" class="card" style="border-top: 1px solid rgba(251, 191, 36, 0.45);">
       <div class="model-header">
         <h2 class="model-title">Qwen-Image 3.0</h2>
         <div class="badges"><span class="badge badge-gray">Solo alojado</span> <span class="badge badge-gray">4.5K tokens</span>
@@ -1679,7 +1976,16 @@ curl http://localhost:30000/v1/images/generations -d '{"prompt": "hello world", 
         </div>
       </div>
 
-      <div class="gallery-stack">
+      <div style="display:flex; gap:16px; margin:20px 0; flex-wrap: wrap;">
+        <a href="https://chat.qwen.ai/?inputFeature=t2i" target="_blank" rel="noopener" class="btn btn-primary">🚀 Probar Qwen Chat</a>
+        <a href="https://qwen.ai/blog?id=qwen-image-3.0" target="_blank" rel="noopener" class="btn btn-glass">📖 Blog oficial</a>
+        <a href="https://www.alibabacloud.com/blog/qwen-image-3-0-rich-content-authentic-details-deep-knowledge_603385" target="_blank" rel="noopener" class="btn btn-glass">☁️ Publicación en inglés</a>
+      </div>
+
+      <details class="model-details">
+        <summary>Introducción completa y estado de la publicación</summary>
+        <div class="details-body repo-content">
+<div class="gallery-stack">
         <div>
           <img src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/qwen-image-3/compressed_1.webp" class="gallery-item"
             loading="lazy" alt="Infografía de conocimiento de varios paneles de Qwen-Image 3.0 con diagramas de matemáticas, biología, medicina y negocios">
@@ -1777,15 +2083,6 @@ curl http://localhost:30000/v1/images/generations -d '{"prompt": "hello world", 
         </div>
       </div>
 
-      <div style="display:flex; gap:16px; margin:20px 0; flex-wrap: wrap;">
-        <a href="https://chat.qwen.ai/?inputFeature=t2i" target="_blank" rel="noopener" class="btn btn-primary">🚀 Probar Qwen Chat</a>
-        <a href="https://qwen.ai/blog?id=qwen-image-3.0" target="_blank" rel="noopener" class="btn btn-glass">📖 Blog oficial</a>
-        <a href="https://www.alibabacloud.com/blog/qwen-image-3-0-rich-content-authentic-details-deep-knowledge_603385" target="_blank" rel="noopener" class="btn btn-glass">☁️ Publicación en inglés</a>
-      </div>
-
-      <details>
-        <summary>Introducción completa y estado de la publicación</summary>
-        <div class="details-body repo-content">
           <div class="paper-info">
             <span class="paper-title">Qwen-Image 3.0: contenido rico, detalles auténticos y conocimiento profundo</span>
             <span class="paper-meta">Equipo de Alibaba / Qwen · Publicado el 21 de julio de 2026 · Vista previa alojada</span>
@@ -1818,307 +2115,97 @@ curl http://localhost:30000/v1/images/generations -d '{"prompt": "hello world", 
       </details>
     </div>
 
-    <!-- 5. QWEN-IMAGE-EDIT-2511 -->
-    <div id="qwen-image" class="card gradient-qwen" style="border-top: 1px solid rgba(255, 165, 0, 0.3);">
+<div id="flux-3" class="card" style="border-top: 1px solid rgba(139, 92, 246, 0.55);">
       <div class="model-header">
-        <h2 class="model-title">Qwen-Image-Edit-2511</h2>
-        <div class="badges"><span class="badge badge-primary">Pesos abiertos</span> <span class="badge badge-gray">20B BF16</span>
-          <span class="badge badge-gray">Apache-2.0</span></div>
+        <h2 class="model-title">FLUX 3</h2>
+        <div class="badges"><span class="badge badge-gray">Acceso anticipado</span> <span class="badge badge-gray">Multimodal</span>
+          <span class="badge badge-gray">2026-07-23</span></div>
       </div>
-      <p><strong>Qwen-Image-Edit-2511</strong> es un modelo publicado de imagen a imagen del equipo de Qwen. Su ficha oficial destaca menos deriva de la imagen, mejor coherencia de una persona y de varias, soporte integrado de LoRA, casos de diseño industrial y un razonamiento geométrico más sólido.</p>
+      <p><strong>FLUX 3</strong> es el nuevo modelo fundacional multimodal de Black Forest Labs. Aprende a la vez de imágenes, video y audio en una sola arquitectura, para entender la estructura compartida del mundo físico y digital en lugar de tratar cada modalidad como una tarea aislada.</p>
 
       <div class="hardware-specs">
-        <div class="spec-item"><span class="dot dot-yellow"></span> <strong>Tamaño oficial:</strong> 20B parámetros, pesos BF16</div>
-        <div class="spec-item"><span class="dot dot-red"></span> <strong>VRAM:</strong> la ficha oficial del modelo no indica un mínimo único; mide el flujo, la precisión y la configuración de descarga que uses</div>
+        <div class="spec-item"><span class="dot dot-yellow"></span> <strong>Acceso:</strong> Acceso anticipado a través de Black Forest Labs; el acceso a FLUX 3 Image está previsto para las próximas semanas.
+        </div>
+        <div class="spec-item"><span class="dot dot-yellow"></span> <strong>Video:</strong> Hasta 20 segundos con audio nativo, incluidos texto a video, imagen a video, video a video, fotogramas clave, diálogo multilingüe y encadenado de clips.
+        </div>
+        <div class="spec-item"><span class="dot dot-red"></span> <strong>Estado local:</strong> Los pesos públicos y el despliegue local aún no están disponibles. El plan de lanzamiento menciona primero un acceso privado o por API y, más adelante, una publicación de FLUX 3 Dev con pesos abiertos.
+        </div>
       </div>
+
+      <div class="highlight-box">
+        <strong>Cómo leer esta ficha:</strong> FLUX 3 se incluye como un elemento actual de la lista de seguimiento, no como una guía de instalación local ni como un resultado confirmado de prueba de referencia. Black Forest Labs describe las evaluaciones iniciales como preliminares y espera más mejoras durante el acceso anticipado.
+      </div>
+
       <div style="display:flex; gap:16px; margin:20px 0; flex-wrap: wrap;">
-        <a href="https://chat.qwen.ai" target="_blank" rel="noopener" class="btn btn-primary">🚀 Probar Qwen Chat</a>
-        <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener" class="btn btn-glass">🤗 Ficha oficial del modelo</a>
-        <a href="https://github.com/QwenLM/Qwen-Image" target="_blank" rel="noopener" class="btn btn-glass">💻 Repositorio oficial</a>
+        <a href="https://bfl.ai/blog/flux-3" target="_blank" rel="noopener" class="btn btn-primary">📖 Anuncio oficial de FLUX 3</a>
+        <a href="https://bfl.ai/" target="_blank" rel="noopener" class="btn btn-glass">🖤 Black Forest Labs</a>
       </div>
 
-      <details>
-        <summary>Inicio rápido oficial de Diffusers</summary>
+      <details class="model-details">
+        <summary>Capacidades, plan de lanzamiento y estado local</summary>
         <div class="details-body repo-content">
+<div class="gallery-stack">
+        <div>
+          <img src="https://cdn.sanity.io/images/2gpum2i6/production/67e6dbce8f40db2163330184d35c8dfe4d80bb32-3400x3659.png?fm=webp&fit=max&w=1200&q=72" class="gallery-item"
+            loading="lazy" decoding="async" width="1200" height="1291" alt="Resumen de capacidades multimodales de FLUX 3 que muestra aplicaciones de imagen, video, audio y predicción de acciones">
+          <p class="gallery-caption">Resumen oficial de capacidades: FLUX 3 se presenta como una sola base multimodal que abarca imagen, video, audio y predicción de acciones. Se sirve desde la CDN oficial de Black Forest Labs con optimización automática del formato.</p>
+        </div>
+      </div>
+
           <div class="paper-info">
-            <span class="paper-title">Qwen-Image-Edit-2511</span>
-            <span class="paper-meta">Qwen · 20B BF16 · Apache-2.0</span>
-            <p>La estructura siguiente sigue la ficha oficial del modelo. Usa un entorno CUDA con memoria suficiente para la precisión y la estrategia de carga elegidas.</p>
+            <span class="paper-title">FLUX 3 — Modelos del mundo real: hacia modelos de flujo multimodales como base de la inteligencia visual</span>
+            <span class="paper-meta">Black Forest Labs · Anunciado el 23 de julio de 2026 · Acceso anticipado</span>
+            <p>FLUX 3 está diseñado como una base compartida de emparejamiento de flujo multimodal para la creación de contenido, la percepción, la predicción de acciones y futuros flujos de IA física.</p>
           </div>
-          <pre><code>pip install git+https://github.com/huggingface/diffusers
 
-import torch
-from PIL import Image
-from diffusers import QwenImageEditPlusPipeline
+          <h3>Capacidades destacadas</h3>
+          <ul>
+            <li><strong>Video con audio:</strong> Genera clips de video de hasta 20 segundos con generación de audio nativo.</li>
+            <li><strong>Generación guiada por referencia:</strong> Admite imagen a video, video a video, referencias visuales, fotogramas clave y continuación de audio y video.</li>
+            <li><strong>Alcance multilingüe y de estilos:</strong> Maneja diálogo multilingüe, animación, cine, tomas espontáneas y distintas relaciones de aspecto.</li>
+            <li><strong>Generación y edición de imágenes:</strong> El anuncio oficial dice que el seguimiento de indicaciones complejas y el renderizado de texto multilingüe han mejorado respecto a las generaciones anteriores de FLUX.</li>
+            <li><strong>Investigación consciente de la acción:</strong> Se está explorando la misma base para la predicción de acciones y para colaboraciones en robótica como FLUX-mimic.</li>
+          </ul>
 
-pipeline = QwenImageEditPlusPipeline.from_pretrained(
-    "Qwen/Qwen-Image-Edit-2511",
-    torch_dtype=torch.bfloat16,
-)
-pipeline.to("cuda")
+          <h3>Plan de lanzamiento</h3>
+          <ul>
+            <li><strong>FLUX 3 Video:</strong> Generación y edición de video y audio mediante API y acceso privado a los pesos después del acceso anticipado.</li>
+            <li><strong>FLUX 3 Image:</strong> Síntesis y edición de imágenes mediante API y acceso privado a los pesos; el acceso anticipado a imagen se espera en las semanas siguientes.</li>
+            <li><strong>FLUX 3 Dev:</strong> Black Forest Labs menciona un acceso futuro de pesos abiertos a una base multimodal para crear contenido y predecir acciones.</li>
+          </ul>
 
-source = Image.open("input.png")
-with torch.inference_mode():
-    result = pipeline(
-        image=[source],
-        prompt="Replace the background with a quiet library; preserve the subject.",
-        generator=torch.manual_seed(0),
-        true_cfg_scale=4.0,
-        negative_prompt=" ",
-        num_inference_steps=40,
-        guidance_scale=1.0,
-    ).images[0]
+          <h3>Precaución con las pruebas de referencia</h3>
+          <p>Las comparaciones oficiales con otros modelos de video son preliminares, usan un modelo y un entorno de evaluación que siguen cambiando, y no deben tomarse como un puesto estable en la clasificación. Añadiremos resultados reproducibles solo cuando haya acceso público y detalles de evaluación fijos.</p>
 
-result.save("qwen_edit.png")</code></pre>
-          <p>Para editar varias imágenes y ver los parámetros admitidos más recientes, usa el ejemplo completo de <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">la ficha oficial del modelo</a>.</p>
+          <h3>Fuente oficial</h3>
+          <p><a href="https://bfl.ai/blog/flux-3" target="_blank" rel="noopener">Lee el anuncio de FLUX 3 de Black Forest Labs</a> para conocer el estado actual del acceso anticipado, la descripción de capacidades, las evaluaciones y el plan de lanzamiento.</p>
         </div>
       </details>
     </div>
-
-    <!-- 5. HIDREAM-O1-IMAGE -->
-    <div id="hidream-o1-image" class="card" style="border-top: 1px solid rgba(34, 197, 94, 0.3);">
-      <div class="model-header">
-        <h2 class="model-title">HiDream-O1-Image</h2>
-        <div class="badges"><span class="badge badge-primary">Abierto</span> <span class="badge badge-gray">8B unificado</span>
-          <span class="badge badge-gray">Licencia MIT</span> <span class="badge badge-gray">2026-05-08</span></div>
-      </div>
-      <p><strong>HiDream-O1-Image</strong> de <strong>HiDream.ai (智象未来)</strong> — un modelo fundacional de imagen unificado de forma nativa, de 8B, construido sobre un <strong>Transformer unificado a nivel de píxel (UiT)</strong>: un modelo de extremo a extremo sobre píxeles en bruto, <strong>sin VAE y sin un codificador de texto aparte</strong>. El repositorio oficial incluye la variante completa y las variantes Dev destiladas, y admite texto a imagen, edición y personalización según el sujeto hasta
-        <strong>2,048 × 2,048</strong>.</p>
-
-      <div class="card-grid two-col" style="margin: 20px 0;">
-        <div class="comparison-card open" style="border-color: rgba(74,222,128,0.4);">
-          <h3 style="margin:0 0 8px 0; color:#4ade80;">✅ Código abierto — HiDream-O1-Image (8B)</h3>
-          <p style="margin:0 0 12px 0; color:var(--text-secondary);"><strong>con licencia MIT</strong> y totalmente autoalojable. Clasificado <strong>en el n.º 8 de pesos abiertos</strong> en una instantánea de abril de 2026 de AA Text-to-Image Arena. Esta es la versión que cubre la guía de instalación de abajo.</p>
-          <div style="display:flex; gap:12px; flex-wrap:wrap;">
-            <a href="https://huggingface.co/spaces/HiDream-ai/HiDream-O1-Image" target="_blank" rel="noopener" class="btn btn-primary">🚀 Probar en línea</a>
-            <a href="https://huggingface.co/HiDream-ai/HiDream-O1-Image" target="_blank" rel="noopener" class="btn btn-glass">🤗 Hugging Face</a>
-            <a href="https://github.com/HiDream-ai/HiDream-O1-Image" target="_blank" rel="noopener" class="btn btn-glass">💻 GitHub</a>
-          </div>
-        </div>
-        <div class="comparison-card" style="border-color: rgba(251,191,36,0.4);">
-          <h3 style="margin:0 0 8px 0; color:#fbbf24;">⭐ Comercial — HiDream-O1-Image-1.5</h3>
-          <p style="margin:0 0 12px 0; color:var(--text-secondary);">Una vía comercial aparte y de código cerrado. Solo acceso en la nube o en línea: no la trates como el modelo descargable de 8B que cubre esta guía.</p>
-          <div style="display:flex; gap:12px; flex-wrap:wrap;">
-            <a href="https://vivago.ai/" target="_blank" rel="noopener" class="btn btn-glass">🌐 Probar en vivago.ai</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="gallery-stack" aria-label="Ejemplos visuales de HiDream-O1-Image">
-        <div>
-          <img class="gallery-item" src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/HiDream/general.webp" alt="Ejemplos de generación general de HiDream-O1-Image" loading="lazy" />
-          <div class="gallery-caption">Generación general: escenas fotorrealistas, imágenes estilizadas y síntesis nativa de alta resolución.</div>
-        </div>
-        <div>
-          <img class="gallery-item" src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/HiDream/text-layout.webp" alt="Ejemplos de renderizado de texto y composición de HiDream-O1-Image" loading="lazy" />
-          <div class="gallery-caption">Texto y composición: renderizado de texto largo, carteles, tipografía y composición estructurada.</div>
-        </div>
-        <div>
-          <img class="gallery-item" src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/HiDream/IP_2.jpg" alt="Ejemplos de coherencia de propiedad intelectual y personajes de HiDream-O1-Image" loading="lazy" />
-          <div class="gallery-caption">Propiedad intelectual y personajes: personalización según el sujeto e identidad visual coherente.</div>
-        </div>
-      </div>
-
-      <div class="hardware-specs">
-        <div class="spec-item"><span class="dot dot-green"></span> <strong>Planificación de memoria:</strong> el repositorio oficial no publica un mínimo universal; mide el punto de control completo o Dev, la resolución y la configuración de atención antes de elegir una GPU.</div>
-        <div class="spec-item"><span class="dot dot-yellow"></span> <strong>Nota:</strong> Se requiere una GPU compatible con CUDA; se recomienda mucho flash-attn. El agente de indicaciones opcional (Gemma-4-31B-it) puede descargarse a una API externa para ahorrar VRAM.</div>
-      </div>
-
-      <details>
-        <summary>Detalles técnicos completos (espejo del repositorio)</summary>
-        <div class="details-body repo-content">
-          <div class="paper-info">
-            <span class="paper-title">HiDream-O1-Image: un modelo fundacional generativo de imagen unificado de forma nativa con un Transformer unificado a nivel de píxel</span>
-            <span class="paper-meta">HiDream.ai · arXiv:2605.11061 · 2026 · 8B parámetros</span>
-            <p>Un modelo de extremo a extremo sobre píxeles en bruto: sin VAE y sin un codificador de texto separado.</p>
-          </div>
-
-          <h3>Actualizaciones del proyecto</h3>
-          <ul>
-            <li><strong>2026.05.08:</strong> Se publicó en código abierto HiDream-O1-Image (8B): las variantes sin destilar (completa) y destilada (Dev), además del agente de indicaciones guiado por razonamiento.</li>
-            <li><strong>2026.05.14:</strong> Se publicó en código abierto HiDream-O1-Image-Dev-2604 con su refinador de indicaciones, preparado para texto a imagen.</li>
-            <li><strong>2026.05:</strong> Dev-2604 se publicó como la variante destilada de texto a imagen.</li>
-          </ul>
-
-          <h3>Funciones principales</h3>
-          <ul>
-            <li><strong>Transformer unificado a nivel de píxel:</strong> Un modelo de extremo a extremo sobre píxeles en bruto, sin VAE y sin un codificador de texto separado.</li>
-            <li><strong>Un modelo, muchas tareas:</strong> Texto a imagen, renderizado de texto largo, edición por instrucciones, personalización según el sujeto y generación de guiones gráficos en una sola arquitectura.</li>
-            <li><strong>Agente de indicaciones guiado por razonamiento:</strong> Agente de «pensamiento» integrado que resuelve el conocimiento implícito, la composición y el renderizado de texto antes de generar.</li>
-            <li><strong>Alta resolución nativa:</strong> Síntesis directa de hasta 2,048 × 2,048 con detalle nítido.</li>
-            <li><strong>Arquitectura unificada de 8B:</strong> Una sola familia de modelos publicada cubre la generación, la edición y los flujos según el sujeto.</li>
-          </ul>
-
-          <h3>Variantes del modelo</h3>
-          <div class="table-wrapper">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th>Modelo</th>
-                  <th>Tipo</th>
-                  <th>Mejor para</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>HiDream-O1-Image</td>
-                  <td>Completo (sin destilar)</td>
-                  <td>La calidad más alta; recomendado para tareas de edición</td>
-                </tr>
-                <tr>
-                  <td>HiDream-O1-Image-Dev</td>
-                  <td>Destilado</td>
-                  <td>Inferencia más rápida</td>
-                </tr>
-                <tr>
-                  <td>HiDream-O1-Image-Dev-2604</td>
-                  <td>Destilado (el más reciente)</td>
-                  <td>Texto a imagen; n.º 8 de pesos abiertos en AA Arena</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <h3>Instalación</h3>
-          <pre><code>git clone https://github.com/HiDream-ai/HiDream-O1-Image.git
-cd HiDream-O1-Image
-pip install -r requirements.txt
-# flash-attn is strongly recommended. Without it, set "use_flash_attn": False
-# in models/pipeline.py (line ~341) or inference will fail to import the kernel.</code></pre>
-
-          <h3>Inicio rápido: texto a imagen</h3>
-          <pre><code># Undistilled full model (best quality)
-python inference.py --model_type full --prompt "A serene mountain lake at sunset, cinematic lighting"
-
-# Distilled dev model (faster)
-python inference.py --model_type dev --prompt "A serene mountain lake at sunset, cinematic lighting"</code></pre>
-
-          <h3>Agente de indicaciones guiado por razonamiento (opcional)</h3>
-          <pre><code># Rewrites a raw instruction into a self-contained English prompt.
-# Backend A: local Gemma-4-31B-it   Backend B: external OpenAI-compatible API
-python prompt_agent.py --backend api --instruction "做一张猫咪生日party的海报，标题写HAPPY BIRTHDAY"
-# Feed the returned "prompt" field into inference.py for best results.</code></pre>
-
-          <h3>Demostración web</h3>
-          <pre><code>python app.py --model_path /path/to/HiDream-O1-Image --model_type full
-# launches the repository's local Flask interface</code></pre>
-
-          <h3>Licencia</h3>
-          <p>El código y los modelos HiDream-O1-Image se publican bajo la <strong>Licencia MIT</strong> — gratis para uso personal y comercial.</p>
-
-          <h3>Cita</h3>
-          <pre><code>@article{hidreamolimage,
-  title={HiDream-O1-Image: A Natively Unified Image Generative Foundation Model with Pixel-level Unified Transformer},
-  author={Cai, Qi and Chen, Jingwen and Gao, Chengmin and others},
-  journal={arXiv preprint arXiv:2605.11061},
-  year={2026}
-}</code></pre>
-        </div>
-      </details>
     </div>
 
-    <!-- 6. Z-IMAGE TURBO -->
-    <div id="z-image" class="card" style="border-top: 1px solid rgba(139, 92, 246, 0.3);">
-      <div class="model-header">
-        <h2 class="model-title">Z-Image Turbo</h2>
-        <div class="badges"><span class="badge badge-primary">Velocidad</span> <span class="badge badge-gray">6B parámetros</span></div>
-      </div>
-      <p>Un modelo destilado de 6B que usa <strong>8 pasos</strong> de generación mediante Decoupled-DMD. <a href="z-image.html"
-          style="color:#a78bfa;">📖 Ver la documentación completa de Z-Image →</a></p>
-      <div class="hardware-specs">
-        <div class="spec-item"><span class="dot dot-green"></span> <strong>Referencia oficial:</strong> diseñado para caber en 16GB de memoria de una GPU de consumo</div>
-        <div class="spec-item"><span class="dot dot-yellow"></span> <strong>Compatibilidad:</strong> comprueba la compatibilidad con BF16, CUDA y el soporte actual de Diffusers para tu GPU concreta</div>
-      </div>
-      <div class="gallery-stack" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;">
-        <img
-          src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/Z-Image%20-%20Efficient%20Image%20Generation%20with%20Single-Stream%20Diffusion/imgi_8_5.png"
-          class="gallery-item" loading="lazy" alt="Ejemplo de presentación del modelo Z-Image" style="height: 280px; object-fit: cover;">
-        <img
-          src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/Z-Image%20-%20Efficient%20Image%20Generation%20with%20Single-Stream%20Diffusion/imgi_11_8.png"
-          class="gallery-item" loading="lazy" alt="Ejemplo de presentación del modelo Z-Image" style="height: 280px; object-fit: cover;">
-        <img
-          src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/Z-Image%20-%20Efficient%20Image%20Generation%20with%20Single-Stream%20Diffusion/imgi_12_9.png"
-          class="gallery-item" loading="lazy" alt="Ejemplo de presentación del modelo Z-Image" style="height: 280px; object-fit: cover;">
-        <img
-          src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/Z-Image%20-%20Efficient%20Image%20Generation%20with%20Single-Stream%20Diffusion/imgi_20_3.jpg"
-          class="gallery-item" loading="lazy" alt="Ejemplo de presentación del modelo Z-Image" style="height: 280px; object-fit: cover;">
-        <img
-          src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/Z-Image%20-%20Efficient%20Image%20Generation%20with%20Single-Stream%20Diffusion/imgi_42_1.jpg"
-          class="gallery-item" loading="lazy" alt="Ejemplo de presentación del modelo Z-Image" style="height: 280px; object-fit: cover;">
-        <img
-          src="https://pub-64fe13b89b074ae5a8ecbcbc9787a1d6.r2.dev/Z-Image%20-%20Efficient%20Image%20Generation%20with%20Single-Stream%20Diffusion/imgi_47_6.jpg"
-          class="gallery-item" loading="lazy" alt="Ejemplo de presentación del modelo Z-Image" style="height: 280px; object-fit: cover;">
-      </div>
-      <div style="display:flex; gap:16px; margin:20px 0;">
-        <a href="https://huggingface.co/Tongyi-MAI/Z-Image-Turbo" target="_blank" rel="noopener"
-          class="btn btn-glass">🤗 Hugging Face</a>
-        <a href="https://modelscope.cn/models/Tongyi-MAI/Z-Image-Turbo" target="_blank" rel="noopener"
-          class="btn btn-glass">🤖 ModelScope</a>
-        <a href="z-image.html" class="btn btn-primary">📖 Leer la guía completa</a>
-      </div>
+    <section class="section deployment-check" id="installation-guides">
+      <h2>Antes de instalar</h2>
+      <ol>
+        <li><strong>Elige el límite:</strong> la API de Google, tu propio equipo o GPU alquiladas. Empieza por <a href="../blog/cloud-api-versus-local-ai-image-models.html">la comparación entre la nube y el entorno local</a>.</li>
+        <li><strong>Anota el punto de control exacto:</strong> las variantes de generación y de edición pueden tener dependencias, licencias y uso de memoria distintos.</li>
+        <li><strong>Comprueba el hardware antes de descargar:</strong> usa la ficha oficial del modelo en lugar de una sola cifra genérica de VRAM. Lee <a href="../blog/local-ai-image-model-vram-requirements.html">qué cambia los requisitos de VRAM de un modelo de imagen</a>.</li>
+        <li><strong>Separa la instalación de la validación:</strong> una importación correcta no es una generación de imagen correcta. Guarda la versión, los ajustes y los errores de una ejecución de referencia.</li>
+        <li><strong>Para el uso sin conexión:</strong> prepara los pesos y las dependencias mientras haya conexión y, después, prueba el flujo exacto sin acceso a la red antes de darlo por listo sin conexión.</li>
+      </ol>
+      <p class="source-note">Notas de ruta revisadas el <time datetime="2026-10-09">October 9, 2026</time>. Google recomienda <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Nano Banana 2.1</a> para proyectos nuevos de API. Los ejemplos actuales de Nano Banana 2 usan <code>gemini-3.1-flash-image</code>; selecciona el modelo de forma explícita en lugar de suponer que un tutorial usa siempre la versión más reciente.</p>
+      <p>Para la edición abierta, empieza por <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">la ficha oficial del modelo Qwen</a>. Para HunyuanImage 3.0, consulta <a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">la tabla de hardware de Tencent según la variante</a>. Los ejemplos de abajo son material de referencia, no una afirmación de que este sitio haya probado cada modelo en tu hardware.</p>
+    </section>
 
-      <details>
-        <summary>Detalles técnicos completos (espejo del repositorio)</summary>
-        <div class="details-body repo-content">
-          <div class="paper-info">
-            <span class="paper-title">Z-Image: un modelo fundacional eficiente para generar imágenes</span>
-            <span class="paper-meta">Tongyi-MAI · arXiv:2511.22699 · 2025</span>
-            <p>DiT de un solo flujo con destilación Decoupled-DMD.</p>
-          </div>
-
-          <h3>Colección de modelos</h3>
-          <div class="table-wrapper">
-            <table class="data-table">
-              <thead>
-                <tr>
-                  <th>Modelo</th>
-                  <th>Pasos</th>
-                  <th>Calidad</th>
-                  <th>Apto para poca VRAM</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Z-Image-Turbo</td>
-                  <td>8</td>
-                  <td>Muy alta</td>
-                  <td>✅ Sí</td>
-                </tr>
-                <tr>
-                  <td>Z-Image-Base</td>
-                  <td>50</td>
-                  <td>Alta</td>
-                  <td>❌ No</td>
-                </tr>
-                <tr>
-                  <td>Z-Image-Edit</td>
-                  <td>50</td>
-                  <td>Edición</td>
-                  <td>⚠️ Medio</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <h3>Algoritmo Decoupled-DMD</h3>
-          <p><strong>Idea central:</strong> Separar el aumento de CFG (motor) de la coincidencia de distribución (escudo). Esto permite una inferencia de 8 pasos con alta fidelidad.</p>
-          <img src="https://github.com/Tongyi-MAI/Z-Image/blob/main/assets/decoupled-dmd.webp?raw=true"
-            alt="Diagrama del algoritmo Decoupled-DMD de Z-Image" style="width:100%; border-radius:8px;">
-
-          <h3>Aceleración de la comunidad (poca VRAM)</h3>
-          <ul>
-            <li><strong>stable-diffusion.cpp:</strong> Inferencia en C++ puro. Se ejecuta con 4GB de VRAM. <a href="z-image.html"
-                style="color:var(--primary)">Ver detalles →</a></li>
-            <li><strong>Cache-DiT:</strong> Aceleración de 4x en varias GPU.</li>
-            <li><strong>LeMiCa:</strong> Aceleración de los pasos de tiempo sin entrenamiento.</li>
-          </ul>
-
-          <h3>Cita</h3>
-          <pre><code>@article{team2025zimage, title={Z-Image: An Efficient Image Generation Foundation Model}, author={Z-Image Team}, year={2025}}</code></pre>
-        </div>
-      </details>
-    </div>
-
+    <!-- TOPIC-LINKS:START -->
+<details class="section guide-index" id="related-guides"><summary><h2>Guías por tarea</h2></summary><div class="guide-index-grid">
+<div><h3>API en la nube y resolución de problemas</h3><ul><li><a href="../blog/batch-ai-image-editing-workflow-creators.html">Flujo de edición de imágenes con IA por lotes: una guía práctica de Python</a></li><li><a href="../blog/gemini-image-api-privacy-cloud-processing.html">Privacidad de la API de imagen de Gemini y el procesamiento en la nube, explicados</a></li><li><a href="../blog/gemini-image-api-403-quota-model-errors.html">Flujo de edición de imágenes con IA: corregir los errores 403 y 429 de la API de imagen de Gemini</a></li><li><a href="../blog/gemini-image-api-aspect-ratio-resolution.html">API de imagen de Gemini: relación de aspecto y resolución 4K</a></li><li><a href="../blog/gemini-image-api-environment-variables-windows.html">API de imagen de Gemini: configurar variables de entorno en Windows</a></li><li><a href="../blog/gemini-image-editing-api-input-image-workflow.html">API de imagen de Gemini: flujo de la imagen de entrada para editar imágenes</a></li><li><a href="../blog/nano-banana-api-image-editing-python.html">Editar imágenes con Nano Banana 2 en Python</a></li><li><a href="../blog/how-to-run-locally.html">Modelo local Nano Banana 2: guía de instalación del cliente de la API</a></li><li><a href="../blog/troubleshooting-install.html">Solucionar problemas de la instalación</a></li></ul></div>
+<div><h3>Modelos sin conexión y hardware</h3><ul><li><a href="../../blog/nano-banana-local-vs-self-hosted-open-models.html">¿Puedes ejecutar Nano Banana como un modelo de imagen local?</a></li><li><a href="../blog/open-weights-versus-open-source-image-models.html">Pesos abiertos frente a código abierto: elegir un modelo local de imagen con IA</a></li><li><a href="../blog/install-local-ai-image-model-diffusers.html">Cómo instalar un modelo local de imagen con IA con Diffusers</a></li><li><a href="../blog/flux-hunyuanimage-qwen-image-comparison.html">Comparación de modelos locales de imagen con IA: VRAM, velocidad y licencia</a></li><li><a href="../blog/local-ai-image-model-vram-requirements.html">¿Cuánta VRAM necesita un modelo local de imagen con IA? HunyuanImage, Qwen</a></li><li><a href="../blog/hunyuanimage-versus-qwen-image-local-editing.html">HunyuanImage frente a Qwen Image: elegir un modelo local de imagen con IA</a></li><li><a href="../blog/qwen-image-local-image-editing-guide.html">Ejecutar Qwen-Image-Edit-2511 en local con Diffusers</a></li><li><a href="../blog/hunyuanimage-local-deployment-requirements.html">Requisitos de hardware de HunyuanImage 3.0</a></li><li><a href="../blog/hardware-requirements.html">¿Puede ejecutarlo mi PC? Verdades sobre el hardware</a></li><li><a href="local-ai-image-generator.html">Guía del generador local de imágenes con IA</a></li><li><a href="hidream-o1-image.html">Guía de instalación de HiDream-O1-Image</a></li><li><a href="z-image.html">Guía del modelo Z-Image</a></li><li><a href="minimax-h3-locally.html">Ejecutar MiniMax H3 en local</a></li><li><a href="first-last-frame-video.html">Video del primer y del último fotograma</a></li></ul></div>
+<div><h3>GPU en la nube y opciones de despliegue</h3><ul><li><a href="../blog/stop-cloud-gpu-avoid-charges.html">Cómo detener una GPU en la nube para generar imágenes con IA y evitar cargos</a></li><li><a href="../blog/local-gpu-versus-api-cost-image-editing.html">GPU en la nube para generar imágenes con IA: costo local frente a la API</a></li><li><a href="../blog/cloud-gpu-security-checklist-ai-images.html">GPU en la nube para generar imágenes con IA: lista de comprobación de seguridad</a></li><li><a href="../blog/rent-gpu-for-one-ai-image-project.html">Alquilar una GPU en la nube para generar imágenes con IA: configuración y fiabilidad</a></li><li><a href="../blog/runpod-versus-vastai-image-generation.html">RunPod frente a Vast.ai: elegir una GPU en la nube para generar imágenes con IA</a></li><li><a href="../blog/runpod-gpu-choice-ai-image-models.html">Precios de GPU en RunPod: elegir una GPU en la nube para generar imágenes con IA</a></li><li><a href="../blog/cloud-api-versus-local-ai-image-models.html">API en la nube frente a modelos locales de imagen con IA: una guía práctica</a></li><li><a href="../blog/run-without-gpu.html">Ejecutar modelos de imagen con IA sin tener una GPU</a></li></ul></div>
+<div><h3>Pruebas de referencia y evidencia</h3><ul><li><a href="../blog/image-model-price-per-1000-images-explained.html">Prueba de referencia de modelos de imagen con IA: precio en la nube por 1000 imágenes</a></li><li><a href="../blog/read-confidence-intervals-ai-leaderboards.html">Cómo leer los intervalos de confianza en las pruebas de referencia de modelos de imagen con IA</a></li><li><a href="../blog/elo-score-versus-image-quality-benchmark.html">Prueba de referencia de modelos de imagen con IA: Elo frente a las puntuaciones de calidad de imagen</a></li><li><a href="../blog/how-artificial-analysis-image-rankings-work.html">Cómo funciona una prueba de referencia de un modelo de imagen con IA: Elo y la confianza</a></li><li><a href="../blog/ai-image-model-benchmark-elo-explained.html">El Elo de las pruebas de referencia de modelos de imagen con IA, explicado</a></li><li><a href="../benchmarks/portrait-editing.html">Inspecciona un ejemplo divulgado de edición de imágenes</a></li></ul></div>
+<div><h3>Indicaciones y recetas de edición</h3><ul><li><a href="../blog/fix-misspelled-text-ai-images.html">Indicaciones para editar imágenes con IA: corregir texto mal escrito y logotipos</a></li><li><a href="../blog/ai-image-editing-prompts-text-logos.html">Indicaciones de edición de imágenes con IA para cambios de texto y logotipo</a></li><li><a href="../blog/ai-image-prompt-recipes-background-replacement.html">Indicaciones de edición de imágenes con IA para sustituir el fondo</a></li><li><a href="../blog/preserve-identity-lighting-ai-image-edits.html">Indicaciones para editar imágenes con IA: conservar la identidad y la iluminación</a></li><li><a href="../blog/prompt-structure-precise-ai-image-editing.html">Indicaciones para editar imágenes con IA: una estructura de cuatro cláusulas</a></li><li><a href="../blog/top-prompt-recipes.html">Las 5 mejores recetas de Nano Banana</a></li></ul></div>
+</div></details>
+<!-- TOPIC-LINKS:END -->
   </div>
 
   <footer class="footer">
