@@ -2706,5 +2706,9 @@
   "before renting.": {
     "ar": "قبل الاستئجار.",
     "es": "antes de alquilar."
+  },
+  "Proprietary": {
+    "ar": "Proprietary",
+    "es": "Proprietary"
   }
 }
