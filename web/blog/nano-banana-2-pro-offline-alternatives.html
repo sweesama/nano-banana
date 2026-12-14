@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nano Banana 2 Local? Open-Weight Alternatives and Setup | Nano Banana</title>
+  <meta name="description" content="Nano Banana 2 and Nano Banana Pro are hosted Gemini models. Compare documented open-weight alternatives by VRAM tier, license, editing features, and setup.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/blog/nano-banana-2-pro-offline-alternatives.html">
+  <!-- PAGE-METADATA:START -->
+<meta property="og:title" content="Nano Banana 2 Local? Open-Weight Alternatives and Setup | Nano Banana">
+<meta property="og:description" content="Nano Banana 2 and Nano Banana Pro are hosted Gemini models. Compare documented open-weight alternatives by VRAM tier, license, editing features, and setup.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/blog/nano-banana-2-pro-offline-alternatives.html">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nano Banana 2 Local? Open-Weight Alternatives and Setup | Nano Banana">
+<meta name="twitter:description" content="Nano Banana 2 and Nano Banana Pro are hosted Gemini models. Compare documented open-weight alternatives by VRAM tier, license, editing features, and setup.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"Nano Banana 2 Local? Open-Weight Alternatives and Setup","description":"Nano Banana 2 and Nano Banana Pro are hosted Gemini models. Compare documented open-weight alternatives by VRAM tier, license, editing features, and setup.","datePublished":"2026-12-14","dateModified":"2026-12-14","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/blog/nano-banana-2-pro-offline-alternatives.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.nano-banana.live/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/blog.html"},{"@type":"ListItem","position":3,"name":"Nano Banana 2 Local? Open-Weight Alternatives and Setup","item":"https://www.nano-banana.live/blog/nano-banana-2-pro-offline-alternatives.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../analytics.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Benchmarks</a>
+        <a href="../prompts/index.html">Prompts</a>
+        <a href="../guides/quickstart.html">Quickstart</a>
+        <a href="../faq.html">FAQ</a>
+        <a href="../blog.html" class="active">Blog</a>
+      </div>
+    </nav>
+    <!-- BREADCRUMBS:START -->
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">Nano Banana 2 Local? Open-Weight Alternatives and Setup</span></li></ol></nav>
+<!-- BREADCRUMBS:END -->
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">← Back to Blog</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Local Models • Dec 14, 2026</div>
+        <h1>Nano Banana 2 Local? Open-Weight Alternatives and Setup</h1>
+        <p class="lead" style="margin:20px auto;">Nano Banana 2 and Nano Banana Pro are hosted Gemini models. Compare documented open-weight alternatives by VRAM tier, license, editing features, and setup.</p>
+      </header>
+      <div class="article-content">
+        <p><strong>Short answer:</strong> Nano Banana 2 local and Nano Banana Pro local have no public checkpoints in the supplied evidence: Google documents both as hosted Gemini image models. For offline generation, the <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">local-model quickstart</a> maps separate open-weight models to VRAM tiers, including Z-Image/Turbo at 12–16 GB and multi-GPU Qwen-Image-Edit-2511 and HunyuanImage 3.0 routes.</p>
+
+<h2>Can Nano Banana 2 or Nano Banana Pro Run Locally?</h2>
+<p>Google’s <a href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener">Gemini API model catalog</a> lists Nano Banana 2 as <code>gemini-3.1-flash-image</code> and Nano Banana Pro as <code>gemini-3-pro-image</code>. The supplied <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">quickstart</a>, labeled “Snapshot 2026-12-13,” says Nano Banana inference is hosted by Google, cannot be downloaded, does not work offline, and has no public weights. A local Python program is only an API client and still requires an internet connection.</p>
+<p>The Google catalog also lists entries named Nano Banana 2.1 and Nano Banana 3, so the exact model name matters. Because the quickstart is a dated snapshot, recheck the live catalog and current model-specific instructions before deployment rather than treating its availability statement as permanent.</p>
+<ul>
+<li><strong>Hosted API:</strong> Use <code>gemini-3.1-flash-image</code> for Nano Banana 2 or <code>gemini-3-pro-image</code> for Nano Banana Pro through the Gemini API. Processing takes place through Google’s service.</li>
+<li><strong>Local open-weight model:</strong> Download a separate checkpoint, run its documented inference code, and manage the hardware, software, and license yourself. It is not a local edition of Nano Banana.</li>
+<li><strong>Cloud GPU:</strong> A rented GPU can host a separate open-weight model. That is self-hosted inference, but it is not an offline installation on your own computer.</li>
+</ul>
+
+<h2>Which Local Open-Weight Options Fit Your VRAM?</h2>
+<p>The dated quickstart labels its hardware table “Snapshot 2026-12-13” and cites Artificial Analysis. It is a tier-based routing shortlist from that snapshot, not a benchmarked performance ranking. When interpreting the <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">benchmark notes</a>, compare the same model variant, prompt set, resolution, precision, hardware, and inference settings, and record the test date because model lists and measurements can change after publication. Before committing to a large download, also check the <a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">VRAM requirements guide</a>.</p>
+<ul>
+<li><strong>12–16 GB VRAM: Z-Image / Turbo.</strong> The quickstart lists this tier for fast, eight-step local generation on a single GPU and labels the release as open weights. The supplied extract does not name an exact license, so verify the selected model card.</li>
+<li><strong>24 GB VRAM: GLM-Image.</strong> The quickstart places GLM-Image in the 24 GB tier and highlights dense knowledge layouts and glyph-heavy text. It labels the release as open weights but does not provide a verified <strong>GLM-Image CPU offload</strong> procedure in the supplied extract.</li>
+<li><strong>Multi-GPU or cloud: Qwen-Image-Edit-2511 and HunyuanImage 3.0.</strong> The quickstart lists Qwen for image editing, subject consistency, and LoRA workflows under Apache-2.0. It lists HunyuanImage for reasoning, editing, and fusion of up to three inputs under the Tencent Hunyuan Community License.</li>
+</ul>
+<p>The snapshot uses “open models” and “open weights” labels, while some entries also provide an explicit license. It identifies Qwen as Apache-2.0, HiDream-O1-Image as MIT, and HunyuanImage under the Tencent Hunyuan Community License. The supplied extract does not state an exact license for Z-Image/Turbo or GLM-Image, so check the model card for the selected release before use or distribution.</p>
+<p>For a <strong>Z-Image Turbo local</strong> setup, the supplied excerpt identifies the 12–16 GB route and eight-step behavior but does not include installation commands. Follow the quickstart’s linked install guide rather than substituting another model’s command.</p>
+
+<h2>HunyuanImage Local Installation and VRAM</h2>
+<p>The <a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">official HunyuanImage 3.0 repository</a> presents it as a native multimodal model for image generation. The Instruct variant is documented for instruction reasoning and image-to-image generation. The repository also describes prompt recaptioning, text-to-image generation, creative editing, and multi-image fusion with up to three reference inputs. Its examples use 50 diffusion steps, while the quickstart lists an eight-step Distil variant. These are documented capabilities rather than a comparative ranking.</p>
+<p>For <strong>HunyuanImage 3.0 VRAM</strong>, the supplied repository excerpt does not state one minimum. The quickstart places HunyuanImage 3.0 in the Multi-GPU / Cloud tier and separately describes a 24 GB–80 GB+ planning range for its large-release routes. Treat that as planning guidance, not a guaranteed HunyuanImage minimum or a single-GPU promise.</p>
+<p>The repository recommends Python 3.12+ and CUDA 12.8. Its documented sequence for the Instruct variant is:</p>
+<pre><code>git clone https://github.com/Tencent-Hunyuan/HunyuanImage-3.0.git
+cd HunyuanImage-3.0
+pip install torch==2.8.0 torchvision==0.23.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cu128
+pip install -r requirements.txt
+hf download tencent/HunyuanImage-3.0-Instruct --local-dir ./HunyuanImage-3-Instruct
+export MODEL_PATH="./HunyuanImage-3-Instruct"
+bash run_demo_instruct.sh</code></pre>
+<p>The repository also provides a Transformers pattern. Its <code>device_map="auto"</code> setting delegates model placement, but the excerpt still does not establish an official VRAM minimum:</p>
+<pre><code>from transformers import AutoModelForCausalLM
+
+model_id = "./HunyuanImage-3-Instruct"
+kwargs = dict(
+    attn_implementation="sdpa",
+    trust_remote_code=True,
+    torch_dtype="auto",
+    device_map="auto",
+    moe_impl="eager",
+    moe_drop_tokens=True,
+)
+model = AutoModelForCausalLM.from_pretrained(model_id, **kwargs)
+model.load_tokenizer(model_id)
+
+cot_text, samples = model.generate_image(
+    prompt="A futuristic city at sunset with flying vehicles",
+    seed=42,
+    image_size="1024x1024",
+    use_system_prompt="en_unified",
+    bot_task="think_recaption",
+    diff_infer_steps=50,
+    verbose=2,
+)
+samples[0].save("output.png")</code></pre>
+<p>The quickstart identifies HunyuanImage under the Tencent Hunyuan Community License. Review the <a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">current repository instructions and license</a> before commercial deployment.</p>
+
+<h2>Qwen Image VRAM and Diffusers Installation</h2>
+<p>Qwen-Image-Edit-2511 is a 20B-parameter BF16 image-to-image model licensed under Apache 2.0. Its <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">official model card</a> highlights reduced image drift, improved single- and multi-person consistency, integrated LoRA support, industrial-design editing, and stronger geometric reasoning. The quickstart classifies it as a multi-GPU or cloud option.</p>
+<p>For <strong>Qwen Image VRAM</strong>, the model card does not state one minimum. The quickstart’s Multi-GPU / Cloud placement is its documented hardware guidance. Measure the exact pipeline, precision, loading strategy, and offloading configuration you use; parameter count alone is not a verified VRAM result.</p>
+<p>The model card’s Diffusers quick start uses the git installation command and <code>QwenImageEditPlusPipeline</code>. Its <code>negative_prompt</code> value contains a single space, which is preserved below:</p>
+<pre><code>pip install git+https://github.com/huggingface/diffusers
+
+import os
+import torch
+from PIL import Image
+from diffusers import QwenImageEditPlusPipeline
+
+pipeline = QwenImageEditPlusPipeline.from_pretrained(
+    "Qwen/Qwen-Image-Edit-2511",
+    torch_dtype=torch.bfloat16,
+)
+print("pipeline loaded")
+pipeline.to("cuda")
+pipeline.set_progress_bar_config(disable=None)
+
+image1 = Image.open("input1.png")
+image2 = Image.open("input2.png")
+prompt = "The magician bear is on the left, the alchemist bear is on the right, facing each other in the central park square."
+inputs = {
+    "image": [image1, image2],
+    "prompt": prompt,
+    "generator": torch.manual_seed(0),
+    "true_cfg_scale": 4.0,
+    "negative_prompt": " ",
+    "num_inference_steps": 40,
+    "guidance_scale": 1.0,
+    "num_images_per_prompt": 1,
+}
+
+with torch.inference_mode():
+    output = pipeline(**inputs)
+    output_image = output.images[0]
+    output_image.save("output_image_edit_2511.png")
+    print("image saved at", os.path.abspath("output_image_edit_2511.png"))</code></pre>
+<p>Because this is the model card’s documented quick start, use the same <code>QwenImageEditPlusPipeline</code> and field surface when following that card rather than substituting a generic pipeline. The example runs the model in a Python process; it is not an HTTP service definition. The supplied evidence does not define an endpoint, request schema, authentication contract, or deployment API, so a self-hosted image API requires a service boundary designed and secured separately.</p>
+
+<h2>Local Editing Models: Feature and License Notes</h2>
+<ul>
+<li><strong>HiDream-O1-Image:</strong> The quickstart describes an 8B unified model under the MIT license, aimed at long-text rendering, instruction editing, and output up to 2048 px. Its stated 8B parameter count is smaller than Qwen’s stated 20B count. That is a parameter-count comparison only; the supplied evidence does not establish comparative VRAM use, speed, output quality, or practicality for the two models.</li>
+<li><strong>Qwen-Image-Edit-2511:</strong> This 20B BF16 Apache-2.0 model documents edits intended to preserve people and objects, multiple inputs, integrated LoRAs, product and industrial design, and geometry tasks.</li>
+<li><strong>HunyuanImage 3.0-Instruct:</strong> The repository documents instruction reasoning, prompt recaptioning, editing, and multi-image fusion with up to three inputs. Its community license and Multi-GPU / Cloud placement should be considered alongside those documented features.</li>
+</ul>
+
+<h2>How to Choose and Install</h2>
+<ol>
+<li><strong>Need Nano Banana 2 or Pro behavior:</strong> Use the hosted Gemini API. The supplied sources do not document a model download that could become a local installation.</li>
+<li><strong>You have 12–16 GB VRAM:</strong> Start with the dated Z-Image/Turbo route, confirm the exact license and installation command in the quickstart, then test your own prompts.</li>
+<li><strong>You have 24 GB VRAM:</strong> Evaluate GLM-Image for text-heavy layouts, but verify the selected release’s license and offload behavior first.</li>
+<li><strong>You need multi-reference editing:</strong> Evaluate Qwen when its Apache-2.0 terms and multi-GPU capacity fit; evaluate Hunyuan when its documented reasoning, recaptioning, and three-image fusion are relevant and its community license is acceptable.</li>
+<li><strong>You need a self-hosted API:</strong> Rent GPU capacity, install and validate the selected inference pipeline, then design and secure the service boundary separately.</li>
+</ol>
+
+<h2>FAQ</h2>
+<h3>Is Nano Banana 2 open source?</h3>
+<p>No according to the supplied evidence. Google lists Nano Banana 2 as the hosted <code>gemini-3.1-flash-image</code> model, and the quickstart states that Nano Banana cannot be downloaded and has no public weights. Qwen-Image-Edit-2511 under Apache 2.0 and HiDream-O1-Image under MIT are separate releases, not local versions of Nano Banana.</p>
+
+<h3>Can Nano Banana 2 run offline?</h3>
+<p>The supplied quickstart says no. A Python script can run on your computer, but it is only an API client for Google’s hosted model and still needs internet access. Offline generation requires a separately downloaded model and its complete local runtime.</p>
+
+<h3>Can Nano Banana Pro run locally?</h3>
+<p>The documented Pro route is hosted as <code>gemini-3-pro-image</code>. The supplied quickstart says Nano Banana cannot be downloaded, so it does not document a local Nano Banana Pro checkpoint. For local use, evaluate a separate open-weight model by VRAM, license, and editing requirements.</p>
+
+<p><strong>Next step:</strong> If your local VRAM is insufficient, <a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">use the cloud deployment guide</a> to choose temporary GPU capacity. Then return to the <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">Nano Banana local-model quickstart</a> to select a VRAM-matched open-weight route, and verify the current model card, license, and dated benchmark notes before deployment.</p>
+        <h2>Sources</h2>
+        <ul><li><a href="https://ai.google.dev/gemini-api/docs/models" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/models</a></li><li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">https://github.com/Tencent-Hunyuan/HunyuanImage-3.0</a></li><li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">https://huggingface.co/Qwen/Qwen-Image-Edit-2511</a></li><li><a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">https://www.nano-banana.live/guides/quickstart.html</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

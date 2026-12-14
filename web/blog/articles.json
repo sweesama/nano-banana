@@ -539,5 +539,22 @@
       "https://www.nano-banana.live/guides/quickstart.html",
       "https://www.nano-banana.live/faq.html"
     ]
+  },
+  {
+    "slug": "nano-banana-2-pro-offline-alternatives",
+    "publishDate": "2026-12-14",
+    "title": "Nano Banana 2 Local? Open-Weight Alternatives and Setup",
+    "description": "Nano Banana 2 and Nano Banana Pro are hosted Gemini models. Compare documented open-weight alternatives by VRAM tier, license, editing features, and setup.",
+    "category": "Local Models",
+    "emoji": "🧩",
+    "keyword": "Nano Banana 2 and Pro local open-weight alternatives",
+    "structuralScore": 100,
+    "sourceAudit": "automated-pass",
+    "sourceUrls": [
+      "https://ai.google.dev/gemini-api/docs/models",
+      "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0",
+      "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
   }
 ]

@@ -496,13 +496,16 @@
     "category": "Local Models",
     "emoji": "🧩",
     "depth": "deep",
-    "status": "pending",
+    "status": "done",
     "sourceUrls": [
       "https://ai.google.dev/gemini-api/docs/models",
       "https://github.com/Tencent-Hunyuan/HunyuanImage-3.0",
       "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
       "https://www.nano-banana.live/guides/quickstart.html"
-    ]
+    ],
+    "lastAttemptAt": "2026-12-14T13:57:52.605Z",
+    "structuralScore": 100,
+    "sourceAudit": "automated-pass"
   },
   {
     "keyword": "can MiniMax H3 run on 8GB VRAM locally",
