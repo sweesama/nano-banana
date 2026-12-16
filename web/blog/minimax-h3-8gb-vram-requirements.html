@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Can MiniMax H3 Run Locally on 8GB VRAM and 16GB RAM? | Nano Banana</title>
+  <meta name="description" content="Whether MiniMax H3 can run locally with 8GB VRAM and 16GB RAM, what H3-Base requires, how offloading is documented, and what self-hosting involves.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.nano-banana.live/blog/minimax-h3-8gb-vram-requirements.html">
+  <!-- PAGE-METADATA:START -->
+<meta property="og:title" content="Can MiniMax H3 Run Locally on 8GB VRAM and 16GB RAM? | Nano Banana">
+<meta property="og:description" content="Whether MiniMax H3 can run locally with 8GB VRAM and 16GB RAM, what H3-Base requires, how offloading is documented, and what self-hosting involves.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/blog/minimax-h3-8gb-vram-requirements.html">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Can MiniMax H3 Run Locally on 8GB VRAM and 16GB RAM? | Nano Banana">
+<meta name="twitter:description" content="Whether MiniMax H3 can run locally with 8GB VRAM and 16GB RAM, what H3-Base requires, how offloading is documented, and what self-hosting involves.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","headline":"Can MiniMax H3 Run Locally on 8GB VRAM and 16GB RAM?","description":"Whether MiniMax H3 can run locally with 8GB VRAM and 16GB RAM, what H3-Base requires, how offloading is documented, and what self-hosting involves.","datePublished":"2026-12-16","dateModified":"2026-12-16","author":{"@id":"https://www.nano-banana.live/#publisher"},"publisher":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/blog/minimax-h3-8gb-vram-requirements.html"},"isPartOf":{"@type":"Blog","name":"Nano Banana Blog","url":"https://www.nano-banana.live/blog.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.nano-banana.live/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/blog.html"},{"@type":"ListItem","position":3,"name":"Can MiniMax H3 Run Locally on 8GB VRAM and 16GB RAM?","item":"https://www.nano-banana.live/blog/minimax-h3-8gb-vram-requirements.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../analytics.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html"><img src="../favicon.png" alt="Nano Banana" width="20" height="20">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">Benchmarks</a>
+        <a href="../prompts/index.html">Prompts</a>
+        <a href="../guides/quickstart.html">Quickstart</a>
+        <a href="../faq.html">FAQ</a>
+        <a href="../blog.html" class="active">Blog</a>
+      </div>
+    </nav>
+    <!-- BREADCRUMBS:START -->
+<nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">Home</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">Can MiniMax H3 Run Locally on 8GB VRAM and 16GB RAM?</span></li></ol></nav>
+<!-- BREADCRUMBS:END -->
+    <article class="article-container">
+      <a href="../blog.html" class="article-back">← Back to Blog</a>
+      <header class="article-header">
+        <div class="meta" style="justify-content:center;display:flex;">Local Models • Dec 16, 2026</div>
+        <h1>Can MiniMax H3 Run Locally on 8GB VRAM and 16GB RAM?</h1>
+        <p class="lead" style="margin:20px auto;">Whether MiniMax H3 can run locally with 8GB VRAM and 16GB RAM, what H3-Base requires, how offloading is documented, and what self-hosting involves.</p>
+      </header>
+      <div class="article-content">
+        <p>No documented MiniMax H3 setup runs natively on 8GB VRAM with 16GB RAM. The local guide states that 8GB and 16GB consumer GPUs cannot run H3-Base natively, and its published consumer rows use a 24GB RTX 4090 with offloading or two 32GB RTX 5090s. The <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">quickstart</a> separates local video inference from hosted APIs.</p>
+
+<h2>What MiniMax H3 local actually means</h2>
+<p>The <a href="https://github.com/MiniMax-AI/MiniMax-H3" target="_blank" rel="noopener">official MiniMax H3 repository</a> describes the complete system as three modules: H3-Context-IR, H3-Base, and H3-Regenerate-2K. For local deployment it releases two task-specific H3-Base checkpoints:</p>
+<ul>
+<li><strong>FL2VA:</strong> Text-to-video plus first-frame, last-frame, or first-and-last-frame conditioning.</li>
+<li><strong>Ref2VA:</strong> Reference-to-video generation using images, videos, audio, or mixed reference inputs.</li>
+</ul>
+<p>Both released checkpoints use BF16 weights. The local H3-Base route is documented at 768p, 24 FPS, and 32 kHz stereo audio.</p>
+<p>The repository identifies H3-Regenerate-2K as awaiting an open-source release. It documents Open Platform endpoints for H3-Context-IR but does not state that module's release status. The documented “Full 2K Workflow” combines Open Platform APIs with a locally deployed H3-Base, so that validation route is not entirely local.</p>
+<p>MiniMax-H3-Image is separate from the local video checkpoints. Its documented <code>POST /v1/images/generations</code> and <code>POST /v1/images/edits</code> operations are hosted, so calling them from a local script does not create local inference.</p>
+<p>Therefore, “MiniMax H3 local” normally refers to local H3-Base video inference. If the target is a still image, do not assume the video checkpoint includes a local image generator. The <a href="https://www.nano-banana.live/guides/minimax-h3-locally.html" target="_blank" rel="noopener">local deployment and API-boundary guide</a> says the site has not benchmarked either H3-Base or H3-Image, making its documented requirement rows safer than an invented 8GB recipe.</p>
+
+<h2>MiniMax H3 memory and hardware requirements</h2>
+<p>The local hardware notes, checked October 22, 2026, state that 8GB and 16GB consumer GPUs cannot run H3-Base natively. The same guide lists these practical reference points:</p>
+<ul>
+<li><strong>8GB or 16GB VRAM:</strong> No native H3-Base deployment is supported by the cited consumer configurations.</li>
+<li><strong>24GB VRAM:</strong> One RTX 4090 is listed with <code>kitchen_int8</code> offloading, so this is not native loading.</li>
+<li><strong>Two 32GB GPUs:</strong> Two RTX 5090s are listed with TP2 and layerwise offloading.</li>
+<li><strong>Storage:</strong> Official component downloads total roughly 108GB.</li>
+<li><strong>System RAM:</strong> The supplied H3 sources do not publish a minimum system-RAM figure for H3-Base, so whether 16GB RAM is sufficient for a particular offloaded setup remains unknown.</li>
+</ul>
+<p>The separate <a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">hardware requirements article</a> gives 8GB VRAM and 16GB system RAM for its SDXL/basic-inpainting scenario; those figures are not an H3-Base requirement. The <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">quickstart's December 14, 2026 snapshot</a> places MiniMax H3 in the multi-GPU/cloud tier and repeats the roughly 108GB weight burden. Its 24GB row is GLM-Image, not MiniMax H3, so that row should not be read as an H3 deployment tier.</p>
+
+<h2>What does a yellow diamond in Cubric Studio mean?</h2>
+<p>The exact meaning of a yellow diamond in Cubric Studio is unknown because neither the official repository nor the supplied local guide documents that interface or icon. It would be unsafe to interpret the symbol automatically as insufficient VRAM, quantization, or a successful model scan. Regardless of the symbol, an 8GB card does not meet the cited native H3-Base requirements.</p>
+<p>If you meant ComfyUI, the published H3 workflow is:</p>
+<ol>
+<li>Update to ComfyUI 0.30.0 or later and start it.</li>
+<li>Open Template Library, select Video, and choose MiniMax H3 T2V, I2V, or R2V. T2V and I2V use FL2VA; R2V uses the separate Ref2VA checkpoint.</li>
+<li>Let the model-scan pop-up download the files requested by the template. Restart ComfyUI if the model list does not refresh.</li>
+<li>In Resolution Selector, use 0.98 megapixels with dimensions divisible by 32, or use 1344×768 directly. Avoid the 1.0-megapixel step because it resolves to 1376×768, above H3-Base's documented pixel-area limit.</li>
+<li>Queue the workflow. The example FL2VA workflow uses 20 steps; its optional eight-step Turbo LoRA can reduce motion and audio quality, so record that setting when comparing results.</li>
+<li>Expect an MP4 with a 24 FPS video stream and synchronized stereo audio. Requested duration snaps to the model's 17k + 5 frame grid.</li>
+</ol>
+<p>If the diamond remains after following the template, the supplied sources provide no icon-specific remedy. Verify the selected task, checkpoint, resolution, and ComfyUI version against the <a href="https://www.nano-banana.live/guides/minimax-h3-locally.html" target="_blank" rel="noopener">published local guide</a> rather than assuming the icon proves a particular fault.</p>
+
+<h2>If 8GB VRAM is the limit</h2>
+<p>The <a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">hardware requirements guide</a> applies its 8GB/16GB example to SDXL-class work, not MiniMax H3. The <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">quickstart's dated model table</a> places Z-Image/Turbo at 12–16GB VRAM and GLM-Image at 24GB, while MiniMax H3 appears in the multi-GPU/cloud tier. These are model-specific deployment snapshots, not a general ranking.</p>
+<p>The supplied H3 guide says the site has not benchmarked H3-Base. Use the <a href="https://www.nano-banana.live/benchmarks/" target="_blank" rel="noopener">benchmark reference</a> when comparing other models, but do not describe an 8GB H3 result as a measured benchmark because no such result is supplied here.</p>
+
+<h2>Self-host MiniMax H3 with ComfyUI or SGLang</h2>
+<p>For an API-style deployment, the model card provides this four-GPU FL2VA example:</p>
+<pre><code>sglang serve --model-path MiniMaxAI/MiniMax-H3 --num-gpus 4 --ulysses-degree 4 --performance-mode speed --host 0.0.0.0 --port 30010 --model-variant fl2va</code></pre>
+<p>The command requests four GPUs but does not identify their model, so it does not establish support for an 8GB or 16GB card. The local guide's pinned quickstart binds 127.0.0.1 instead, and it says to put authentication, TLS, quotas, and the license's hosted-service safeguards in front of the port before anyone changes the bind to 0.0.0.0. Copying the model-card command onto a public interface is not the guide's baseline.</p>
+<p>The checkpoint repository contains original and Diffusers-format files side by side. Use the documented ComfyUI or SGLang route for the selected task rather than assuming an undocumented generic API-server command.</p>
+
+<h2>Installation decision checklist</h2>
+<ol>
+<li>Decide whether the actual requirement is H3 audio-video generation, H3-Image, or a smaller still-image workflow.</li>
+<li>Match the exact task checkpoint—FL2VA or Ref2VA—to the selected template and avoid downloading the other task by assumption.</li>
+<li>Reserve roughly 108GB for component files and choose a GPU configuration based on the published offloaded rows.</li>
+<li>If your hardware does not fit, use a hosted API or cloud GPU rather than treating an experimental offload attempt as a supported 8GB deployment.</li>
+</ol>
+
+<h2>FAQ</h2>
+<h3>Can MiniMax H3 run on my PC with 8GB VRAM and 16GB RAM?</h3>
+<p>Not natively. The local guide states that 8GB and 16GB consumer GPUs cannot run H3-Base natively. Its published consumer configurations use a 24GB RTX 4090 with <code>kitchen_int8</code> offloading or two 32GB RTX 5090s with TP2 and layerwise offloading. The supplied H3 sources do not establish whether 16GB system RAM is sufficient for a particular offloaded setup.</p>
+
+<h3>What are the MiniMax H3 local requirements?</h3>
+<p>Plan for roughly 108GB of downloads, BF16 task checkpoints, and substantially more VRAM than 8GB. The published 24GB RTX 4090 configuration still depends on offloading. The ComfyUI route also lists a reviewed baseline of ComfyUI 0.30.0 or later and documents the expected 768p, 24 FPS output with 32 kHz stereo audio.</p>
+
+<h3>Can MiniMax H3 be self-hosted?</h3>
+<p>Yes, H3-Base can be self-hosted through the documented ComfyUI templates or an SGLang server when suitable hardware is available. The documented Full 2K workflow combines Open Platform APIs with a locally deployed H3-Base, so that workflow is not fully local. MiniMax-H3-Image's documented endpoints are hosted.</p>
+
+<p><strong>Next step:</strong> If 8GB or 16GB VRAM is your ceiling, do not treat H3-Base as a native local fit. Use the <a href="https://www.nano-banana.live/guides/cloud-deployment.html" target="_blank" rel="noopener">cloud deployment guide</a> to choose a hosted GPU, then return to the <a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">quickstart</a> to select a local model that matches your actual VRAM or a hosted API.</p>
+        <h2>Sources</h2>
+        <ul><li><a href="https://github.com/MiniMax-AI/MiniMax-H3" target="_blank" rel="noopener">https://github.com/MiniMax-AI/MiniMax-H3</a></li><li><a href="https://www.nano-banana.live/guides/minimax-h3-locally.html" target="_blank" rel="noopener">https://www.nano-banana.live/guides/minimax-h3-locally.html</a></li><li><a href="https://www.nano-banana.live/blog/hardware-requirements.html" target="_blank" rel="noopener">https://www.nano-banana.live/blog/hardware-requirements.html</a></li><li><a href="https://www.nano-banana.live/guides/quickstart.html" target="_blank" rel="noopener">https://www.nano-banana.live/guides/quickstart.html</a></li></ul>
+      </div>
+    </article>
+    <footer class="footer"><p style="text-align:center;">© <script>document.write(new Date().getFullYear())</script> Nano Banana</p></footer>
+  </div>
+</body>
+</html>

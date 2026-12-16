@@ -556,5 +556,22 @@
       "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
       "https://www.nano-banana.live/guides/quickstart.html"
     ]
+  },
+  {
+    "slug": "minimax-h3-8gb-vram-requirements",
+    "publishDate": "2026-12-16",
+    "title": "Can MiniMax H3 Run Locally on 8GB VRAM and 16GB RAM?",
+    "description": "Whether MiniMax H3 can run locally with 8GB VRAM and 16GB RAM, what H3-Base requires, how offloading is documented, and what self-hosting involves.",
+    "category": "Local Models",
+    "emoji": "💾",
+    "keyword": "can MiniMax H3 run on 8GB VRAM locally",
+    "structuralScore": 100,
+    "sourceAudit": "automated-pass",
+    "sourceUrls": [
+      "https://github.com/MiniMax-AI/MiniMax-H3",
+      "https://www.nano-banana.live/guides/minimax-h3-locally.html",
+      "https://www.nano-banana.live/blog/hardware-requirements.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
   }
 ]

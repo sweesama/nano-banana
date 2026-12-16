@@ -521,13 +521,16 @@
     "category": "Local Models",
     "emoji": "💾",
     "depth": "deep",
-    "status": "pending",
+    "status": "done",
     "sourceUrls": [
       "https://github.com/MiniMax-AI/MiniMax-H3",
       "https://www.nano-banana.live/guides/minimax-h3-locally.html",
       "https://www.nano-banana.live/blog/hardware-requirements.html",
       "https://www.nano-banana.live/guides/quickstart.html"
-    ]
+    ],
+    "lastAttemptAt": "2026-12-16T11:43:22.232Z",
+    "structuralScore": 100,
+    "sourceAudit": "automated-pass"
   },
   {
     "keyword": "rent a cloud GPU for Stable Diffusion and ComfyUI",
