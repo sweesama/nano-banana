@@ -573,5 +573,22 @@
       "https://www.nano-banana.live/blog/hardware-requirements.html",
       "https://www.nano-banana.live/guides/quickstart.html"
     ]
+  },
+  {
+    "slug": "rent-cloud-gpu-for-stable-diffusion-comfyui",
+    "publishDate": "2026-12-18",
+    "title": "How to Rent a Cloud GPU for Stable Diffusion and ComfyUI",
+    "description": "Compare RunPod and Vast.ai for Stable Diffusion and ComfyUI, review current cloud GPU pricing and 24 GB options, set up a reliable workflow, and avoid leftover charges.",
+    "category": "Cloud GPU",
+    "emoji": "☁️",
+    "keyword": "rent a cloud GPU for Stable Diffusion and ComfyUI",
+    "structuralScore": 100,
+    "sourceAudit": "automated-pass",
+    "sourceUrls": [
+      "https://www.runpod.io/gpu-instance/pricing",
+      "https://docs.runpod.io/pods/manage-pods",
+      "https://www.nano-banana.live/guides/cloud-deployment.html",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
   }
 ]

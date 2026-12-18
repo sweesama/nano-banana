@@ -546,13 +546,16 @@
     "category": "Cloud GPU",
     "emoji": "☁️",
     "depth": "deep",
-    "status": "pending",
+    "status": "done",
     "sourceUrls": [
       "https://www.runpod.io/gpu-instance/pricing",
       "https://docs.runpod.io/pods/manage-pods",
       "https://www.nano-banana.live/guides/cloud-deployment.html",
       "https://www.nano-banana.live/guides/quickstart.html"
-    ]
+    ],
+    "lastAttemptAt": "2026-12-18T05:15:39.507Z",
+    "structuralScore": 100,
+    "sourceAudit": "automated-pass"
   },
   {
     "keyword": "Nano Banana download for PC and unofficial installer risks",
