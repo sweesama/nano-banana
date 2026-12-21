@@ -1176,9 +1176,10 @@ async function main() {
       changedHubUrls.push(linked.match(/<link\s+rel=["']canonical["'][^>]+href=["']([^"']+)["']/i)[1]);
     }
     const englishHtml = fs.readFileSync(path.join(WEB_DIR, 'index.html'), 'utf8');
+    const localeOverrides = localeMeta ? { articles: { [item.slug]: localeMeta.title } } : undefined;
     for (const locale of ['ar', 'es']) {
       const file = path.join(WEB_DIR, locale, 'index.html');
-      const rendered = renderLocaleHomepage(englishHtml, locale, articles);
+      const rendered = renderLocaleHomepage(englishHtml, locale, articles, localeOverrides);
       if (rendered === fs.readFileSync(file, 'utf8')) continue;
       fs.writeFileSync(file, rendered);
       changedHubUrls.push(`${SITE_URL}/${locale}/`);
