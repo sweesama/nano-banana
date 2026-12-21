@@ -7,9 +7,9 @@
     crossorigin="anonymous"></script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Modelo local de Nano Banana 2: guía de instalación del cliente de API</title>
+    <title>Modelo local de Nano Banana 3 y 2: guía de instalación del cliente de API</title>
     <meta name="description"
-        content="No hay un modelo local de Nano Banana 2 para descargar. Esta guía instala el cliente de API de Python en tu equipo; la generación de imágenes sigue ejecutándose en Google's cloud." />
+        content="No existe un modelo local de Nano Banana 3 ni 2 para descargar. Instala el cliente de API de Python en tu PC mientras la inferencia corre en la nube de Google, o elige alternativas abiertas." />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://www.nano-banana.live/es/blog/how-to-run-locally.html">
   <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/blog/how-to-run-locally.html">
@@ -24,8 +24,8 @@
         }
     </style>
 <!-- PAGE-METADATA:START -->
-<meta property="og:title" content="Modelo local de Nano Banana 2: guía de instalación del cliente de API">
-<meta property="og:description" content="No hay un modelo local de Nano Banana 2 para descargar. Esta guía instala el cliente de API de Python en tu equipo; la generación de imágenes sigue ejecutándose en Google&#39;s cloud.">
+<meta property="og:title" content="Modelo local de Nano Banana 3 y 2: guía de instalación del cliente de API">
+<meta property="og:description" content="No existe un modelo local de Nano Banana 3 ni 2 para descargar. Instala el cliente de API de Python en tu PC mientras la inferencia corre en la nube de Google, o elige alternativas abiertas.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://www.nano-banana.live/es/blog/how-to-run-locally.html">
 <meta property="og:locale" content="es_ES">
@@ -35,10 +35,10 @@
 <meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
 <meta property="og:site_name" content="Nano Banana">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Modelo local de Nano Banana 2: guía de instalación del cliente de API">
-<meta name="twitter:description" content="No hay un modelo local de Nano Banana 2 para descargar. Esta guía instala el cliente de API de Python en tu equipo; la generación de imágenes sigue ejecutándose en Google&#39;s cloud.">
+<meta name="twitter:title" content="Modelo local de Nano Banana 3 y 2: guía de instalación del cliente de API">
+<meta name="twitter:description" content="No existe un modelo local de Nano Banana 3 ni 2 para descargar. Instala el cliente de API de Python en tu PC mientras la inferencia corre en la nube de Google, o elige alternativas abiertas.">
 <meta name="twitter:image" content="https://www.nano-banana.live/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","name":"Nano Banana 2 Local Model: API Client Install Guide","description":"No hay un modelo local de Nano Banana 2 para descargar. Esta guía instala el cliente de API de Python en tu equipo; la generación de imágenes sigue ejecutándose en Google's cloud.","url":"https://www.nano-banana.live/blog/how-to-run-locally.html","headline":"Modelo local de Nano Banana 2: guía de instalación del cliente de API","datePublished":"2026-01-20","dateModified":"2026-11-02","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/how-to-run-locally.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"Modelo local de Nano Banana 2: guía de instalación del cliente de API","item":"https://www.nano-banana.live/es/blog/how-to-run-locally.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"Article","name":"Nano Banana 2 Local Model: API Client Install Guide","description":"No existe un modelo local de Nano Banana 3 ni 2 para descargar. Instala el cliente de API de Python en tu PC mientras la inferencia corre en la nube de Google, o elige alternativas abiertas.","url":"https://www.nano-banana.live/blog/how-to-run-locally.html","headline":"Modelo local de Nano Banana 3 y 2: guía de instalación del cliente de API","datePublished":"2026-01-20","dateModified":"2026-12-21","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/blog/how-to-run-locally.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.nano-banana.live/es/blog.html"},{"@type":"ListItem","position":3,"name":"Modelo local de Nano Banana 3 y 2: guía de instalación del cliente de API","item":"https://www.nano-banana.live/es/blog/how-to-run-locally.html"}]}]}</script>
 <!-- PAGE-METADATA:END -->
 </head>
 
@@ -58,22 +58,22 @@
       <a href="../../ar/blog/how-to-run-locally.html" hreflang="ar" lang="ar">العربية</a>
       <a href="how-to-run-locally.html" hreflang="es" lang="es" aria-current="page">Español</a>
     </p>
-    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">Modelo local de Nano Banana 2: guía de instalación del cliente de API</span></li></ol></nav>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li><a href="../blog.html">Blog</a></li><li><span aria-current="page">Modelo local de Nano Banana 3 y 2: guía de instalación del cliente de API</span></li></ol></nav>
 
         <article class="article-container">
             <a href="../blog.html" class="article-back">← Volver al blog</a>
             <header class="article-header">
-                <div class="meta" style="justify-content: center; display: flex;">Integración • 20 ene 2026 • Actualizado el 2 nov 2026</div>
-                <h1>Modelo local de Nano Banana 2: guía de instalación del cliente de API</h1>
-                <p class="lead" style="margin: 20px auto;"><strong>No: no existe un modelo local de Nano Banana 2, y Nano Banana 2 no realiza la inferencia en tu PC.</strong> Puedes instalar su cliente de API de Python en local sin una GPU local, pero la generación se ejecuta en la nube de Google y requiere conexión. Para la inferencia sin conexión hace falta otro modelo de pesos abiertos.</p>
+                <div class="meta" style="justify-content: center; display: flex;">Integración • 20 ene 2026 • Actualizado el 21 dic 2026</div>
+                <h1>Modelo local de Nano Banana 3 y 2: guía de instalación del cliente de API</h1>
+                <p class="lead" style="margin: 20px auto;"><strong>No: no existe un modelo local de Nano Banana 3 ni 2, y ninguno realiza la inferencia en tu PC.</strong> Puedes instalar el cliente de la API de Python en local sin GPU, pero la generación ocurre en la nube de Google y requiere conexión. Para inferencia sin conexión necesitas otro modelo de pesos abiertos.</p>
             </header>
 
             <div class="article-content">
-                <p class="source-note">Selección de modelo comprobada <time datetime="2026-10-09">9 de octubre de 2026</time>: Google recomienda <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Nano Banana 2.1 para proyectos nuevos</a>. El tutorial enlazado de Nano Banana 2 sigue fijado a <code>gemini-3.1-flash-image</code>. Esta página explica la configuración del cliente, no una conversión del modelo de Google en pesos locales.</p>
+                <p class="source-note">Selección de modelo comprobada <time datetime="2026-12-21">21 de diciembre de 2026</time>: Google recomienda ahora <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Nano Banana 3 (<code>gemini-nano-banana-3</code>) para proyectos nuevos</a>, junto con Nano Banana 2.1 (<code>gemini-nano-banana-2.1</code>) y Nano Banana 2 (<code>gemini-3.1-flash-image</code>). Esta página explica la configuración del cliente, no la conversión de los modelos de Google en pesos locales.</p>
                 <div
                     style="background: rgba(192, 235, 117, 0.06); border: 1px solid rgba(192, 235, 117, 0.32); padding: 20px; margin-bottom: 30px; border-radius: 12px;">
                     <h2 style="margin-top: 0; font-size: 1.25rem; color: #fff;">Elige tu ruta antes de instalar</h2>
-                    <p style="margin-bottom: 14px;"><strong>Nano Banana 2 no puede ejecutarse sin conexión</strong> porque sus pesos permanecen en los servidores Gemini de Google. Elige la configuración que encaje con lo que realmente quieres ejecutar:</p>
+                    <p style="margin-bottom: 14px;"><strong>Nano Banana 3 y 2 no pueden ejecutarse sin conexión</strong> porque sus pesos permanecen en los servidores de Gemini de Google. Elige la configuración que encaje con lo que quieres ejecutar:</p>
                     <ul style="margin: 0 0 14px 0; padding-left: 20px;">
                         <li><strong>1. Llamar a la API alojada de Google desde Python (sin necesidad de GPU):</strong> continúa con los pasos 1–5 más abajo.</li>
                         <li><strong>2. Ejecutar modelos reales de pesos abiertos en tu propia GPU:</strong> elige una versión verificada según tu VRAM en el <a href="../guides/quickstart.html#gpu-model-picker">selector de GPU de Inicio rápido</a> (<a href="../guides/quickstart.html#z-image">Z-Image Turbo</a>, <a href="../guides/quickstart.html#glm-image">GLM-Image</a>, <a href="../guides/quickstart.html#hidream-o1-image">HiDream-O1-Image</a>, o <a href="../guides/quickstart.html#qwen-image">Qwen-Image-Edit-2511</a>).</li>
@@ -106,7 +106,7 @@ python -m venv venv
 source venv/bin/activate</code></pre>
 
                 <h2>Paso 3: instala el SDK del cliente</h2>
-                <p>Usamos el SDK oficial Google GenAI para comunicarnos con el modelo Nano Banana 2.</p>
+                <p>Usamos el SDK oficial de Google GenAI para comunicarnos con Nano Banana 3, 2.1 o 2.</p>
                 <pre><code class="language-bash">python -m pip install --upgrade google-genai
 python -c "from google import genai; print('SDK import OK')"</code></pre>
                 <p>La comprobación de importación no llama a Google ni prueba el acceso al modelo. Si falla, confirma que el entorno activado y <code>python -m pip</code> se refieren a la misma instalación de Python.</p>
@@ -142,6 +142,7 @@ python -c "from google import genai; print('SDK import OK')"</code></pre>
                 <h2>¿Quieres estar realmente sin conexión?</h2>
                 <p>Elige un modelo distinto en el <a href="../guides/quickstart.html#installation-guides">selector de rutas de modelos sin conexión</a>. Empieza por <a href="qwen-image-local-image-editing-guide.html">la edición de imágenes Qwen</a>, <a href="hunyuanimage-local-deployment-requirements.html">los requisitos de hardware de HunyuanImage</a>, o <a href="../guides/z-image.html">la generación con Z-Image</a>, según la tarea.</p>
                 <p>Prepara el punto de control y las dependencias antes de desconectarte, comprueba la licencia exacta y valida el pipeline sin acceso a la red. Una precisión, resolución y entradas distintas pueden cambiar el uso de memoria; consulta <a href="local-ai-image-model-vram-requirements.html">la guía de planificación de VRAM</a> en lugar de suponer que un mínimo de GPU vale para todos los modelos.</p>
+                <p>Estima la VRAM local y los costes de GPU en la nube en la <a href="../guides/vram-cost-calculator.html">Calculadora de VRAM y coste de GPU en la nube</a>.</p>
             </div>
         </article>
 

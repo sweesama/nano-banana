@@ -334,5 +334,17 @@
   "Can You Run Nano Banana as a Local AI Image Model?": {
     "ar": "هل يمكنك تشغيل Nano Banana كنموذج صور محلي بالذكاء الاصطناعي؟",
     "es": "¿Se puede ejecutar Nano Banana como modelo local de imágenes con IA?"
+  },
+  "Open VRAM &amp; Cloud GPU Cost Calculator →": {
+    "ar": "افتح حاسبة VRAM وتكلفة GPU السحابية ←",
+    "es": "Abrir calculadora de VRAM y coste de GPU →"
+  },
+  "VRAM &amp; Cloud GPU Cost Calculator": {
+    "ar": "حاسبة ذاكرة VRAM وتكلفة GPU السحابية",
+    "es": "Calculadora de VRAM y coste de GPU en la nube"
+  },
+  "VRAM & Cloud GPU Cost Calculator": {
+    "ar": "حاسبة ذاكرة VRAM وتكلفة GPU السحابية",
+    "es": "Calculadora de VRAM y coste de GPU en la nube"
   }
 }

@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <script>(function(){var h=location.hostname.toLowerCase();if(h==="nano-banana.live"||h==="www.nano-banana.live"||h==="localhost"||h==="127.0.0.1"||h.endsWith(".vercel.app"))return;location.replace("https://www.nano-banana.live"+location.pathname+location.search+location.hash)})();</script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3758496128431673"
+    crossorigin="anonymous"></script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#0b0f14" />
+  <meta name="color-scheme" content="dark" />
+  <title>حاسبة VRAM وتكلفة GPU السحابية لنماذج الصور | Nano Banana</title>
+  <meta name="description"
+    content="تحقق من إمكانية تشغيل نماذج الصور مفتوحة الأوزان محلياً على بطاقتك، وقدّر تكلفة RunPod أو Vast.ai أو API السحابية لأي حجم دفعة." />
+  <meta name="keywords"
+    content="AI image model VRAM calculator, cloud GPU cost calculator, RunPod vs Vast.ai cost, stable diffusion GPU cost, Nano Banana 3 API cost, Qwen Image VRAM, HunyuanImage VRAM" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.nano-banana.live/ar/guides/vram-cost-calculator.html">
+  <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/guides/vram-cost-calculator.html">
+  <link rel="alternate" hreflang="ar" href="https://www.nano-banana.live/ar/guides/vram-cost-calculator.html">
+  <link rel="alternate" hreflang="es" href="https://www.nano-banana.live/es/guides/vram-cost-calculator.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.nano-banana.live/guides/vram-cost-calculator.html">
+  <link rel="icon" href="../../favicon.png" type="image/png" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <script src="../../analytics.js" defer></script>
+  <style>
+    .calc-shell {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 20px;
+      margin: 24px 0 32px;
+    }
+
+    .calc-panel {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+
+    .calc-panel h2 {
+      margin: 0 0 14px;
+      font-size: 1.25rem;
+      color: #fff;
+    }
+
+    .calc-field {
+      margin-bottom: 14px;
+    }
+
+    .calc-field label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #e5e7eb;
+      margin-bottom: 6px;
+    }
+
+    .calc-field select,
+    .calc-field input[type="number"] {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--glass-border);
+      background: #0d131b;
+      color: #fff;
+      font: inherit;
+      font-size: 0.95rem;
+    }
+
+    .calc-field select:focus,
+    .calc-field input[type="number"]:focus {
+      outline: 2px solid var(--primary);
+      outline-offset: 1px;
+      border-color: var(--primary);
+    }
+
+    .calc-row-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .calc-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .calc-preset-btn {
+      cursor: pointer;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--glass-border);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-main);
+      font: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .calc-preset-btn:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .calc-outputs {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .calc-card {
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid var(--glass-border);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+
+    .calc-card.verdict-fit {
+      border-color: rgba(74, 222, 128, 0.45);
+      background: rgba(74, 222, 128, 0.06);
+    }
+
+    .calc-card.verdict-warn {
+      border-color: rgba(250, 204, 21, 0.45);
+      background: rgba(250, 204, 21, 0.06);
+    }
+
+    .calc-card.verdict-cloud {
+      border-color: rgba(77, 171, 247, 0.45);
+      background: rgba(77, 171, 247, 0.07);
+    }
+
+    .calc-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.02rem;
+      color: #fff;
+    }
+
+    .calc-big {
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: #fff;
+      margin: 4px 0 6px;
+      line-height: 1.2;
+    }
+
+    .calc-muted {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    .calc-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin: 10px 0;
+    }
+
+    .calc-metric {
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .calc-metric-label {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-bottom: 3px;
+    }
+
+    .calc-metric-val {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .calc-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .calc-note {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.02);
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      margin: 16px 0;
+      border-radius: 12px;
+      border: 1px solid var(--glass-border);
+      background: rgba(0, 0, 0, 0.2);
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    .data-table th,
+    .data-table td {
+      padding: 12px;
+      border-top: 1px solid var(--glass-border);
+      text-align: start;
+    }
+
+    .data-table thead th {
+      border-top: none;
+      background: rgba(255, 255, 255, 0.05);
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .calc-faq details {
+      border: 1px solid var(--glass-border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      background: rgba(255, 255, 255, 0.02);
+      margin-bottom: 12px;
+    }
+
+    .calc-faq summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    .calc-faq p {
+      margin: 10px 0 0;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    @media (max-width: 820px) {
+      .calc-shell,
+      .calc-row-2,
+      .calc-metrics {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+<!-- PAGE-METADATA:START -->
+<meta property="og:title" content="حاسبة VRAM وتكلفة GPU السحابية لنماذج الصور | Nano Banana">
+<meta property="og:description" content="تحقق من إمكانية تشغيل نماذج الصور مفتوحة الأوزان محلياً على بطاقتك، وقدّر تكلفة RunPod أو Vast.ai أو API السحابية لأي حجم دفعة.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.nano-banana.live/ar/guides/vram-cost-calculator.html">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://www.nano-banana.live/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
+<meta property="og:site_name" content="Nano Banana">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="حاسبة VRAM وتكلفة GPU السحابية لنماذج الصور | Nano Banana">
+<meta name="twitter:description" content="تحقق من إمكانية تشغيل نماذج الصور مفتوحة الأوزان محلياً على بطاقتك، وقدّر تكلفة RunPod أو Vast.ai أو API السحابية لأي حجم دفعة.">
+<meta name="twitter:image" content="https://www.nano-banana.live/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"AI Image Model VRAM & Cloud GPU Cost Calculator","description":"تحقق من إمكانية تشغيل نماذج الصور مفتوحة الأوزان محلياً على بطاقتك، وقدّر تكلفة RunPod أو Vast.ai أو API السحابية لأي حجم دفعة.","url":"https://www.nano-banana.live/guides/vram-cost-calculator.html","headline":"حاسبة VRAM وتكلفة GPU السحابية لنماذج الصور","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/guides/vram-cost-calculator.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"البداية السريعة","item":"https://www.nano-banana.live/ar/guides/quickstart.html"},{"@type":"ListItem","position":3,"name":"حاسبة VRAM وتكلفة GPU السحابية لنماذج الصور","item":"https://www.nano-banana.live/ar/guides/vram-cost-calculator.html"}]}]}</script>
+<!-- PAGE-METADATA:END -->
+</head>
+
+<body>
+  <div class="container">
+    <nav class="nav">
+      <a href="../index.html" class="logo"><img src="../../favicon.png" alt="Nano Banana" width="24" height="24">Nano Banana</a>
+      <div class="nav-links">
+        <a href="../benchmarks/index.html">المقارنات</a>
+        <a href="../prompts/index.html">الأوامر</a>
+        <a href="quickstart.html">البداية السريعة</a>
+        <a href="../faq.html">الأسئلة</a>
+        <a href="../about.html">عن الموقع</a>
+        <a href="../blog.html">المدونة</a>
+      </div>
+    </nav>
+    <p class="lang-switch" dir="ltr">
+      <a href="../../guides/vram-cost-calculator.html" hreflang="en" lang="en">English</a>
+      <a href="vram-cost-calculator.html" hreflang="ar" lang="ar" aria-current="page">العربية</a>
+      <a href="../../es/guides/vram-cost-calculator.html" hreflang="es" lang="es">Español</a>
+    </p>
+    <nav class="breadcrumbs" aria-label="مسار الصفحة"><ol><li><a href="../index.html">الرئيسية</a></li><li><a href="quickstart.html">البداية السريعة</a></li><li><span aria-current="page">حاسبة VRAM وتكلفة GPU السحابية لنماذج الصور</span></li></ol></nav>
+
+    <section class="section" style="padding-bottom:8px;">
+      <h1>حاسبة VRAM وتكلفة GPU السحابية لنماذج الصور</h1>
+      <p class="lead" style="max-width:820px;">تحقق مما إذا كانت بطاقة الرسوميات لديك تلبي متطلبات VRAM الموثّقة لنماذج الصور مفتوحة الأوزان، وقارن افتراضاتك الخاصة لتسعير GPU السحابية بالساعة وواجهة API قبل الاستئجار.</p>
+    </section>
+
+    <section class="calc-shell" aria-label="حاسبة VRAM وتكلفة GPU السحابية">
+      <div class="calc-panel">
+        <h2>1. أدخل عتادك وحجم الدفعة</h2>
+
+        <div class="calc-field">
+          <label for="calc-model">النموذج المستهدف</label>
+          <select id="calc-model">
+            <option value="z-image">Z-Image / Turbo (بطاقة 16 GB استهلاكية)</option>
+            <option value="glm-image">GLM-Image (~23 GB تفريغ / 34–45 GB أصلي)</option>
+            <option value="hidream">HiDream-O1-Image (8B UiT · تحقق من النسخة)</option>
+            <option value="qwen-edit">Qwen-Image-Edit-2511 (20B BF16)</option>
+            <option value="minimax-h3">MiniMax H3 (~24 GB تفريغ int8 / 2×32 GB TP2)</option>
+            <option value="hunyuan-base">HunyuanImage 3.0 Base (≥ 3×80 GB رسمي)</option>
+            <option value="hunyuan-instruct">HunyuanImage 3.0 Instruct (≥ 8×80 GB رسمي)</option>
+            <option value="nb3-api">Nano Banana 3 (واجهة Google السحابية فقط)</option>
+          </select>
+        </div>
+
+        <div class="calc-field">
+          <label for="calc-vram">سعة VRAM المحلية لديك</label>
+          <select id="calc-vram">
+            <option value="0">بلا GPU منفصلة / Mac</option>
+            <option value="8">8 GB VRAM</option>
+            <option value="16" selected>12–16 GB VRAM</option>
+            <option value="24">24 GB VRAM</option>
+            <option value="48">48 GB+ / بطاقات متعددة</option>
+          </select>
+        </div>
+
+        <div class="calc-field">
+          <label for="calc-images">حجم الدفعة (عدد الصور)</label>
+          <input type="number" id="calc-images" min="1" max="10000" step="1" value="100" />
+          <div class="calc-presets">
+            <button type="button" class="calc-preset-btn" data-batch="50">50</button>
+            <button type="button" class="calc-preset-btn" data-batch="200">200</button>
+            <button type="button" class="calc-preset-btn" data-batch="1000">1,000</button>
+          </div>
+        </div>
+
+        <div class="calc-row-2">
+          <div class="calc-field">
+            <label for="calc-sec">ثوانٍ لكل صورة (قابل للتعديل)</label>
+            <input type="number" id="calc-sec" min="0.5" max="300" step="0.5" value="3" />
+          </div>
+          <div class="calc-field">
+            <label for="calc-gpu-rate">سعر GPU السحابية $/ساعة (مثال قابل للتعديل)</label>
+            <input type="number" id="calc-gpu-rate" min="0.05" max="50" step="0.05" value="0.40" />
+          </div>
+        </div>
+
+        <div class="calc-field" style="margin-bottom:0;">
+          <label for="calc-api-rate">سعر API السحابية $/صورة (مثال قابل للتعديل)</label>
+          <input type="number" id="calc-api-rate" min="0.005" max="2" step="0.005" value="0.04" />
+        </div>
+
+        <div class="calc-note">
+          <strong>حدود التسعير:</strong> الأرقام الافتراضية أعلاه لسعر الساعة والصور هي قيم تخطيط قابلة للتعديل وليست عروضاً مباشرة. تحقق دائماً من الأسعار الحالية على
+          <a href="https://www.runpod.io/gpu-instance/pricing" target="_blank" rel="noopener">أسعار RunPod</a>,
+          <a href="https://vast.ai/pricing" target="_blank" rel="noopener">أسعار Vast.ai</a>، و
+          <a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">أسعار Google Gemini API</a>.
+        </div>
+      </div>
+
+      <div class="calc-outputs">
+        <div class="calc-card verdict-fit" id="calc-verdict-card">
+          <h3>حكم العتاد المحلي</h3>
+          <p class="calc-big" id="calc-verdict-headline">يعمل محلياً على 12–16 GB VRAM</p>
+          <p class="calc-muted" id="calc-verdict-detail">مسار موثّق لبطاقات 16 GB الاستهلاكية. تحقق من الدقة وأبعاد الصورة قبل الدفعات الكبيرة.</p>
+          <div class="calc-actions">
+            <a id="calc-guide-link" class="btn btn-glass" href="quickstart.html#z-image">افتح دليل التثبيت ←</a>
+          </div>
+        </div>
+
+        <div class="calc-card">
+          <h3>تقدير استئجار GPU السحابية</h3>
+          <div class="calc-metrics">
+            <div class="calc-metric">
+              <span class="calc-metric-label">وقت الحوسبة</span>
+              <span class="calc-metric-val" id="calc-runtime">5.0 دقيقة (0.08 ساعة)</span>
+            </div>
+            <div class="calc-metric">
+              <span class="calc-metric-label">التكلفة التقديرية للجلسة</span>
+              <span class="calc-metric-val" id="calc-gpu-cost">$0.03</span>
+            </div>
+            <div class="calc-metric">
+              <span class="calc-metric-label">التكلفة لكل 1,000 صورة</span>
+              <span class="calc-metric-val" id="calc-per-1k">$0.33</span>
+            </div>
+            <div class="calc-metric">
+              <span class="calc-metric-label">الحد الأدنى لـ 15 دقيقة</span>
+              <span class="calc-metric-val" id="calc-min-bill">$0.10</span>
+            </div>
+          </div>
+          <p class="calc-muted">لا يشمل وقت بدء الحاوية وتنزيل الأوزان ورسوم التخزين الدائم. أوقف أو أنهِ الوحدات فور الانتهاء.</p>
+          <div class="calc-actions">
+            <a class="btn btn-primary" href="https://runpod.io?ref=jcni0c53" target="_blank" rel="sponsored noopener noreferrer" data-track="runpod_signup">← استعرض بطاقات RunPod</a>
+            <a class="btn btn-glass" href="https://cloud.vast.ai/?ref_id=913297" target="_blank" rel="sponsored noopener noreferrer" data-track="vastai_signup">← تصفّح بطاقات Vast.ai</a>
+          </div>
+          <p class="calc-muted" style="margin-top:8px;font-size:0.78rem;"><strong>إفصاح:</strong> رابطا RunPod وVast.ai أعلاه هما رابطا إحالة؛ قد يدعم الاستخدام المؤهل هذا الموقع دون أي تكلفة إضافية عليك.</p>
+        </div>
+
+        <div class="calc-card">
+          <h3>مقارنة GPU السحابية مقابل API</h3>
+          <div class="calc-metrics">
+            <div class="calc-metric">
+              <span class="calc-metric-label">إجمالي دفعة API التقديري</span>
+              <span class="calc-metric-val" id="calc-api-cost">$4.00</span>
+            </div>
+            <div class="calc-metric">
+              <span class="calc-metric-label">الأقل حسب مدخلاتك</span>
+              <span class="calc-metric-val" id="calc-winner">استئجار GPU سحابية</span>
+            </div>
+          </div>
+          <p class="calc-muted" id="calc-breakeven">نقطة التعادل مقابل استئجار ساعة GPU تبدأ حول 10 صور حسب أسعارك المدخلة.</p>
+        </div>
+      </div>
+
+      <!-- Localized status templates used by the calculator JS -->
+      <div hidden aria-hidden="true">
+        <span id="tpl-fit">يعمل محلياً</span>
+        <span id="tpl-warn">تحقق من التفريغ أو النسخة</span>
+        <span id="tpl-cloud">يُنصح بالسحابة</span>
+        <span id="tpl-api-only">واجهة سحابية مستضافة فقط</span>
+        <span id="tpl-detail-fit">ذاكرة VRAM المختارة تلبي الفئة المحلية الموثّقة لهذا النموذج.</span>
+        <span id="tpl-detail-warn">قد يعمل بتفريغ المعالج أو التكميم أو نسخة أصغر. قِس الذاكرة الفعلية قبل الدفعات الكبيرة.</span>
+        <span id="tpl-detail-cloud">متطلب VRAM الموثّق يتجاوز بطاقتك المختارة. فكّر في استئجار GPU سحابية أو استخدام API مستضافة.</span>
+        <span id="tpl-detail-api-only">لا توجد أوزان قابلة للتنزيل. شغّل عميل Python خفيفاً للواجهة من أي حاسوب.</span>
+        <span id="tpl-win-gpu">استئجار GPU سحابية</span>
+        <span id="tpl-win-api">واجهة سحابية</span>
+        <span id="tpl-win-tie">متقاربان تقريباً</span>
+        <span id="tpl-min-unit">دقيقة</span>
+        <span id="tpl-hr-unit">ساعة</span>
+        <span id="tpl-breakeven-prefix">نقطة التعادل مقابل استئجار ساعة GPU تبدأ حول</span>
+        <span id="tpl-breakeven-suffix">صورة حسب أسعارك المدخلة.</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>مرجع متطلبات VRAM الموثّقة للنماذج</h2>
+      <p style="color:var(--text-muted);max-width:780px;">المتطلبات الرسمية من بطاقات النماذج والمستودعات المرتبطة في <a href="quickstart.html">البداية السريعة</a>. تكميمات المجتمع ملفات منفصلة وينبغي اختبارها بشكل مستقل.</p>
+      <div class="table-wrapper">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>النموذج</th>
+              <th>الأوزان</th>
+              <th>ملاحظة العتاد الموثّقة</th>
+              <th>الدليل</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Nano Banana 3</strong></td>
+              <td>مغلق</td>
+              <td>واجهة Google السحابية فقط (دون الحاجة إلى GPU محلية)</td>
+              <td><a href="quickstart.html#nano-banana">إعداد API ←</a></td>
+            </tr>
+            <tr>
+              <td><strong>Z-Image / Turbo</strong></td>
+              <td>مفتوح</td>
+              <td>يعمل ضمن 16 GB من ذاكرة البطاقات الاستهلاكية</td>
+              <td><a href="quickstart.html#z-image">دليل التثبيت ←</a></td>
+            </tr>
+            <tr>
+              <td><strong>HiDream-O1-Image</strong></td>
+              <td>مفتوح (MIT)</td>
+              <td>8B UiT · تحقق من النسخة الكاملة أو Dev</td>
+              <td><a href="quickstart.html#hidream-o1-image">دليل التثبيت ←</a></td>
+            </tr>
+            <tr>
+              <td><strong>GLM-Image</strong></td>
+              <td>مفتوح</td>
+              <td>~23 GB مع تفريغ المعالج (34–45 GB أصلي)</td>
+              <td><a href="quickstart.html#glm-image">دليل التثبيت ←</a></td>
+            </tr>
+            <tr>
+              <td><strong>Qwen-Image-Edit-2511</strong></td>
+              <td>مفتوح (Apache-2.0)</td>
+              <td>20B BF16 · تحقق من التفريغ أو تعدد البطاقات</td>
+              <td><a href="quickstart.html#qwen-image">دليل التثبيت ←</a></td>
+            </tr>
+            <tr>
+              <td><strong>MiniMax H3</strong></td>
+              <td>مفتوح</td>
+              <td>2×32 GB TP2 دون فقدان أو ~24 GB بتفريغ int8</td>
+              <td><a href="minimax-h3-locally.html">دليل التثبيت ←</a></td>
+            </tr>
+            <tr>
+              <td><strong>HunyuanImage 3.0</strong></td>
+              <td>مفتوح</td>
+              <td>Base ≥ 3×80 GB، وInstruct ≥ 8×80 GB</td>
+              <td><a href="quickstart.html#hunyuan-image">دليل التثبيت ←</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section calc-faq">
+      <h2>الأسئلة</h2>
+      <details open>
+        <summary>لماذا أسعار ساعة GPU قابلة للتعديل بدلاً من أن تكون ثابتة؟</summary>
+        <p>تتغيّر أسعار البطاقات السحابية الفورية وعند الطلب باستمرار حسب المنطقة ونوع البطاقة والتوفر. تتيح لك الحقول القابلة للتعديل إدخال السعر الظاهر في صفحة الدفع مباشرة.</p>
+      </details>
+      <details>
+        <summary>هل يحتاج Nano Banana 3 إلى استئجار GPU؟</summary>
+        <p>لا. يعمل Nano Banana 3 بالكامل على بنية Google المستضافة ضمن Gemini. استئجار GPU يفيد فقط للبدائل مفتوحة الأوزان المستضافة ذاتياً مثل Qwen-Image-Edit-2511 أو GLM-Image أو Z-Image Turbo أو HunyuanImage 3.0.</p>
+      </details>
+      <details>
+        <summary>ما التكاليف الإضافية غير المحسوبة ضمن وقت الحوسبة؟</summary>
+        <p>وقت تشغيل الحاوية وتنزيل أوزان النماذج الضخمة وأقراص التخزين وترك الوحدة قيد التشغيل دون عمل قد تزيد الفاتورة عن وقت التوليد نفسه. خطّط مسبقاً عبر <a href="cloud-deployment.html">دليل نشر GPU السحابية</a> و <a href="../blog/stop-cloud-gpu-avoid-charges.html">كيفية إيقاف GPU السحابية</a>.</p>
+      </details>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>المنتج</h4>
+          <ul>
+            <li><a href="../benchmarks/index.html">المقارنات</a></li>
+            <li><a href="../prompts/index.html">وصفات الأوامر</a></li>
+            <li><a href="quickstart.html">دليل البداية السريعة</a></li>
+            <li><a href="../faq.html">الأسئلة</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>مصادر</h4>
+          <ul>
+            <li><a href="../blog.html">المدونة</a></li>
+            <li><a href="../about.html">عن الموقع</a></li>
+            <li><a href="cloud-deployment.html">بطاقات GPU السحابية</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>قانوني</h4>
+          <ul>
+            <li><a href="../privacy.html">سياسة الخصوصية</a></li>
+            <li><a href="../terms.html">شروط الخدمة</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <script>document.write(new Date().getFullYear())</script> Nano Banana</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const MODELS = {
+        'z-image': { fitVram: 16, warnVram: 12, defaultSec: 3, defaultGpuRate: 0.35, apiOnly: false, href: 'quickstart.html#z-image' },
+        'glm-image': { fitVram: 48, warnVram: 24, defaultSec: 8, defaultGpuRate: 0.50, apiOnly: false, href: 'quickstart.html#glm-image' },
+        'hidream': { fitVram: 24, warnVram: 16, defaultSec: 6, defaultGpuRate: 0.40, apiOnly: false, href: 'quickstart.html#hidream-o1-image' },
+        'qwen-edit': { fitVram: 48, warnVram: 24, defaultSec: 10, defaultGpuRate: 0.70, apiOnly: false, href: 'quickstart.html#qwen-image' },
+        'minimax-h3': { fitVram: 48, warnVram: 24, defaultSec: 12, defaultGpuRate: 0.80, apiOnly: false, href: 'minimax-h3-locally.html' },
+        'hunyuan-base': { fitVram: 240, warnVram: 240, defaultSec: 15, defaultGpuRate: 4.50, apiOnly: false, href: 'quickstart.html#hunyuan-image' },
+        'hunyuan-instruct': { fitVram: 640, warnVram: 640, defaultSec: 12, defaultGpuRate: 12.00, apiOnly: false, href: 'quickstart.html#hunyuan-image' },
+        'nb3-api': { fitVram: 0, warnVram: 0, defaultSec: 4, defaultGpuRate: 0.40, apiOnly: true, href: 'quickstart.html#nano-banana' },
+      };
+
+      const $ = (id) => document.getElementById(id);
+      const t = (id) => ($(id) ? $(id).textContent.trim() : '');
+      const fmtUsd = (val) => '$' + (val < 0.01 && val > 0 ? val.toFixed(3) : val.toFixed(2));
+
+      const modelEl = $('calc-model');
+      const vramEl = $('calc-vram');
+      const imagesEl = $('calc-images');
+      const secEl = $('calc-sec');
+      const gpuRateEl = $('calc-gpu-rate');
+      const apiRateEl = $('calc-api-rate');
+      const verdictCard = $('calc-verdict-card');
+      const verdictHeadline = $('calc-verdict-headline');
+      const verdictDetail = $('calc-verdict-detail');
+      const guideLink = $('calc-guide-link');
+      const runtimeEl = $('calc-runtime');
+      const gpuCostEl = $('calc-gpu-cost');
+      const per1kEl = $('calc-per-1k');
+      const minBillEl = $('calc-min-bill');
+      const apiCostEl = $('calc-api-cost');
+      const winnerEl = $('calc-winner');
+      const breakevenEl = $('calc-breakeven');
+
+      function update(track) {
+        const modelId = modelEl.value;
+        const m = MODELS[modelId] || MODELS['z-image'];
+        const vram = Number(vramEl.value) || 0;
+        const images = Math.max(1, Number(imagesEl.value) || 1);
+        const sec = Math.max(0.5, Number(secEl.value) || 3);
+        const gpuRate = Math.max(0.05, Number(gpuRateEl.value) || 0.4);
+        const apiRate = Math.max(0.005, Number(apiRateEl.value) || 0.04);
+
+        verdictCard.classList.remove('verdict-fit', 'verdict-warn', 'verdict-cloud');
+        if (m.apiOnly) {
+          verdictCard.classList.add('verdict-cloud');
+          verdictHeadline.textContent = t('tpl-api-only');
+          verdictDetail.textContent = t('tpl-detail-api-only');
+        } else if (vram >= m.fitVram) {
+          verdictCard.classList.add('verdict-fit');
+          verdictHeadline.textContent = t('tpl-fit');
+          verdictDetail.textContent = t('tpl-detail-fit');
+        } else if (vram >= m.warnVram) {
+          verdictCard.classList.add('verdict-warn');
+          verdictHeadline.textContent = t('tpl-warn');
+          verdictDetail.textContent = t('tpl-detail-warn');
+        } else {
+          verdictCard.classList.add('verdict-cloud');
+          verdictHeadline.textContent = t('tpl-cloud');
+          verdictDetail.textContent = t('tpl-detail-cloud');
+        }
+        guideLink.setAttribute('href', m.href);
+
+        const totalHours = (images * sec) / 3600;
+        const totalMin = (images * sec) / 60;
+        const gpuCost = totalHours * gpuRate;
+        const per1k = (1000 * sec / 3600) * gpuRate;
+        const minBill = Math.max(gpuCost, gpuRate * 0.25);
+        const apiCost = images * apiRate;
+
+        runtimeEl.textContent = `${totalMin.toFixed(1)} ${t('tpl-min-unit')} (${totalHours.toFixed(2)} ${t('tpl-hr-unit')})`;
+        gpuCostEl.textContent = fmtUsd(gpuCost);
+        per1kEl.textContent = fmtUsd(per1k);
+        minBillEl.textContent = fmtUsd(minBill);
+        apiCostEl.textContent = fmtUsd(apiCost);
+
+        if (m.apiOnly) {
+          winnerEl.textContent = t('tpl-win-api');
+        } else if (Math.abs(gpuCost - apiCost) < 0.01) {
+          winnerEl.textContent = t('tpl-win-tie');
+        } else {
+          winnerEl.textContent = gpuCost < apiCost ? t('tpl-win-gpu') : t('tpl-win-api');
+        }
+
+        const beImages = Math.max(1, Math.ceil(gpuRate / apiRate));
+        breakevenEl.textContent = `${t('tpl-breakeven-prefix')} ${beImages.toLocaleString()} ${t('tpl-breakeven-suffix')}`;
+
+        if (track && typeof window.gtag === 'function') {
+          window.gtag('event', 'vram_calc_interact', {
+            model_id: modelId,
+            vram_gb: vram,
+            images: images,
+          });
+        }
+      }
+
+      modelEl.addEventListener('change', () => {
+        const m = MODELS[modelEl.value];
+        if (m) {
+          secEl.value = m.defaultSec;
+          gpuRateEl.value = m.defaultGpuRate.toFixed(2);
+        }
+        update(true);
+      });
+      [vramEl, imagesEl, secEl, gpuRateEl, apiRateEl].forEach((el) => {
+        el.addEventListener('input', () => update(false));
+        el.addEventListener('change', () => update(true));
+      });
+      document.querySelectorAll('.calc-preset-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          imagesEl.value = btn.getAttribute('data-batch');
+          update(true);
+        });
+      });
+
+      update(false);
+    })();
+  </script>
+</body>
+
+</html>

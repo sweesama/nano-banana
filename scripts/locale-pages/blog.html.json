@@ -518,5 +518,13 @@
   "Nano Banana is a hosted API, not a downloadable model. Compare cloud and local open-weight options, check VRAM constraints, and install Qwen Image with Diffusers.": {
     "ar": "Nano Banana واجهة سحابية مستضافة وليست نموذجاً قابلاً للتنزيل. قارن الخيارات السحابية والمحلية مفتوحة الأوزان، وتحقّق من قيود VRAM، وثبّت Qwen Image عبر Diffusers.",
     "es": "Nano Banana es una API alojada, no un modelo descargable. Compara opciones en la nube y locales de pesos abiertos, revisa los límites de VRAM e instala Qwen Image con Diffusers."
+  },
+  "Nano Banana 3 &amp; 2 Local Model: API Client Install Guide": {
+    "ar": "نموذج Nano Banana 3 و2 المحلي: دليل تثبيت عميل API",
+    "es": "Modelo local de Nano Banana 3 y 2: guía de instalación del cliente de API"
+  },
+  "Nano Banana 3 & 2 Local Model: API Client Install Guide": {
+    "ar": "نموذج Nano Banana 3 و2 المحلي: دليل تثبيت عميل API",
+    "es": "Modelo local de Nano Banana 3 y 2: guía de instalación del cliente de API"
   }
 }

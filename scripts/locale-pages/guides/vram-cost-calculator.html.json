@@ -1,0 +1,402 @@
+{
+  "AI Image Model VRAM &amp; Cloud GPU Cost Calculator | Nano Banana": {
+    "ar": "حاسبة VRAM وتكلفة GPU السحابية لنماذج الصور | Nano Banana",
+    "es": "Calculadora de VRAM y coste de GPU en la nube para modelos de imagen IA | Nano Banana"
+  },
+  "AI Image Model VRAM &amp; Cloud GPU Cost Calculator": {
+    "ar": "حاسبة VRAM وتكلفة GPU السحابية لنماذج الصور",
+    "es": "Calculadora de VRAM y coste de GPU en la nube para modelos de imagen IA"
+  },
+  "Check whether your graphics card meets the documented VRAM tier for open-weight image models, and compare your own hourly cloud GPU and API pricing assumptions before you rent hardware.": {
+    "ar": "تحقق مما إذا كانت بطاقة الرسوميات لديك تلبي متطلبات VRAM الموثّقة لنماذج الصور مفتوحة الأوزان، وقارن افتراضاتك الخاصة لتسعير GPU السحابية بالساعة وواجهة API قبل الاستئجار.",
+    "es": "Comprueba si tu tarjeta gráfica cumple el nivel de VRAM documentado para modelos de imagen de pesos abiertos y compara tus propios supuestos de precio de GPU en la nube por hora y de la API antes de alquilar."
+  },
+  "1. Enter Your Hardware &amp; Batch": {
+    "ar": "1. أدخل عتادك وحجم الدفعة",
+    "es": "1. Introduce tu hardware y lote"
+  },
+  "Target Model": {
+    "ar": "النموذج المستهدف",
+    "es": "Modelo objetivo"
+  },
+  "Z-Image / Turbo (16 GB consumer GPU)": {
+    "ar": "Z-Image / Turbo (بطاقة 16 GB استهلاكية)",
+    "es": "Z-Image / Turbo (GPU de consumo de 16 GB)"
+  },
+  "GLM-Image (~23 GB offload / 34–45 GB native)": {
+    "ar": "GLM-Image (~23 GB تفريغ / 34–45 GB أصلي)",
+    "es": "GLM-Image (~23 GB offload / 34–45 GB nativo)"
+  },
+  "HiDream-O1-Image (8B UiT · verify variant)": {
+    "ar": "HiDream-O1-Image (8B UiT · تحقق من النسخة)",
+    "es": "HiDream-O1-Image (8B UiT · verifica variante)"
+  },
+  "Qwen-Image-Edit-2511 (20B BF16)": {
+    "ar": "Qwen-Image-Edit-2511 (20B BF16)",
+    "es": "Qwen-Image-Edit-2511 (20B BF16)"
+  },
+  "MiniMax H3 (~24 GB int8 offload / 2×32 GB TP2)": {
+    "ar": "MiniMax H3 (~24 GB تفريغ int8 / 2×32 GB TP2)",
+    "es": "MiniMax H3 (~24 GB offload int8 / 2×32 GB TP2)"
+  },
+  "HunyuanImage 3.0 Base (≥ 3×80 GB official)": {
+    "ar": "HunyuanImage 3.0 Base (≥ 3×80 GB رسمي)",
+    "es": "HunyuanImage 3.0 Base (≥ 3×80 GB oficial)"
+  },
+  "HunyuanImage 3.0 Instruct (≥ 8×80 GB official)": {
+    "ar": "HunyuanImage 3.0 Instruct (≥ 8×80 GB رسمي)",
+    "es": "HunyuanImage 3.0 Instruct (≥ 8×80 GB oficial)"
+  },
+  "Nano Banana 3 (Google Cloud API only)": {
+    "ar": "Nano Banana 3 (واجهة Google السحابية فقط)",
+    "es": "Nano Banana 3 (solo API en la nube de Google)"
+  },
+  "Your Local GPU VRAM": {
+    "ar": "سعة VRAM المحلية لديك",
+    "es": "VRAM de tu GPU local"
+  },
+  "No dedicated GPU / Mac": {
+    "ar": "بلا GPU منفصلة / Mac",
+    "es": "Sin GPU dedicada / Mac"
+  },
+  "8 GB VRAM": {
+    "ar": "8 GB VRAM",
+    "es": "8 GB VRAM"
+  },
+  "12–16 GB VRAM": {
+    "ar": "12–16 GB VRAM",
+    "es": "12–16 GB VRAM"
+  },
+  "24 GB VRAM": {
+    "ar": "24 GB VRAM",
+    "es": "24 GB VRAM"
+  },
+  "48 GB+ / Multi-GPU": {
+    "ar": "48 GB+ / بطاقات متعددة",
+    "es": "48 GB+ / Multi-GPU"
+  },
+  "Batch Size (Images)": {
+    "ar": "حجم الدفعة (عدد الصور)",
+    "es": "Tamaño del lote (imágenes)"
+  },
+  "Seconds per Image (editable)": {
+    "ar": "ثوانٍ لكل صورة (قابل للتعديل)",
+    "es": "Segundos por imagen (editable)"
+  },
+  "Cloud GPU $/hr (editable example)": {
+    "ar": "سعر GPU السحابية $/ساعة (مثال قابل للتعديل)",
+    "es": "GPU en la nube $/h (ejemplo editable)"
+  },
+  "Cloud API $/Image (editable example)": {
+    "ar": "سعر API السحابية $/صورة (مثال قابل للتعديل)",
+    "es": "API en la nube $/imagen (ejemplo editable)"
+  },
+  "Pricing boundary:": {
+    "ar": "حدود التسعير:",
+    "es": "Nota sobre precios:"
+  },
+  "default hourly GPU and per-image API numbers above are editable planning placeholders, not live quotes. Always check current rates on": {
+    "ar": "الأرقام الافتراضية أعلاه لسعر الساعة والصور هي قيم تخطيط قابلة للتعديل وليست عروضاً مباشرة. تحقق دائماً من الأسعار الحالية على",
+    "es": "los precios por hora y por imagen de arriba son valores orientativos editables, no tarifas en directo. Verifica siempre los precios actuales en"
+  },
+  "RunPod pricing": {
+    "ar": "أسعار RunPod",
+    "es": "precios de RunPod"
+  },
+  "Vast.ai pricing": {
+    "ar": "أسعار Vast.ai",
+    "es": "precios de Vast.ai"
+  },
+  ", and": {
+    "ar": "، و",
+    "es": ", y"
+  },
+  "Google Gemini API pricing": {
+    "ar": "أسعار Google Gemini API",
+    "es": "precios de Google Gemini API"
+  },
+  "Local Hardware Verdict": {
+    "ar": "حكم العتاد المحلي",
+    "es": "Evaluación del hardware local"
+  },
+  "Fits locally on 12–16 GB VRAM": {
+    "ar": "يعمل محلياً على 12–16 GB VRAM",
+    "es": "Cabe en local con 12–16 GB de VRAM"
+  },
+  "Documented consumer 16 GB GPU path. Verify precision and resolution before large batches.": {
+    "ar": "مسار موثّق لبطاقات 16 GB الاستهلاكية. تحقق من الدقة وأبعاد الصورة قبل الدفعات الكبيرة.",
+    "es": "Ruta documentada para GPUs de consumo de 16 GB. Comprueba la precisión y resolución antes de lotes grandes."
+  },
+  "Open Install Guide →": {
+    "ar": "افتح دليل التثبيت ←",
+    "es": "Abrir guía de instalación →"
+  },
+  "Cloud GPU Rental Estimate": {
+    "ar": "تقدير استئجار GPU السحابية",
+    "es": "Estimación de alquiler de GPU"
+  },
+  "Compute Time": {
+    "ar": "وقت الحوسبة",
+    "es": "Tiempo de cómputo"
+  },
+  "5.0 min (0.08 hr)": {
+    "ar": "5.0 دقيقة (0.08 ساعة)",
+    "es": "5.0 min (0.08 h)"
+  },
+  "Est. Session Cost": {
+    "ar": "التكلفة التقديرية للجلسة",
+    "es": "Coste estimado de la sesión"
+  },
+  "Est. Cost / 1,000 Images": {
+    "ar": "التكلفة لكل 1,000 صورة",
+    "es": "Coste est. / 1.000 imágenes"
+  },
+  "15-Min Minimum Bill": {
+    "ar": "الحد الأدنى لـ 15 دقيقة",
+    "es": "Mínimo de 15 minutos"
+  },
+  "Excludes container startup, model download time, and persistent storage charges. Stop or terminate Pods immediately after rendering.": {
+    "ar": "لا يشمل وقت بدء الحاوية وتنزيل الأوزان ورسوم التخزين الدائم. أوقف أو أنهِ الوحدات فور الانتهاء.",
+    "es": "Excluye el arranque del contenedor, la descarga del modelo y el almacenamiento persistente. Detén o termina los Pods justo al finalizar."
+  },
+  "RunPod and Vast.ai links above are referral links; qualifying usage may support this site at no extra cost to you.": {
+    "ar": "رابطا RunPod وVast.ai أعلاه هما رابطا إحالة؛ قد يدعم الاستخدام المؤهل هذا الموقع دون أي تكلفة إضافية عليك.",
+    "es": "los enlaces de RunPod y Vast.ai de arriba son enlaces de referido; el uso válido puede apoyar este sitio sin coste adicional para ti."
+  },
+  "Cloud GPU vs. API Comparison": {
+    "ar": "مقارنة GPU السحابية مقابل API",
+    "es": "Comparación GPU en la nube vs. API"
+  },
+  "Est. API Batch Total": {
+    "ar": "إجمالي دفعة API التقديري",
+    "es": "Total est. del lote por API"
+  },
+  "Lower Under Inputs": {
+    "ar": "الأقل حسب مدخلاتك",
+    "es": "Más barato con tus datos"
+  },
+  "Cloud GPU Rental": {
+    "ar": "استئجار GPU سحابية",
+    "es": "Alquiler de GPU en la nube"
+  },
+  "Break-even vs. a 1-hour GPU rental starts around 10 images at your entered rates.": {
+    "ar": "نقطة التعادل مقابل استئجار ساعة GPU تبدأ حول 10 صور حسب أسعارك المدخلة.",
+    "es": "El punto de equilibrio frente a 1 hora de GPU empieza alrededor de 10 imágenes con tus tarifas."
+  },
+  "Fits locally": {
+    "ar": "يعمل محلياً",
+    "es": "Compatible en local"
+  },
+  "Verify offload or variant": {
+    "ar": "تحقق من التفريغ أو النسخة",
+    "es": "Verifica offload o variante"
+  },
+  "Cloud recommended": {
+    "ar": "يُنصح بالسحابة",
+    "es": "Se recomienda la nube"
+  },
+  "Hosted Cloud API only": {
+    "ar": "واجهة سحابية مستضافة فقط",
+    "es": "Solo API en la nube alojada"
+  },
+  "Your selected VRAM meets the documented local tier for this model.": {
+    "ar": "ذاكرة VRAM المختارة تلبي الفئة المحلية الموثّقة لهذا النموذج.",
+    "es": "La VRAM seleccionada cumple el nivel local documentado para este modelo."
+  },
+  "May run with CPU offload, quantization, or a smaller variant. Measure actual memory before large batches.": {
+    "ar": "قد يعمل بتفريغ المعالج أو التكميم أو نسخة أصغر. قِس الذاكرة الفعلية قبل الدفعات الكبيرة.",
+    "es": "Puede ejecutarse con CPU offload, cuantización o una variante menor. Mide la memoria real antes de lotes grandes."
+  },
+  "Documented VRAM requirement exceeds your selected GPU. Consider a rented cloud GPU or hosted API.": {
+    "ar": "متطلب VRAM الموثّق يتجاوز بطاقتك المختارة. فكّر في استئجار GPU سحابية أو استخدام API مستضافة.",
+    "es": "La VRAM documentada supera tu GPU seleccionada. Considera alquilar una GPU en la nube o usar una API alojada."
+  },
+  "No downloadable weights exist. Run a lightweight Python API client from any PC or laptop.": {
+    "ar": "لا توجد أوزان قابلة للتنزيل. شغّل عميل Python خفيفاً للواجهة من أي حاسوب.",
+    "es": "No existen pesos descargables. Ejecuta un cliente ligero de Python para la API desde cualquier PC o portátil."
+  },
+  "Roughly Equal": {
+    "ar": "متقاربان تقريباً",
+    "es": "Aproximadamente igual"
+  },
+  "min": {
+    "ar": "دقيقة",
+    "es": "min"
+  },
+  "hr": {
+    "ar": "ساعة",
+    "es": "h"
+  },
+  "Break-even vs. a 1-hour GPU rental starts around": {
+    "ar": "نقطة التعادل مقابل استئجار ساعة GPU تبدأ حول",
+    "es": "El punto de equilibrio frente a 1 hora de GPU empieza alrededor de"
+  },
+  "images at your entered rates.": {
+    "ar": "صورة حسب أسعارك المدخلة.",
+    "es": "imágenes con tus tarifas."
+  },
+  "Documented Model VRAM Reference": {
+    "ar": "مرجع متطلبات VRAM الموثّقة للنماذج",
+    "es": "Referencia documentada de VRAM por modelo"
+  },
+  "Official requirements from model cards and repositories linked in the": {
+    "ar": "المتطلبات الرسمية من بطاقات النماذج والمستودعات المرتبطة في",
+    "es": "Requisitos oficiales de las fichas de modelo y repositorios enlazados en el"
+  },
+  ". Community quantizations are separate artifacts and should be tested independently.": {
+    "ar": ". تكميمات المجتمع ملفات منفصلة وينبغي اختبارها بشكل مستقل.",
+    "es": ". Las cuantizaciones de la comunidad son artefactos aparte y deben probarse por separado."
+  },
+  "Model": {
+    "ar": "النموذج",
+    "es": "Modelo"
+  },
+  "Weights": {
+    "ar": "الأوزان",
+    "es": "Pesos"
+  },
+  "Documented Hardware Note": {
+    "ar": "ملاحظة العتاد الموثّقة",
+    "es": "Nota de hardware documentada"
+  },
+  "Guide": {
+    "ar": "الدليل",
+    "es": "Guía"
+  },
+  "Nano Banana 3": {
+    "ar": "Nano Banana 3",
+    "es": "Nano Banana 3"
+  },
+  "Closed": {
+    "ar": "مغلق",
+    "es": "Cerrado"
+  },
+  "Google Cloud API only (no local GPU needed)": {
+    "ar": "واجهة Google السحابية فقط (دون الحاجة إلى GPU محلية)",
+    "es": "Solo API de Google Cloud (sin GPU local)"
+  },
+  "API setup →": {
+    "ar": "إعداد API ←",
+    "es": "Configurar API →"
+  },
+  "Z-Image / Turbo": {
+    "ar": "Z-Image / Turbo",
+    "es": "Z-Image / Turbo"
+  },
+  "Open": {
+    "ar": "مفتوح",
+    "es": "Abierto"
+  },
+  "Fits within 16 GB consumer GPU memory": {
+    "ar": "يعمل ضمن 16 GB من ذاكرة البطاقات الاستهلاكية",
+    "es": "Cabe en GPUs de consumo de 16 GB"
+  },
+  "Install guide →": {
+    "ar": "دليل التثبيت ←",
+    "es": "Guía de instalación →"
+  },
+  "HiDream-O1-Image": {
+    "ar": "HiDream-O1-Image",
+    "es": "HiDream-O1-Image"
+  },
+  "Open (MIT)": {
+    "ar": "مفتوح (MIT)",
+    "es": "Abierto (MIT)"
+  },
+  "8B UiT · verify full or Dev variant": {
+    "ar": "8B UiT · تحقق من النسخة الكاملة أو Dev",
+    "es": "8B UiT · verifica variante completa o Dev"
+  },
+  "GLM-Image": {
+    "ar": "GLM-Image",
+    "es": "GLM-Image"
+  },
+  "~23 GB with CPU offload (34–45 GB native)": {
+    "ar": "~23 GB مع تفريغ المعالج (34–45 GB أصلي)",
+    "es": "~23 GB con CPU offload (34–45 GB nativo)"
+  },
+  "Qwen-Image-Edit-2511": {
+    "ar": "Qwen-Image-Edit-2511",
+    "es": "Qwen-Image-Edit-2511"
+  },
+  "Open (Apache-2.0)": {
+    "ar": "مفتوح (Apache-2.0)",
+    "es": "Abierto (Apache-2.0)"
+  },
+  "20B BF16 · verify offload or multi-GPU": {
+    "ar": "20B BF16 · تحقق من التفريغ أو تعدد البطاقات",
+    "es": "20B BF16 · verifica offload o multi-GPU"
+  },
+  "MiniMax H3": {
+    "ar": "MiniMax H3",
+    "es": "MiniMax H3"
+  },
+  "2×32 GB lossless TP2, or ~24 GB int8 offload": {
+    "ar": "2×32 GB TP2 دون فقدان أو ~24 GB بتفريغ int8",
+    "es": "2×32 GB TP2 sin pérdida o ~24 GB con offload int8"
+  },
+  "HunyuanImage 3.0": {
+    "ar": "HunyuanImage 3.0",
+    "es": "HunyuanImage 3.0"
+  },
+  "Base ≥ 3×80 GB, Instruct ≥ 8×80 GB": {
+    "ar": "Base ≥ 3×80 GB، وInstruct ≥ 8×80 GB",
+    "es": "Base ≥ 3×80 GB, Instruct ≥ 8×80 GB"
+  },
+  "Why are GPU hourly rates editable instead of fixed?": {
+    "ar": "لماذا أسعار ساعة GPU قابلة للتعديل بدلاً من أن تكون ثابتة؟",
+    "es": "¿Por qué las tarifas por hora de GPU son editables en lugar de fijas?"
+  },
+  "Cloud GPU spot and on-demand rates change constantly by region, card model, and host availability. Editable inputs let you plug in the exact quote shown on checkout before starting a Pod.": {
+    "ar": "تتغيّر أسعار البطاقات السحابية الفورية وعند الطلب باستمرار حسب المنطقة ونوع البطاقة والتوفر. تتيح لك الحقول القابلة للتعديل إدخال السعر الظاهر في صفحة الدفع مباشرة.",
+    "es": "Las tarifas spot y bajo demanda cambian constantemente según la región, la tarjeta y la disponibilidad. Los campos editables permiten introducir el precio exacto de pago antes de lanzar un Pod."
+  },
+  "Does Nano Banana 3 need a rented GPU?": {
+    "ar": "هل يحتاج Nano Banana 3 إلى استئجار GPU؟",
+    "es": "¿Necesita Nano Banana 3 una GPU alquilada?"
+  },
+  "No. Nano Banana 3 runs entirely on Google's hosted Gemini infrastructure. Renting a GPU is only useful for self-hosted open-weight alternatives like Qwen-Image-Edit-2511, GLM-Image, Z-Image Turbo, or HunyuanImage 3.0.": {
+    "ar": "لا. يعمل Nano Banana 3 بالكامل على بنية Google المستضافة ضمن Gemini. استئجار GPU يفيد فقط للبدائل مفتوحة الأوزان المستضافة ذاتياً مثل Qwen-Image-Edit-2511 أو GLM-Image أو Z-Image Turbo أو HunyuanImage 3.0.",
+    "es": "No. Nano Banana 3 se ejecuta por completo en la infraestructura alojada de Gemini de Google. Alquilar una GPU solo es útil para alternativas autoalojadas de pesos abiertos como Qwen-Image-Edit-2511, GLM-Image, Z-Image Turbo o HunyuanImage 3.0."
+  },
+  "What extra costs are left out of compute time?": {
+    "ar": "ما التكاليف الإضافية غير المحسوبة ضمن وقت الحوسبة؟",
+    "es": "¿Qué costes extra no se incluyen en el tiempo de cómputo?"
+  },
+  "Container boot time, downloading multi-gigabyte model weights, network volumes, and leaving a Pod running idle can easily add more to your bill than rendering itself. Plan ahead with the": {
+    "ar": "وقت تشغيل الحاوية وتنزيل أوزان النماذج الضخمة وأقراص التخزين وترك الوحدة قيد التشغيل دون عمل قد تزيد الفاتورة عن وقت التوليد نفسه. خطّط مسبقاً عبر",
+    "es": "El arranque del contenedor, la descarga de pesos de varios GB, los volúmenes de red y dejar un Pod inactivo encendido pueden sumar más a la factura que el propio renderizado. Planifica con la"
+  },
+  "and": {
+    "ar": "و",
+    "es": "y"
+  },
+  "how to stop a cloud GPU": {
+    "ar": "كيفية إيقاف GPU السحابية",
+    "es": "cómo detener una GPU en la nube"
+  },
+  "Cloud GPUs": {
+    "ar": "بطاقات GPU السحابية",
+    "es": "GPU en la nube"
+  },
+  "Check if your GPU can run open-weight AI image models locally and estimate hourly RunPod, Vast.ai, or cloud API costs for any batch size.": {
+    "ar": "تحقق من إمكانية تشغيل نماذج الصور مفتوحة الأوزان محلياً على بطاقتك، وقدّر تكلفة RunPod أو Vast.ai أو API السحابية لأي حجم دفعة.",
+    "es": "Comprueba si tu GPU puede ejecutar modelos locales de imagen IA y estima los costes por hora de RunPod, Vast.ai o API para cualquier lote."
+  },
+  "Breadcrumb": {
+    "ar": "مسار الصفحة",
+    "es": "Ruta de navegación"
+  },
+  "VRAM and Cloud GPU Cost Calculator": {
+    "ar": "حاسبة VRAM وتكلفة GPU السحابية",
+    "es": "Calculadora de VRAM y coste de GPU en la nube"
+  },
+  "AI Image Model VRAM & Cloud GPU Cost Calculator | Nano Banana": {
+    "ar": "حاسبة VRAM وتكلفة GPU السحابية لنماذج الصور | Nano Banana",
+    "es": "Calculadora de VRAM y coste de GPU en la nube para modelos de imagen IA | Nano Banana"
+  },
+  "AI Image Model VRAM & Cloud GPU Cost Calculator": {
+    "ar": "حاسبة VRAM وتكلفة GPU السحابية لنماذج الصور",
+    "es": "Calculadora de VRAM y coste de GPU en la nube para modelos de imagen IA"
+  }
+}
