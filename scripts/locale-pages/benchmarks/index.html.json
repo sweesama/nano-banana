@@ -422,5 +422,9 @@
   "). None of these models run offline. Find the Nano Banana rows in the text-to-image and image-editing tables and read the Elo and confidence interval next to the refresh date; the next successful sync can change both the order and the scores. See": {
     "ar": "). لا يعمل أي من هذه النماذج دون اتصال. ابحث عن صفوف Nano Banana في جدولي النص إلى صورة وتحرير الصور، واقرأ Elo ومجال الثقة إلى جانب تاريخ التحديث؛ قد تغيّر المزامنة الناجحة التالية الترتيب والدرجات معاً. انظر",
     "es": "). Ninguno de estos modelos funciona sin conexión. Busca las filas de Nano Banana en las tablas de texto a imagen y edición de imágenes, y lee el Elo y el intervalo de confianza junto a la fecha de actualización; la próxima sincronización correcta puede cambiar el orden y las puntuaciones. Consulta"
+  },
+  "Nano Banana 3 local: can you run it offline?": {
+    "ar": "Nano Banana 3 محليًا: هل يمكنك تشغيله دون اتصال؟",
+    "es": "Nano Banana 3 local: ¿puedes ejecutarlo sin conexión?"
   }
 }

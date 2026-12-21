@@ -514,5 +514,9 @@
   "Short answers about Nano Banana 3, 2.1, and 2. Nano Banana is not open source. For a Nano Banana 3 or 2 local model or how to run the API client on your computer, see the": {
     "ar": "إجابات مختصرة عن Nano Banana 3 و2.1 و2. نموذج Nano Banana ليس مفتوح المصدر. حول تشغيل نموذج Nano Banana 3 أو 2 محلياً أو إعداد عميل API على حاسوبك، راجع",
     "es": "Respuestas breves sobre Nano Banana 3, 2.1 y 2. Nano Banana no es de código abierto. Para ejecutar un modelo local de Nano Banana 3 o 2 o el cliente de la API en tu ordenador, consulta la"
+  },
+  "Nano Banana 3 local: can you run it offline?": {
+    "ar": "Nano Banana 3 محليًا: هل يمكنك تشغيله دون اتصال؟",
+    "es": "Nano Banana 3 local: ¿puedes ejecutarlo sin conexión?"
   }
 }

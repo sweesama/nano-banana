@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://www.nano-banana.live/guides/cloud-deployment.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://www.nano-banana.live/blog/run-without-gpu.html</loc>
@@ -663,5 +663,9 @@
   <url>
     <loc>https://www.nano-banana.live/es/guides/vram-cost-calculator.html</loc>
     <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nano-banana.live/blog/nano-banana-3-local-open-weight-alternatives.html</loc>
+    <lastmod>2026-12-21</lastmod>
   </url>
 </urlset>

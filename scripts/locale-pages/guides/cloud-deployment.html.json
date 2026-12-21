@@ -346,5 +346,9 @@
   "VRAM & Cloud GPU Cost Calculator": {
     "ar": "حاسبة ذاكرة VRAM وتكلفة GPU السحابية",
     "es": "Calculadora de VRAM y coste de GPU en la nube"
+  },
+  "Nano Banana 3 local: can you run it offline?": {
+    "ar": "Nano Banana 3 محليًا: هل يمكنك تشغيله دون اتصال؟",
+    "es": "Nano Banana 3 local: ¿puedes ejecutarlo sin conexión?"
   }
 }

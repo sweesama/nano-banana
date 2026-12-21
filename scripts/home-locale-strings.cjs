@@ -239,6 +239,8 @@ article('minimax-h3-8gb-vram-requirements', 'هل يعمل MiniMax H3 محليا
 article('rent-cloud-gpu-for-stable-diffusion-comfyui', 'كيف تستأجر GPU سحابية لـ Stable Diffusion وComfyUI', 'Cómo alquilar una GPU en la nube para Stable Diffusion y ComfyUI');
 article('unofficial-nano-banana-exe-apk-download-risks', 'تنزيل Nano Banana للكمبيوتر: الإعداد ومخاطر المثبّتات غير الرسمية', 'Descargar Nano Banana para PC: configuración y riesgos de instaladores no oficiales');
 
+article('nano-banana-3-local-open-weight-alternatives', 'Nano Banana 3 محليًا: هل يمكنك تشغيله دون اتصال؟', 'Nano Banana 3 local: ¿puedes ejecutarlo sin conexión?');
+
 module.exports = {
   meta: {
     ar: {

@@ -526,5 +526,17 @@
   "Nano Banana 3 & 2 Local Model: API Client Install Guide": {
     "ar": "نموذج Nano Banana 3 و2 المحلي: دليل تثبيت عميل API",
     "es": "Modelo local de Nano Banana 3 y 2: guía de instalación del cliente de API"
+  },
+  "Nano Banana 3 local: can you run it offline?": {
+    "ar": "Nano Banana 3 محليًا: هل يمكنك تشغيله دون اتصال؟",
+    "es": "Nano Banana 3 local: ¿puedes ejecutarlo sin conexión?"
+  },
+  "Nano Banana 3 is a hosted Gemini API model, not an offline local model. Compare VRAM, licenses, and Diffusers setups for Qwen, HunyuanImage, Z-Image, GLM-Image.": {
+    "ar": "Nano Banana 3 هو نموذج Gemini API مستضاف، وليس نموذجًا محليًا يعمل دون اتصال. قارن VRAM والتراخيص وإعدادات Diffusers لـ Qwen وHunyuanImage وZ-Image وGLM-Image.",
+    "es": "Nano Banana 3 es un modelo alojado de Gemini API, no un modelo local sin conexión. Compara VRAM, licencias y configuraciones de Diffusers para Qwen, HunyuanImage, Z-Image y GLM-Image."
+  },
+  "Local Models • Dec 21, 2026": {
+    "ar": "النماذج المحلية • 21 ديسمبر 2026",
+    "es": "Modelos locales • 21 dic 2026"
   }
 }

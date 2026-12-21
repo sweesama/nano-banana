@@ -596,13 +596,16 @@
     "category": "Local Models",
     "emoji": "🚀",
     "depth": "deep",
-    "status": "pending",
+    "status": "done",
     "sourceUrls": [
       "https://ai.google.dev/gemini-api/docs/image-generation",
       "https://ai.google.dev/gemini-api/docs/models",
       "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
       "https://www.nano-banana.live/guides/quickstart.html"
-    ]
+    ],
+    "lastAttemptAt": "2026-12-21T09:53:46.999Z",
+    "structuralScore": 100,
+    "sourceAudit": "automated-pass"
   },
   {
     "keyword": "Nano Banana 3 download for PC and Gemini API setup",

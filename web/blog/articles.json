@@ -607,5 +607,22 @@
       "https://www.nano-banana.live/guides/quickstart.html",
       "https://www.nano-banana.live/faq.html"
     ]
+  },
+  {
+    "slug": "nano-banana-3-local-open-weight-alternatives",
+    "publishDate": "2026-12-21",
+    "title": "Nano Banana 3 local: can you run it offline?",
+    "description": "Nano Banana 3 is a hosted Gemini API model, not an offline local model. Compare VRAM, licenses, and Diffusers setups for Qwen, HunyuanImage, Z-Image, GLM-Image.",
+    "category": "Local Models",
+    "emoji": "🚀",
+    "keyword": "Nano Banana 3 local and open-weight alternatives",
+    "structuralScore": 100,
+    "sourceAudit": "automated-pass",
+    "sourceUrls": [
+      "https://ai.google.dev/gemini-api/docs/image-generation",
+      "https://ai.google.dev/gemini-api/docs/models",
+      "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
   }
 ]
