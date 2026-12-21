@@ -19,11 +19,11 @@
   <meta name="color-scheme" content="dark" />
 
   <!-- SEO Optimization -->
-  <title>Nano Banana Quickstart: Local Client, Open Models & API</title>
+  <title>Nano Banana 3 &amp; 2 Quickstart: Local Client, Open Models &amp; API</title>
   <meta name="description"
-    content="Can you run Nano Banana locally? No offline download exists. Use the hosted Google API client or pick open-weight local models (Qwen, HunyuanImage, HiDream) or a rented GPU." />
+    content="Can you run Nano Banana 3 or 2 locally? No offline download exists. Use Google’s API client, pick open-weight models (Qwen, HunyuanImage, Z-Image), or rent a GPU." />
   <meta name="keywords"
-    content="nano banana quickstart, nano banana getting started, gemini image API setup, nano banana 2, Qwen-Image-Edit-2511, HunyuanImage 3.0, HiDream-O1-Image" />
+    content="nano banana 3 local, nano banana 3 quickstart, gemini-nano-banana-3, nano banana quickstart, nano banana getting started, gemini image API setup, nano banana 2, Qwen-Image-Edit-2511, HunyuanImage 3.0, HiDream-O1-Image" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.nano-banana.live/guides/quickstart.html" />
   <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/guides/quickstart.html">
@@ -779,6 +779,55 @@
       margin-top: 16px;
     }
 
+    .vram-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 4px;
+    }
+
+    .vram-filter-btn {
+      cursor: pointer;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--glass-border);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-main);
+      font: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .vram-filter-btn:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: var(--glass-border-hover);
+    }
+
+    .vram-filter-btn.active {
+      background: var(--primary);
+      color: #001428;
+      border-color: var(--primary);
+      font-weight: 700;
+    }
+
+    .vram-picker-panel {
+      margin-top: 12px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1px solid rgba(77, 171, 247, 0.35);
+      background: rgba(77, 171, 247, 0.08);
+      font-size: 0.94rem;
+      line-height: 1.55;
+    }
+
+    .vram-picker-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
     @media (max-width: 760px) {
       .overview-grid {
         grid-template-columns: minmax(0, 1fr);
@@ -821,8 +870,8 @@
     }
   </style>
 <!-- PAGE-METADATA:START -->
-<meta property="og:title" content="Nano Banana Quickstart: Local Client, Open Models &amp; API">
-<meta property="og:description" content="Can you run Nano Banana locally? No offline download exists. Use the hosted Google API client or pick open-weight local models (Qwen, HunyuanImage, HiDream) or a rented GPU.">
+<meta property="og:title" content="Nano Banana 3 &amp; 2 Quickstart: Local Client, Open Models &amp; API">
+<meta property="og:description" content="Can you run Nano Banana 3 or 2 locally? No offline download exists. Use Google’s API client, pick open-weight models (Qwen, HunyuanImage, Z-Image), or rent a GPU.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://www.nano-banana.live/guides/quickstart.html">
 <meta property="og:image" content="https://www.nano-banana.live/og.png">
@@ -831,10 +880,10 @@
 <meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
 <meta property="og:site_name" content="Nano Banana">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Nano Banana Quickstart: Local Client, Open Models &amp; API">
-<meta name="twitter:description" content="Can you run Nano Banana locally? No offline download exists. Use the hosted Google API client or pick open-weight local models (Qwen, HunyuanImage, HiDream) or a rented GPU.">
+<meta name="twitter:title" content="Nano Banana 3 &amp; 2 Quickstart: Local Client, Open Models &amp; API">
+<meta name="twitter:description" content="Can you run Nano Banana 3 or 2 locally? No offline download exists. Use Google’s API client, pick open-weight models (Qwen, HunyuanImage, Z-Image), or rent a GPU.">
 <meta name="twitter:image" content="https://www.nano-banana.live/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"Run Nano Banana Locally?","description":"Can you run Nano Banana locally? No offline download exists. Use the hosted Google API client or pick open-weight local models (Qwen, HunyuanImage, HiDream) or a rented GPU.","url":"https://www.nano-banana.live/guides/quickstart.html","headline":"Nano Banana Quickstart","dateModified":"2026-12-21","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/guides/quickstart.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.nano-banana.live/"},{"@type":"ListItem","position":2,"name":"Quickstart","item":"https://www.nano-banana.live/guides/quickstart.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"Run Nano Banana Locally?","description":"Can you run Nano Banana 3 or 2 locally? No offline download exists. Use Google’s API client, pick open-weight models (Qwen, HunyuanImage, Z-Image), or rent a GPU.","url":"https://www.nano-banana.live/guides/quickstart.html","headline":"Nano Banana Quickstart","dateModified":"2026-12-21","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/guides/quickstart.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.nano-banana.live/"},{"@type":"ListItem","position":2,"name":"Quickstart","item":"https://www.nano-banana.live/guides/quickstart.html"}]}]}</script>
 <!-- PAGE-METADATA:END -->
 </head>
 
@@ -870,14 +919,14 @@
 
     <section class="section" id="download-offline">
       <h2>Can You Run Nano Banana Locally? Download and Offline Status</h2>
-      <p><strong>You cannot download Nano Banana, and it does not work offline.</strong> It is Google’s hosted Gemini image model with no public weights or official Windows .exe. A Python script runs locally as an API client only and still needs an internet connection; do not install unofficial .exe or APK installers.</p>
+      <p><strong>You cannot download Nano Banana 3 or 2, and neither works offline.</strong> Both are Google’s hosted Gemini image models (<code>gemini-nano-banana-3</code>, <code>gemini-nano-banana-2.1</code>, <code>gemini-3.1-flash-image</code>) with no public weights or official Windows .exe. A Python script runs locally as an API client only and still needs an internet connection; do not install unofficial .exe or APK installers.</p>
     </section>
 
     <div class="route-cards" id="choose-route">
       <div class="route-card" id="route-api">
         <span class="badge badge-gray route-card-badge">No GPU Needed</span>
         <h3>1. Use the Official API</h3>
-        <p>Call Google’s hosted Nano Banana 2.1 or Gemini 3.1 Flash Image model in Gemini App, AI Studio, or a local Python script.</p>
+        <p>Call Google’s hosted Nano Banana 3 (<code>gemini-nano-banana-3</code>), 2.1, or 2 in Gemini App, AI Studio, or a local Python script.</p>
         <div class="route-card-actions">
           <a href="#nano-banana" class="btn btn-primary">Setup API Client</a>
           <a href="../blog/how-to-run-locally.html" class="btn btn-glass">Python Guide</a>
@@ -1078,6 +1127,36 @@
           <p>Match your graphics card VRAM to a verified open-weight release before reading full install commands.</p>
         </div>
       </div>
+      <div class="vram-filter-bar" role="group" aria-label="Filter open models by GPU VRAM">
+        <button type="button" class="vram-filter-btn active" data-vram-filter="all" aria-pressed="true">All GPUs</button>
+        <button type="button" class="vram-filter-btn" data-vram-filter="8" aria-pressed="false">No GPU / ≤ 8 GB</button>
+        <button type="button" class="vram-filter-btn" data-vram-filter="16" aria-pressed="false">12–16 GB VRAM</button>
+        <button type="button" class="vram-filter-btn" data-vram-filter="24" aria-pressed="false">24 GB VRAM</button>
+        <button type="button" class="vram-filter-btn" data-vram-filter="multi" aria-pressed="false">Multi-GPU / Cloud</button>
+      </div>
+      <div class="vram-picker-panel" data-vram-panel="8" hidden>
+        <p style="margin:0;"><strong>No verified 2026 top-10 open-weight release fits 8 GB VRAM natively.</strong> Use Google’s hosted Nano Banana 3 API without a GPU, or rent a 24 GB+ cloud GPU by the hour.</p>
+        <div class="vram-picker-actions">
+          <a href="#nano-banana" class="btn btn-glass">Setup API Client</a>
+          <a href="https://runpod.io?ref=jcni0c53" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-primary" data-track="runpod_signup">Launch RunPod →</a>
+          <a href="https://cloud.vast.ai/?ref_id=913297" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-glass" data-track="vastai_signup">Browse Vast.ai →</a>
+        </div>
+        <p class="route-disclosure" style="margin:8px 0 0;">Referral links: qualifying usage may support this site at no extra cost to you.</p>
+      </div>
+      <div class="vram-picker-panel" data-vram-panel="16" hidden>
+        <p style="margin:0;"><strong>Best single-GPU local option:</strong> <a href="#z-image">Z-Image / Turbo</a> fits consumer 16 GB cards for fast 8-step generation. Check variant details before running larger 20B+ models, or <a href="#route-cloud">rent a 24 GB+ cloud GPU</a>.</p>
+      </div>
+      <div class="vram-picker-panel" data-vram-panel="24" hidden>
+        <p style="margin:0;"><strong>24 GB unlocks strong local runs:</strong> try <a href="#glm-image">GLM-Image</a> and <a href="#z-image">Z-Image / Turbo</a> locally; verify offload settings for <a href="#hidream-o1-image">HiDream-O1-Image</a>, or use <a href="#route-cloud">cloud GPUs</a> for multi-GPU releases.</p>
+      </div>
+      <div class="vram-picker-panel" data-vram-panel="multi" hidden>
+        <p style="margin:0;">Multi-GPU or cloud rental is recommended for <a href="#qwen-image">Qwen-Image-Edit-2511</a>, <a href="#hunyuan-image">HunyuanImage 3.0</a>, and <a href="minimax-h3-locally.html">MiniMax H3</a>. Check current inventory and stop Pods when done.</p>
+        <div class="vram-picker-actions">
+          <a href="https://runpod.io?ref=jcni0c53" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-primary" data-track="runpod_signup">Launch RunPod →</a>
+          <a href="https://cloud.vast.ai/?ref_id=913297" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-glass" data-track="vastai_signup">Browse Vast.ai →</a>
+        </div>
+        <p class="route-disclosure" style="margin:8px 0 0;">Referral links: qualifying usage may support this site at no extra cost to you.</p>
+      </div>
       <div class="table-wrapper" style="margin-top: 14px;">
         <table class="data-table">
           <thead>
@@ -1090,49 +1169,49 @@
             </tr>
           </thead>
           <tbody>
-              <tr>
+              <tr data-vram-tier="8">
                 <td><strong>≤ 8 GB VRAM</strong></td>
                 <td><a href="../blog/hardware-requirements.html">Hardware and VRAM guide</a></td>
                 <td>No verified 2026 top-10 open-weight release at 8 GB yet</td>
                 <td><span class="badge badge-gray">Cloud API or GPU rental</span></td>
                 <td><a href="#route-cloud">Cloud or GPU options →</a></td>
               </tr>
-              <tr>
+              <tr data-vram-tier="16">
                 <td><strong>12–16 GB VRAM</strong></td>
                 <td><a href="#z-image">Z-Image / Turbo</a></td>
                 <td>Fast 8-step local generation on single GPUs</td>
                 <td><span class="badge badge-primary">Open weights</span></td>
                 <td><a href="#z-image">Install guide →</a></td>
               </tr>
-              <tr>
+              <tr data-vram-tier="24">
                 <td><strong>24 GB VRAM</strong></td>
                 <td><a href="#glm-image">GLM-Image</a></td>
                 <td>Dense knowledge layouts and glyph text rendering</td>
                 <td><span class="badge badge-primary">Open weights</span></td>
                 <td><a href="#glm-image">Install guide →</a></td>
               </tr>
-              <tr>
+              <tr data-vram-tier="multi">
                 <td><strong>Multi-GPU / Cloud</strong></td>
                 <td><a href="#qwen-image">Qwen-Image-Edit-2511</a></td>
                 <td>Image editing, subject consistency, LoRA workflows</td>
                 <td><span class="badge badge-primary">Apache-2.0</span></td>
                 <td><a href="#qwen-image">Install guide →</a></td>
               </tr>
-              <tr>
+              <tr data-vram-tier="multi">
                 <td><strong>Multi-GPU / Cloud</strong></td>
                 <td><a href="#hunyuan-image">HunyuanImage 3.0</a></td>
                 <td>CoT reasoning, editing, multi-image fusion (up to 3 inputs)</td>
                 <td><span class="badge badge-primary">Tencent Hunyuan Community License</span></td>
                 <td><a href="#hunyuan-image">Install guide →</a></td>
               </tr>
-              <tr>
+              <tr data-vram-tier="multi">
                 <td><strong>Multi-GPU / Cloud</strong></td>
                 <td><a href="minimax-h3-locally.html">MiniMax H3</a></td>
                 <td>Native T2I and T2VA generation (~108 GB weights)</td>
                 <td><span class="badge badge-primary">Open weights</span></td>
                 <td><a href="minimax-h3-locally.html">Install guide →</a></td>
               </tr>
-              <tr>
+              <tr data-vram-tier="verify">
                 <td><strong>Verify exact variant</strong></td>
                 <td><a href="#hidream-o1-image">HiDream-O1-Image</a></td>
                 <td>Long-text rendering, instruction editing, up to 2048px</td>
@@ -2339,7 +2418,43 @@ client = genai.Client()</code></pre>
       });
     })();
   </script>
-<script defer src="/opt-in-replay.js"></script>
+  <script>
+    (function () {
+      const picker = document.getElementById('gpu-model-picker');
+      if (!picker) return;
+      const buttons = picker.querySelectorAll('[data-vram-filter]');
+      const rows = picker.querySelectorAll('tbody tr[data-vram-tier]');
+      const panels = picker.querySelectorAll('[data-vram-panel]');
+      const matchMap = {
+        all: null,
+        '8': ['8'],
+        '16': ['16', 'verify'],
+        '24': ['24', '16', 'verify'],
+        multi: ['multi', 'verify'],
+      };
+      function selectTier(tier) {
+        buttons.forEach((btn) => {
+          const active = btn.getAttribute('data-vram-filter') === tier;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        const allowed = matchMap[tier];
+        rows.forEach((row) => {
+          const rowTier = row.getAttribute('data-vram-tier');
+          row.hidden = Boolean(allowed && !allowed.includes(rowTier));
+        });
+        panels.forEach((panel) => {
+          panel.hidden = panel.getAttribute('data-vram-panel') !== tier;
+        });
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'gpu_vram_filter', { vram_tier: tier });
+        }
+      }
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => selectTier(btn.getAttribute('data-vram-filter')));
+      });
+    })();
+  </script>
 </body>
 
 </html>

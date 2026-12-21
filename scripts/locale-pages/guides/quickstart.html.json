@@ -2692,7 +2692,7 @@
     "es": "Sincronizado el:"
   },
   "Browse Vast.ai →": {
-    "ar": "تصفح Vast.ai ←",
+    "ar": "تصفّح Vast.ai ←",
     "es": "Explorar Vast.ai →"
   },
   "Referral links: qualifying usage may support this site at no extra cost to you. Check": {
@@ -2726,5 +2726,117 @@
   "How to Rent a Cloud GPU for Stable Diffusion and ComfyUI": {
     "ar": "كيف تستأجر GPU سحابية لـ Stable Diffusion وComfyUI",
     "es": "Cómo alquilar una GPU en la nube para Stable Diffusion y ComfyUI"
+  },
+  "Filter open models by GPU VRAM": {
+    "ar": "تصفية النماذج المفتوحة حسب ذاكرة GPU VRAM",
+    "es": "Filtrar modelos abiertos por VRAM de GPU"
+  },
+  "All GPUs": {
+    "ar": "جميع البطاقات",
+    "es": "Todas las GPUs"
+  },
+  "No GPU / ≤ 8 GB": {
+    "ar": "بلا GPU / ≤ 8 GB",
+    "es": "Sin GPU / ≤ 8 GB"
+  },
+  "No verified 2026 top-10 open-weight release fits 8 GB VRAM natively.": {
+    "ar": "لا يوجد إصدار مفتوح الأوزان مُتحقّق ضمن أفضل 10 لعام 2026 يعمل أصلياً على 8 GB VRAM.",
+    "es": "Ningún modelo abierto verificado del top 10 de 2026 cabe de forma nativa en 8 GB de VRAM."
+  },
+  "Use Google’s hosted Nano Banana 3 API without a GPU, or rent a 24 GB+ cloud GPU by the hour.": {
+    "ar": "استخدم واجهة Nano Banana 3 السحابية من Google بدون GPU، أو استأجر بطاقة سحابية بسعة 24 GB+ بالساعة.",
+    "es": "Usa la API alojada Nano Banana 3 de Google sin GPU o alquila una GPU en la nube de 24 GB+ por hora."
+  },
+  "Referral links: qualifying usage may support this site at no extra cost to you.": {
+    "ar": "روابط إحالة: الاستخدام المؤهل قد يدعم هذا الموقع دون أي تكلفة إضافية عليك.",
+    "es": "Enlaces de referido: el uso válido puede apoyar este sitio sin coste adicional para ti."
+  },
+  "Best single-GPU local option:": {
+    "ar": "أفضل خيار محلي على بطاقة واحدة:",
+    "es": "Mejor opción local en una sola GPU:"
+  },
+  "fits consumer 16 GB cards for fast 8-step generation. Check variant details before running larger 20B+ models, or": {
+    "ar": "يناسب بطاقات 16 GB للتوليد السريع بـ 8 خطوات. تحقق من تفاصيل النسخة قبل تشغيل نماذج 20B+ الأكبر، أو",
+    "es": "cabe en tarjetas de consumo de 16 GB para generar rápido en 8 pasos. Verifica los detalles de la variante antes de probar modelos de 20B+, o"
+  },
+  "rent a 24 GB+ cloud GPU": {
+    "ar": "استأجر بطاقة سحابية بسعة 24 GB+",
+    "es": "alquila una GPU en la nube de 24 GB+"
+  },
+  "24 GB unlocks strong local runs:": {
+    "ar": "توفر 24 GB تشغيلاً محلياً قوياً:",
+    "es": "24 GB permiten ejecuciones locales potentes:"
+  },
+  "try": {
+    "ar": "جرّب",
+    "es": "prueba"
+  },
+  "locally; verify offload settings for": {
+    "ar": "محلياً؛ وتحقق من إعدادات التفريغ لنموذج",
+    "es": "en local; verifica los ajustes de offload para"
+  },
+  "or use": {
+    "ar": "أو استخدم",
+    "es": "o usa"
+  },
+  "cloud GPUs": {
+    "ar": "بطاقات GPU السحابية",
+    "es": "GPUs en la nube"
+  },
+  "for multi-GPU releases.": {
+    "ar": "للإصدارات متعددة البطاقات.",
+    "es": "para versiones multi-GPU."
+  },
+  "Multi-GPU or cloud rental is recommended for": {
+    "ar": "يُنصح بتعدد البطاقات أو الاستئجار السحابي لنماذج",
+    "es": "Se recomienda multi-GPU o alquiler en la nube para"
+  },
+  "Check current inventory and stop Pods when done.": {
+    "ar": "تحقق من التوفر الحالي وأوقف الوحدات فور الانتهاء.",
+    "es": "Comprueba la disponibilidad actual y detén los Pods al terminar."
+  },
+  "Nano Banana 3 & 2 Quickstart: Local Client, Open Models & API": {
+    "ar": "بداية سريعة لـ Nano Banana 3 و2: عميل محلي ونماذج مفتوحة وAPI",
+    "es": "Inicio rápido de Nano Banana 3 y 2: cliente local, modelos abiertos y API"
+  },
+  "Nano Banana 3 &amp; 2 Quickstart: Local Client, Open Models &amp; API": {
+    "ar": "بداية سريعة لـ Nano Banana 3 و2: عميل محلي ونماذج مفتوحة وAPI",
+    "es": "Inicio rápido de Nano Banana 3 y 2: cliente local, modelos abiertos y API"
+  },
+  "Can you run Nano Banana 3 or 2 locally? No offline download exists. Use Google’s API client, pick open-weight models (Qwen, HunyuanImage, Z-Image), or rent a GPU.": {
+    "ar": "هل يمكنك تشغيل Nano Banana 3 أو 2 محلياً؟ لا يوجد تنزيل دون اتصال. استخدم عميل Google API، أو اختر نماذج مفتوحة الأوزان (Qwen وHunyuanImage وZ-Image)، أو استأجر GPU.",
+    "es": "¿Se puede ejecutar Nano Banana 3 o 2 en local? No existe descarga sin conexión. Usa el cliente de la API de Google, elige modelos de pesos abiertos (Qwen, HunyuanImage, Z-Image) o alquila una GPU."
+  },
+  "You cannot download Nano Banana 3 or 2, and neither works offline.": {
+    "ar": "لا يمكنك تنزيل Nano Banana 3 أو 2، ولا يعمل أي منهما دون اتصال.",
+    "es": "No puedes descargar Nano Banana 3 ni 2, y ninguno funciona sin conexión."
+  },
+  "Both are Google’s hosted Gemini image models (": {
+    "ar": "كلاهما نموذجا صور Gemini مستضافان لدى Google (",
+    "es": "Ambos son modelos de imagen de Gemini alojados por Google ("
+  },
+  ",": {
+    "ar": "،",
+    "es": ","
+  },
+  ") with no public weights or official Windows .exe. A Python script runs locally as an API client only and still needs an internet connection; do not install unofficial .exe or APK installers.": {
+    "ar": ") دون أوزان عامة أو ملف .exe رسمي لنظام Windows. يعمل سكربت Python محلياً كعميل API فقط وما زال يحتاج إلى الإنترنت؛ لا تثبّت ملفات .exe أو APK غير الرسمية.",
+    "es": ") sin pesos públicos ni un .exe oficial para Windows. Un script de Python se ejecuta en local solo como cliente de la API y sigue necesitando conexión a internet; no instales instaladores .exe ni APK no oficiales."
+  },
+  "Call Google’s hosted Nano Banana 3 (": {
+    "ar": "استدعِ نموذج Nano Banana 3 المستضاف من Google (",
+    "es": "Llama al modelo alojado Nano Banana 3 de Google ("
+  },
+  "), 2.1, or 2 in Gemini App, AI Studio, or a local Python script.": {
+    "ar": ") أو 2.1 أو 2 في تطبيق Gemini أو AI Studio أو سكربت Python محلي.",
+    "es": "), 2.1 o 2 en la app de Gemini, AI Studio o un script local de Python."
+  },
+  ", or use": {
+    "ar": "، أو استخدم",
+    "es": ", o usa"
+  },
+  ". Check current inventory and stop Pods when done.": {
+    "ar": ". تحقق من التوفر الحالي وأوقف الوحدات فور الانتهاء.",
+    "es": ". Comprueba la disponibilidad actual y detén los Pods al terminar."
   }
 }

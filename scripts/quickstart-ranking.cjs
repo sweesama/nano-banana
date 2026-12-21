@@ -212,6 +212,96 @@ const FIXED_LOCALE_STRINGS = {
     ar: 'توليد صور وصوت/فيديو أصلي (حوالي 108 GB أوزان)',
     es: 'Generación nativa T2I y T2VA (~108 GB de pesos)',
   },
+  'Filter open models by GPU VRAM': {
+    ar: 'تصفية النماذج المفتوحة حسب ذاكرة GPU VRAM',
+    es: 'Filtrar modelos abiertos por VRAM de GPU',
+  },
+  'All GPUs': {
+    ar: 'جميع البطاقات',
+    es: 'Todas las GPUs',
+  },
+  'No GPU / ≤ 8 GB': {
+    ar: 'بلا GPU / ≤ 8 GB',
+    es: 'Sin GPU / ≤ 8 GB',
+  },
+  'No verified 2026 top-10 open-weight release fits 8 GB VRAM natively.': {
+    ar: 'لا يوجد إصدار مفتوح الأوزان مُتحقّق ضمن أفضل 10 لعام 2026 يعمل أصلياً على 8 GB VRAM.',
+    es: 'Ningún modelo abierto verificado del top 10 de 2026 cabe de forma nativa en 8 GB de VRAM.',
+  },
+  'Use Google’s hosted Nano Banana 3 API without a GPU, or rent a 24 GB+ cloud GPU by the hour.': {
+    ar: 'استخدم واجهة Nano Banana 3 السحابية من Google بدون GPU، أو استأجر بطاقة سحابية بسعة 24 GB+ بالساعة.',
+    es: 'Usa la API alojada Nano Banana 3 de Google sin GPU o alquila una GPU en la nube de 24 GB+ por hora.',
+  },
+  'Setup API Client': {
+    ar: 'إعداد عميل API',
+    es: 'Configurar cliente API',
+  },
+  'Launch RunPod →': {
+    ar: 'افتح RunPod ←',
+    es: 'Abrir RunPod →',
+  },
+  'Browse Vast.ai →': {
+    ar: 'تصفّح Vast.ai ←',
+    es: 'Explorar Vast.ai →',
+  },
+  'Referral links: qualifying usage may support this site at no extra cost to you.': {
+    ar: 'روابط إحالة: الاستخدام المؤهل قد يدعم هذا الموقع دون أي تكلفة إضافية عليك.',
+    es: 'Enlaces de referido: el uso válido puede apoyar este sitio sin coste adicional para ti.',
+  },
+  'Best single-GPU local option:': {
+    ar: 'أفضل خيار محلي على بطاقة واحدة:',
+    es: 'Mejor opción local en una sola GPU:',
+  },
+  'fits consumer 16 GB cards for fast 8-step generation. Check variant details before running larger 20B+ models, or': {
+    ar: 'يناسب بطاقات 16 GB للتوليد السريع بـ 8 خطوات. تحقق من تفاصيل النسخة قبل تشغيل نماذج 20B+ الأكبر، أو',
+    es: 'cabe en tarjetas de consumo de 16 GB para generar rápido en 8 pasos. Verifica los detalles de la variante antes de probar modelos de 20B+, o',
+  },
+  'rent a 24 GB+ cloud GPU': {
+    ar: 'استأجر بطاقة سحابية بسعة 24 GB+',
+    es: 'alquila una GPU en la nube de 24 GB+',
+  },
+  '24 GB unlocks strong local runs:': {
+    ar: 'توفر 24 GB تشغيلاً محلياً قوياً:',
+    es: '24 GB permiten ejecuciones locales potentes:',
+  },
+  'try': {
+    ar: 'جرّب',
+    es: 'prueba',
+  },
+  'and': {
+    ar: 'و',
+    es: 'y',
+  },
+  'locally; verify offload settings for': {
+    ar: 'محلياً؛ وتحقق من إعدادات التفريغ لنموذج',
+    es: 'en local; verifica los ajustes de offload para',
+  },
+  ', or use': {
+    ar: '، أو استخدم',
+    es: ', o usa',
+  },
+  'cloud GPUs': {
+    ar: 'بطاقات GPU السحابية',
+    es: 'GPUs en la nube',
+  },
+  'for multi-GPU releases.': {
+    ar: 'للإصدارات متعددة البطاقات.',
+    es: 'para versiones multi-GPU.',
+  },
+  'Multi-GPU or cloud rental is recommended for': {
+    ar: 'يُنصح بتعدد البطاقات أو الاستئجار السحابي لنماذج',
+    es: 'Se recomienda multi-GPU o alquiler en la nube para',
+  },
+  '. Check current inventory and stop Pods when done.': {
+    ar: '. تحقق من التوفر الحالي وأوقف الوحدات فور الانتهاء.',
+    es: '. Comprueba la disponibilidad actual y detén los Pods al terminar.',
+  },
+  'HiDream-O1-Image': { ar: 'HiDream-O1-Image', es: 'HiDream-O1-Image' },
+  'Z-Image / Turbo': { ar: 'Z-Image / Turbo', es: 'Z-Image / Turbo' },
+  'GLM-Image': { ar: 'GLM-Image', es: 'GLM-Image' },
+  'Qwen-Image-Edit-2511': { ar: 'Qwen-Image-Edit-2511', es: 'Qwen-Image-Edit-2511' },
+  'HunyuanImage 3.0': { ar: 'HunyuanImage 3.0', es: 'HunyuanImage 3.0' },
+  'MiniMax H3': { ar: 'MiniMax H3', es: 'MiniMax H3' },
   ...AUTO_LOCALE_STRINGS,
 };
 
@@ -459,9 +549,10 @@ function renderModelDirectory(registry = []) {
 
   const rows = [];
   for (const tier of tiers) {
+    const tierAttr = tier.key ?? 'verify';
     const matches = openEntries.filter(entry => (entry.vramTier ?? null) === tier.key);
     if (tier.key === '8' && matches.length === 0) {
-      rows.push(`              <tr>
+      rows.push(`              <tr data-vram-tier="${tierAttr}">
                 <td><strong>${escapeHtml(tier.label)}</strong></td>
                 <td><a href="../blog/hardware-requirements.html">Hardware and VRAM guide</a></td>
                 <td>No verified 2026 top-10 open-weight release at 8 GB yet</td>
@@ -471,7 +562,7 @@ function renderModelDirectory(registry = []) {
       continue;
     }
     for (const entry of matches) {
-      rows.push(`              <tr>
+      rows.push(`              <tr data-vram-tier="${tierAttr}">
                 <td><strong>${escapeHtml(tier.label)}</strong></td>
                 <td><a href="${escapeHtml(entry.localRoute)}">${escapeHtml(entry.name)}</a></td>
                 <td>${escapeHtml(entry.bestFor || '')}</td>
@@ -488,6 +579,36 @@ function renderModelDirectory(registry = []) {
           <h3>Pick an open model by your GPU</h3>
           <p>Match your graphics card VRAM to a verified open-weight release before reading full install commands.</p>
         </div>
+      </div>
+      <div class="vram-filter-bar" role="group" aria-label="Filter open models by GPU VRAM">
+        <button type="button" class="vram-filter-btn active" data-vram-filter="all" aria-pressed="true">All GPUs</button>
+        <button type="button" class="vram-filter-btn" data-vram-filter="8" aria-pressed="false">No GPU / ≤ 8 GB</button>
+        <button type="button" class="vram-filter-btn" data-vram-filter="16" aria-pressed="false">12–16 GB VRAM</button>
+        <button type="button" class="vram-filter-btn" data-vram-filter="24" aria-pressed="false">24 GB VRAM</button>
+        <button type="button" class="vram-filter-btn" data-vram-filter="multi" aria-pressed="false">Multi-GPU / Cloud</button>
+      </div>
+      <div class="vram-picker-panel" data-vram-panel="8" hidden>
+        <p style="margin:0;"><strong>No verified 2026 top-10 open-weight release fits 8 GB VRAM natively.</strong> Use Google’s hosted Nano Banana 3 API without a GPU, or rent a 24 GB+ cloud GPU by the hour.</p>
+        <div class="vram-picker-actions">
+          <a href="#nano-banana" class="btn btn-glass">Setup API Client</a>
+          <a href="https://runpod.io?ref=jcni0c53" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-primary" data-track="runpod_signup">Launch RunPod →</a>
+          <a href="https://cloud.vast.ai/?ref_id=913297" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-glass" data-track="vastai_signup">Browse Vast.ai →</a>
+        </div>
+        <p class="route-disclosure" style="margin:8px 0 0;">Referral links: qualifying usage may support this site at no extra cost to you.</p>
+      </div>
+      <div class="vram-picker-panel" data-vram-panel="16" hidden>
+        <p style="margin:0;"><strong>Best single-GPU local option:</strong> <a href="#z-image">Z-Image / Turbo</a> fits consumer 16 GB cards for fast 8-step generation. Check variant details before running larger 20B+ models, or <a href="#route-cloud">rent a 24 GB+ cloud GPU</a>.</p>
+      </div>
+      <div class="vram-picker-panel" data-vram-panel="24" hidden>
+        <p style="margin:0;"><strong>24 GB unlocks strong local runs:</strong> try <a href="#glm-image">GLM-Image</a> and <a href="#z-image">Z-Image / Turbo</a> locally; verify offload settings for <a href="#hidream-o1-image">HiDream-O1-Image</a>, or use <a href="#route-cloud">cloud GPUs</a> for multi-GPU releases.</p>
+      </div>
+      <div class="vram-picker-panel" data-vram-panel="multi" hidden>
+        <p style="margin:0;">Multi-GPU or cloud rental is recommended for <a href="#qwen-image">Qwen-Image-Edit-2511</a>, <a href="#hunyuan-image">HunyuanImage 3.0</a>, and <a href="minimax-h3-locally.html">MiniMax H3</a>. Check current inventory and stop Pods when done.</p>
+        <div class="vram-picker-actions">
+          <a href="https://runpod.io?ref=jcni0c53" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-primary" data-track="runpod_signup">Launch RunPod →</a>
+          <a href="https://cloud.vast.ai/?ref_id=913297" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-glass" data-track="vastai_signup">Browse Vast.ai →</a>
+        </div>
+        <p class="route-disclosure" style="margin:8px 0 0;">Referral links: qualifying usage may support this site at no extra cost to you.</p>
       </div>
       <div class="table-wrapper" style="margin-top: 14px;">
         <table class="data-table">

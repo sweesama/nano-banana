@@ -583,6 +583,70 @@
     "sourceAudit": "automated-pass"
   },
   {
+    "keyword": "Nano Banana 3 local and open-weight alternatives",
+    "titleTerm": "Nano Banana 3 local",
+    "searchQueries": [
+      "nano banana 3 local",
+      "run nano banana 3 locally",
+      "nano banana 3 offline",
+      "is nano banana 3 open source",
+      "nano banana 3 local model"
+    ],
+    "slug": "nano-banana-3-local-open-weight-alternatives",
+    "category": "Local Models",
+    "emoji": "🚀",
+    "depth": "deep",
+    "status": "pending",
+    "sourceUrls": [
+      "https://ai.google.dev/gemini-api/docs/image-generation",
+      "https://ai.google.dev/gemini-api/docs/models",
+      "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+      "https://www.nano-banana.live/guides/quickstart.html"
+    ]
+  },
+  {
+    "keyword": "Nano Banana 3 download for PC and Gemini API setup",
+    "titleTerm": "Nano Banana 3",
+    "searchQueries": [
+      "nano banana 3 download",
+      "download nano banana 3 for pc",
+      "gemini-nano-banana-3 python setup",
+      "how to use nano banana 3 on pc"
+    ],
+    "slug": "nano-banana-3-download-pc-api-setup",
+    "category": "API Guide",
+    "emoji": "⚡",
+    "depth": "standard",
+    "status": "pending",
+    "sourceUrls": [
+      "https://ai.google.dev/gemini-api/docs/image-generation",
+      "https://ai.google.dev/gemini-api/docs/models",
+      "https://www.nano-banana.live/guides/quickstart.html",
+      "https://www.nano-banana.live/blog/how-to-run-locally.html"
+    ]
+  },
+  {
+    "keyword": "Nano Banana 3 versus Qwen Image Edit local workflow",
+    "titleTerm": "Nano Banana 3",
+    "searchQueries": [
+      "nano banana 3 vs qwen image edit",
+      "nano banana 3 local alternative for editing",
+      "nano banana 3 alpha transparency vs open models",
+      "nano banana 3 vs open source image models"
+    ],
+    "slug": "nano-banana-3-vs-qwen-image-edit-local",
+    "category": "Comparisons",
+    "emoji": "⚖️",
+    "depth": "deep",
+    "status": "pending",
+    "sourceUrls": [
+      "https://ai.google.dev/gemini-api/docs/image-generation",
+      "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+      "https://www.nano-banana.live/guides/quickstart.html",
+      "https://www.nano-banana.live/benchmarks/"
+    ]
+  },
+  {
     "keyword": "Nano Banana GitHub official SDK versus unofficial clones",
     "titleTerm": "Nano Banana GitHub",
     "searchQueries": [

@@ -226,5 +226,21 @@
   "Microsoft privacy statement": {
     "ar": "بيان خصوصية Microsoft",
     "es": "Privacidad de Microsoft"
+  },
+  "Microsoft Clarity:": {
+    "ar": "Microsoft Clarity:",
+    "es": "Microsoft Clarity:"
+  },
+  "We use Microsoft Clarity to understand how visitors interact with our pages through heatmaps, scroll depth, and session replay (sensitive content is masked by Clarity's default settings). See the": {
+    "ar": "نستخدم Microsoft Clarity لفهم كيفية تفاعل الزوار مع صفحاتنا عبر الخرائط الحرارية وعمق التمرير وإعادة تشغيل الجلسات (يتم إخفاء المحتوى الحساس بإعدادات Clarity الافتراضية). راجع",
+    "es": "Usamos Microsoft Clarity para entender cómo interactúan los visitantes con nuestras páginas mediante mapas de calor, profundidad de desplazamiento y reproducción de sesiones (el contenido sensible se oculta con la configuración predeterminada de Clarity). Consulta la"
+  },
+  "Microsoft Privacy Statement": {
+    "ar": "بيان خصوصية Microsoft",
+    "es": "Declaración de privacidad de Microsoft"
+  },
+  "for details.": {
+    "ar": "لمزيد من التفاصيل.",
+    "es": "para más detalles."
   }
 }

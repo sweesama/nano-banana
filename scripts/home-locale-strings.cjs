@@ -24,14 +24,14 @@ add(
   '<strong>Nano Banana es el modelo de imagen de Gemini alojado por Google</strong> sin instalador oficial sin conexión. Elige tu ruta rápido: llama a la API alojada mediante Python, compara modelos autoalojables de pesos abiertos (<strong>Qwen-Image-Edit-2511</strong>, <strong>HiDream-O1-Image</strong>, <strong>Z-Image Turbo</strong>, <strong>HunyuanImage 3.0</strong>) o consulta las comparativas en directo.'
 );
 add(
-  'Looking for a Nano Banana 2 local model ? That guide installs the Python API client only—use Quickstart to match open models to your GPU or check short answers on the FAQ .',
-  'هل تبحث عن <a href="blog/how-to-run-locally.html">نموذج نانو بنانا ' + ltr('2') + ' المحلي</a>؟ ذلك الدليل يثبّت عميل بايثون فقط—استخدم <a href="guides/quickstart.html">البداية السريعة</a> لمطابقة النماذج المفتوحة مع بطاقتك أو راجع <a href="faq.html">الأسئلة الشائعة</a>.',
-  '¿Buscas un <a href="blog/how-to-run-locally.html">modelo local de Nano Banana 2</a>? Esa guía instala solo el cliente de Python: usa el <a href="guides/quickstart.html">Inicio rápido</a> para elegir modelo según tu GPU o consulta las respuestas breves en las <a href="faq.html">preguntas frecuentes</a>.'
+  'Looking for a Nano Banana 3 or 2 local model ? That guide installs the Python API client only—use Quickstart to match open models to your GPU or check short answers on the FAQ .',
+  'هل تبحث عن <a href="blog/how-to-run-locally.html">نموذج نانو بنانا ' + ltr('3') + ' أو ' + ltr('2') + ' المحلي</a>؟ ذلك الدليل يثبّت عميل بايثون فقط—استخدم <a href="guides/quickstart.html">البداية السريعة</a> لمطابقة النماذج المفتوحة مع بطاقتك أو راجع <a href="faq.html">الأسئلة الشائعة</a>.',
+  '¿Buscas un <a href="blog/how-to-run-locally.html">modelo local de Nano Banana 3 o 2</a>? Esa guía instala solo el cliente de Python: usa el <a href="guides/quickstart.html">Inicio rápido</a> para elegir modelo según tu GPU o consulta las respuestas breves en las <a href="faq.html">preguntas frecuentes</a>.'
 );
 add(
-  'Model selection checked October 9, 2026 : Google now recommends Nano Banana 2.1 for new projects . Nano Banana 2 examples here remain explicitly versioned; a newer API model does not change the cloud/local distinction.',
-  'رُوجعت تسمية النموذج في <time datetime="2026-10-09">9 أكتوبر 2026</time>: توصي Google الآن بـ<a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">نانو بنانا ' + ltr('2.1') + ' للمشاريع الجديدة</a>. أمثلة نانو بنانا ' + ltr('2') + ' هنا تبقى مربوطة بإصدارها الصريح، ونموذج أحدث في الواجهة لا يغيّر الفرق بين السحابة والتشغيل المحلي.',
-  'La selección de modelo se revisó el <time datetime="2026-10-09">9 de octubre de 2026</time>: Google recomienda ahora <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Nano Banana 2.1 para proyectos nuevos</a>. Los ejemplos de Nano Banana 2 en esta página siguen identificados por versión; un modelo más nuevo de la API no cambia la distinción entre nube y local.'
+  'Model selection checked December 21, 2026 : Google now recommends Nano Banana 3 for new projects , alongside Nano Banana 2.1 and 2. Newer API versions do not change the cloud/local distinction.',
+  'رُوجعت تسمية النموذج في <time datetime="2026-12-21">21 ديسمبر 2026</time>: توصي Google الآن بـ<a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">نانو بنانا ' + ltr('3') + ' للمشاريع الجديدة</a> إلى جانب نانو بنانا ' + ltr('2.1') + ' و' + ltr('2') + '. الإصدارات الأحدث في الواجهة لا تغيّر الفرق بين السحابة والتشغيل المحلي.',
+  'La selección de modelo se revisó el <time datetime="2026-12-21">21 de diciembre de 2026</time>: Google recomienda ahora <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Nano Banana 3 para proyectos nuevos</a>, junto con Nano Banana 2.1 y 2. Las versiones más recientes de la API no cambian la distinción entre nube y local.'
 );
 add(
   'Open Quickstart See Benchmarks Python API Guide',
