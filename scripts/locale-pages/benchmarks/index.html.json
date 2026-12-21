@@ -342,5 +342,45 @@
   "Microsoft AI": {
     "ar": "Microsoft AI",
     "es": "Microsoft AI"
+  },
+  "December 21, 2026": {
+    "ar": "21 ديسمبر 2026",
+    "es": "21 de diciembre de 2026"
+  },
+  "Nano Banana 3": {
+    "ar": "Nano Banana 3",
+    "es": "Nano Banana 3"
+  },
+  "MAI-Image-2.7": {
+    "ar": "MAI-Image-2.7",
+    "es": "MAI-Image-2.7"
+  },
+  "MAI-Image-2.7-Flash": {
+    "ar": "MAI-Image-2.7-Flash",
+    "es": "MAI-Image-2.7-Flash"
+  },
+  "BF": {
+    "ar": "BF",
+    "es": "BF"
+  },
+  "Black Forest Labs": {
+    "ar": "Black Forest Labs",
+    "es": "Black Forest Labs"
+  },
+  "FLUX 3.1 Image (Fast)": {
+    "ar": "FLUX 3.1 Image (Fast)",
+    "es": "FLUX 3.1 Image (Fast)"
+  },
+  "FLUX 3.1 Image (Quality)": {
+    "ar": "FLUX 3.1 Image (Quality)",
+    "es": "FLUX 3.1 Image (Quality)"
+  },
+  "KlingAI": {
+    "ar": "KlingAI",
+    "es": "KlingAI"
+  },
+  "Kling Image 4.0": {
+    "ar": "Kling Image 4.0",
+    "es": "Kling Image 4.0"
   }
 }

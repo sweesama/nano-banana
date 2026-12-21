@@ -88,6 +88,18 @@ const AUTHORITATIVE_SOURCE_HOSTS = new Set([
   'www.vast.ai',
 ]);
 const SITE_HOST = 'www.nano-banana.live';
+const RUNPOD_REFERRAL_URL = 'https://runpod.io?ref=jcni0c53';
+const VASTAI_REFERRAL_URL = 'https://cloud.vast.ai/?ref_id=913297';
+const CLOUD_GPU_CTA_CATEGORIES = new Set(['Cloud GPU', 'Local Models', 'Hardware', 'Comparisons', 'Cloud & Budget']);
+const HOME_LOCALE_STRINGS_PATH = path.join(ROOT_DIR, 'scripts', 'home-locale-strings.cjs');
+const LOCALE_PAGES_DIR = path.join(ROOT_DIR, 'scripts', 'locale-pages');
+const BLOG_HUB_LOCALE_FILES = [
+  'blog.html.json',
+  'guides/quickstart.html.json',
+  'guides/cloud-deployment.html.json',
+  'faq.html.json',
+  'benchmarks/index.html.json',
+];
 
 function modelsForItem(item) {
   return MODELS;
@@ -895,10 +907,115 @@ async function generateArticle(item, existingArticles, cluster) {
   throw lastError || Object.assign(new Error('All configured models failed to produce a valid article.'), { code: 'PROVIDER_UNAVAILABLE' });
 }
 
+function renderCloudGpuReferralCta(item, content = '') {
+  if (!CLOUD_GPU_CTA_CATEGORIES.has(item?.category)) return '';
+  const body = String(content || '');
+  if (body.includes(RUNPOD_REFERRAL_URL) && body.includes(VASTAI_REFERRAL_URL)) return '';
+  return `<!-- CLOUD-GPU-CTA:START -->
+<div class="card" style="margin:28px 0;padding:20px;border:1px solid var(--border);">
+  <h3 style="margin-top:0;">Need 24 GB–80 GB+ VRAM Without Buying a GPU?</h3>
+  <p style="margin:8px 0 14px;">Rent an on-demand cloud GPU by the hour for open-weight image models, or compare providers in the <a href="../guides/cloud-deployment.html">Cloud GPU Deployment Guide</a>.</p>
+  <p style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 10px;">
+    <a class="btn btn-primary" href="${RUNPOD_REFERRAL_URL}" target="_blank" rel="sponsored noopener noreferrer" data-track="runpod_signup">Check RunPod GPUs →</a>
+    <a class="btn" href="${VASTAI_REFERRAL_URL}" target="_blank" rel="sponsored noopener noreferrer" data-track="vastai_signup">Browse Vast.ai GPUs →</a>
+  </p>
+  <p class="disclosure" style="margin:0;font-size:0.85rem;color:var(--text-muted);"><strong>Disclosure:</strong> the RunPod and Vast.ai buttons above are referral links; qualifying usage may support this site at no extra cost to you.</p>
+</div>
+<!-- CLOUD-GPU-CTA:END -->`;
+}
+
+function escapeSingleQuotedJs(value) {
+  return String(value ?? '').replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/\r?\n/g, ' ');
+}
+
+function upsertHomeLocaleArticle(source, slug, ar, es) {
+  const safeSlug = String(slug || '').trim();
+  const safeAr = String(ar || '').trim();
+  const safeEs = String(es || '').trim();
+  if (!safeSlug || !safeAr || !safeEs) return source;
+  if (source.includes(`article('${safeSlug}'`)) return source;
+  const line = `article('${escapeSingleQuotedJs(safeSlug)}', '${escapeSingleQuotedJs(safeAr)}', '${escapeSingleQuotedJs(safeEs)}');`;
+  const marker = 'module.exports = {';
+  const index = source.indexOf(marker);
+  if (index < 0) throw new Error('Could not find module.exports marker in home-locale-strings.cjs');
+  const newline = source.includes('\r\n') ? '\r\n' : '\n';
+  return `${source.slice(0, index)}${line}${newline}${newline}${source.slice(index)}`;
+}
+
+function upsertLocaleBundleEntries(bundle, entries) {
+  const next = { ...bundle };
+  let changed = false;
+  for (const [key, translation] of Object.entries(entries || {})) {
+    const cleanKey = String(key || '').trim();
+    const ar = String(translation?.ar || '').trim();
+    const es = String(translation?.es || '').trim();
+    if (!cleanKey || !ar || !es || next[cleanKey]) continue;
+    next[cleanKey] = { ar, es };
+    changed = true;
+  }
+  return { bundle: next, changed };
+}
+
+function isValidTranslatedText(value, original) {
+  const text = String(value || '').trim();
+  const source = String(original || '').trim();
+  return Boolean(text && text !== source);
+}
+
+async function translateArticleMetadata(article, item, date) {
+  const metaLine = `${item.category} • ${formatDisplayDate(date)}`;
+  const messages = [
+    {
+      role: 'system',
+      content: 'You translate short blog UI metadata into natural Arabic and Spanish. Keep product/model names like Nano Banana, Gemini, MiniMax, Qwen, HunyuanImage, RunPod, Vast.ai, ComfyUI, Diffusers, VRAM, GPU, PC, API, APK, and .exe in Latin script. Return JSON only.',
+    },
+    {
+      role: 'user',
+      content: `Translate these three fields into Arabic (ar) and Spanish (es).
+Title: ${article.title}
+Description: ${article.description}
+Meta line: ${metaLine}
+
+Return exactly:
+{"titleAr":"...","titleEs":"...","descriptionAr":"...","descriptionEs":"...","metaAr":"...","metaEs":"..."}`,
+    },
+  ];
+  const routes = [...new Set([...VERIFIER_MODELS, ...MODELS])].filter(model => !disabledModels.has(model));
+  for (const model of routes) {
+    try {
+      const translated = await requestJsonModel(model, messages, {
+        label: 'locale-meta',
+        temperature: 0.1,
+        maxTokens: 1000,
+      });
+      if (
+        isValidTranslatedText(translated.titleAr, article.title)
+        && isValidTranslatedText(translated.titleEs, article.title)
+        && isValidTranslatedText(translated.descriptionAr, article.description)
+        && isValidTranslatedText(translated.descriptionEs, article.description)
+        && isValidTranslatedText(translated.metaAr, metaLine)
+        && isValidTranslatedText(translated.metaEs, metaLine)
+      ) {
+        return {
+          title: { ar: translated.titleAr.trim(), es: translated.titleEs.trim() },
+          description: { ar: translated.descriptionAr.trim(), es: translated.descriptionEs.trim() },
+          metaLine,
+          meta: { ar: translated.metaAr.trim(), es: translated.metaEs.trim() },
+        };
+      }
+      console.warn(`[locale-meta] ${model} returned incomplete translations.`);
+    } catch (error) {
+      console.warn(`[locale-meta] ${model} failed: ${error.message}`);
+    }
+  }
+  return null;
+}
+
 function buildArticleHtml(article, item, date) {
   const canonical = SITE_URL + '/blog/' + item.slug + '.html';
   const breadcrumbs = breadcrumbsFor(canonical, article.title);
   const sources = item.sourceUrls.map(url => `<li><a href="${escapeHtml(url)}" target="_blank" rel="noopener">${escapeHtml(url)}</a></li>`).join('');
+  const ctaBlock = renderCloudGpuReferralCta(item, article.content);
   const schema = JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -948,7 +1065,7 @@ function buildArticleHtml(article, item, date) {
       </header>
       <div class="article-content">
         ${article.content}
-        <h2>Sources</h2>
+        ${ctaBlock ? `${ctaBlock}\n        ` : ''}<h2>Sources</h2>
         <ul>${sources}</ul>
       </div>
     </article>
@@ -1002,6 +1119,13 @@ async function main() {
   const date = new Date().toISOString().slice(0, 10);
   const htmlPath = path.join(BLOG_DIR, `${item.slug}.html`);
   if (fs.existsSync(htmlPath)) throw new Error(`Article already exists: ${item.slug}.html`);
+  const localeMeta = await translateArticleMetadata(article, item, date).catch(error => {
+    console.warn(`locale-warning: metadata translation skipped for ${item.slug}: ${error.message}`);
+    return null;
+  });
+  const localeBundlePaths = BLOG_HUB_LOCALE_FILES
+    .map(rel => path.join(LOCALE_PAGES_DIR, rel))
+    .filter(file => fs.existsSync(file));
   const backups = {
     articles: fs.readFileSync(ARTICLES_PATH, 'utf8'),
     queue: fs.readFileSync(QUEUE_PATH, 'utf8'),
@@ -1010,8 +1134,27 @@ async function main() {
     summaries: SUMMARY_PATHS.map(file => [file, fs.readFileSync(file, 'utf8')]),
     hubs: HUBS.map(hub => [path.join(WEB_DIR, hub.file), fs.readFileSync(path.join(WEB_DIR, hub.file), 'utf8')]),
     localeHomes: ['ar/index.html', 'es/index.html'].map(rel => [path.join(WEB_DIR, rel), fs.readFileSync(path.join(WEB_DIR, rel), 'utf8')]),
+    homeLocaleStrings: fs.readFileSync(HOME_LOCALE_STRINGS_PATH, 'utf8'),
+    localeBundles: localeBundlePaths.map(file => [file, fs.readFileSync(file, 'utf8')]),
   };
   try {
+    if (localeMeta) {
+      const updatedStrings = upsertHomeLocaleArticle(backups.homeLocaleStrings, item.slug, localeMeta.title.ar, localeMeta.title.es);
+      if (updatedStrings !== backups.homeLocaleStrings) {
+        fs.writeFileSync(HOME_LOCALE_STRINGS_PATH, updatedStrings, 'utf8');
+      }
+      for (const [file, source] of backups.localeBundles) {
+        const isBlogIndex = file.endsWith(path.join('locale-pages', 'blog.html.json'));
+        const entries = isBlogIndex
+          ? { [article.title]: localeMeta.title, [article.description]: localeMeta.description, [localeMeta.metaLine]: localeMeta.meta }
+          : { [article.title]: localeMeta.title };
+        const merged = upsertLocaleBundleEntries(JSON.parse(source), entries);
+        if (merged.changed) {
+          fs.writeFileSync(file, `${JSON.stringify(merged.bundle, null, 2)}\n`, 'utf8');
+        }
+      }
+      console.log(`Added ar/es metadata translations for ${item.slug}.`);
+    }
     fs.writeFileSync(htmlPath, buildArticleHtml(article, item, date), 'utf8');
     articles.push({ slug: item.slug, publishDate: date, title: article.title, description: article.description, category: item.category, emoji: item.emoji, keyword: item.keyword, structuralScore, sourceAudit: 'automated-pass', sourceUrls: item.sourceUrls });
     item.status = 'done';
@@ -1069,6 +1212,8 @@ async function main() {
     for (const [file, source] of backups.summaries) fs.writeFileSync(file, source, 'utf8');
     for (const [file, source] of backups.hubs) fs.writeFileSync(file, source, 'utf8');
     for (const [file, source] of backups.localeHomes) fs.writeFileSync(file, source, 'utf8');
+    fs.writeFileSync(HOME_LOCALE_STRINGS_PATH, backups.homeLocaleStrings, 'utf8');
+    for (const [file, source] of backups.localeBundles) fs.writeFileSync(file, source, 'utf8');
     if (backups.localeBefore) {
       const removeNew = (dir) => {
         if (!fs.existsSync(dir)) return;
@@ -1106,6 +1251,9 @@ export {
   normalizeDescription,
   normalizeTitle,
   buildArticleHtml,
+  renderCloudGpuReferralCta,
+  upsertHomeLocaleArticle,
+  upsertLocaleBundleEntries,
   hasDanglingTitleEnding,
   parseModelList,
   parseModelRoute,

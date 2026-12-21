@@ -214,5 +214,17 @@
   "Breadcrumb": {
     "ar": "مسار الصفحة",
     "es": "Ruta de navegación"
+  },
+  "Microsoft Clarity · Optional session replay settings": {
+    "ar": "Microsoft Clarity · إعدادات إعادة تشغيل الجلسة (اختياري)",
+    "es": "Microsoft Clarity · Ajustes de reproducción de sesiones (opcional)"
+  },
+  "Allow this site and Microsoft Clarity to use cookies (_clck, _clsk) and device, click and scroll data on selected public pages to improve navigation with heatmaps and text-masked session replay? Ad storage is off. Your choice is stored here for 90 days. You can decline or withdraw in this panel at any time.": {
+    "ar": "هل تسمح لهذا الموقع وMicrosoft Clarity باستخدام ملفات تعريف الارتباط (_clck و_clsk) وبيانات الجهاز والنقر والتمرير لإنشاء خرائط حرارية وإعادة تشغيل الجلسات مع إخفاء النص في صفحات عامة محددة لتحسين التنقل؟ التخزين الإعلاني معطّل. يُحفظ اختيارك على هذا الجهاز لمدة 90 يومًا ويمكنك الرفض أو سحب الموافقة هنا في أي وقت.",
+    "es": "¿Permites que este sitio y Microsoft Clarity utilicen cookies (_clck, _clsk), información del dispositivo, clics y desplazamientos para crear mapas de calor y reproducir sesiones con el texto oculto en ciertas páginas públicas? La finalidad es mejorar la navegación. El almacenamiento publicitario está desactivado. Puedes rechazar o retirar el permiso aquí. Tu elección se guarda en este dispositivo durante 90 días."
+  },
+  "Microsoft privacy statement": {
+    "ar": "بيان خصوصية Microsoft",
+    "es": "Privacidad de Microsoft"
   }
 }

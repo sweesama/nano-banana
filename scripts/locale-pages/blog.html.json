@@ -458,5 +458,65 @@
   "Breadcrumb": {
     "ar": "مسار الصفحة",
     "es": "Ruta de navegación"
+  },
+  "Can You Run Nano Banana as a Local AI Image Model?": {
+    "ar": "هل يمكنك تشغيل Nano Banana كنموذج صور محلي بالذكاء الاصطناعي؟",
+    "es": "¿Se puede ejecutar Nano Banana como modelo local de imágenes con IA?"
+  },
+  "Nano Banana 2 Local? Open-Weight Alternatives and Setup": {
+    "ar": "Nano Banana 2 محلياً؟ بدائل مفتوحة الأوزان وإعدادها",
+    "es": "¿Nano Banana 2 en local? Alternativas de pesos abiertos y configuración"
+  },
+  "Can MiniMax H3 Run Locally on 8GB VRAM and 16GB RAM?": {
+    "ar": "هل يعمل MiniMax H3 محلياً مع 8GB VRAM و16GB RAM؟",
+    "es": "¿Puede ejecutarse MiniMax H3 en local con 8 GB de VRAM y 16 GB de RAM?"
+  },
+  "How to Rent a Cloud GPU for Stable Diffusion and ComfyUI": {
+    "ar": "كيف تستأجر GPU سحابية لـ Stable Diffusion وComfyUI",
+    "es": "Cómo alquilar una GPU en la nube para Stable Diffusion y ComfyUI"
+  },
+  "Nano Banana download for PC: setup and unofficial installer risks": {
+    "ar": "تنزيل Nano Banana للكمبيوتر: الإعداد ومخاطر المثبّتات غير الرسمية",
+    "es": "Descargar Nano Banana para PC: configuración y riesgos de instaladores no oficiales"
+  },
+  "Troubleshooting • Dec 21, 2026": {
+    "ar": "استكشاف الأخطاء • 21 ديسمبر 2026",
+    "es": "Solución de problemas • 21 dic 2026"
+  },
+  "A practical guide to Nano Banana download options for PC, including the documented Gemini API client setup, error checks, and the risks of unofficial .exe or APK files.": {
+    "ar": "دليل عملي لخيارات تنزيل Nano Banana على الكمبيوتر، بما يشمل إعداد عميل Gemini API الموثّق وفحص الأخطاء ومخاطر ملفات .exe أو APK غير الرسمية.",
+    "es": "Guía práctica sobre las opciones de descarga de Nano Banana para PC, incluida la configuración documentada del cliente de Gemini API, comprobación de errores y riesgos de archivos .exe o APK no oficiales."
+  },
+  "Cloud GPU • Dec 18, 2026": {
+    "ar": "GPU سحابية • 18 ديسمبر 2026",
+    "es": "GPU en la nube • 18 dic 2026"
+  },
+  "Compare RunPod and Vast.ai for Stable Diffusion and ComfyUI, review current cloud GPU pricing and 24 GB options, set up a reliable workflow, and avoid leftover charges.": {
+    "ar": "قارن RunPod وVast.ai لـ Stable Diffusion وComfyUI، وراجع أسعار GPU السحابية وخيارات 24GB، وأعدّ سير عمل موثوقاً وتجنّب الرسوم المتبقية.",
+    "es": "Compara RunPod y Vast.ai para Stable Diffusion y ComfyUI, revisa precios actuales de GPU en la nube y opciones de 24 GB, configura un flujo fiable y evita cargos residuales."
+  },
+  "Local Models • Dec 16, 2026": {
+    "ar": "النماذج المحلية • 16 ديسمبر 2026",
+    "es": "Modelos locales • 16 dic 2026"
+  },
+  "Whether MiniMax H3 can run locally with 8GB VRAM and 16GB RAM, what H3-Base requires, how offloading is documented, and what self-hosting involves.": {
+    "ar": "هل يمكن تشغيل MiniMax H3 محلياً مع 8GB VRAM و16GB RAM، وما متطلبات H3-Base، وكيف يُوثَّق التفريغ، وما الذي تتطلبه الاستضافة الذاتية.",
+    "es": "Si MiniMax H3 puede ejecutarse en local con 8 GB de VRAM y 16 GB de RAM, qué requiere H3-Base, cómo se documenta el offloading y qué implica el autoalojamiento."
+  },
+  "Local Models • Dec 14, 2026": {
+    "ar": "النماذج المحلية • 14 ديسمبر 2026",
+    "es": "Modelos locales • 14 dic 2026"
+  },
+  "Nano Banana 2 and Nano Banana Pro are hosted Gemini models. Compare documented open-weight alternatives by VRAM tier, license, editing features, and setup.": {
+    "ar": "Nano Banana 2 وNano Banana Pro نموذجان مستضافان من Gemini. قارن البدائل مفتوحة الأوزان حسب فئة VRAM والترخيص ومزايا التحرير والإعداد.",
+    "es": "Nano Banana 2 y Nano Banana Pro son modelos alojados de Gemini. Compara alternativas documentadas de pesos abiertos por nivel de VRAM, licencia, funciones de edición y configuración."
+  },
+  "Local Models • Dec 13, 2026": {
+    "ar": "النماذج المحلية • 13 ديسمبر 2026",
+    "es": "Modelos locales • 13 dic 2026"
+  },
+  "Nano Banana is a hosted API, not a downloadable model. Compare cloud and local open-weight options, check VRAM constraints, and install Qwen Image with Diffusers.": {
+    "ar": "Nano Banana واجهة سحابية مستضافة وليست نموذجاً قابلاً للتنزيل. قارن الخيارات السحابية والمحلية مفتوحة الأوزان، وتحقّق من قيود VRAM، وثبّت Qwen Image عبر Diffusers.",
+    "es": "Nano Banana es una API alojada, no un modelo descargable. Compara opciones en la nube y locales de pesos abiertos, revisa los límites de VRAM e instala Qwen Image con Diffusers."
   }
 }

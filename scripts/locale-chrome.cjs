@@ -22,4 +22,30 @@ module.exports = {
   Español: { ar: 'Español', es: 'Español' },
   '简体中文': { ar: '简体中文', es: '简体中文' },
   '繁體中文': { ar: '繁體中文', es: '繁體中文' },
+  'Need 24 GB–80 GB+ VRAM Without Buying a GPU?': {
+    ar: 'هل تحتاج إلى 24–80+ جيجابايت من VRAM دون شراء بطاقة GPU؟',
+    es: '¿Necesitas entre 24 GB y 80 GB+ de VRAM sin comprar una GPU?',
+  },
+  'Rent an on-demand cloud GPU by the hour for open-weight image models, or compare providers in the': {
+    ar: 'استأجر بطاقة GPU سحابية عند الطلب بالساعة لنماذج الصور مفتوحة الأوزان، أو قارن المزودين في',
+    es: 'Alquila una GPU en la nube bajo demanda por hora para modelos de imagen de pesos abiertos o compara proveedores en la',
+  },
+  'Cloud GPU Deployment Guide': {
+    ar: 'دليل نشر GPU السحابية',
+    es: 'Guía de despliegue en GPU en la nube',
+  },
+  '.': { ar: '.', es: '.' },
+  'Check RunPod GPUs →': {
+    ar: '← استعرض بطاقات RunPod',
+    es: 'Ver GPUs de RunPod →',
+  },
+  'Browse Vast.ai GPUs →': {
+    ar: '← تصفّح بطاقات Vast.ai',
+    es: 'Explorar GPUs de Vast.ai →',
+  },
+  'Disclosure:': { ar: 'إفصاح:', es: 'Aviso:' },
+  'the RunPod and Vast.ai buttons above are referral links; qualifying usage may support this site at no extra cost to you.': {
+    ar: 'زرا RunPod وVast.ai أعلاه هما رابطا إحالة؛ قد يدعم الاستخدام المؤهل هذا الموقع دون أي تكلفة إضافية عليك.',
+    es: 'los botones de RunPod y Vast.ai de arriba son enlaces de referido; el uso válido puede apoyar este sitio sin coste adicional para ti.',
+  },
 };

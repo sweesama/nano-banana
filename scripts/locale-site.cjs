@@ -45,6 +45,21 @@ function pageDict(englishRelative) {
   return { ...sharedDict(), ...readBundle(englishRelative) };
 }
 
+function findTagEnd(html, start) {
+  let quote = null;
+  for (let i = start + 1; i < html.length; i++) {
+    const ch = html[i];
+    if (quote) {
+      if (ch === quote) quote = null;
+    } else if (ch === '"' || ch === "'") {
+      quote = ch;
+    } else if (ch === '>') {
+      return i;
+    }
+  }
+  return -1;
+}
+
 function visiblePieces(html) {
   const pieces = [];
   let i = 0;
@@ -56,7 +71,7 @@ function visiblePieces(html) {
       continue;
     }
     if (html[i] === '<') {
-      const end = html.indexOf('>', i);
+      const end = findTagEnd(html, i);
       if (end < 0) break;
       const tag = html.slice(i, end + 1);
       const name = /^<\/?\s*([a-zA-Z0-9]+)/.exec(tag);
@@ -118,7 +133,7 @@ function mapVisibleText(html, dict, locale, missing) {
       continue;
     }
     if (html[i] === '<') {
-      const end = html.indexOf('>', i);
+      const end = findTagEnd(html, i);
       if (end < 0) break;
       const tag = html.slice(i, end + 1);
       const name = /^<\/?\s*([a-zA-Z0-9]+)/.exec(tag);
@@ -510,6 +525,7 @@ module.exports = {
   englishPages,
   englishRelativeFromAbsolute,
   extractMissing,
+  findTagEnd,
   hrefBetween,
   localeCopiesAvailable,
   localeDriftProblems,

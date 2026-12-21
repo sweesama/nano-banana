@@ -302,5 +302,37 @@
   "Breadcrumb": {
     "ar": "مسار الصفحة",
     "es": "Ruta de navegación"
+  },
+  "RunPod and Vast.ai setup checklist": {
+    "ar": "قائمة إعداد RunPod وVast.ai",
+    "es": "Lista de configuración de RunPod y Vast.ai"
+  },
+  "Open RunPod through this site’s referral link": {
+    "ar": "افتح RunPod عبر رابط الإحالة الخاص بهذا الموقع",
+    "es": "Abre RunPod a través del enlace de referido de este sitio"
+  },
+  "or": {
+    "ar": "أو",
+    "es": "o"
+  },
+  "browse Vast.ai GPU offers": {
+    "ar": "تصفّح عروض GPU في Vast.ai",
+    "es": "explora ofertas de GPU en Vast.ai"
+  },
+  "How to Rent a Cloud GPU for Stable Diffusion and ComfyUI": {
+    "ar": "كيف تستأجر GPU سحابية لـ Stable Diffusion وComfyUI",
+    "es": "Cómo alquilar una GPU en la nube para Stable Diffusion y ComfyUI"
+  },
+  "Can MiniMax H3 Run Locally on 8GB VRAM and 16GB RAM?": {
+    "ar": "هل يعمل MiniMax H3 محلياً مع 8GB VRAM و16GB RAM؟",
+    "es": "¿Puede ejecutarse MiniMax H3 en local con 8 GB de VRAM y 16 GB de RAM?"
+  },
+  "Nano Banana 2 Local? Open-Weight Alternatives and Setup": {
+    "ar": "Nano Banana 2 محلياً؟ بدائل مفتوحة الأوزان وإعدادها",
+    "es": "¿Nano Banana 2 en local? Alternativas de pesos abiertos y configuración"
+  },
+  "Can You Run Nano Banana as a Local AI Image Model?": {
+    "ar": "هل يمكنك تشغيل Nano Banana كنموذج صور محلي بالذكاء الاصطناعي؟",
+    "es": "¿Se puede ejecutar Nano Banana como modelo local de imágenes con IA?"
   }
 }

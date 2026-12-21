@@ -180,6 +180,17 @@ bash run_demo_instruct.sh</code></pre>
 
 <h2>الخلاصة</h2>
 <p>FLUX.1-dev هو نقطة البداية المحلية الأكثر توثيقاً للنص إلى صورة، بنموذج من 12B معاملاً ومثال Diffusers يتضمّن إزاحة إلى CPU؛ وتوجد نماذج شقيقة تركّز على التحرير في عائلة FLUX.1 نفسها لكنها نقاط تحقق منفصلة. وHunyuanImage 3.0 موثّق كـ MoE بإجمالي 80B معاملاً و13B مفعَّلة لكل رمز وكمسار VRAM ثقيل، ويغطي متغير Instruct التحرير ودمج عدة صور. وQwen-Image-Edit-2511 هو نقطة تحقق التحرير المفتوحة في هذه المقارنة: 20B بتنسيق BF16، وApache 2.0، وخط أنابيب Diffusers رسمي، وبلا حد أدنى واحد منشور لذاكرة VRAM. والتحرير موثّق لأكثر من واحد من هذه النماذج. اختر بناءً على GPU واحتياج الترخيص وما إذا كنت تحتاج إلى التحرير. ثم اتبع خطوات التثبيت الرسمية بدل الارتجال.</p>
+        <!-- CLOUD-GPU-CTA:START -->
+<div class="card" style="margin:28px 0;padding:20px;border:1px solid var(--border);">
+  <h3 style="margin-top:0;">هل تحتاج إلى 24–80+ جيجابايت من VRAM دون شراء بطاقة GPU؟</h3>
+  <p style="margin:8px 0 14px;">استأجر بطاقة GPU سحابية عند الطلب بالساعة لنماذج الصور مفتوحة الأوزان، أو قارن المزودين في <a href="../guides/cloud-deployment.html">دليل نشر GPU السحابية</a>.</p>
+  <p style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 10px;">
+    <a class="btn btn-primary" href="https://runpod.io?ref=jcni0c53" target="_blank" rel="sponsored noopener noreferrer" data-track="runpod_signup">← استعرض بطاقات RunPod</a>
+    <a class="btn" href="https://cloud.vast.ai/?ref_id=913297" target="_blank" rel="sponsored noopener noreferrer" data-track="vastai_signup">← تصفّح بطاقات Vast.ai</a>
+  </p>
+  <p class="disclosure" style="margin:0;font-size:0.85rem;color:var(--text-muted);"><strong>إفصاح:</strong> زرا RunPod وVast.ai أعلاه هما رابطا إحالة؛ قد يدعم الاستخدام المؤهل هذا الموقع دون أي تكلفة إضافية عليك.</p>
+</div>
+<!-- CLOUD-GPU-CTA:END -->
         <h2>المصادر</h2>
         <ul><li><a href="https://huggingface.co/black-forest-labs/FLUX.1-dev" target="_blank" rel="noopener">https://huggingface.co/black-forest-labs/FLUX.1-dev</a></li><li><a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">https://github.com/Tencent-Hunyuan/HunyuanImage-3.0</a></li><li><a href="https://www.nano-banana.live/ar/guides/quickstart.html" target="_blank" rel="noopener">https://www.nano-banana.live/ar/guides/quickstart.html</a></li><li><a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">https://huggingface.co/Qwen/Qwen-Image-Edit-2511</a></li><li><a href="https://www.nano-banana.live/ar/blog/hardware-requirements.html" target="_blank" rel="noopener">https://www.nano-banana.live/ar/blog/hardware-requirements.html</a></li></ul>
       </div>
