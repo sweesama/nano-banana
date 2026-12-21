@@ -2838,5 +2838,29 @@
   ". Check current inventory and stop Pods when done.": {
     "ar": ". تحقق من التوفر الحالي وأوقف الوحدات فور الانتهاء.",
     "es": ". Comprueba la disponibilidad actual y detén los Pods al terminar."
+  },
+  "VRAM &amp; GPU cost calculator": {
+    "ar": "حاسبة VRAM وتكلفة GPU",
+    "es": "calculadora de VRAM y coste GPU"
+  },
+  ", or": {
+    "ar": "، أو",
+    "es": ", o"
+  },
+  "Nano Banana 3 &amp; 2 Local Model: API Client Install Guide": {
+    "ar": "نموذج Nano Banana 3 و2 المحلي: دليل تثبيت عميل API",
+    "es": "Modelo local de Nano Banana 3 y 2: guía de instalación del cliente de API"
+  },
+  "Nano Banana 3 & 2 Local Model: API Client Install Guide": {
+    "ar": "نموذج Nano Banana 3 و2 المحلي: دليل تثبيت عميل API",
+    "es": "Modelo local de Nano Banana 3 y 2: guía de instalación del cliente de API"
+  },
+  "VRAM &amp; Cloud GPU Cost Calculator": {
+    "ar": "حاسبة ذاكرة VRAM وتكلفة GPU السحابية",
+    "es": "Calculadora de VRAM y coste de GPU en la nube"
+  },
+  "VRAM & Cloud GPU Cost Calculator": {
+    "ar": "حاسبة ذاكرة VRAM وتكلفة GPU السحابية",
+    "es": "Calculadora de VRAM y coste de GPU en la nube"
   }
 }

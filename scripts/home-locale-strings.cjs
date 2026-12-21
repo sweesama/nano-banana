@@ -190,6 +190,7 @@ guide('HiDream-O1-Image installation guide', 'دليل تثبيت HiDream-O1-Ima
 guide('Z-Image model guide', 'دليل نموذج Z-Image', 'Guía del modelo Z-Image');
 guide('Run MiniMax H3 locally', 'تشغيل MiniMax H3 محلياً', 'Ejecutar MiniMax H3 en local');
 guide('First and last frame video', 'فيديو الإطار الأول والأخير', 'Vídeo del primer y último fotograma');
+guide('VRAM &amp; Cloud GPU Cost Calculator', 'حاسبة ذاكرة VRAM وتكلفة GPU السحابية', 'Calculadora de VRAM y coste de GPU en la nube');
 
 article('batch-ai-image-editing-workflow-creators', 'سير عمل لتحرير الصور دفعة واحدة: دليل بايثون عملي', 'Flujo de edición de imágenes por lotes: una guía práctica de Python');
 article('gemini-image-api-privacy-cloud-processing', 'خصوصية واجهة صور Gemini والمعالجة السحابية', 'Privacidad de la API de imágenes de Gemini y el procesamiento en la nube');
@@ -200,7 +201,7 @@ article('flux-hunyuanimage-qwen-image-comparison', 'مقارنة نماذج ال
 article('stop-cloud-gpu-avoid-charges', 'كيف توقف بطاقة رسوم سحابية لتوليد الصور وتتجنب الرسوم', 'Cómo detener una GPU en la nube para generar imágenes y evitar cargos');
 article('local-gpu-versus-api-cost-image-editing', 'بطاقة رسوم سحابية لتوليد الصور: كلفة المحلي مقابل الواجهة', 'GPU en la nube para generar imágenes: coste local frente a la API');
 article('cloud-gpu-security-checklist-ai-images', 'بطاقة رسوم سحابية لتوليد الصور: قائمة أمان', 'GPU en la nube para generar imágenes: lista de seguridad');
-article('how-to-run-locally', 'نانو بنانا 2: دليل تثبيت عميل الواجهة', 'Nano Banana 2: guía para instalar el cliente de la API');
+article('how-to-run-locally', 'نانو بنانا 3 و2: دليل تثبيت عميل الواجهة', 'Nano Banana 3 y 2: guía para instalar el cliente de la API');
 article('run-without-gpu', 'تشغيل نماذج الصور دون امتلاك بطاقة رسوم', 'Ejecutar modelos de imagen sin tener una GPU');
 article('hardware-requirements', 'هل يشغّله جهازك؟ حقائق العتاد', '¿Lo ejecuta tu PC? Datos reales de hardware');
 article('troubleshooting-install', 'معالجة أعطال التثبيت', 'Resolver problemas de instalación');

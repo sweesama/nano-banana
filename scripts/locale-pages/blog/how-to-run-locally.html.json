@@ -422,5 +422,77 @@
   "Referral disclosure: the RunPod and Vast.ai links include referral parameters that may support this site at no extra cost to you.": {
     "ar": "إفصاح الإحالة: تتضمن روابط RunPod وVast.ai معرّفات إحالة قد تدعم هذا الموقع دون تكلفة إضافية عليك.",
     "es": "Aviso de referido: los enlaces de RunPod y Vast.ai incluyen parámetros de referido que pueden apoyar este sitio sin coste adicional para ti."
+  },
+  "Nano Banana 3 &amp; 2 Local Model: API Client Install Guide": {
+    "ar": "نموذج Nano Banana 3 و2 المحلي: دليل تثبيت عميل API",
+    "es": "Modelo local de Nano Banana 3 y 2: guía de instalación del cliente de API"
+  },
+  "Nano Banana 3 & 2 Local Model: API Client Install Guide": {
+    "ar": "نموذج Nano Banana 3 و2 المحلي: دليل تثبيت عميل API",
+    "es": "Modelo local de Nano Banana 3 y 2: guía de instalación del cliente de API"
+  },
+  "Integration • Jan 20, 2026 • Updated Dec 21, 2026": {
+    "ar": "التكامل • 20 يناير 2026 • محدّث في 21 ديسمبر 2026",
+    "es": "Integración • 20 ene 2026 • Actualizado el 21 dic 2026"
+  },
+  "No: there is no Nano Banana 3 or 2 local model, and neither performs inference on your PC.": {
+    "ar": "لا: لا يوجد نموذج Nano Banana 3 أو 2 محلي، ولا يجري أي منهما الاستدلال على حاسوبك.",
+    "es": "No: no existe un modelo local de Nano Banana 3 ni 2, y ninguno realiza la inferencia en tu PC."
+  },
+  "You can install the Python API client locally without a GPU, but generation runs in Google's cloud and requires a connection. A separate open-weight model is needed for offline inference.": {
+    "ar": "يمكنك تثبيت عميل Python API محلياً دون GPU، لكن التوليد يجري في سحابة Google ويتطلب اتصالاً. يلزم نموذج منفصل مفتوح الأوزان للاستدلال دون اتصال.",
+    "es": "Puedes instalar el cliente de la API de Python en local sin GPU, pero la generación ocurre en la nube de Google y requiere conexión. Para inferencia sin conexión necesitas otro modelo de pesos abiertos."
+  },
+  "December 21, 2026": {
+    "ar": "21 ديسمبر 2026",
+    "es": "21 de diciembre de 2026"
+  },
+  ": Google now recommends": {
+    "ar": ": توصي Google الآن بـ",
+    "es": ": Google recomienda ahora"
+  },
+  "Nano Banana 3 (": {
+    "ar": "Nano Banana 3 (",
+    "es": "Nano Banana 3 ("
+  },
+  ") for new projects": {
+    "ar": ") للمشاريع الجديدة",
+    "es": ") para proyectos nuevos"
+  },
+  ", alongside Nano Banana 2.1 (": {
+    "ar": "، إلى جانب Nano Banana 2.1 (",
+    "es": ", junto con Nano Banana 2.1 ("
+  },
+  ") and Nano Banana 2 (": {
+    "ar": ") وNano Banana 2 (",
+    "es": ") y Nano Banana 2 ("
+  },
+  "). This page explains client setup, not converting Google's models into local weights.": {
+    "ar": "). تشرح هذه الصفحة إعداد العميل، لا تحويل نماذج Google إلى أوزان محلية.",
+    "es": "). Esta página explica la configuración del cliente, no la conversión de los modelos de Google en pesos locales."
+  },
+  "Nano Banana 3 and 2 cannot run offline": {
+    "ar": "لا يمكن تشغيل Nano Banana 3 و2 دون اتصال",
+    "es": "Nano Banana 3 y 2 no pueden ejecutarse sin conexión"
+  },
+  "because their weights stay on Google’s Gemini servers. Choose the setup that matches what you actually want to run:": {
+    "ar": "لأن أوزانهما تبقى على خوادم Google Gemini. اختر الإعداد الذي يناسب ما تريد تشغيله فعلياً:",
+    "es": "porque sus pesos permanecen en los servidores de Gemini de Google. Elige la configuración que encaje con lo que quieres ejecutar:"
+  },
+  "We use the official Google GenAI SDK to communicate with Nano Banana 3, 2.1, or 2.": {
+    "ar": "نستخدم حزمة Google GenAI SDK الرسمية للتواصل مع Nano Banana 3 أو 2.1 أو 2.",
+    "es": "Usamos el SDK oficial de Google GenAI para comunicarnos con Nano Banana 3, 2.1 o 2."
+  },
+  "Estimate local VRAM fit and cloud GPU costs in the": {
+    "ar": "قدّر ملاءمة VRAM المحلية وتكاليف GPU السحابية في",
+    "es": "Estima la VRAM local y los costes de GPU en la nube en la"
+  },
+  "VRAM &amp; Cloud GPU Cost Calculator": {
+    "ar": "حاسبة ذاكرة VRAM وتكلفة GPU السحابية",
+    "es": "Calculadora de VRAM y coste de GPU en la nube"
+  },
+  "There is no Nano Banana 3 or 2 local model to download. Install the Python API client on your PC while inference runs in Google’s cloud, or pick open-weight alternatives.": {
+    "ar": "لا يوجد نموذج Nano Banana 3 أو 2 محلي للتنزيل. ثبّت عميل Python API على حاسوبك بينما يعمل الاستدلال في سحابة Google، أو اختر بدائل مفتوحة الأوزان.",
+    "es": "No existe un modelo local de Nano Banana 3 ni 2 para descargar. Instala el cliente de API de Python en tu PC mientras la inferencia corre en la nube de Google, o elige alternativas abiertas."
   }
 }

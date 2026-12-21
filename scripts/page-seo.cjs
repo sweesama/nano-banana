@@ -183,6 +183,7 @@ function updateTopicHub(source, articles, hub) {
       links.push('<li><a href="' + relativeHref(canonical, SITE_URL + '/guides/first-last-frame-video.html') + '">First and last frame video</a></li>');
     }
     if (key === 'benchmarks') links.push('<li><a href="' + relativeHref(canonical, SITE_URL + '/benchmarks/portrait-editing.html') + '">Inspect a disclosed image-editing example</a></li>');
+    if (key === 'cloud') links.push('<li><a href="' + relativeHref(canonical, SITE_URL + '/guides/vram-cost-calculator.html') + '">VRAM &amp; Cloud GPU Cost Calculator</a></li>');
     return '<div><h3>' + topic.title + '</h3><ul>' + links.join('') + '</ul></div>';
   }).join('\n');
   const open = hub.collapsed
