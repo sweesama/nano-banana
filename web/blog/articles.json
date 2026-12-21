@@ -590,5 +590,22 @@
       "https://www.nano-banana.live/guides/cloud-deployment.html",
       "https://www.nano-banana.live/guides/quickstart.html"
     ]
+  },
+  {
+    "slug": "unofficial-nano-banana-exe-apk-download-risks",
+    "publishDate": "2026-12-21",
+    "title": "Nano Banana download for PC: setup and unofficial installer risks",
+    "description": "A practical guide to Nano Banana download options for PC, including the documented Gemini API client setup, error checks, and the risks of unofficial .exe or APK files.",
+    "category": "Troubleshooting",
+    "emoji": "🛡️",
+    "keyword": "Nano Banana download for PC and unofficial installer risks",
+    "structuralScore": 100,
+    "sourceAudit": "automated-pass",
+    "sourceUrls": [
+      "https://ai.google.dev/gemini-api/docs/quickstart",
+      "https://ai.google.dev/gemini-api/docs/image-generation",
+      "https://www.nano-banana.live/guides/quickstart.html",
+      "https://www.nano-banana.live/faq.html"
+    ]
   }
 ]

@@ -6,15 +6,15 @@
   </url>
   <url>
     <loc>https://www.nano-banana.live/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://www.nano-banana.live/ar/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://www.nano-banana.live/es/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://www.nano-banana.live/benchmarks/</loc>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://www.nano-banana.live/guides/quickstart.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://www.nano-banana.live/guides/hidream-o1-image.html</loc>
@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://www.nano-banana.live/faq.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://www.nano-banana.live/about.html</loc>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://www.nano-banana.live/blog.html</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://www.nano-banana.live/blog/how-to-run-locally.html</loc>
@@ -647,5 +647,9 @@
   <url>
     <loc>https://www.nano-banana.live/blog/rent-cloud-gpu-for-stable-diffusion-comfyui.html</loc>
     <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://www.nano-banana.live/blog/unofficial-nano-banana-exe-apk-download-risks.html</loc>
+    <lastmod>2026-12-21</lastmod>
   </url>
 </urlset>

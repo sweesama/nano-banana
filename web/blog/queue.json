@@ -571,13 +571,16 @@
     "category": "Troubleshooting",
     "emoji": "🛡️",
     "depth": "standard",
-    "status": "pending",
+    "status": "done",
     "sourceUrls": [
       "https://ai.google.dev/gemini-api/docs/quickstart",
       "https://ai.google.dev/gemini-api/docs/image-generation",
       "https://www.nano-banana.live/guides/quickstart.html",
       "https://www.nano-banana.live/faq.html"
-    ]
+    ],
+    "lastAttemptAt": "2026-12-21T05:31:32.733Z",
+    "structuralScore": 100,
+    "sourceAudit": "automated-pass"
   },
   {
     "keyword": "Nano Banana GitHub official SDK versus unofficial clones",
