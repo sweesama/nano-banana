@@ -19,11 +19,11 @@
   <meta name="color-scheme" content="dark" />
 
   <!-- SEO Optimization -->
-  <title>البداية السريعة مع Nano Banana: العميل المحلي والنماذج المفتوحة وواجهة API</title>
+  <title>بداية سريعة لـ Nano Banana 3 و2: عميل محلي ونماذج مفتوحة وAPI</title>
   <meta name="description"
-    content="هل يمكنك تشغيل Nano Banana محلياً؟ لا يوجد تنزيل للعمل دون اتصال. استخدم عميل Google API المستضاف أو اختر نماذج محلية بأوزان مفتوحة (Qwen وHunyuanImage وHiDream) أو وحدة GPU مستأجرة." />
+    content="هل يمكنك تشغيل Nano Banana 3 أو 2 محلياً؟ لا يوجد تنزيل دون اتصال. استخدم عميل Google API، أو اختر نماذج مفتوحة الأوزان (Qwen وHunyuanImage وZ-Image)، أو استأجر GPU." />
   <meta name="keywords"
-    content="nano banana quickstart, nano banana getting started, gemini image API setup, nano banana 2, Qwen-Image-Edit-2511, HunyuanImage 3.0, HiDream-O1-Image" />
+    content="nano banana 3 local, nano banana 3 quickstart, gemini-nano-banana-3, nano banana quickstart, nano banana getting started, gemini image API setup, nano banana 2, Qwen-Image-Edit-2511, HunyuanImage 3.0, HiDream-O1-Image" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.nano-banana.live/ar/guides/quickstart.html">
   <link rel="alternate" hreflang="en" href="https://www.nano-banana.live/guides/quickstart.html">
@@ -779,6 +779,55 @@
       margin-top: 16px;
     }
 
+    .vram-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 4px;
+    }
+
+    .vram-filter-btn {
+      cursor: pointer;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--glass-border);
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-main);
+      font: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .vram-filter-btn:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: var(--glass-border-hover);
+    }
+
+    .vram-filter-btn.active {
+      background: var(--primary);
+      color: #001428;
+      border-color: var(--primary);
+      font-weight: 700;
+    }
+
+    .vram-picker-panel {
+      margin-top: 12px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      border: 1px solid rgba(77, 171, 247, 0.35);
+      background: rgba(77, 171, 247, 0.08);
+      font-size: 0.94rem;
+      line-height: 1.55;
+    }
+
+    .vram-picker-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
     @media (max-width: 760px) {
       .overview-grid {
         grid-template-columns: minmax(0, 1fr);
@@ -821,8 +870,8 @@
     }
   </style>
 <!-- PAGE-METADATA:START -->
-<meta property="og:title" content="البداية السريعة مع Nano Banana: العميل المحلي والنماذج المفتوحة وواجهة API">
-<meta property="og:description" content="هل يمكنك تشغيل Nano Banana محلياً؟ لا يوجد تنزيل للعمل دون اتصال. استخدم عميل Google API المستضاف أو اختر نماذج محلية بأوزان مفتوحة (Qwen وHunyuanImage وHiDream) أو وحدة GPU مستأجرة.">
+<meta property="og:title" content="بداية سريعة لـ Nano Banana 3 و2: عميل محلي ونماذج مفتوحة وAPI">
+<meta property="og:description" content="هل يمكنك تشغيل Nano Banana 3 أو 2 محلياً؟ لا يوجد تنزيل دون اتصال. استخدم عميل Google API، أو اختر نماذج مفتوحة الأوزان (Qwen وHunyuanImage وZ-Image)، أو استأجر GPU.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://www.nano-banana.live/ar/guides/quickstart.html">
 <meta property="og:locale" content="ar_AR">
@@ -832,10 +881,10 @@
 <meta property="og:image:alt" content="Nano Banana: image editing, benchmarks and quickstart">
 <meta property="og:site_name" content="Nano Banana">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="البداية السريعة مع Nano Banana: العميل المحلي والنماذج المفتوحة وواجهة API">
-<meta name="twitter:description" content="هل يمكنك تشغيل Nano Banana محلياً؟ لا يوجد تنزيل للعمل دون اتصال. استخدم عميل Google API المستضاف أو اختر نماذج محلية بأوزان مفتوحة (Qwen وHunyuanImage وHiDream) أو وحدة GPU مستأجرة.">
+<meta name="twitter:title" content="بداية سريعة لـ Nano Banana 3 و2: عميل محلي ونماذج مفتوحة وAPI">
+<meta name="twitter:description" content="هل يمكنك تشغيل Nano Banana 3 أو 2 محلياً؟ لا يوجد تنزيل دون اتصال. استخدم عميل Google API، أو اختر نماذج مفتوحة الأوزان (Qwen وHunyuanImage وZ-Image)، أو استأجر GPU.">
 <meta name="twitter:image" content="https://www.nano-banana.live/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"Run Nano Banana Locally?","description":"هل يمكنك تشغيل Nano Banana محلياً؟ لا يوجد تنزيل للعمل دون اتصال. استخدم عميل Google API المستضاف أو اختر نماذج محلية بأوزان مفتوحة (Qwen وHunyuanImage وHiDream) أو وحدة GPU مستأجرة.","url":"https://www.nano-banana.live/guides/quickstart.html","headline":"البداية السريعة مع Nano Banana","dateModified":"2026-12-21","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/guides/quickstart.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"البداية السريعة","item":"https://www.nano-banana.live/ar/guides/quickstart.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"Run Nano Banana Locally?","description":"هل يمكنك تشغيل Nano Banana 3 أو 2 محلياً؟ لا يوجد تنزيل دون اتصال. استخدم عميل Google API، أو اختر نماذج مفتوحة الأوزان (Qwen وHunyuanImage وZ-Image)، أو استأجر GPU.","url":"https://www.nano-banana.live/guides/quickstart.html","headline":"البداية السريعة مع Nano Banana","dateModified":"2026-12-21","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/ar/guides/quickstart.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.nano-banana.live/ar/"},{"@type":"ListItem","position":2,"name":"البداية السريعة","item":"https://www.nano-banana.live/ar/guides/quickstart.html"}]}]}</script>
 <!-- PAGE-METADATA:END -->
 </head>
 
@@ -868,14 +917,14 @@
 
     <section class="section" id="download-offline">
       <h2>هل يمكنك تشغيل Nano Banana محلياً؟ حالة التنزيل والعمل دون اتصال</h2>
-      <p><strong>لا يمكنك تنزيل Nano Banana، وهو لا يعمل دون اتصال.</strong> إنه نموذج صور Gemini المستضاف من Google دون أوزان عامة أو ملف Windows .exe رسمي. يعمل سكريبت Python محلياً كعميل API فقط ويحتاج إلى اتصال بالإنترنت؛ لا تثبّت ملفات .exe أو APK غير الرسمية.</p>
+      <p><strong>لا يمكنك تنزيل Nano Banana 3 أو 2، ولا يعمل أي منهما دون اتصال.</strong> كلاهما نموذجا صور Gemini مستضافان لدى Google (<code>gemini-nano-banana-3</code>، <code>gemini-nano-banana-2.1</code>، <code>gemini-3.1-flash-image</code>) دون أوزان عامة أو ملف .exe رسمي لنظام Windows. يعمل سكربت Python محلياً كعميل API فقط وما زال يحتاج إلى الإنترنت؛ لا تثبّت ملفات .exe أو APK غير الرسمية.</p>
     </section>
 
     <div class="route-cards" id="choose-route">
       <div class="route-card" id="route-api">
         <span class="badge badge-gray route-card-badge">لا يتطلب GPU</span>
         <h3>1. استخدم واجهة API الرسمية</h3>
-        <p>استدعِ نموذج Nano Banana 2.1 أو Gemini 3.1 Flash Image المستضاف من Google عبر تطبيق Gemini أو AI Studio أو سكريبت Python محلي.</p>
+        <p>استدعِ نموذج Nano Banana 3 المستضاف من Google (<code>gemini-nano-banana-3</code>) أو 2.1 أو 2 في تطبيق Gemini أو AI Studio أو سكربت Python محلي.</p>
         <div class="route-card-actions">
           <a href="#nano-banana" class="btn btn-primary">إعداد عميل API</a>
           <a href="../blog/how-to-run-locally.html" class="btn btn-glass">دليل Python</a>
@@ -898,7 +947,7 @@
         <p>هل تحتاج إلى 24 GB–80 GB+ من VRAM لتشغيل HunyuanImage 3.0 أو GLM-Image أو MiniMax H3 دون شراء عتاد؟ شغّل Pod عند الطلب وأوقفه فور الانتهاء.</p>
         <div class="route-card-actions">
           <a href="https://runpod.io?ref=jcni0c53" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-primary" data-track="runpod_signup">افتح RunPod ←</a>
-          <a href="https://cloud.vast.ai/?ref_id=913297" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-glass" data-track="vastai_signup">تصفح Vast.ai ←</a>
+          <a href="https://cloud.vast.ai/?ref_id=913297" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-glass" data-track="vastai_signup">تصفّح Vast.ai ←</a>
         </div>
         <p class="route-disclosure">روابط إحالة: الاستخدام المؤهل قد يدعم هذا الموقع دون أي تكلفة إضافية عليك. راجع <a href="../blog/run-without-gpu.html">تكاليف GPU السحابية</a> أو <a href="../blog/runpod-versus-vastai-image-generation.html">RunPod مقابل Vast.ai</a> قبل الاستئجار.</p>
       </div>
@@ -1076,6 +1125,36 @@
           <p>طابق ذاكرة بطاقة الرسوميات (VRAM) مع إصدار موثّق مفتوح الأوزان قبل قراءة أوامر التثبيت الكاملة.</p>
         </div>
       </div>
+      <div class="vram-filter-bar" role="group" aria-label="تصفية النماذج المفتوحة حسب ذاكرة GPU VRAM">
+        <button type="button" class="vram-filter-btn active" data-vram-filter="all" aria-pressed="true">جميع البطاقات</button>
+        <button type="button" class="vram-filter-btn" data-vram-filter="8" aria-pressed="false">بلا GPU / ≤ 8 GB</button>
+        <button type="button" class="vram-filter-btn" data-vram-filter="16" aria-pressed="false">12–16 GB VRAM</button>
+        <button type="button" class="vram-filter-btn" data-vram-filter="24" aria-pressed="false">24 GB VRAM</button>
+        <button type="button" class="vram-filter-btn" data-vram-filter="multi" aria-pressed="false">بطاقات متعددة / سحابة</button>
+      </div>
+      <div class="vram-picker-panel" data-vram-panel="8" hidden>
+        <p style="margin:0;"><strong>لا يوجد إصدار مفتوح الأوزان مُتحقّق ضمن أفضل 10 لعام 2026 يعمل أصلياً على 8 GB VRAM.</strong> استخدم واجهة Nano Banana 3 السحابية من Google بدون GPU، أو استأجر بطاقة سحابية بسعة 24 GB+ بالساعة.</p>
+        <div class="vram-picker-actions">
+          <a href="#nano-banana" class="btn btn-glass">إعداد عميل API</a>
+          <a href="https://runpod.io?ref=jcni0c53" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-primary" data-track="runpod_signup">افتح RunPod ←</a>
+          <a href="https://cloud.vast.ai/?ref_id=913297" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-glass" data-track="vastai_signup">تصفّح Vast.ai ←</a>
+        </div>
+        <p class="route-disclosure" style="margin:8px 0 0;">روابط إحالة: الاستخدام المؤهل قد يدعم هذا الموقع دون أي تكلفة إضافية عليك.</p>
+      </div>
+      <div class="vram-picker-panel" data-vram-panel="16" hidden>
+        <p style="margin:0;"><strong>أفضل خيار محلي على بطاقة واحدة:</strong> <a href="#z-image">Z-Image / Turbo</a> يناسب بطاقات 16 GB للتوليد السريع بـ 8 خطوات. تحقق من تفاصيل النسخة قبل تشغيل نماذج 20B+ الأكبر، أو <a href="#route-cloud">استأجر بطاقة سحابية بسعة 24 GB+</a>.</p>
+      </div>
+      <div class="vram-picker-panel" data-vram-panel="24" hidden>
+        <p style="margin:0;"><strong>توفر 24 GB تشغيلاً محلياً قوياً:</strong> جرّب <a href="#glm-image">GLM-Image</a> و <a href="#z-image">Z-Image / Turbo</a> محلياً؛ وتحقق من إعدادات التفريغ لنموذج <a href="#hidream-o1-image">HiDream-O1-Image</a>، أو استخدم <a href="#route-cloud">بطاقات GPU السحابية</a> للإصدارات متعددة البطاقات.</p>
+      </div>
+      <div class="vram-picker-panel" data-vram-panel="multi" hidden>
+        <p style="margin:0;">يُنصح بتعدد البطاقات أو الاستئجار السحابي لنماذج <a href="#qwen-image">Qwen-Image-Edit-2511</a>، <a href="#hunyuan-image">HunyuanImage 3.0</a>، و <a href="minimax-h3-locally.html">MiniMax H3</a>. تحقق من التوفر الحالي وأوقف الوحدات فور الانتهاء.</p>
+        <div class="vram-picker-actions">
+          <a href="https://runpod.io?ref=jcni0c53" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-primary" data-track="runpod_signup">افتح RunPod ←</a>
+          <a href="https://cloud.vast.ai/?ref_id=913297" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-glass" data-track="vastai_signup">تصفّح Vast.ai ←</a>
+        </div>
+        <p class="route-disclosure" style="margin:8px 0 0;">روابط إحالة: الاستخدام المؤهل قد يدعم هذا الموقع دون أي تكلفة إضافية عليك.</p>
+      </div>
       <div class="table-wrapper" style="margin-top: 14px;">
         <table class="data-table">
           <thead>
@@ -1088,49 +1167,49 @@
             </tr>
           </thead>
           <tbody>
-              <tr>
+              <tr data-vram-tier="8">
                 <td><strong>≤ 8 GB VRAM</strong></td>
                 <td><a href="../blog/hardware-requirements.html">دليل العتاد وذاكرة VRAM</a></td>
                 <td>لا يوجد إصدار مفتوح الأوزان مُتحقّق ضمن أفضل 10 لعام 2026 يعمل على 8 GB حتى الآن</td>
                 <td><span class="badge badge-gray">واجهة سحابية أو استئجار GPU</span></td>
                 <td><a href="#route-cloud">خيارات السحابة وGPU ←</a></td>
               </tr>
-              <tr>
+              <tr data-vram-tier="16">
                 <td><strong>12–16 GB VRAM</strong></td>
                 <td><a href="#z-image">Z-Image / Turbo</a></td>
                 <td>توليد محلي سريع بـ 8 خطوات على بطاقة واحدة</td>
                 <td><span class="badge badge-primary">أوزان مفتوحة</span></td>
                 <td><a href="#z-image">دليل التثبيت ←</a></td>
               </tr>
-              <tr>
+              <tr data-vram-tier="24">
                 <td><strong>24 GB VRAM</strong></td>
                 <td><a href="#glm-image">GLM-Image</a></td>
                 <td>تخطيطات معرفية كثيفة ورسم دقيق للنصوص</td>
                 <td><span class="badge badge-primary">أوزان مفتوحة</span></td>
                 <td><a href="#glm-image">دليل التثبيت ←</a></td>
               </tr>
-              <tr>
+              <tr data-vram-tier="multi">
                 <td><strong>بطاقات متعددة / سحابة</strong></td>
                 <td><a href="#qwen-image">Qwen-Image-Edit-2511</a></td>
                 <td>تحرير الصور، ثبات الشخصيات، ومسارات LoRA</td>
                 <td><span class="badge badge-primary">Apache-2.0</span></td>
                 <td><a href="#qwen-image">دليل التثبيت ←</a></td>
               </tr>
-              <tr>
+              <tr data-vram-tier="multi">
                 <td><strong>بطاقات متعددة / سحابة</strong></td>
                 <td><a href="#hunyuan-image">HunyuanImage 3.0</a></td>
                 <td>استدلال CoT، تحرير، ودمج حتى 3 صور</td>
                 <td><span class="badge badge-primary">رخصة مجتمع Tencent Hunyuan</span></td>
                 <td><a href="#hunyuan-image">دليل التثبيت ←</a></td>
               </tr>
-              <tr>
+              <tr data-vram-tier="multi">
                 <td><strong>بطاقات متعددة / سحابة</strong></td>
                 <td><a href="minimax-h3-locally.html">MiniMax H3</a></td>
                 <td>توليد صور وصوت/فيديو أصلي (حوالي 108 GB أوزان)</td>
                 <td><span class="badge badge-primary">أوزان مفتوحة</span></td>
                 <td><a href="minimax-h3-locally.html">دليل التثبيت ←</a></td>
               </tr>
-              <tr>
+              <tr data-vram-tier="verify">
                 <td><strong>تحقق من النسخة المطلوبة</strong></td>
                 <td><a href="#hidream-o1-image">HiDream-O1-Image</a></td>
                 <td>رسم النصوص الطويلة، التحرير بالتعليمات، حتى 2048px</td>
@@ -1967,7 +2046,7 @@ client = genai.Client()</code></pre>
           <span class="badge badge-gray">2026-07-21</span></div>
       </div>
       <p><strong>Qwen-Image 3.0</strong> هو نموذج أساس الصور من الجيل الثالث لدى Alibaba. ويركّز الإصدار الرسمي على
-        <strong>المحتوى الغني</strong>, <strong>التفاصيل الأصيلة</strong>، و <strong>المعرفة العميقة</strong>: يقبل موجّهات يصل طولها إلى
+        <strong>المحتوى الغني</strong>، <strong>التفاصيل الأصيلة</strong>، و <strong>المعرفة العميقة</strong>: يقبل موجّهات يصل طولها إلى
         <strong>4.5K رمز</strong>، ويرسم النص بحجم يصل إلى <strong>10px</strong>، ويدعم 12 لغة، ويستهدف التخطيطات الكثيفة مثل الرسوم المعرفية والصحف والصفحات الأكاديمية ولوحات القصة ونماذج الواجهات المتراكبة.</p>
 
       <div class="hardware-specs">
@@ -2277,7 +2356,43 @@ client = genai.Client()</code></pre>
       });
     })();
   </script>
-<script defer src="/opt-in-replay.js"></script>
+  <script>
+    (function () {
+      const picker = document.getElementById('gpu-model-picker');
+      if (!picker) return;
+      const buttons = picker.querySelectorAll('[data-vram-filter]');
+      const rows = picker.querySelectorAll('tbody tr[data-vram-tier]');
+      const panels = picker.querySelectorAll('[data-vram-panel]');
+      const matchMap = {
+        all: null,
+        '8': ['8'],
+        '16': ['16', 'verify'],
+        '24': ['24', '16', 'verify'],
+        multi: ['multi', 'verify'],
+      };
+      function selectTier(tier) {
+        buttons.forEach((btn) => {
+          const active = btn.getAttribute('data-vram-filter') === tier;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        const allowed = matchMap[tier];
+        rows.forEach((row) => {
+          const rowTier = row.getAttribute('data-vram-tier');
+          row.hidden = Boolean(allowed && !allowed.includes(rowTier));
+        });
+        panels.forEach((panel) => {
+          panel.hidden = panel.getAttribute('data-vram-panel') !== tier;
+        });
+        if (typeof window.gtag === 'function') {
+          window.gtag('event', 'gpu_vram_filter', { vram_tier: tier });
+        }
+      }
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => selectTier(btn.getAttribute('data-vram-filter')));
+      });
+    })();
+  </script>
 </body>
 
 </html>

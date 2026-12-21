@@ -382,5 +382,45 @@
   "Kling Image 4.0": {
     "ar": "Kling Image 4.0",
     "es": "Kling Image 4.0"
+  },
+  "Nano Banana 3 &amp; 2.1 Benchmark | AI Image Model Rankings": {
+    "ar": "مقارنة Nano Banana 3 و2.1 | ترتيبات نماذج الصور بالذكاء الاصطناعي",
+    "es": "Comparativa de Nano Banana 3 y 2.1 | Clasificaciones de modelos de imagen IA"
+  },
+  "Nano Banana 3 & 2.1 Benchmark | AI Image Model Rankings": {
+    "ar": "مقارنة Nano Banana 3 و2.1 | ترتيبات نماذج الصور بالذكاء الاصطناعي",
+    "es": "Comparativa de Nano Banana 3 y 2.1 | Clasificaciones de modelos de imagen IA"
+  },
+  "Compare Nano Banana 3 (gemini-nano-banana-3), Nano Banana 2.1, and top AI image models in this weekly Artificial Analysis Elo snapshot.": {
+    "ar": "قارن Nano Banana 3 (gemini-nano-banana-3) وNano Banana 2.1 وأفضل نماذج الصور في هذه اللقطة الأسبوعية من Artificial Analysis.",
+    "es": "Compara Nano Banana 3 (gemini-nano-banana-3), Nano Banana 2.1 y los mejores modelos de imagen IA en esta instantánea semanal de Artificial Analysis."
+  },
+  "Nano Banana 3 &amp; 2.1 Benchmark": {
+    "ar": "مقارنة Nano Banana 3 و2.1",
+    "es": "Comparativa de Nano Banana 3 y 2.1"
+  },
+  "Nano Banana 3 & 2.1 Benchmark": {
+    "ar": "مقارنة Nano Banana 3 و2.1",
+    "es": "Comparativa de Nano Banana 3 y 2.1"
+  },
+  "Nano Banana 3 (": {
+    "ar": "Nano Banana 3 (",
+    "es": "Nano Banana 3 ("
+  },
+  ") and Nano Banana 2.1 (": {
+    "ar": ") وNano Banana 2.1 (",
+    "es": ") y Nano Banana 2.1 ("
+  },
+  ") are Google's hosted Gemini image models. The rankings below are an automated snapshot from": {
+    "ar": ") هما نموذجا صور Gemini المستضافان من Google. الترتيبات أدناه لقطة آلية من",
+    "es": ") son modelos de imagen de Gemini alojados por Google. Las clasificaciones de abajo son una instantánea automatizada de"
+  },
+  "recommend Nano Banana 3 for new projects (1K, 2K, 4K, and 8K output with native alpha transparency and layer decomposition), alongside Nano Banana 2.1 and Nano Banana 2 (": {
+    "ar": "توصي بـ Nano Banana 3 للمشاريع الجديدة (مخرجات 1K و2K و4K و8K مع شفافية ألفا الأصلية وتقسيم الطبقات)، إلى جانب Nano Banana 2.1 وNano Banana 2 (",
+    "es": "recomienda Nano Banana 3 para proyectos nuevos (salidas en 1K, 2K, 4K y 8K con transparencia alfa nativa y descomposición por capas), junto con Nano Banana 2.1 y Nano Banana 2 ("
+  },
+  "). None of these models run offline. Find the Nano Banana rows in the text-to-image and image-editing tables and read the Elo and confidence interval next to the refresh date; the next successful sync can change both the order and the scores. See": {
+    "ar": "). لا يعمل أي من هذه النماذج دون اتصال. ابحث عن صفوف Nano Banana في جدولي النص إلى صورة وتحرير الصور، واقرأ Elo ومجال الثقة إلى جانب تاريخ التحديث؛ قد تغيّر المزامنة الناجحة التالية الترتيب والدرجات معاً. انظر",
+    "es": "). Ninguno de estos modelos funciona sin conexión. Busca las filas de Nano Banana en las tablas de texto a imagen y edición de imágenes, y lee el Elo y el intervalo de confianza junto a la fecha de actualización; la próxima sincronización correcta puede cambiar el orden y las puntuaciones. Consulta"
   }
 }

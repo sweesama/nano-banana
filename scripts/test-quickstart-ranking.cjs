@@ -78,6 +78,11 @@ assert.match(dir, /24 GB VRAM/);
 assert.match(dir, /Multi-GPU \/ Cloud/);
 assert.match(dir, /Z-Image \/ Turbo/);
 assert.match(dir, /GLM-Image/);
+assert.match(dir, /data-vram-filter="8"/);
+assert.match(dir, /data-vram-tier="16"/);
+assert.match(dir, /data-vram-panel="multi"/);
+assert.match(dir, /https:\/\/runpod\.io\?ref=jcni0c53/);
+assert.match(dir, /https:\/\/cloud\.vast\.ai\/\?ref_id=913297/);
 
 // 6. Unreviewed detection works and carries HF info
 const unreviewed = unreviewedModels({ textToImage: fixtureText, editing: fixtureEditing, registry, detections });
