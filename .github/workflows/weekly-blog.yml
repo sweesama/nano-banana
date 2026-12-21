@@ -65,8 +65,8 @@ jobs:
           MINIMAX_API_KEY: ${{ secrets.MINIMAX_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
-          BLOG_MODEL_LIST: ${{ inputs.model_list_override || 'minimax:MiniMax-M3,deepseek:deepseek-v4-flash,nvidia:nvidia/nemotron-3.5-lightning-30b-a3b' }}
-          BLOG_VERIFIER_MODEL_LIST: 'deepseek:deepseek-v4-flash,minimax:MiniMax-M3,nvidia:nvidia/nemotron-3.5-lightning-30b-a3b'
+          BLOG_MODEL_LIST: ${{ inputs.model_list_override || 'minimax:DeepSeek-Flash,deepseek:deepseek-v4-flash,nvidia:nvidia/nemotron-3.5-lightning-30b-a3b' }}
+          BLOG_VERIFIER_MODEL_LIST: 'minimax:DeepSeek-Flash,deepseek:deepseek-v4-flash,nvidia:nvidia/nemotron-3.5-lightning-30b-a3b'
           BLOG_API_TIMEOUT_MS: '300000'
           BLOG_DIAGNOSTICS_DIR: ${{ runner.temp }}/nano-banana-blog-diagnostics
         run: node generate-article.js
