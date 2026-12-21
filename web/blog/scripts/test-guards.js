@@ -18,6 +18,9 @@ import {
   normalizeDescription,
   normalizeTitle,
   buildArticleHtml,
+  renderCloudGpuReferralCta,
+  upsertHomeLocaleArticle,
+  upsertLocaleBundleEntries,
   hasDanglingTitleEnding,
   parseModelList,
   parseModelRoute,
@@ -151,6 +154,38 @@ const generatedGraph = JSON.parse(generatedHtml.match(/<script type="application
 assert.equal(pageSeo.applyPageSeo(generatedHtml, 'blog/example-api-client.html', [{ slug: 'example-api-client', publishDate: '2026-10-09' }]), generatedHtml);
 assert.equal(generatedGraph.find(node => node['@type'] === 'Article').headline, baseArticle.title);
 assert.equal(generatedGraph.find(node => node['@type'] === 'BreadcrumbList').itemListElement.length, 3);
+assert.equal(renderCloudGpuReferralCta({ category: 'API Tutorial' }, baseArticle.content), '');
+const cloudCta = renderCloudGpuReferralCta({ category: 'Cloud GPU' }, baseArticle.content);
+assert.match(cloudCta, /https:\/\/runpod\.io\?ref=jcni0c53/);
+assert.match(cloudCta, /https:\/\/cloud\.vast\.ai\/\?ref_id=913297/);
+assert.match(cloudCta, /rel="sponsored noopener noreferrer"/);
+assert.match(cloudCta, /Disclosure:/);
+const localCta = renderCloudGpuReferralCta({ category: 'Local Models' }, baseArticle.content);
+assert.match(localCta, /CLOUD-GPU-CTA:START/);
+assert.equal(
+  renderCloudGpuReferralCta(
+    { category: 'Cloud GPU' },
+    '<a href="https://runpod.io?ref=jcni0c53">RunPod</a> <a href="https://cloud.vast.ai/?ref_id=913297">Vast</a>',
+  ),
+  '',
+);
+const cloudHtml = buildArticleHtml(baseArticle, { ...item, slug: 'example-cloud-gpu', category: 'Cloud GPU' }, '2026-12-21');
+assert.ok(cloudHtml.indexOf('CLOUD-GPU-CTA:START') > -1 && cloudHtml.indexOf('CLOUD-GPU-CTA:START') < cloudHtml.indexOf('<h2>Sources</h2>'));
+const updatedStrings = upsertHomeLocaleArticle(
+  "article('old-slug', 'قديم', 'viejo');\n\nmodule.exports = {\n};\n",
+  'new-slug',
+  "عنوان عربي 'تجريبي'",
+  'Título español',
+);
+assert.match(updatedStrings, /article\('new-slug', 'عنوان عربي \\'تجريبي\\'', 'Título español'\);/);
+assert.equal(upsertHomeLocaleArticle(updatedStrings, 'new-slug', 'أخرى', 'Otra'), updatedStrings);
+const mergedBundle = upsertLocaleBundleEntries(
+  { Existing: { ar: 'موجود', es: 'Existente' } },
+  { Existing: { ar: 'بديل', es: 'Alt' }, Fresh: { ar: 'جديد', es: 'Nuevo' } },
+);
+assert.equal(mergedBundle.changed, true);
+assert.equal(mergedBundle.bundle.Existing.ar, 'موجود');
+assert.equal(mergedBundle.bundle.Fresh.es, 'Nuevo');
 assert.throws(() => validateArticle({ ...baseArticle, title: 'Gemini image API: pricing and' }, item, cluster), /incomplete phrase/);
 assert.throws(() => validateArticle({ ...baseArticle, title: normalizeTitle(normalizedTitle) }, item, cluster), /Title is too long/);
 assert.throws(

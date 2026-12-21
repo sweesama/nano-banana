@@ -66,7 +66,7 @@ jobs:
           set -euo pipefail
           git config user.name "Benchmark Bot"
           git config user.email "bot@nano-banana.live"
-          git add web/benchmarks/index.html web/sitemap.xml web/guides/quickstart.html web/ar web/es scripts/locale-pages/guides/quickstart.html.json scripts/model-registry.json
+          git add web/benchmarks/index.html web/sitemap.xml web/guides/quickstart.html web/ar web/es scripts/locale-pages/guides/quickstart.html.json scripts/locale-pages/benchmarks/index.html.json scripts/model-registry.json
           if git diff --staged --quiet; then
             echo "No benchmark changes detected."
             echo "pushed=false" >> "$GITHUB_OUTPUT"

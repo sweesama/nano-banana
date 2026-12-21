@@ -167,7 +167,7 @@ function replaceAttributes(html, dict, locale, missing) {
   });
 }
 
-function translateTopic(topic, messages, locale) {
+function translateTopic(topic, messages, locale, available = localeLinkTargets()) {
   let html = topic.replace(/<(h2|h3)\b([^>]*)>([^<]*)<\/\1>/gi, (full, tag, attrs, inner) => {
     const key = normalize(inner);
     return `<${tag}${attrs}>${requireMessage(messages.text, key, locale, 'heading')}</${tag}>`;
@@ -182,7 +182,10 @@ function translateTopic(topic, messages, locale) {
         console.warn(warning);
         return `<!-- ${warning} -->`;
       }
-      return `<li><a${attrs}>${escapeHtml(translated)}</a></li>`;
+      const nextAttrs = available.has(`blog/${slug}.html`)
+        ? attrs
+        : attrs.replace(`href="${href}"`, `href="../blog/${slug}.html"`);
+      return `<li><a${nextAttrs}>${escapeHtml(translated)}</a></li>`;
     }
     const translated = messages.guides[source]?.[locale];
     if (!translated) throw new Error(`Missing ${locale} homepage title for guide link “${source}”. Add it to scripts/home-locale-strings.cjs.`);
@@ -232,6 +235,21 @@ function absoluteLocaleUrl(locale, rel, parsed) {
   return base + parsed.search + parsed.hash;
 }
 
+function findTagEnd(html, start) {
+  let quote = null;
+  for (let i = start + 1; i < html.length; i++) {
+    const ch = html[i];
+    if (quote) {
+      if (ch === quote) quote = null;
+    } else if (ch === '"' || ch === "'") {
+      quote = ch;
+    } else if (ch === '>') {
+      return i;
+    }
+  }
+  return -1;
+}
+
 function retargetAbsoluteInternalLinks(html, locale, available) {
   const hasCopy = (rel) => rel === 'index.html' || available.has(rel);
   let i = 0;
@@ -247,7 +265,7 @@ function retargetAbsoluteInternalLinks(html, locale, available) {
       continue;
     }
     if (html[i] === '<') {
-      const end = html.indexOf('>', i);
+      const end = findTagEnd(html, i);
       if (end < 0) break;
       let tag = html.slice(i, end + 1);
       const name = /^<\/?\s*([a-zA-Z0-9]+)/.exec(tag);
@@ -317,7 +335,7 @@ function rewriteAttributeUrls(html, englishRelative) {
       continue;
     }
     if (html[i] === '<') {
-      const end = html.indexOf('>', i);
+      const end = findTagEnd(html, i);
       if (end < 0) break;
       let tag = html.slice(i, end + 1);
       const name = /^<\/?\s*([a-zA-Z0-9]+)/.exec(tag);
@@ -390,7 +408,7 @@ function renderLocaleHomepage(englishHtml, locale, articles, overrides) {
     if (!guideLabels.includes(label)) missing.push('stale guide: ' + label);
   }
   if (missing.length) throw new Error(`Missing ${locale} homepage strings:\n- ` + missing.join('\n- '));
-  const topic = translateTopic(parts.topic, messages, locale);
+  const topic = translateTopic(parts.topic, messages, locale, localeLinkTargets());
   return finishLocaleDocument(source, topic, messages, meta, locale, articles);
 }
 

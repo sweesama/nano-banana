@@ -203,6 +203,53 @@ function refreshBenchmarkHtml(html, textToImage, imageEditing, now = new Date())
   return html;
 }
 
+function formatLocaleDate(date, locale) {
+  return new Intl.DateTimeFormat(locale === 'ar' ? 'ar-EG-u-nu-latn' : 'es-ES', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+    timeZone: 'UTC',
+  }).format(date);
+}
+
+function updateBenchmarksLocaleJson({
+  textToImage = [],
+  imageEditing = [],
+  now = new Date(),
+  localeJsonPath = path.join(ROOT, 'scripts', 'locale-pages', 'benchmarks', 'index.html.json'),
+  write = fs.writeFileSync,
+} = {}) {
+  if (!fs.existsSync(localeJsonPath)) return false;
+  const dict = JSON.parse(fs.readFileSync(localeJsonPath, 'utf8'));
+  let changed = false;
+  const addIdentity = (value) => {
+    const key = cleanModelText(value);
+    if (!key || dict[key]) return;
+    dict[key] = { ar: key, es: key };
+    changed = true;
+  };
+  const enDate = new Intl.DateTimeFormat('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(now);
+  if (!dict[enDate]) {
+    const arDate = new Intl.DateTimeFormat('ar-EG-u-nu-latn', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })
+      .format(now)
+      .replace(/،/g, '');
+    const esDate = formatLocaleDate(now, 'es');
+    dict[enDate] = { ar: arDate, es: esDate };
+    changed = true;
+  }
+  for (const item of [...textToImage, ...imageEditing]) {
+    if (item?.name) addIdentity(item.name);
+    const creator = cleanModelText(item?.model_creator?.name || '');
+    if (creator) {
+      addIdentity(creator);
+      const initials = creator.split(/\s+/).map(part => part[0]).join('').slice(0, 2).toUpperCase();
+      if (initials) addIdentity(initials);
+    }
+  }
+  if (changed) write(localeJsonPath, JSON.stringify(dict, null, 2) + '\n', 'utf8');
+  return changed;
+}
+
 function writeBenchmarkSnapshot(html, date, webDir = path.join(ROOT, 'web'), write = fs.writeFileSync) {
   const htmlPath = path.join(webDir, 'benchmarks', 'index.html');
   const sitemapPath = path.join(webDir, 'sitemap.xml');
@@ -403,6 +450,7 @@ async function main() {
   }
 
   const html = refreshBenchmarkHtml(fs.readFileSync(HTML_PATH, 'utf8'), textToImage, imageEditing, now);
+  updateBenchmarksLocaleJson({ textToImage, imageEditing, now });
   writeBenchmarkSnapshot(html, isoDate);
   const unreviewed = writeQuickstartSnapshot({
     textToImage,
@@ -455,6 +503,7 @@ if (require.main === module) {
 module.exports = {
   detectHuggingFaceWeights,
   refreshBenchmarkHtml,
+  updateBenchmarksLocaleJson,
   writeBenchmarkSnapshot,
   writeQuickstartSnapshot,
 };

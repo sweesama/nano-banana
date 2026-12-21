@@ -12,7 +12,7 @@
     language = folder;
     path = path.slice(folder.length+1) || '/';
   }
-  if (!routes.includes(path) || location.search || location.hash || /[?#@]/.test(document.referrer)) return;
+  if (!routes.includes(path) || location.search || /[?@]/.test(document.referrer)) return;
   if (spa && !window.navigation) return; // Require a pre-navigation signal before leaving a public SPA route.
   const copy = {
   "en": [

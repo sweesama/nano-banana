@@ -7,6 +7,12 @@ const { IMAGE_URL, HUBS, applyPageSeo, buildPageMetadata, breadcrumbsFor, render
 const { syncPageSeo } = require('./sync-page-seo.cjs');
 const { LOCALE_FILES, renderLocaleHomepage } = require('./home-locale.cjs');
 const { syncLocaleSite, missingKeys, renderLocalePage, englishRelativeFromAbsolute, localeCopiesAvailable, localeDriftProblems, localePublishBlockers, pageDict, visiblePieces } = require('./locale-site.cjs');
+const { updateBenchmarksLocaleJson } = require('./sync-benchmarks.js');
+assert.deepEqual(
+  visiblePieces('<img src="https://example.com/icon.png" alt="Black Forest Labs" onload="if (this.naturalWidth >= 20) this.previousElementSibling.style.display=\'none\'; else this.style.display=\'none\'">Black Forest Labs'),
+  ['Black Forest Labs'],
+  'visiblePieces ignores > inside quoted HTML attributes',
+);
 const web = path.resolve(__dirname, '..', 'web');
 const articles = JSON.parse(fs.readFileSync(path.join(web, 'blog', 'articles.json'), 'utf8'));
 const graphFor = html => JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
@@ -246,6 +252,19 @@ try {
   assert.deepEqual(syncPageSeo({ webDir: dir }), []);
   assert.equal(fs.readFileSync(path.join(dir, '404.html'), 'utf8'), '<meta name="robots" content="noindex">');
   assert.equal(fs.readFileSync(path.join(dir, 'node_modules', 'dependency.html'), 'utf8'), 'not a public site page');
+  const benchLocalePath = path.join(dir, 'benchmarks-locale.json');
+  fs.writeFileSync(benchLocalePath, '{}', 'utf8');
+  assert.equal(updateBenchmarksLocaleJson({
+    textToImage: [{ name: 'Test Model X', model_creator: { name: 'Black Forest Labs' } }],
+    imageEditing: [],
+    now: new Date('2026-12-21T00:00:00Z'),
+    localeJsonPath: benchLocalePath,
+  }), true);
+  const benchDict = JSON.parse(fs.readFileSync(benchLocalePath, 'utf8'));
+  assert.equal(benchDict['Test Model X'].ar, 'Test Model X');
+  assert.equal(benchDict['Black Forest Labs'].es, 'Black Forest Labs');
+  assert.equal(benchDict.BF.ar, 'BF');
+  assert.equal(benchDict['December 21, 2026'].es, '21 de diciembre de 2026');
 } finally {
   const target = fs.realpathSync(dir);
   assert.equal(path.dirname(target), fs.realpathSync(os.tmpdir()));

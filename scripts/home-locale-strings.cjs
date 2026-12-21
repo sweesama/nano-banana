@@ -232,6 +232,11 @@ article('image-model-output-file-formats-color-profiles', 'صيغ ملفات ا�
 article('ai-image-editing-workflow-product-photography', 'سير تحرير الصور لتصوير المنتجات', 'Flujo de edición de imágenes para fotografía de producto');
 article('ai-image-editing-workflow-social-media-assets', 'سير تحرير الصور لمواد الشبكات', 'Flujo de edición de imágenes para piezas de redes sociales');
 article('when-to-use-ai-image-api-instead-of-local-model', 'متى تستخدم واجهة صور بدل نموذج محلي', 'Cuándo usar una API de imágenes en lugar de un modelo local');
+article('nano-banana-local-vs-self-hosted-open-models', 'هل يمكنك تشغيل Nano Banana كنموذج صور محلي بالذكاء الاصطناعي؟', '¿Se puede ejecutar Nano Banana como modelo local de imágenes con IA?');
+article('nano-banana-2-pro-offline-alternatives', 'Nano Banana 2 محلياً؟ بدائل مفتوحة الأوزان وإعدادها', '¿Nano Banana 2 en local? Alternativas de pesos abiertos y configuración');
+article('minimax-h3-8gb-vram-requirements', 'هل يعمل MiniMax H3 محلياً مع 8GB VRAM و16GB RAM؟', '¿Puede ejecutarse MiniMax H3 en local con 8 GB de VRAM y 16 GB de RAM?');
+article('rent-cloud-gpu-for-stable-diffusion-comfyui', 'كيف تستأجر GPU سحابية لـ Stable Diffusion وComfyUI', 'Cómo alquilar una GPU en la nube para Stable Diffusion y ComfyUI');
+article('unofficial-nano-banana-exe-apk-download-risks', 'تنزيل Nano Banana للكمبيوتر: الإعداد ومخاطر المثبّتات غير الرسمية', 'Descargar Nano Banana para PC: configuración y riesgos de instaladores no oficiales');
 
 module.exports = {
   meta: {
