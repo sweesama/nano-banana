@@ -46,7 +46,7 @@ assert.doesNotMatch(localizedSeo, /"name":"Home"/);
 for (const hub of HUBS) {
   const source = fs.readFileSync(path.join(web, hub.file), 'utf8').replace(/\r\n/g, '\n');
   assert.equal(updateTopicHub(source, articles, hub), source, hub.file);
-  const added = [...articles, { slug: 'newly-published', title: 'A new Gemini image API guide', publishDate: '2026-10-10', category: 'API Tutorial' }];
+  const added = [...articles, { slug: 'newly-published', title: 'A new Gemini image API guide', publishDate: '2099-01-01', category: 'API Tutorial' }];
   if (hub.groups.includes('api')) assert.match(updateTopicHub(source, added, hub), /newly-published\.html/);
 }
 assert.ok(!HUBS.some(hub => hub.file === 'ar/index.html' || hub.file === 'es/index.html'));

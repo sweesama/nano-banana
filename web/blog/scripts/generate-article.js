@@ -55,16 +55,16 @@ function parseModelList(value, fallback) {
   return parsed.length > 0 ? [...new Set(parsed)] : fallback;
 }
 
-// MiniMax M3 writes the article and DeepSeek performs an independent source
-// audit. Retired or slow NVIDIA routes can still be supplied through the
-// environment, but are not default fallbacks for unattended publishing.
+// MiniMax M Plan hosts DeepSeek-V4.1 Flash under `minimax:DeepSeek-Flash`,
+// used by default for writing, source auditing, and ar/es metadata translation.
+// Official DeepSeek and (when supplied via env) NVIDIA NIM serve as fallbacks.
 const MODELS = parseModelList(process.env.BLOG_MODEL_LIST, [
-  'minimax:MiniMax-M3',
+  'minimax:DeepSeek-Flash',
   'deepseek:deepseek-v4-flash',
 ]);
 const VERIFIER_MODELS = parseModelList(process.env.BLOG_VERIFIER_MODEL_LIST, [
+  'minimax:DeepSeek-Flash',
   'deepseek:deepseek-v4-flash',
-  'minimax:MiniMax-M3',
 ]);
 const API_TIMEOUT_MS = Number(process.env.BLOG_API_TIMEOUT_MS || 180000);
 const MAX_MODEL_ATTEMPTS = 2;
@@ -260,15 +260,13 @@ function getProviderClient(provider) {
 }
 
 function verifierModelsForAuthor(authorRoute) {
-  const authorProvider = authorRoute ? parseModelRoute(authorRoute).provider : '';
-  const independent = VERIFIER_MODELS.filter(routeName => parseModelRoute(routeName).provider !== authorProvider);
-  return independent.length > 0 ? independent : VERIFIER_MODELS;
+  return [...VERIFIER_MODELS];
 }
 
 function resolveMaxTokens(provider, label, requested) {
   if (provider === 'minimax') {
-    // M3's reasoning tokens share the completion budget. A 7k ceiling can cut
-    // otherwise valid long-form JSON midway through a quoted HTML string.
+    // Reasoning tokens share the completion budget on MiniMax-hosted routes.
+    if (label === 'locale-meta') return Math.max(requested, 4096);
     return Math.max(requested, label === 'source-audit' ? 16384 : 24576);
   }
   if (provider === 'deepseek' && label === 'source-audit') {
