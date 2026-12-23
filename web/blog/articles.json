@@ -624,5 +624,22 @@
       "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
       "https://www.nano-banana.live/guides/quickstart.html"
     ]
+  },
+  {
+    "slug": "nano-banana-3-download-pc-api-setup",
+    "publishDate": "2026-12-23",
+    "title": "Nano Banana 3 Download for PC and Gemini API Setup",
+    "description": "No PC download exists for Nano Banana 3. Use the hosted Gemini image API from a local Python client, set the API key, and edit images with the documented Interactions.",
+    "category": "API Guide",
+    "emoji": "⚡",
+    "keyword": "Nano Banana 3 download for PC and Gemini API setup",
+    "structuralScore": 100,
+    "sourceAudit": "automated-pass",
+    "sourceUrls": [
+      "https://ai.google.dev/gemini-api/docs/image-generation",
+      "https://ai.google.dev/gemini-api/docs/models",
+      "https://www.nano-banana.live/guides/quickstart.html",
+      "https://www.nano-banana.live/blog/how-to-run-locally.html"
+    ]
   }
 ]

@@ -620,13 +620,16 @@
     "category": "API Guide",
     "emoji": "⚡",
     "depth": "standard",
-    "status": "pending",
+    "status": "done",
     "sourceUrls": [
       "https://ai.google.dev/gemini-api/docs/image-generation",
       "https://ai.google.dev/gemini-api/docs/models",
       "https://www.nano-banana.live/guides/quickstart.html",
       "https://www.nano-banana.live/blog/how-to-run-locally.html"
-    ]
+    ],
+    "lastAttemptAt": "2026-12-23T05:55:58.639Z",
+    "structuralScore": 100,
+    "sourceAudit": "automated-pass"
   },
   {
     "keyword": "Nano Banana 3 versus Qwen Image Edit local workflow",

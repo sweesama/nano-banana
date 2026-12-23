@@ -426,5 +426,9 @@
   "Nano Banana 3 local: can you run it offline?": {
     "ar": "Nano Banana 3 محليًا: هل يمكنك تشغيله دون اتصال؟",
     "es": "Nano Banana 3 local: ¿puedes ejecutarlo sin conexión?"
+  },
+  "Nano Banana 3 Download for PC and Gemini API Setup": {
+    "ar": "تنزيل Nano Banana 3 للـ PC وإعداد Gemini API",
+    "es": "Descarga de Nano Banana 3 para PC y configuración de Gemini API"
   }
 }

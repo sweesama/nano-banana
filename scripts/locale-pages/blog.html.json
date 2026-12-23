@@ -538,5 +538,17 @@
   "Local Models • Dec 21, 2026": {
     "ar": "النماذج المحلية • 21 ديسمبر 2026",
     "es": "Modelos locales • 21 dic 2026"
+  },
+  "Nano Banana 3 Download for PC and Gemini API Setup": {
+    "ar": "تنزيل Nano Banana 3 للـ PC وإعداد Gemini API",
+    "es": "Descarga de Nano Banana 3 para PC y configuración de Gemini API"
+  },
+  "No PC download exists for Nano Banana 3. Use the hosted Gemini image API from a local Python client, set the API key, and edit images with the documented Interactions.": {
+    "ar": "لا يتوفر تنزيل لـ Nano Banana 3 على PC. استخدم Gemini image API المستضافة من عميل Python محلي، واضبط مفتاح API، وحرّر الصور باستخدام Interactions الموثقة.",
+    "es": "No existe una descarga para PC de Nano Banana 3. Usa la API de imágenes de Gemini alojada desde un cliente local de Python, configura la clave de API y edita imágenes con las Interactions documentadas."
+  },
+  "API Guide • Dec 23, 2026": {
+    "ar": "دليل API • 23 ديسمبر 2026",
+    "es": "Guía de API • 23 dic 2026"
   }
 }

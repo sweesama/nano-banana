@@ -241,6 +241,8 @@ article('unofficial-nano-banana-exe-apk-download-risks', 'تنزيل Nano Banana
 
 article('nano-banana-3-local-open-weight-alternatives', 'Nano Banana 3 محليًا: هل يمكنك تشغيله دون اتصال؟', 'Nano Banana 3 local: ¿puedes ejecutarlo sin conexión?');
 
+article('nano-banana-3-download-pc-api-setup', 'تنزيل Nano Banana 3 للـ PC وإعداد Gemini API', 'Descarga de Nano Banana 3 para PC y configuración de Gemini API');
+
 module.exports = {
   meta: {
     ar: {
