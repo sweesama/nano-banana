@@ -78,7 +78,7 @@
 
 <h2>Elegir un image_size</h2>
 <p>Revisado <time datetime="2026-10-20">el 20 de octubre de 2026</time> frente a <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">la documentación de generación de imágenes de Google</a>: los modelos de imagen Gemini 3 generan imágenes 1K de forma predeterminada y también pueden producir 2K y 4K. El <code>image_size</code> debe usar una K mayúscula en el valor, como <code>"1K"</code>, <code>"2K"</code>, o <code>"4K"</code>. Los valores en minúscula se rechazan. Un tamaño de 512px está documentado solo para Gemini 3.1 Flash Image, y el modelo de imagen Gemini 3.1 Flash Lite está documentado solo para 1K.</p>
-<p>El ejemplo de Python más adelante en esta página permanece fijado a <code>gemini-3.1-flash-image</code> y <code>"2K"</code>, que sigue siendo un token documentado. Para un proyecto nuevo, la lista de modelos de Google recomienda Nano Banana 2.1, <code>gemini-nano-banana-2.1</code>.</p>
+<p>El ejemplo de Python más adelante en esta página permanece fijado a <code>gemini-3.1-flash-image</code> y <code>"2K"</code>, que sigue siendo un token documentado. Para un proyecto nuevo, la lista de modelos de Google recomienda Nano Banana 3, <code>gemini-nano-banana-3</code>.</p>
 
 <h2>El 4K nativo no es un solo tamaño en píxeles</h2>
 <p>En la tabla de Nano Banana 2.1 de esa documentación, la fila 1:1 es 1024×1024 en 1K, 2048×2048 en 2K y 4096×4096 en 4K. La misma etiqueta "4K" en la fila 16:9 es 5504×3072, no 4096×4096. Así que 4K es un token <code>image_size</code> cuyas dimensiones en píxeles dependen de la relación de aspecto. La documentación enumera las demás relaciones; esta nota no repite cada celda.</p>

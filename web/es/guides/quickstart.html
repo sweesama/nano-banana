@@ -884,7 +884,7 @@
 <meta name="twitter:title" content="Inicio rápido de Nano Banana 3 y 2: cliente local, modelos abiertos y API">
 <meta name="twitter:description" content="¿Se puede ejecutar Nano Banana 3 o 2 en local? No existe descarga sin conexión. Usa el cliente de la API de Google, elige modelos de pesos abiertos (Qwen, HunyuanImage, Z-Image) o alquila una GPU.">
 <meta name="twitter:image" content="https://www.nano-banana.live/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"Run Nano Banana Locally?","description":"¿Se puede ejecutar Nano Banana 3 o 2 en local? No existe descarga sin conexión. Usa el cliente de la API de Google, elige modelos de pesos abiertos (Qwen, HunyuanImage, Z-Image) o alquila una GPU.","url":"https://www.nano-banana.live/guides/quickstart.html","headline":"Inicio rápido de Nano Banana","dateModified":"2026-12-23","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/guides/quickstart.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Inicio rápido","item":"https://www.nano-banana.live/es/guides/quickstart.html"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.nano-banana.live/#publisher","name":"Nano Banana","url":"https://www.nano-banana.live/about.html","description":"Independent API and local-model reference, not an official Google website.","logo":{"@type":"ImageObject","url":"https://www.nano-banana.live/apple-touch-icon.png","width":180,"height":180}},{"@type":"TechArticle","name":"Run Nano Banana Locally?","description":"¿Se puede ejecutar Nano Banana 3 o 2 en local? No existe descarga sin conexión. Usa el cliente de la API de Google, elige modelos de pesos abiertos (Qwen, HunyuanImage, Z-Image) o alquila una GPU.","url":"https://www.nano-banana.live/guides/quickstart.html","headline":"Inicio rápido de Nano Banana","dateModified":"2026-12-24","publisher":{"@id":"https://www.nano-banana.live/#publisher"},"author":{"@id":"https://www.nano-banana.live/#publisher"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.nano-banana.live/es/guides/quickstart.html"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.nano-banana.live/es/"},{"@type":"ListItem","position":2,"name":"Inicio rápido","item":"https://www.nano-banana.live/es/guides/quickstart.html"}]}]}</script>
 <!-- PAGE-METADATA:END -->
 </head>
 
@@ -1983,12 +1983,13 @@ curl http://localhost:30000/v1/images/generations -d '{"prompt": "hello world", 
 
 <div id="nano-banana" class="card" style="border-color: var(--primary-glow);">
       <div class="model-header">
-        <h2 class="model-title" style="color:var(--primary)">Nano Banana 2</h2>
+        <h2 class="model-title" style="color:var(--primary)">Configuración del cliente de la API de Nano Banana</h2>
 
-        <div class="badges"><span class="badge badge-primary">Ejemplo con versión fija</span> <span class="badge"
+        <div class="badges"><span class="badge badge-primary">API alojada</span> <span class="badge"
             style="background: rgba(248,113,113,0.2); color: #f87171;">Código cerrado</span></div>
       </div>
-      <p><strong>Solo API en la nube; la inferencia no se ejecuta en local.</strong> Esta sección se refiere a Nano Banana 2, <code>gemini-3.1-flash-image</code>. Para un proyecto nuevo, consulta <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">la selección actual de modelos de Google</a>, que recomienda Nano Banana 2.1 según la revisión del 9 de octubre de 2026.</p>
+      <p><strong>Python se ejecuta en tu equipo. Google genera la imagen en sus servidores.</strong> Para proyectos nuevos, Google recomienda <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Nano Banana 3</a> (<code>gemini-nano-banana-3</code>). Los ejemplos existentes de Nano Banana 2 usan <code>gemini-3.1-flash-image</code>.</p>
+      <p>¿Necesitas trabajar sin conexión? <a href="#gpu-model-picker">Compara modelos abiertos según la memoria de tu GPU</a>.</p>
 
       <a href="https://aistudio.google.com/" target="_blank" rel="noopener" class="btn btn-primary" data-track="aistudio_cta">Abrir AI Studio</a>
 
@@ -1998,9 +1999,12 @@ curl http://localhost:30000/v1/images/generations -d '{"prompt": "hello world", 
 <div style="background: rgba(0,0,0,0.4); padding: 20px; border-radius: 12px; margin: 20px 0;">
         <p>Instala el SDK en el entorno que elijas:</p>
         <pre><code class="language-bash">python -m pip install --upgrade google-genai</code></pre>
+        <p>Comprueba la versión instalada del SDK sin enviar una solicitud a la API.</p>
+        <pre><code class="language-bash">python -c "from importlib.metadata import version; print(version('google-genai'))"</code></pre>
         <p>Después de configurar una clave de API como se describe en <a href="../blog/how-to-run-locally.html">la guía de configuración del cliente local</a>, inicialízala en Python:</p>
         <pre><code class="language-python">from google import genai
 client = genai.Client()</code></pre>
+        <p>Este código crea un cliente. Para generar una imagen, envía otra solicitud con el ID del modelo.</p>
       </div>
         </div>
       </details>
@@ -2275,7 +2279,7 @@ client = genai.Client()</code></pre>
         <li><strong>Separa la instalación de la validación:</strong> una importación correcta no es una generación de imagen correcta. Guarda la versión, los ajustes y los errores de una ejecución de referencia.</li>
         <li><strong>Para el uso sin conexión:</strong> prepara los pesos y las dependencias mientras haya conexión y, después, prueba el flujo exacto sin acceso a la red antes de darlo por listo sin conexión.</li>
       </ol>
-      <p class="source-note">Notas de ruta revisadas el <time datetime="2026-10-09">October 9, 2026</time>. Google recomienda <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Nano Banana 2.1</a> para proyectos nuevos de API. Los ejemplos actuales de Nano Banana 2 usan <code>gemini-3.1-flash-image</code>; selecciona el modelo de forma explícita en lugar de suponer que un tutorial usa siempre la versión más reciente.</p>
+      <p class="source-note"><a href="#nano-banana">Configura el cliente de la API</a> para usar el modelo alojado por Google. Para la inferencia local, <a href="#gpu-model-picker">consulta los requisitos de la GPU</a> y lee la licencia de los pesos elegidos.</p>
       <p>Para la edición abierta, empieza por <a href="https://huggingface.co/Qwen/Qwen-Image-Edit-2511" target="_blank" rel="noopener">la ficha oficial del modelo Qwen</a>. Para HunyuanImage 3.0, consulta <a href="https://github.com/Tencent-Hunyuan/HunyuanImage-3.0" target="_blank" rel="noopener">la tabla de hardware de Tencent según la variante</a>. Los ejemplos de abajo son material de referencia, no una afirmación de que este sitio haya probado cada modelo en tu hardware.</p>
     </section>
 

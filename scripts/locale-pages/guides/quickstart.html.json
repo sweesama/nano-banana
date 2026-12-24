@@ -2870,5 +2870,57 @@
   "Nano Banana 3 Download for PC and Gemini API Setup": {
     "ar": "تنزيل Nano Banana 3 للـ PC وإعداد Gemini API",
     "es": "Descarga de Nano Banana 3 para PC y configuración de Gemini API"
+  },
+  "Nano Banana API client setup": {
+    "ar": "إعداد عميل واجهة Nano Banana البرمجية",
+    "es": "Configuración del cliente de la API de Nano Banana"
+  },
+  "Hosted API": {
+    "ar": "واجهة مستضافة",
+    "es": "API alojada"
+  },
+  "Python runs on your computer. Google generates the image on its servers.": {
+    "ar": "يعمل Python على جهازك وتُنشئ Google الصورة على خوادمها.",
+    "es": "Python se ejecuta en tu equipo. Google genera la imagen en sus servidores."
+  },
+  "For new projects, Google recommends": {
+    "ar": "للمشاريع الجديدة، توصي Google باستخدام",
+    "es": "Para proyectos nuevos, Google recomienda"
+  },
+  "). Existing Nano Banana 2 examples use": {
+    "ar": "). تستخدم أمثلة Nano Banana 2 الحالية",
+    "es": "). Los ejemplos existentes de Nano Banana 2 usan"
+  },
+  "Need to work offline?": {
+    "ar": "هل تحتاج إلى العمل دون اتصال؟",
+    "es": "¿Necesitas trabajar sin conexión?"
+  },
+  "Compare open models by GPU memory": {
+    "ar": "قارن النماذج المفتوحة حسب ذاكرة بطاقة الرسومات",
+    "es": "Compara modelos abiertos según la memoria de tu GPU"
+  },
+  "Check the installed SDK version without sending an API request.": {
+    "ar": "تحقّق من إصدار حزمة التطوير المثبّتة دون إرسال طلب إلى الواجهة البرمجية.",
+    "es": "Comprueba la versión instalada del SDK sin enviar una solicitud a la API."
+  },
+  "This creates a client. To generate an image, send a separate request with the model ID.": {
+    "ar": "ينشئ هذا الكود عميلاً. لإنشاء صورة، أرسل طلبًا منفصلاً يتضمن معرّف النموذج.",
+    "es": "Este código crea un cliente. Para generar una imagen, envía otra solicitud con el ID del modelo."
+  },
+  "Set up the API client": {
+    "ar": "أعدّ عميل الواجهة البرمجية",
+    "es": "Configura el cliente de la API"
+  },
+  "to use Google’s hosted model. For local inference,": {
+    "ar": "لاستخدام النموذج الذي تستضيفه Google. لتشغيل الاستدلال محليًا،",
+    "es": "para usar el modelo alojado por Google. Para la inferencia local,"
+  },
+  "check GPU requirements": {
+    "ar": "تحقّق من متطلبات بطاقة الرسومات",
+    "es": "consulta los requisitos de la GPU"
+  },
+  "and read the license for your chosen weights.": {
+    "ar": "واقرأ ترخيص الأوزان التي اخترتها.",
+    "es": "y lee la licencia de los pesos elegidos."
   }
 }

@@ -78,7 +78,7 @@
 
 <h2>اختيار image_size</h2>
 <p>فُحص في <time datetime="2026-10-20">20 أكتوبر 2026</time> مقابل <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">وثائق توليد الصور لدى Google</a>: تولّد نماذج صور Gemini 3 صور 1K افتراضياً ويمكنها أيضاً إخراج 2K و4K. وقيمة <code>image_size</code> يجب أن تستخدم حرف K كبيراً، مثل <code>"1K"</code>, <code>"2K"</code>، أو <code>"4K"</code>. وتُرفض القيم بحرف صغير. وحجم 512px موثّق لـ Gemini 3.1 Flash Image فقط، ونموذج صور Gemini 3.1 Flash Lite موثّق لـ 1K فقط.</p>
-<p>يبقى مثال Python لاحقاً في هذه الصفحة مثبتاً على <code>gemini-3.1-flash-image</code> و <code>"2K"</code>، وهو ما يزال رمزاً موثّقاً. ولمشروع جديد، توصي قائمة نماذج Google بـ Nano Banana 2.1، <code>gemini-nano-banana-2.1</code>.</p>
+<p>يبقى مثال Python لاحقاً في هذه الصفحة مثبتاً على <code>gemini-3.1-flash-image</code> و <code>"2K"</code>، وهو ما يزال رمزاً موثّقاً. ولمشروع جديد، توصي قائمة نماذج Google بـ Nano Banana 3، <code>gemini-nano-banana-3</code>.</p>
 
 <h2>دقة 4K الأصلية ليست مقاساً واحداً بالبكسل</h2>
 <p>في جدول Nano Banana 2.1 ضمن تلك الوثائق، صف 1:1 هو 1024×1024 عند 1K، و2048×2048 عند 2K، و4096×4096 عند 4K. وتسمية "4K" نفسها في صف 16:9 هي 5504×3072، لا 4096×4096. إذن 4K هو رمز <code>image_size</code> تعتمد أبعاد البكسل فيه على نسبة الأبعاد. وتسرد الوثائق النسب الأخرى؛ وهذه الملاحظة لا تعيد كل خلية.</p>

@@ -179,10 +179,6 @@
     "ar": "يبقى مثال Python لاحقاً في هذه الصفحة مثبتاً على",
     "es": "El ejemplo de Python más adelante en esta página permanece fijado a"
   },
-  ", which is still a documented token. For a new project, Google's model list recommends Nano Banana 2.1,": {
-    "ar": "، وهو ما يزال رمزاً موثّقاً. ولمشروع جديد، توصي قائمة نماذج Google بـ Nano Banana 2.1،",
-    "es": ", que sigue siendo un token documentado. Para un proyecto nuevo, la lista de modelos de Google recomienda Nano Banana 2.1,"
-  },
   "Native 4K is not one pixel size": {
     "ar": "دقة 4K الأصلية ليست مقاساً واحداً بالبكسل",
     "es": "El 4K nativo no es un solo tamaño en píxeles"
@@ -374,5 +370,9 @@
   "Breadcrumb": {
     "ar": "مسار الصفحة",
     "es": "Ruta de navegación"
+  },
+  ", which is still a documented token. For a new project, Google's model list recommends Nano Banana 3,": {
+    "ar": "، وهو ما يزال رمزاً موثّقاً. ولمشروع جديد، توصي قائمة نماذج Google بـ Nano Banana 3،",
+    "es": ", que sigue siendo un token documentado. Para un proyecto nuevo, la lista de modelos de Google recomienda Nano Banana 3,"
   }
 }

@@ -494,5 +494,13 @@
   "There is no Nano Banana 3 or 2 local model to download. Install the Python API client on your PC while inference runs in Google’s cloud, or pick open-weight alternatives.": {
     "ar": "لا يوجد نموذج Nano Banana 3 أو 2 محلي للتنزيل. ثبّت عميل Python API على حاسوبك بينما يعمل الاستدلال في سحابة Google، أو اختر بدائل مفتوحة الأوزان.",
     "es": "No existe un modelo local de Nano Banana 3 ni 2 para descargar. Instala el cliente de API de Python en tu PC mientras la inferencia corre en la nube de Google, o elige alternativas abiertas."
+  },
+  "GPU model picker": {
+    "ar": "أداة اختيار النماذج حسب بطاقة الرسومات",
+    "es": "selector de modelos según tu GPU"
+  },
+  "Integration • Jan 20, 2026 • Updated Dec 24, 2026": {
+    "ar": "التكامل • 20 يناير 2026 • محدّث في 24 ديسمبر 2026",
+    "es": "Integración • 20 ene 2026 • Actualizado el 24 dic 2026"
   }
 }

@@ -807,10 +807,6 @@
     "ar": "Nano Banana 2،",
     "es": "Nano Banana 2,"
   },
-  ", is another row. Its standard image output is $60 per million tokens: the footnote equates that to $0.067 at 1K, $0.101 at 2K, and $0.151 at 4K, with input at $0.50 per million text or image tokens, and the free tier again listed as not available. The English overview on this site says Google recommends Nano Banana 2.1 for new projects, as checked on October 9, 2026. That is a model-selection note, not a statement that 2.1 costs the same as Nano Banana 2.": {
-    "ar": "، صف آخر. إخراج الصورة القياسي $60 لكل مليون رمز: تعادل الحاشية ذلك بـ $0.067 عند 1K، و$0.101 عند 2K، و$0.151 عند 4K، مع إدخال $0.50 لكل مليون رمز نص أو صورة، والطبقة المجانية مذكورة مرة أخرى كغير متاحة. تقول النظرة الإنجليزية في هذا الموقع إن Google توصي بـ Nano Banana 2.1 للمشاريع الجديدة، كما رُوجع في 9 أكتوبر 2026. تلك ملاحظة اختيار نموذج، وليست قولاً إن 2.1 يكلف مثل Nano Banana 2.",
-    "es": ", es otra fila. Su salida de imagen estándar es $60 por millón de tokens: la nota lo equipara a $0.067 a 1K, $0.101 a 2K y $0.151 a 4K, con la entrada a $0.50 por millón de tokens de texto o de imagen, y el nivel gratuito otra vez como no disponible. El resumen en inglés de este sitio dice que Google recomienda Nano Banana 2.1 para proyectos nuevos, según la revisión del 9 de octubre de 2026. Es una nota de elección de modelo, no una afirmación de que 2.1 cueste lo mismo que Nano Banana 2."
-  },
   "Do not subtract MiniMax's $0.02179 example from Google's $0.0336 image-output equivalent and call the difference a saving. One figure is MiniMax's illustrative total for a sample prompt. The other is Google's image-output token price before input. Use the vendor page for the exact model ID, resolution, and prompt you will send.": {
     "ar": "لا تطرح مثال MiniMax البالغ $0.02179 من مكافئ إخراج الصورة لدى Google البالغ $0.0336 وتسمِّ الفارق توفيراً. رقم هو المجموع التوضيحي لدى MiniMax لأمر عيّنة. والآخر هو سعر رمز إخراج الصورة لدى Google قبل الإدخال. استخدم صفحة البائع لمعرّف النموذج والدقة والأمر الذي سترسله بالضبط.",
     "es": "No restes el ejemplo de $0.02179 de MiniMax del equivalente de salida de imagen de $0.0336 de Google y llames a la diferencia un ahorro. Una cifra es el total ilustrativo de MiniMax para una indicación de muestra. La otra es el precio de token de salida de imagen de Google antes de la entrada. Usa la página del proveedor para el ID de modelo, la resolución y la indicación exactos que vas a enviar."
@@ -1150,5 +1146,9 @@
   "Referral links disclosure: qualifying usage via the RunPod and Vast.ai links may support this site at no extra cost to you.": {
     "ar": "إفصاح روابط الإحالة: الاستخدام المؤهل عبر روابط RunPod وVast.ai قد يدعم هذا الموقع دون أي تكلفة إضافية عليك.",
     "es": "Aviso de enlaces de referido: el uso válido mediante RunPod y Vast.ai puede apoyar este sitio sin coste adicional para ti."
+  },
+  ", is another row. Its standard image output is $60 per million tokens: the footnote equates that to $0.067 at 1K, $0.101 at 2K, and $0.151 at 4K, with input at $0.50 per million text or image tokens, and the free tier again listed as not available. Check the current price for the exact model ID you choose.": {
+    "ar": "، صف آخر. إخراج الصورة القياسي $60 لكل مليون رمز: تعادل الحاشية ذلك بـ $0.067 عند 1K، و$0.101 عند 2K، و$0.151 عند 4K، مع إدخال $0.50 لكل مليون رمز نص أو صورة، والطبقة المجانية مذكورة مرة أخرى كغير متاحة. تحقّق من السعر الحالي لمعرّف النموذج الذي تختاره.",
+    "es": ", es otra fila. Su salida de imagen estándar es $60 por millón de tokens: la nota lo equipara a $0.067 a 1K, $0.101 a 2K y $0.151 a 4K, con la entrada a $0.50 por millón de tokens de texto o de imagen, y el nivel gratuito otra vez como no disponible. Consulta el precio actual del ID de modelo que elijas."
   }
 }

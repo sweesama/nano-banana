@@ -4,7 +4,7 @@
     "publishDate": "2026-01-20",
     "title": "Nano Banana 3 & 2 Local Model: API Client Install Guide",
     "description": "There is no Nano Banana 3 or 2 local model to download. Install the Python API client on your PC while inference runs in Google’s cloud, or pick open-weight alternatives.",
-    "modifiedDate": "2026-12-21",
+    "modifiedDate": "2026-12-24",
     "category": "Integration",
     "emoji": "💻"
   },

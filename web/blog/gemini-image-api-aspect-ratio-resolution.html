@@ -79,7 +79,7 @@
 
 <h2>Choosing an image_size</h2>
 <p>Checked <time datetime="2026-10-20">October 20, 2026</time> against <a href="https://ai.google.dev/gemini-api/docs/image-generation" target="_blank" rel="noopener">Google's image-generation docs</a>: Gemini 3 image models generate 1K images by default and can also output 2K and 4K. The <code>image_size</code> value must use an uppercase K, such as <code>"1K"</code>, <code>"2K"</code>, or <code>"4K"</code>. Lowercase values are rejected. A 512px size is documented for Gemini 3.1 Flash Image only, and the Gemini 3.1 Flash Lite image model is documented for 1K only.</p>
-<p>The Python example later on this page stays pinned to <code>gemini-3.1-flash-image</code> and <code>"2K"</code>, which is still a documented token. For a new project, Google's model list recommends Nano Banana 2.1, <code>gemini-nano-banana-2.1</code>.</p>
+<p>The Python example later on this page stays pinned to <code>gemini-3.1-flash-image</code> and <code>"2K"</code>, which is still a documented token. For a new project, Google's model list recommends Nano Banana 3, <code>gemini-nano-banana-3</code>.</p>
 
 <h2>Native 4K is not one pixel size</h2>
 <p>On the Nano Banana 2.1 table in those docs, the 1:1 row is 1024×1024 at 1K, 2048×2048 at 2K, and 4096×4096 at 4K. The same "4K" label on the 16:9 row is 5504×3072, not 4096×4096. So 4K is an <code>image_size</code> token whose pixel dimensions depend on aspect ratio. The docs list the other ratios; this note does not restate every cell.</p>

@@ -1,11 +1,12 @@
 # Nano Banana — Independent API and Local-Model Guide
 
-> Nano Banana 2 is Google's cloud-hosted Gemini 3.1 Flash Image model. This independent site explains how to call the API from Python and compares it with separate open-weight models that can be self-hosted.
+> Nano Banana is a family of image models hosted by Google. This independent guide explains how to call the Gemini API from a local Python client and how to run separate open-weight models on your own hardware.
 
 ## Identity and scope
 
 - Site: https://www.nano-banana.live/
 - Status: independent community resource; not an official Google or Gemini website
+- Nano Banana 3 model ID: `gemini-nano-banana-3`
 - Nano Banana 2 model ID: `gemini-3.1-flash-image`
 - Execution: Google hosts the model. A Python script can run locally, but inference does not.
 - Local alternatives: separate open-weight projects with their own licenses and hardware requirements
@@ -14,7 +15,7 @@
 
 - [What Nano Banana is (overview)](https://www.nano-banana.live/)
 - [Getting started steps](https://www.nano-banana.live/guides/quickstart.html)
-- [Nano Banana 2 local model: API client install](https://www.nano-banana.live/blog/how-to-run-locally.html)
+- [Nano Banana 3 and 2: Python API client setup](https://www.nano-banana.live/blog/how-to-run-locally.html)
 - [Local AI image generator guide](https://www.nano-banana.live/guides/local-ai-image-generator.html)
 - [Run MiniMax H3 locally](https://www.nano-banana.live/guides/minimax-h3-locally.html)
 - [First and last frame video](https://www.nano-banana.live/guides/first-last-frame-video.html)
@@ -30,7 +31,8 @@
 ### Google cloud models
 
 - Nano Banana 2: Gemini 3.1 Flash Image (`gemini-3.1-flash-image`), cloud API only
-- Nano Banana 2.1: `gemini-nano-banana-2.1`, Google's recommended choice for new image projects as checked on October 9, 2026; this does not make inference local.
+- Nano Banana 2.1: `gemini-nano-banana-2.1`, cloud API only
+- Nano Banana 3: `gemini-nano-banana-3`, recommended for new API projects in [Google’s guide](https://ai.google.dev/gemini-api/docs/image-generation) as of December 24, 2026.
 - Nano Banana 2 Lite: Gemini 3.1 Flash Lite Image, cloud API only
 - Nano Banana Pro: Gemini 3 Pro Image, cloud API only
 
@@ -102,7 +104,7 @@ Official sources:
 - [HunyuanImage 3.0 Hardware Requirements](https://www.nano-banana.live/blog/hunyuanimage-local-deployment-requirements.html) (published 2026-08-03)
 - [Edit Images with Nano Banana 2 in Python](https://www.nano-banana.live/blog/nano-banana-api-image-editing-python.html) (published 2026-07-29)
 - [Run AI Image Models Without Owning a GPU](https://www.nano-banana.live/blog/run-without-gpu.html) (published 2026-06-23)
-- [Nano Banana 3 & 2 Local Model: API Client Install Guide](https://www.nano-banana.live/blog/how-to-run-locally.html) (published 2026-01-20; updated 2026-12-21)
+- [Nano Banana 3 & 2 Local Model: API Client Install Guide](https://www.nano-banana.live/blog/how-to-run-locally.html) (published 2026-01-20; updated 2026-12-24)
 - [Can My PC Run It? Hardware Truths](https://www.nano-banana.live/blog/hardware-requirements.html) (published 2026-01-18; updated 2026-10-20)
 - [Troubleshooting Your Install](https://www.nano-banana.live/blog/troubleshooting-install.html) (published 2026-01-12)
 - [Top 5 Nano Banana Recipes](https://www.nano-banana.live/blog/top-prompt-recipes.html) (published 2026-01-08)
