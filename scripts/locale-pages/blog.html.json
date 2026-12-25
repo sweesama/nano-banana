@@ -550,5 +550,17 @@
   "API Guide • Dec 23, 2026": {
     "ar": "دليل API • 23 ديسمبر 2026",
     "es": "Guía de API • 23 dic 2026"
+  },
+  "Nano Banana 3 vs Qwen Image Edit: Local or Hosted Workflow?": {
+    "ar": "Nano Banana 3 مقابل Qwen Image Edit: سير عمل محلي أم مستضاف؟",
+    "es": "Nano Banana 3 vs Qwen Image Edit: ¿flujo de trabajo local o alojado?"
+  },
+  "Compare hosted Nano Banana 3 with local Qwen-Image-Edit-2511 for editing: alpha transparency, Diffusers setup, output formats, benchmarks, and failure checks.": {
+    "ar": "قارن بين Nano Banana 3 المستضاف وQwen-Image-Edit-2511 المحلي لتحرير الصور: الشفافية ألفا، إعداد Diffusers، صيغ الإخراج، الاختبارات المعيارية، وفحوصات الفشل.",
+    "es": "Compara Nano Banana 3 alojado con Qwen-Image-Edit-2511 local para edición: transparencia alfa, configuración de Diffusers, formatos de salida, benchmarks y comprobaciones de fallos."
+  },
+  "Comparisons • Dec 25, 2026": {
+    "ar": "مقارنات • 25 ديسمبر 2026",
+    "es": "Comparativas • 25 dic 2026"
   }
 }

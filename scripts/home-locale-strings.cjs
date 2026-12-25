@@ -243,6 +243,8 @@ article('nano-banana-3-local-open-weight-alternatives', 'Nano Banana 3 محلي�
 
 article('nano-banana-3-download-pc-api-setup', 'تنزيل Nano Banana 3 للـ PC وإعداد Gemini API', 'Descarga de Nano Banana 3 para PC y configuración de Gemini API');
 
+article('nano-banana-3-vs-qwen-image-edit-local', 'Nano Banana 3 مقابل Qwen Image Edit: سير عمل محلي أم مستضاف؟', 'Nano Banana 3 vs Qwen Image Edit: ¿flujo de trabajo local o alojado?');
+
 module.exports = {
   meta: {
     ar: {

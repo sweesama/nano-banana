@@ -65,6 +65,7 @@ Official sources:
 <!-- BLOG-INDEX:START -->
 ## Published articles
 
+- [Nano Banana 3 vs Qwen Image Edit: Local or Hosted Workflow?](https://www.nano-banana.live/blog/nano-banana-3-vs-qwen-image-edit-local.html) (published 2026-12-25)
 - [Nano Banana 3 Download for PC and Gemini API Setup](https://www.nano-banana.live/blog/nano-banana-3-download-pc-api-setup.html) (published 2026-12-23)
 - [Nano Banana 3 local: can you run it offline?](https://www.nano-banana.live/blog/nano-banana-3-local-open-weight-alternatives.html) (published 2026-12-21)
 - [Nano Banana download for PC: setup and unofficial installer risks](https://www.nano-banana.live/blog/unofficial-nano-banana-exe-apk-download-risks.html) (published 2026-12-21)

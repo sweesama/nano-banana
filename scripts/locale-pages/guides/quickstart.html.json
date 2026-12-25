@@ -2922,5 +2922,9 @@
   "and read the license for your chosen weights.": {
     "ar": "واقرأ ترخيص الأوزان التي اخترتها.",
     "es": "y lee la licencia de los pesos elegidos."
+  },
+  "Nano Banana 3 vs Qwen Image Edit: Local or Hosted Workflow?": {
+    "ar": "Nano Banana 3 مقابل Qwen Image Edit: سير عمل محلي أم مستضاف؟",
+    "es": "Nano Banana 3 vs Qwen Image Edit: ¿flujo de trabajo local o alojado?"
   }
 }

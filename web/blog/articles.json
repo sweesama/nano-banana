@@ -641,5 +641,22 @@
       "https://www.nano-banana.live/guides/quickstart.html",
       "https://www.nano-banana.live/blog/how-to-run-locally.html"
     ]
+  },
+  {
+    "slug": "nano-banana-3-vs-qwen-image-edit-local",
+    "publishDate": "2026-12-25",
+    "title": "Nano Banana 3 vs Qwen Image Edit: Local or Hosted Workflow?",
+    "description": "Compare hosted Nano Banana 3 with local Qwen-Image-Edit-2511 for editing: alpha transparency, Diffusers setup, output formats, benchmarks, and failure checks.",
+    "category": "Comparisons",
+    "emoji": "⚖️",
+    "keyword": "Nano Banana 3 versus Qwen Image Edit local workflow",
+    "structuralScore": 100,
+    "sourceAudit": "automated-pass",
+    "sourceUrls": [
+      "https://ai.google.dev/gemini-api/docs/image-generation",
+      "https://huggingface.co/Qwen/Qwen-Image-Edit-2511",
+      "https://www.nano-banana.live/guides/quickstart.html",
+      "https://www.nano-banana.live/benchmarks/"
+    ]
   }
 ]
